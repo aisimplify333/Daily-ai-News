@@ -32,3 +32,24 @@ Jamie practical candidate: **Can AI Clean Up Your Recording Without Killing the 
 Thursday public audio technically ready; Friday unavailable; Monday in production. No Monday native clip, poll, campaign, audience metric or listening clearance. Spotify catalog search returned unrelated shows, so it does not verify our ingestion or prove absence; authenticated Creator verification remains unavailable here. No listener-growth inference and no private data in this record. Marketing Engine retains native publication and private analytics.
 
 Next action: inspect active run 46383794444's result, preserve its checkpoints, then verify dated RSS, page/archive and full public audio. Do not initiate another while it runs.
+
+## 00:49 Pacific recovery update
+Run 46383794444 finished with failure at 08:44:20 UTC, before scripting: only two valid stories and one trusted source. Downloaded artifact 15358954363 (37,549 bytes): four research/storyboard/TTS status files, no draft/master/takes. Most refill candidates were outside 48 hours. This is a discovery failure, not a finished episode rejected for presentation.
+
+Reopened fresh primary announcements:
+- [AWS FDE Competency, November 29](https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/): partner delivery recognition, 22 launch partners. The 45–90 day production period is a design target, not a guarantee.
+- [WorkSpaces agentic preview, November 29](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/): governed collaboration preview in Ohio; underlying WorkSpaces/Bedrock usage still charged. Distinct product event from FDE program.
+- [AWS case detail](https://aws.amazon.com/blogs/apn/aws-forward-deployed-engineering-competency/): named customer outcomes are vendor/partner reports, not our measurements.
+
+Updated editor_discovery.json with those canonical leads and the previously verified Koppar report, requiring independent dates/facts and caution on saved NHS/Reflection and publisher licensing claims. The FT source could not be opened here; a normalized research record is not final factual clearance. Do not invent timestamps to admit Koppar into the rolling news window.
+
+No active/queued production on fresh guard check. Started exactly one bounded recovery [46384891176](https://github.com/aisimplify333/Daily-ai-News/actions/runs/46384891176), commit 4118e2ba6edfa385ecf495736228d1fc4717505c, restoring research from 46383794444 with live refresh. Now active. No second run while active. Existing Adobe fallback, voices and safeguards unchanged. Latest public RSS still November 26; Monday publication remains pending.
+
+Additional packaging alternatives for fresh AWS coverage, conditional on actual selected slate:
+1. AWS Puts AI Agents Inside WorkSpaces—Who Controls What They Can Do?
+2. AWS's New AI Delivery Badge: Beyond the Pilot
+3. AI Agents at Work: AWS's Preview Meets the Production Test
+
+Practical next-cycle case: the AWS-described Mediacorp observability work could anchor Jamie's comparison of two models on synthetic content tags. Clearly label the exercise hypothetical; separate the reported customer metrics from our unperformed demonstration. Do not promise universal savings or imply the vendor case is independent evidence. Existing title/case candidates above remain alternatives, not extra stories.
+
+Marketing readiness unchanged: no Monday master or clip cleared, no Spotify ingestion verification or private analytics. This update supersedes the earlier “run active” entry for 46383794444.
