@@ -53,3 +53,22 @@ Additional packaging alternatives for fresh AWS coverage, conditional on actual 
 Practical next-cycle case: the AWS-described Mediacorp observability work could anchor Jamie's comparison of two models on synthetic content tags. Clearly label the exercise hypothetical; separate the reported customer metrics from our unperformed demonstration. Do not promise universal savings or imply the vendor case is independent evidence. Existing title/case candidates above remain alternatives, not extra stories.
 
 Marketing readiness unchanged: no Monday master or clip cleared, no Spotify ingestion verification or private analytics. This update supersedes the earlier “run active” entry for 46383794444.
+
+## 02:38 Pacific editorial recovery
+Run 46384891176 failed 08:59:36 UTC before TTS: structural gate counted six segments. Downloaded artifact 15359988673 (308,699 bytes). It contains saved candidate/pre-TTS scripts and a completed Adobe feature; no master or voice takes. The second Segment 3 heading immediately before the midroll was duplicated. A separate, older hypothetical clinical-recruitment feature remained in the closing after the additive Adobe feature.
+
+Prepared hash-bound repair for candidate d6be22146dae9f57b0bf514a25370cf109c1db7ed4c696ecf50e508b877cad20, preserving the finished pre-TTS Adobe feature. Removed only the duplicate heading and redundant second feature; sponsor dialogue retained. Local assertions: exactly five headers, one Jamie entrance, approximately 4,303 whitespace words. This is script evidence, not measured runtime. Patch committed 1fc08b9089b5a4a88c2e7f4632b88ed33d3a89a7 and exact content readback verified. Reused saved Monday case in jamie_transformation_case.json, commit 2a2837a61912b4a8f649c87e155c73bfacadafe8.
+
+Factual repairs versus presentation:
+- FT discovery found the matching article at https://www.ft.com/content/39bb51eb-cd14-4ef4-acb8-4799319ab5a2 dated November 30 (05:00 UTC), unlike the saved wrong URL/date. Search retrieval supplied the report; direct open unavailable. Corrected spoken date and claim that inclusion was not an ambition, removed unsupported breast-screening attribution, replaced achieved-speed wording with promised speed. This is a reported initiative, not measured outcomes. Saved research metadata is not independently corrected by the script patch.
+- AP search retrieved the original report https://apnews.com/article/770bcfe4050976939bccb297a14ebb4b confirming November 29 coverage. Changed Huang already “in the room” to due before Congress. Do not treat unresolved security allegations as findings.
+- AWS preview label added to cold open; governance depends on implementation/oversight as well as initial policy.
+- Adobe does NOT supply our fifteen-second blind comparison exercise. Corrected those attributions to producer proposals, and separated our artifact caution from Adobe documentation.
+- Rufus office is now explicitly fictional, not an actual visit. Removed unsupported prior-week pharmacy callback.
+- Presentation warnings remain: extended Jamie feature, repeated save/compare explanations, long metadata-like spoken source disclaimer, and a context-dependent automatic clip candidate. No paid generation solely to meet a length target.
+
+Important diagnostic: grounded_fact_check.json says post-script audit was not run because the checker is retired in current code. Do NOT describe this run as passing a post-script automated fact audit. Upstream source checks plus this scoped producer correction are the evidence; they are not exhaustive certainty.
+
+Fresh check found no active/queued production; public feed still November 26, no Monday master in failed artifact. Started exactly one bounded editorial recovery [46401796449](https://github.com/aisimplify333/Daily-ai-News/actions/runs/46401796449), commit 6bb40b9c07a7181ef3a5a1b9cf977d2086688364. Restores same-day research and candidate from 46384891176, applies exact patch; no voice-cache pointer because no takes exist. No voice, secret, subscription, hosting or general validation change. Do not start another while queued/active.
+
+Marketing readiness: Monday still not published, no playable master/clip clearance. Earlier title/practical candidates retained; refresh before next cycle. Thursday remains latest verified public audio. No new listening or audience claims. Target 03:30 Pacific remains pending; five consecutive on-time weekdays not achieved.
