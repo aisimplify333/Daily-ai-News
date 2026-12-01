@@ -2258,6 +2258,20 @@ def _deterministic_structure_repair(
 ) -> str:
     """Repair model formatting drift without rewriting facts or sponsor copy."""
     lines = (script or "").splitlines()
+    # Remove formatting-only repeated headings only when the collapsed sequence
+    # is exactly the required five ordered segments. Never hide missing/reordered
+    # segments, and never remove dialogue, sponsor copy, or stage directions.
+    headings = [(i, int(m.group(1))) for i, line in enumerate(lines)
+                if (m := re.match(r"^###\s*SEGMENT\s+(\d+)\b", line, re.IGNORECASE))]
+    collapsed = []
+    redundant = set()
+    for i, number in headings:
+        if collapsed and collapsed[-1] == number:
+            redundant.add(i)
+        else:
+            collapsed.append(number)
+    if collapsed == [1, 2, 3, 4, 5]:
+        lines = [line for i, line in enumerate(lines) if i not in redundant]
     failed = set(assessment.get("failed") or [])
     post_music = script.split("[MUSIC]", 1)[-1].lower() if "[MUSIC]" in script else ""
     if "[MUSIC]" in script and "welcome to the ai edge" not in post_music:
