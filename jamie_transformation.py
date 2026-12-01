@@ -61,6 +61,23 @@ def recent_features():
     return rows
 
 
+def recently_covered(case, history):
+    """Prefer a new subject; platform reuse alone is not a repeated story."""
+    recent = ' '.join(row.get('dialogue', '') for row in history).casefold()
+    subject = str(case.get('subject', '')).strip().casefold()
+    if not subject or not recent:
+        return False
+    if subject in recent:
+        return True
+    tokens = set(re.findall(r'[a-z0-9]+', subject)) - {
+        'the', 'a', 'an', 'ai', 'with', 'for', 'and', 'of', 'in', 'to',
+        'using', 'how', 'new', 'from', 'by', 'its', 'on', 'at'
+    }
+    # Ranking preference only: a match must never stop episode delivery.
+    recent_tokens = set(re.findall(r'[a-z0-9]+', recent))
+    return len(tokens) >= 2 and len(tokens & recent_tokens) / len(tokens) >= 0.8
+
+
 def repeated_vendor(case, history):
     """Avoid consecutive vendor showcases, including product-name aliases."""
     candidate = ' '.join(str(case.get(k, '')) for k in ('tool', 'subject')).casefold()
@@ -78,7 +95,7 @@ def research(date, search):
         saved = json.loads(path.read_text())
         if saved.get('episode_date') == date and valid_case(saved) and source_matches(saved):
             return saved
-    prompt = '''Use live web search across varied sources. Find exceptional real businesses changing their operations with agentic AI. Research up to five DISTINCT candidates across industries, then rank the most surprising documented workflow first.
+    prompt = '''Use live web search across varied sources. Find surprising, useful examples of AI transforming ANY part of life: science, nature, sport, food, farming, music, film, education, accessibility, construction, travel, homes, public services, small businesses or major industries. Generative AI, predictive AI, computer vision, robotics and agentic AI are all eligible. Research up to five DISTINCT candidates spanning different domains and sources, then rank the freshest, most relatable discovery first. Do not default to enterprise software, coding, customer service or another AI vendor talking about itself.
 Choose a documented real outcome OR a verified tool capability with an explicitly
 hypothetical example OR a source-backed practical technique. Do not require a
 corporate customer case or measured ROI. Fictional examples must be labeled hypothetical.
@@ -88,11 +105,10 @@ corporate discoveries and would-you-use-this debates. Include current Oracle AI 
 and SAP TechEd releases alongside other vendors and independent tools when relevant.
 Choose for usefulness, surprise and novelty, not a fixed weekday rotation. Consider beauty, food, travel, sport, creative work,
 education, accessibility, home tasks and surprising industries, not only big tech.
-Actively seek agentic AI cases: a real person or business delegating a multi-step
-job, using tools or coordinating actions, with an observed useful result. Explain
+When a case involves agents, explain the delegated multi-step job and observed useful result. Agentic orchestration is not an eligibility requirement; a compelling transformation in any domain qualifies. Explain
 what the agent actually does, where human approval remains, and the before/after
 in everyday terms. Do not relabel ordinary search or chat as autonomous action.
-Prioritize named businesses already deploying agents over generic chatbot capabilities or launch promises. Explain the old bottleneck, the sequence of actions across systems, who approves exceptions, and the documented business change. Seek an unexpected detail that makes a listener sit up; do not manufacture excitement.
+Prioritize concrete people, places, projects and documented uses over generic chatbot capabilities or launch promises. Explain the old bottleneck, the sequence of actions across systems, who approves exceptions, and the documented business change. Seek an unexpected detail that makes a listener sit up; do not manufacture excitement.
 Discover through trade press, reputable reporting, interviews, company case studies,
 research and creator demonstrations; trace the actual outcome to its supporting
 source. Give no vendor privileged discovery placement. Search across vendors,
@@ -139,7 +155,9 @@ Prefer Unilever's messy orders becoming checked transactions as the main case, w
             prompt += '\nThe prior research request failed. Retry live research with directly accessible sources.'
             continue
         cases = payload.get('cases', [payload]) if isinstance(payload, dict) else []
-        for case in cases[:5] if isinstance(cases, list) else []:
+        candidates = [case for case in cases[:5] if isinstance(case, dict)] if isinstance(cases, list) else []
+        candidates.sort(key=lambda case: (recently_covered(case, history), repeated_vendor(case, history)))
+        for case in candidates:
             if not isinstance(case, dict):
                 continue
             case['episode_date'] = date
@@ -285,7 +303,7 @@ def add_feature(script, case, request):
     if not closing:
         raise RuntimeError('Missing closing boundary for additive Jamie feature')
     prompt = '''Write ONLY JSON {"dialogue":"speaker lines"} for Jamie's AI
-Transformation, an expanded feature after Story Three. Around 650-900 spoken words is a suggestion, never a minimum or maximum. Let the discovery earn its length. Walk listeners through the business before, the agent's concrete actions, the human role, the documented after, and why this changes how the business works. Open on the surprising operational detail, not a generic AI claim. Finish the useful story naturally.
+Transformation, an expanded feature after Story Three. Around 650-900 spoken words is a suggestion, never a minimum or maximum. Let the discovery earn its length. Walk listeners through life or work before, what the AI actually does, the human role, the documented after, and why anyone should care. The subject can be any domain, not just a business or an agent workflow. Open on the surprising operational detail, not a generic AI claim. Finish the useful story naturally.
 Use only the supplied case. Attribute the story to its named publication or company.\nA single-source acceptance is not independent verification. Paraphrase; do not\nspeak source_quote as a direct quotation. For feature_mode hypothetical_capability or practical_technique,
 explicitly say the scenario is hypothetical; describe a proposed workflow, never a
 customer result, hands-on test, claimed saving or demonstrated outcome. Preserve
