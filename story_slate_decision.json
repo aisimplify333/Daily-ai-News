@@ -1,271 +1,190 @@
 {
   "version": "v3.3-grounded-top-ai-events-no-sector-quota",
-  "date": "2026-11-25",
+  "date": "2026-12-01",
   "selection_rule": "rank all AI stories by importance, authority, receipts, conflict, human stakes, recency, and seven-episode editorial freshness; repeated leads stay available as supporting stories",
   "editorial_freshness": {
-    "changed": false,
+    "changed": true,
     "lookback_episodes": 7,
-    "previous_lead_actor": "Anthropic",
-    "previous_argument_family": "science",
-    "original_lead": "OpenAI releases healthcare model configurations in the API for clinical search and evidence synthesis",
-    "selected_lead": "OpenAI releases healthcare model configurations in the API for clinical search and evidence synthesis",
+    "previous_lead_actor": "Amazon",
+    "previous_argument_family": "security",
+    "original_lead": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
+    "selected_lead": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
     "candidates": [
       {
-        "headline": "OpenAI releases healthcare model configurations in the API for clinical search and evidence synthesis",
-        "score": 91.0,
+        "headline": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
+        "score": 90.0,
+        "actor": "NVIDIA",
+        "argument_family": "infrastructure",
+        "penalties": []
+      },
+      {
+        "headline": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
+        "score": 73.0,
+        "actor": "Anthropic",
+        "argument_family": "security",
+        "penalties": [
+          "same argument family as previous episode"
+        ]
+      },
+      {
+        "headline": "Anthropic and Google DeepMind push AI safety and speed debates into the mainstream this window",
+        "score": 70.0,
         "actor": "OpenAI",
         "argument_family": "models",
         "penalties": []
       },
       {
-        "headline": "AP reports U.S. stocks fell after AI shares reversed their rally",
-        "score": 90.0,
+        "headline": "OpenAI proposes new shared AI safety standards to keep people in control as models become more capable",
+        "score": 62.0,
+        "actor": "OpenAI",
+        "argument_family": "security",
+        "penalties": [
+          "same argument family as previous episode"
+        ]
+      },
+      {
+        "headline": "Security AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Runs",
+        "score": 42.0,
         "actor": "SEC",
-        "argument_family": "money",
-        "penalties": []
-      },
-      {
-        "headline": "Meta and Amazon discuss ending Muse shopping bot blockade",
-        "score": 80.0,
-        "actor": "Meta",
-        "argument_family": "consumer",
-        "penalties": []
-      },
-      {
-        "headline": "California Enacts New Safeguards For Clinical AI And Health Care Chatbot Privacy",
-        "score": 70.0,
-        "actor": "SEC",
-        "argument_family": "models",
-        "penalties": []
-      },
-      {
-        "headline": "OpenClaw’s ShellBench finds top AI agents still fail about 4 in 10 everyday tasks",
-        "score": 60.0,
-        "actor": "",
-        "argument_family": "models",
-        "penalties": []
+        "argument_family": "security",
+        "penalties": [
+          "same argument family as previous episode"
+        ]
       }
     ]
   },
   "selected": [
     {
       "rank": 1,
-      "headline": "OpenAI releases healthcare model configurations in the API for clinical search and evidence synthesis",
-      "publisher": "OpenAI",
+      "headline": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
+      "publisher": "Associated Press",
       "top_event_score": null,
-      "story_age_hours": 32.61,
+      "story_age_hours": 10.6,
       "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api"
+      "source_url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81"
     },
     {
       "rank": 2,
-      "headline": "AP reports U.S. stocks fell after AI shares reversed their rally",
-      "publisher": "Associated Press",
+      "headline": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
+      "publisher": "TechRadar",
       "top_event_score": null,
-      "story_age_hours": 11.28,
-      "source_tier": 3,
+      "story_age_hours": 7.52,
+      "source_tier": 2,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://apnews.com/article/6cc4e580290aadf304ee316d6d46dd81"
+      "source_url": "https://www.techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled"
     },
     {
       "rank": 3,
-      "headline": "Meta and Amazon discuss ending Muse shopping bot blockade",
-      "publisher": "Fortune",
+      "headline": "Anthropic and Google DeepMind push AI safety and speed debates into the mainstream this window",
+      "publisher": "Associated Press",
       "top_event_score": null,
-      "story_age_hours": 0.59,
-      "source_tier": 2,
+      "story_age_hours": 16.8,
+      "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://fortune.com/2026/11/25/meta-amazon-muse-shopping-bot-blockade-negotiations/"
+      "source_url": "https://apnews.com/article/e1aa4b628f6991283dc4cae1b7286d1a"
     },
     {
       "rank": 4,
-      "headline": "California Enacts New Safeguards For Clinical AI And Health Care Chatbot Privacy",
-      "publisher": "Legal 500",
+      "headline": "OpenAI proposes new shared AI safety standards to keep people in control as models become more capable",
+      "publisher": "OpenAI",
       "top_event_score": null,
-      "story_age_hours": 0.21,
-      "source_tier": 1,
+      "story_age_hours": 32.6,
+      "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://www.legal500.com/developments/california-enacts-new-safeguards-for-clinical-ai-and-health-care-chatbot-privacy/"
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
     },
     {
       "rank": 5,
-      "headline": "OpenClaw’s ShellBench finds top AI agents still fail about 4 in 10 everyday tasks",
-      "publisher": "Crypto Briefing",
+      "headline": "Security AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Runs",
+      "publisher": "Wowtale",
       "top_event_score": null,
-      "story_age_hours": 3.47,
+      "story_age_hours": 6.11,
       "source_tier": 1,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://cryptobriefing.com/openclaw-shellbench-ai-agent-failure-rates/"
+      "source_url": "https://wowtale.com/security-ai-agent-startup-rival-security-raises-10m-seed-charges-only-for-successful-runs"
     }
   ],
   "v3_3_debate_board": {
     "format": "hard_debate_hybrid",
-    "published_title": "AWS Adds Governed AI Agents to WorkSpaces: What IT Admins Should Watch",
-    "central_fight": "Whether the rapid integration of AI agents into critical infrastructure is a manageable evolution or a surrender of human control.",
-    "opening_question": "If you had to choose, would you trust an AI agent to manage your home network security?",
-    "listener_question": "Would you trust an AI agent to manage your work desktop's security settings?",
+    "published_title": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
+    "central_fight": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns: what actually changes, who benefits, and what remains uncertain?",
+    "opening_question": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns: what actually changes, who benefits, and what remains uncertain?",
+    "listener_question": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns: what actually changes, who benefits, and what remains uncertain?",
     "poll_options": [
-      "Yes, if it's audited by my IT team",
-      "Only for basic tasks, not security",
-      "No, I prefer manual control",
-      "I'm already using one"
+      "Necessary progress",
+      "Too much control",
+      "Too early to tell"
     ],
-    "listener_promise": "By the end, you'll understand how governed AI agents are entering the workplace, the ethical stakes of AI in healthcare, and the political friction surrounding AI chip security.",
+    "listener_promise": "What changed. Who wins. What you do next.",
     "positions": {
-      "alex": "Believes we are in a 'growing pains' phase where we must build the tools to manage the agents we've already unleashed.",
-      "jamie": "Argues that until systems are legible to the people they affect, these 'agentic' launches are just new ways to hide risk.",
-      "rufus": "Observes that the market is currently paying for the 'infrastructure of control' because it's the only way to keep the AI boom going without a catastrophic failure."
+      "alex": "Asks what changed and what the evidence means for the listener.",
+      "jamie": "Tests the strongest claim against concrete human benefits and costs.",
+      "rufus": "Examines incentives and uncertainty; never assumes the outcome is known."
     },
-    "concession": {
-      "host": "alex",
-      "gives_ground_on": "Admits that 'governance' in a sandbox is only as good as the initial policy configuration."
-    },
-    "who_wins": "The enterprise IT administrators who now have more granular tools for agent management.",
-    "who_is_exposed": "The end-user whose workflow might be disrupted by overly restrictive or poorly configured agent policies.",
-    "normal_person_payoff": "You’ll know what to ask your IT department when they inevitably roll out these new AI agent tools.",
+    "concession": {},
+    "who_wins": "whoever controls distribution, permissions, data, or trust",
+    "who_is_exposed": "the operators, users, doctors, developers, or families who inherit the risk without seeing the handoff",
+    "normal_person_payoff": "AI matters when it touches work, money, health, privacy, family, safety, or trust — not when a press release says so.",
     "jamie_rufus_value_conflict": {
-      "jamie_value": "Transparency and user agency.",
-      "rufus_value": "Infrastructure scalability and market stability.",
-      "point_of_collision": "Whether the current 'governance' tools are sufficient to protect the average user."
+      "jamie_value": "",
+      "rufus_value": "",
+      "point_of_collision": ""
     },
     "rufus_global_markets_desk": {
-      "market_or_region": "London",
-      "source_url": "https://www.ft.com/content/c1262888-d835-446a-a1f1-3947c4b7633d",
-      "why_this_location_today": "The NHS project is a major public-sector AI initiative in London.",
-      "beat": "infrastructure",
-      "companies_or_assets": [
-        "NHS",
-        "Reflection"
-      ],
-      "capital_policy_or_infrastructure_move": "The use of AI to optimize clinical trial recruitment, potentially lowering R&D costs for pharmaceutical firms.",
-      "dated_market_receipts": [
-        "November 29, 2026"
-      ]
+      "market_or_region": "the market most directly affected by today's sourced events",
+      "companies_or_assets": [],
+      "capital_policy_or_infrastructure_move": "the sourced financial, policy, chip, power, or data-center consequence",
+      "dated_market_receipts": []
     },
     "mandatory_receipts": [
-      "November 29, 2026",
-      "22 partners",
-      "45 to 90 days"
+      "Use the lead story's concrete numbers and named institutions",
+      "Use at least six specific figures, dates, or named bodies across the episode",
+      "Explain why each number changes someone's incentives"
     ],
-    "forwardable_targets": [
-      "If it’s in the sandbox, can it actually do anything useful, or is it just a glorified calculator?",
-      "In Washington, silence is often a louder answer than a press release."
-    ],
+    "forwardable_targets": [],
     "story_scenes": [
       {
-        "story_index": 1,
-        "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
-        "new_development": "AWS launched a preview of agentic capabilities within Amazon WorkSpaces, allowing governed AI agents to run in secure, audited sandboxes alongside human users.",
-        "why_today": "This moves AI agents from external chat windows into the primary, policy-governed desktop environment.",
-        "question": "Does placing an AI agent inside a managed desktop actually solve the 'governance' problem, or just create a new, more powerful point of failure?",
-        "competing_readings": [
-          "It simplifies enterprise adoption by using existing IT frameworks.",
-          "It creates a 'black box' inside the secure desktop that is harder for users to audit."
+        "source_index": 1,
+        "source_url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+        "new_development": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
+        "receipt": [
+          "Anthropic said on 2026-11-30 that it is delaying the pretraining stage for its latest model.",
+          "CEO Dario Amodei said the delay is intended to improve safety, security, and alignment."
         ],
-        "receipt": "Agents run in sandboxes and are monitored via standard AWS logging tools.",
-        "unknown": "How these agents handle complex, multi-step tasks that cross existing application permissions.",
-        "listener_payoff": "IT admins can now test agentic workflows without building custom security layers.",
-        "exchange_premise": "Alex wonders if this is just a 'fancy chatbot' for the desktop; Jamie pushes on the security of the sandbox.",
-        "cast_direction": {
-          "alex": "Interested in the practical 'day in the life' of a worker with an agent.",
-          "jamie": "Skeptical about whether 'governed' means 'actually secure'.",
-          "rufus": "Focuses on the enterprise cost-efficiency of using existing identity frameworks."
-        },
-        "relationship_beat": "Jamie teases Alex about his 'agent' accidentally deleting his spreadsheet.",
-        "scene_movement": "Starts with the convenience of an agent on the desktop; moves to the reality of audit logs and sandbox limitations.",
-        "scene_shape": "Unpack a surprising mechanism: how an agent lives inside a desktop environment.",
-        "sustained_exchange": {
-          "trigger": "The claim that agents run in a secure sandbox.",
-          "challenge": "Jamie asks: 'If it’s in the sandbox, can it actually do anything useful, or is it just a glorified calculator?'",
-          "answer": "Alex notes it has access to tools like GitHub and Asana via preconfigured Bedrock models.",
-          "complication": "Rufus points out that the 'governance' is only as good as the IT admin's initial policy setup.",
-          "landing": "They agree that the real test is whether these agents can handle 'messy' real-world tasks."
-        },
-        "turning_point": "The ability to audit agent activity through standard AWS logging tools.",
-        "pace_contrast": "Fast-paced banter about desktop clutter followed by a quiet, serious discussion on auditability.",
-        "portable_exchange": "Alex: 'So, my desktop now has a coworker that lives in a sandbox?' Jamie: 'Exactly, and if it messes up, you don't blame the AI, you blame the IT admin who gave it the keys.'",
-        "ending_answer": "It’s a new tool for IT to control agent access; watch if these agents actually reduce or increase support tickets.",
-        "discovery": "The potential for agents to handle routine, policy-bound tasks without custom security builds."
+        "unknown": [
+          "Anthropic said the delay was not caused by a specific security incident.",
+          "The article does not identify the model by a public release name."
+        ]
       },
       {
-        "story_index": 2,
-        "source_url": "https://www.ft.com/content/c1262888-d835-446a-a1f1-3947c4b7633d",
-        "new_development": "The NHS is partnering with startup Reflection to use AI for identifying patients eligible for clinical drug trials.",
-        "why_today": "It marks a high-stakes application of AI in public healthcare research.",
-        "question": "Can AI-based identification safely and equitably match patients to clinical trials?",
-        "competing_readings": [
-          "It accelerates life-saving research by finding candidates faster.",
-          "It risks automating bias into who gets access to innovative medicine."
+        "source_index": 2,
+        "source_url": "https://www.techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled",
+        "new_development": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
+        "receipt": [
+          "A Chinese reseller is actively marketing Nvidia B300 servers to Russian buyers.",
+          "The hardware is currently being staged in Malaysia."
         ],
-        "receipt": "The project is currently focused on London-based NHS trusts.",
-        "unknown": "The specific criteria Reflection uses to filter patient data.",
-        "listener_payoff": "Patients may get faster access to trials, but transparency remains the key concern.",
-        "exchange_premise": "Rufus highlights the efficiency; Jamie questions the equity.",
-        "cast_direction": {
-          "alex": "Curious about the 'matching' process.",
-          "jamie": "Worried about who is left out of the AI's selection.",
-          "rufus": "Excited by the potential for faster drug development cycles."
-        },
-        "relationship_beat": "Rufus and Alex debate the ethics of data-driven recruitment.",
-        "scene_movement": "Starts with the promise of faster trials; ends with the need for rigorous ethical oversight.",
-        "scene_shape": "Work through an explicitly hypothetical decision: if you were a patient, would you want an AI to flag you for a trial?",
-        "sustained_exchange": {
-          "trigger": "The partnership with Reflection.",
-          "challenge": "Jamie: 'How do we know the AI isn't just matching the easiest patients rather than the most appropriate ones?'",
-          "answer": "Rufus: 'The NHS still maintains ethical oversight; the AI is just the search engine.'",
-          "complication": "Alex: 'But search engines have biases. If the data is skewed, the trial recruitment will be too.'",
-          "landing": "They conclude that transparency about the AI's criteria is non-negotiable."
-        },
-        "turning_point": "The restriction of AI's role to identification only, not final selection.",
-        "pace_contrast": "Serious tone throughout, with a brief moment of levity about the 'search engine' analogy.",
-        "portable_exchange": "Rufus: 'It's essentially a high-tech matchmaker for medicine.' Alex: 'Let's just hope it doesn't have the same success rate as my dating apps.'",
-        "ending_answer": "AI can speed up recruitment; watch for public data on whether this improves trial diversity or narrows it.",
-        "discovery": "The potential for AI to dramatically shorten the time it takes to find eligible trial participants."
+        "unknown": [
+          "This is an investigation into reseller activity; the effectiveness of the U.S. rule on preventing the shipment remains to be seen.",
+          "The specific identity of the reseller and the U.S. rule detail are subject to ongoing policy scrutiny."
+        ]
       },
       {
-        "story_index": 3,
-        "source_url": "https://apnews.com/article/770bcfe4050976939bccb297a14ebb4b",
-        "new_development": "The White House downplayed security risks around Nvidia as Jensen Huang prepared for Capitol Hill scrutiny.",
-        "why_today": "It highlights the tension between AI chip supply-chain needs and national security concerns.",
-        "question": "How worried should the U.S. be about Nvidia’s chips and the politics around them?",
-        "competing_readings": [
-          "The administration is prioritizing economic growth and AI leadership.",
-          "The administration is ignoring legitimate security risks for political convenience."
+        "source_index": 3,
+        "source_url": "https://apnews.com/article/e1aa4b628f6991283dc4cae1b7286d1a",
+        "new_development": "Anthropic and Google DeepMind push AI safety and speed debates into the mainstream this window",
+        "receipt": [
+          "AP reported on 2026-11-30 that UK officials want AI guardrails to become a major G20 issue.",
+          "The article says the UK prime minister spoke with Anthropic CEO Dario Amodei and Google DeepMind chairman Demis Hassabis."
         ],
-        "receipt": "A top economic adviser would not confirm China has access to the technology.",
-        "unknown": "The actual extent of the security risk being debated.",
-        "listener_payoff": "Investors and tech workers should watch for policy shifts that could restrict chip availability.",
-        "exchange_premise": "Rufus explains the market stakes; Alex questions the political narrative.",
-        "cast_direction": {
-          "alex": "Wants to know what this means for chip availability.",
-          "jamie": "Skeptical of the 'downplaying' narrative.",
-          "rufus": "Analyzes the geopolitical and supply-chain implications."
-        },
-        "relationship_beat": "Rufus teases Alex for trying to find a simple answer in Washington politics.",
-        "scene_movement": "Starts with the AP report; moves to the broader implications for the global chip market.",
-        "scene_shape": "Test a tempting claim: that the White House is 'ignoring' security for the sake of the AI boom.",
-        "sustained_exchange": {
-          "trigger": "The White House downplaying the risk.",
-          "challenge": "Alex: 'Is this just politics, or is there a real security breach we don't know about?'",
-          "answer": "Rufus: 'It's likely a balancing act between keeping the AI sector dominant and managing export controls.'",
-          "complication": "Jamie: 'But if they won't confirm China's access, how can we trust the supply chain?'",
-          "landing": "They agree that the upcoming congressional hearing is the next real data point."
-        },
-        "turning_point": "Jensen Huang's scheduled appearance on Capitol Hill.",
-        "pace_contrast": "Measured, analytical tone reflecting the high-stakes policy environment.",
-        "portable_exchange": "Rufus: 'In Washington, silence is often a louder answer than a press release.' Alex: 'And in the chip market, silence is usually followed by a stock dip.'",
-        "ending_answer": "The risk is currently a policy dispute; watch the fallout from the congressional hearing for any concrete export changes.",
-        "discovery": "The realization that AI policy is now as much about geopolitical supply chains as it is about software."
+        "unknown": [
+          "This is an official-policy and diplomatic discussion, not a binding international agreement.",
+          "The quoted timetable refers to a future summit and is not a concluded policy outcome."
+        ]
       }
     ],
-    "title_candidates": [
-      "AWS Adds Governed AI Agents to WorkSpaces: What IT Admins Should Watch",
-      "Can AI Agents Safely Manage Your Work Desktop? AWS Previews New Governance",
-      "How Do You Move AI Agents from Experiment to Production? AWS New Competency"
-    ],
-    "episode_hook": "AWS is putting AI agents directly into your managed work desktop, but can they actually handle your tasks without breaking security? We’re looking at the new governance tools that might finally bridge the gap between pilot and production.",
-    "planning_status": "model_plan",
-    "_episode_date": "2026-11-30"
+    "planning_status": "source_only_fallback",
+    "_episode_date": "2026-12-01"
   }
 }

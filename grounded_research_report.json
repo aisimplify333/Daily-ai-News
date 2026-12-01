@@ -1,113 +1,110 @@
 {
-  "episode_date": "2026-11-25",
+  "episode_date": "2026-12-01",
   "discovery_seed_count": 40,
-  "window_start": "2026-11-23T08:36:29.361200+00:00",
-  "window_end": "2026-11-25T08:36:29.361200+00:00",
+  "window_start": "2026-11-29T08:36:09.559118+00:00",
+  "window_end": "2026-12-01T08:36:09.559118+00:00",
   "attempts": [
     {
       "stage": "primary",
-      "rejections": {},
-      "rejected_examples": [],
+      "rejections": {
+        "outside_freshness_window": 1,
+        "previously_aired_event": 1
+      },
+      "rejected_examples": [
+        {
+          "headline": "AWS introduces a new partner competency for production agentic AI systems",
+          "published_at": "2026-11-29T00:00:00Z",
+          "reason": "outside_freshness_window"
+        },
+        {
+          "headline": "Cond\u00e9 Nast strikes AI content licensing deal with Meta",
+          "published_at": "2026-11-30T00:00:00Z",
+          "reason": "previously_aired_event"
+        }
+      ],
       "candidates": 5,
-      "accepted_total": 5,
+      "accepted_total": 3,
       "trusted_total": 1
     },
     {
       "stage": "alternate_refill",
       "rejections": {
         "outside_freshness_window": 3,
-        "invalid_source_url": 2,
-        "duplicate_event": 1
+        "invalid_source_url": 1
       },
       "rejected_examples": [
         {
-          "headline": "Meta launches Muse in the UK as a personal AI agent with partner integrations",
-          "published_at": "2026-11-23T00:00:00Z",
+          "headline": "Google DeepMind rolls out Gemini 4 Neon with access through Gemini API, AI Studio, business tools, and the Gemini app",
+          "published_at": "2026-11-18T00:00:00Z",
           "reason": "outside_freshness_window"
         },
         {
-          "headline": "Google DeepMind says Gemini 4 agents improved quantum algorithms for fusion, chemistry, and enzymes",
-          "published_at": "2026-11-23T00:00:00Z",
-          "reason": "outside_freshness_window"
-        },
-        {
-          "headline": "Nvidia says Jensen Huang is reinstated as president, CEO, and board director",
-          "published_at": "2026-11-23T00:00:00Z",
-          "reason": "outside_freshness_window"
-        },
-        {
-          "headline": "Anthropic closes its initial public offering after pricing shares at $83",
-          "published_at": "2026-11-20T00:00:00Z",
+          "headline": "OpenAI launches GPT-6 Cyber, a cybersecurity model intended to stay within authorized scope",
+          "published_at": "2026-11-30T00:00:00Z",
           "reason": "invalid_source_url"
         },
         {
-          "headline": "OpenAI rolls out GPT-6.2 healthcare model configurations in the API",
-          "published_at": "2026-11-24T00:00:00Z",
-          "reason": "duplicate_event"
+          "headline": "Meta expands AI glasses language support and regional availability in the November release notes",
+          "published_at": "2026-11-11T00:00:00Z",
+          "reason": "outside_freshness_window"
         },
         {
-          "headline": "AP says Meta\u2019s Muse launch in the UK is drawing retail and shopping scrutiny",
-          "published_at": "2026-11-24T06:00:40Z",
-          "reason": "invalid_source_url"
+          "headline": "Amazon WorkSpaces-style governance moves keep enterprise AI rollout in focus, but this story is already aired",
+          "published_at": "2026-11-29T00:00:00Z",
+          "reason": "outside_freshness_window"
         }
       ],
-      "candidates": 8,
-      "accepted_total": 7,
-      "trusted_total": 3
+      "candidates": 7,
+      "accepted_total": 6,
+      "trusted_total": 4
     }
   ],
   "status": "ready",
   "breaking_discovery_headlines": [
-    "Jensen Huang Is Not Worried About Nvidia's Succession",
-    "Jensen Huang Apologizes, Says Nvidia Doesn\u2019t Need a Succession Plan: 13 outlets compared",
-    "Huang resists succession planning after return to Nvidia",
-    "Jensen Huang's Reinstatement Fails to Stanch the Bleeding as Schumer Accuses Nvidia of Violating Export Ban, Congress Sets Three Hearings Next Month",
-    "Jensen Huang rejects succession plan, sticks to founder-centric management at Nvidia",
-    "Amazon\u2019s Decart acquisition aims to narrow AI chip gap with Nvidia"
+    "The trillion-dollar man and Nvidia's succession void | The Straits Times - newspaper",
+    "Nvidia weighs major board changes as tenure and succession questions mount"
   ],
   "refreshed_saved_research": false,
   "topic_families": [
-    "science_access",
-    "markets",
-    "other"
+    "governance",
+    "other",
+    "products"
   ],
   "concentrated_slate": false,
   "validated_candidates": [
     {
-      "event_key": "openai-healthcare-model-configurations-api-2026-11-24",
-      "headline": "OpenAI releases healthcare model configurations in the API for clinical search and evidence synthesis",
-      "title": "OpenAI releases healthcare model configurations in the API for clinical search and evidence synthesis",
-      "publisher": "OpenAI",
-      "published": "2026-11-24T00:00:00Z",
-      "published_at": "2026-11-24T00:00:00Z",
-      "source_url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
-      "link": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
-      "summary": "OpenAI says healthcare model configurations are now available in the Responses API. The company says they pair select models with a healthcare-specific harness and, when web search is enabled, can search a dedicated medical index to help applications find, compare, and summarize medical evidence with citations. OpenAI says the configurations are available to API organizations and do not require a ChatGPT for Healthcare workspace. OpenAI also says the configurations do not replace professional medical judgment and that access to protected health information requires the appropriate legal and account setup.",
+      "event_key": "anthropic-next-frontier-model-training-delay-2026-11-30",
+      "headline": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
+      "title": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
+      "publisher": "Associated Press",
+      "published": "2026-11-30T22:00:06Z",
+      "published_at": "2026-11-30T22:00:06Z",
+      "source_url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+      "link": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+      "summary": "Anthropic said it is delaying the pretraining of its next frontier model by at least six weeks so it can strengthen safety, security, and alignment work. CEO Dario Amodei framed the delay as a deliberate concession rather than a response to a specific incident. The company also used the announcement to argue for stronger government oversight and testing standards for advanced models. AP reported that Anthropic said the delay could extend if safety progress is not sufficient by January.",
       "facts": [
-        "OpenAI says healthcare model configurations are available in the API.",
-        "OpenAI says the configurations work through the Responses API.",
-        "OpenAI says they can search a dedicated healthcare index when web search is enabled.",
-        "OpenAI says developers can use them to build applications that answer clinical questions and summarize medical evidence with citations.",
-        "OpenAI says the configurations are available to API organizations and do not require a ChatGPT for Healthcare workspace.",
-        "OpenAI says the configurations do not replace professional medical judgment.",
-        "OpenAI says processing PHI requires an applicable BAA and account/tool configuration requirements."
+        "Anthropic said on 2026-11-30 that it is delaying the pretraining stage for its latest model.",
+        "CEO Dario Amodei said the delay is intended to improve safety, security, and alignment.",
+        "Anthropic said the delay is at least six weeks and could extend if safety work is not sufficient by January.",
+        "Amodei tied the announcement to broader calls for government regulation and mandatory testing of advanced models."
       ],
       "data_points": [
-        "2026-11-24"
+        "2026-11-30T22:00:06Z",
+        "at least six weeks",
+        "January"
       ],
       "limitations_or_qualifiers": [
-        "Not a substitute for professional medical judgment.",
-        "PHI use requires a BAA and other eligibility/configuration requirements.",
-        "Web search must be enabled to use the healthcare search index."
+        "Anthropic said the delay was not caused by a specific security incident.",
+        "The article does not identify the model by a public release name."
       ],
-      "why_it_matters": "This gives developers a new clinical-search workflow inside OpenAI\u2019s API, which is practically useful for healthcare applications but bounded by safety and compliance limits.",
+      "why_it_matters": "This is consequential because a leading frontier lab is publicly slowing its own release cadence, which can affect competitive timing, safety norms, and how the industry defines acceptable risk.",
       "editorial_case": {
-        "new_development": "OpenAI introduced a healthcare-specific API configuration that combines model behavior with clinical search and citations.",
-        "affected_listener": "Healthcare software builders, clinicians using decision-support tools, and compliance teams are affected because it changes what can be built on the API today.",
-        "why_today": "It is a fresh product update with immediate developer access and a clearly described medical use case.",
-        "distinct_question": "What can developers now do in OpenAI\u2019s API for healthcare that they could not do before?",
-        "new_since_prior_coverage": "The new fact is API access to healthcare configurations with dedicated medical search.",
-        "practical_payoff": "Healthcare developers can prototype evidence-summarizing tools now, but they must still verify outputs and handle PHI only if their compliance setup allows it."
+        "new_development": "Anthropic publicly postponed the next stage of training for its latest model to buy time for additional safety work.",
+        "affected_listener": "Developers, enterprise buyers, regulators, and AI-watchers who track frontier-model availability and governance are directly affected.",
+        "why_today": "It is the clearest late-breaking frontier-model story in the window because it changes the pace of a major lab's roadmap rather than merely commenting on it.",
+        "distinct_question": "Will frontier AI companies actually slow down when they say safety requires it?",
+        "new_since_prior_coverage": "The material new fact is the explicit six-week-plus delay of the next training phase.",
+        "practical_payoff": "Watch whether other labs follow with similar pauses, and whether this delay reshapes expectations for release timing and safety review in advanced-model development."
       },
       "editorial_scores": {
         "human_consequence": 4,
@@ -115,48 +112,45 @@
         "explanatory_value": 5,
         "evidence_depth": 5
       },
-      "story_age_hours": 32.61,
+      "story_age_hours": 10.6,
       "source_tier": 3,
       "grounded": true,
       "rank": 1,
       "story_tier": "primary",
-      "topic_family": "science_access"
+      "topic_family": "governance"
     },
     {
-      "event_key": "ai-stocks-market-selloff-2026-11-24-ap",
-      "headline": "AP reports U.S. stocks fell after AI shares reversed their rally",
-      "title": "AP reports U.S. stocks fell after AI shares reversed their rally",
-      "publisher": "Associated Press",
-      "published": "2026-11-24T21:19:48Z",
-      "published_at": "2026-11-24T21:19:48Z",
-      "source_url": "https://apnews.com/article/6cc4e580290aadf304ee316d6d46dd81",
-      "link": "https://apnews.com/article/6cc4e580290aadf304ee316d6d46dd81",
-      "summary": "AP reported that AI stocks dragged U.S. markets lower on November 24 after the prior day\u2019s surge quickly faded. The report said the Nasdaq composite fell 356.02 points, or 1.5%, to 23,733.54. A separate AP story said the Dow gained 423 points earlier in the day but tech stocks and AI-related names still weighed heavily on the market. The reporting also linked investor anxiety to fears that AI valuations had climbed too far.",
+      "event_key": "nvidia-b300-malaysia-russia-reseller-2026-12-01",
+      "headline": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
+      "title": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
+      "publisher": "TechRadar",
+      "published": "2026-12-01T01:05:00Z",
+      "published_at": "2026-12-01T01:05:00Z",
+      "source_url": "https://www.techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled",
+      "link": "https://www.techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled",
+      "summary": "A Chinese reseller has been identified attempting to sell high-end Nvidia B300 server hardware, currently staged in Malaysia, to entities in Russia. The activity is reportedly complicated by a new, recently implemented U.S. export rule designed to tighten control over high-performance AI chip shipments. The report highlights ongoing supply chain vulnerabilities in the semiconductor industry despite rigorous U.S. export controls.",
       "facts": [
-        "AP reported on November 24, 2026 that AI stocks dragged U.S. markets lower.",
-        "AP said the Nasdaq composite fell 356.02 points, or 1.5%, to 23,733.54.",
-        "AP said the AI-stock rally from the prior day quickly fizzled.",
-        "AP linked the move to concerns that AI valuations may have risen too far.",
-        "AP described the decline as affecting the broader market.",
-        "AP\u2019s coverage tied the move to AI-related stocks rather than a single company."
+        "A Chinese reseller is actively marketing Nvidia B300 servers to Russian buyers.",
+        "The hardware is currently being staged in Malaysia.",
+        "The transaction is impacted by new, unnamed U.S. export regulations.",
+        "The B300 represents advanced AI-compute capability currently subject to restricted export regimes.",
+        "The report suggests that despite U.S. efforts, intermediaries are finding creative storage and transit loopholes."
       ],
       "data_points": [
-        "356.02 points",
-        "1.5%",
-        "23,733.54"
+        "December 1, 2026 (Report Date)"
       ],
       "limitations_or_qualifiers": [
-        "This is market reporting, not a company announcement.",
-        "The story describes a same-day move and does not by itself prove the cause of every individual stock move."
+        "This is an investigation into reseller activity; the effectiveness of the U.S. rule on preventing the shipment remains to be seen.",
+        "The specific identity of the reseller and the U.S. rule detail are subject to ongoing policy scrutiny."
       ],
-      "why_it_matters": "This matters because AI-linked names now have enough weight to move major indexes, which affects retirement accounts and capital costs beyond the AI sector.",
+      "why_it_matters": "This case study demonstrates the persistent 'cat and mouse' nature of global AI hardware exports, illustrating how hardware flows to restricted markets even under high scrutiny.",
       "editorial_case": {
-        "new_development": "AP reported that the latest AI-stock rally reversed and pulled the Nasdaq down on November 24.",
-        "affected_listener": "Investors, retirement savers, and AI-linked public companies are affected because AI valuation swings are now large enough to move broad markets.",
-        "why_today": "It is a consequential market consequence story that helps explain the scale of AI\u2019s financial footprint.",
-        "distinct_question": "Are AI stocks still moving the whole market after the latest reversal?",
-        "new_since_prior_coverage": "The new fact is the intraday reversal and index decline on November 24.",
-        "practical_payoff": "Listeners should watch whether AI-linked volatility keeps spilling into broad indexes and funding conditions."
+        "new_development": "Documented evidence of circumventing export controls on B300 hardware via third-party storage in Malaysia.",
+        "affected_listener": "Investors in semiconductor supply chains, geopolitical analysts, and enterprise AI buyers concerned about hardware price volatility.",
+        "why_today": "Connects directly to the 'Nvidia security' narrative currently dominating Capitol Hill discussions.",
+        "distinct_question": "Are export controls actually working, or are they just increasing the price for black-market buyers?",
+        "new_since_prior_coverage": "This provides specific proof of hardware staging locations (Malaysia) beyond general accusations.",
+        "practical_payoff": "Watch for any subsequent U.S. Treasury or Commerce Department crackdowns on logistics hubs in Malaysia and surrounding regions."
       },
       "editorial_scores": {
         "human_consequence": 4,
@@ -164,135 +158,44 @@
         "explanatory_value": 4,
         "evidence_depth": 4
       },
-      "story_age_hours": 11.28,
-      "source_tier": 3,
-      "grounded": true,
-      "rank": 2,
-      "story_tier": "primary",
-      "topic_family": "markets"
-    },
-    {
-      "event_key": "meta-amazon-muse-shopping-bot-negotiations-2026-11-25",
-      "headline": "Meta and Amazon discuss ending Muse shopping bot blockade",
-      "title": "Meta and Amazon discuss ending Muse shopping bot blockade",
-      "publisher": "Fortune",
-      "published": "2026-11-25T08:01:00Z",
-      "published_at": "2026-11-25T08:01:00Z",
-      "source_url": "https://fortune.com/2026/11/25/meta-amazon-muse-shopping-bot-blockade-negotiations/",
-      "link": "https://fortune.com/2026/11/25/meta-amazon-muse-shopping-bot-blockade-negotiations/",
-      "summary": "Meta and Amazon are reportedly in high-level discussions to resolve a blockade preventing the Muse AI agent from accessing Amazon's e-commerce platform. The dispute centers on data control, advertising revenue, and search traffic attribution as Meta's shopping agents gain popularity. Negotiators are attempting to reach a technical and commercial agreement that would allow Muse to integrate with Amazon, a key step for Meta's retail ambitions.",
-      "facts": [
-        "Meta and Amazon are currently negotiating terms to allow Muse AI agent access to Amazon's retail platform.",
-        "The current blockade restricts Muse from interacting with Amazon product data and checkout flows.",
-        "Key issues include advertising revenue sharing, search data usage, and platform traffic attribution.",
-        "Muse was recently launched in the UK, making integration with major retailers a primary strategic goal for Meta."
-      ],
-      "data_points": [
-        "November 25, 2026"
-      ],
-      "limitations_or_qualifiers": [
-        "Negotiations are ongoing and subject to failure.",
-        "No official agreement has been signed; users cannot currently use Muse on Amazon."
-      ],
-      "why_it_matters": "The outcome of these talks will determine whether AI shopping agents can operate across the entire retail landscape or remain limited to specific, platform-approved partners.",
-      "editorial_case": {
-        "new_development": "Formal, high-level discussions between Meta and Amazon regarding AI agent access.",
-        "affected_listener": "Consumers using AI agents for shopping and retail competitors concerned about platform lock-in.",
-        "why_today": "Highlights the growing friction between AI agent developers and legacy e-commerce platforms.",
-        "distinct_question": "Will major retailers allow third-party AI agents to interface with their inventory, or will they wall off their ecosystems?",
-        "new_since_prior_coverage": "Moves the story from a reported blockade to an active negotiation phase.",
-        "practical_payoff": "Consumers should watch for platform integration updates; e-commerce sellers should prepare for potential changes in traffic sources."
-      },
-      "editorial_scores": {
-        "human_consequence": 4,
-        "novelty": 3,
-        "explanatory_value": 4,
-        "evidence_depth": 3
-      },
-      "story_age_hours": 0.59,
+      "story_age_hours": 7.52,
       "source_tier": 2,
       "grounded": true,
-      "rank": 3,
+      "rank": 2,
       "story_tier": "primary",
       "topic_family": "other"
     },
     {
-      "event_key": "california-clinical-ai-privacy-legislation-2026-11-25",
-      "headline": "California Enacts New Safeguards For Clinical AI And Health Care Chatbot Privacy",
-      "title": "California Enacts New Safeguards For Clinical AI And Health Care Chatbot Privacy",
-      "publisher": "Legal 500",
-      "published": "2026-11-25T08:23:46Z",
-      "published_at": "2026-11-25T08:23:46Z",
-      "source_url": "https://www.legal500.com/developments/california-enacts-new-safeguards-for-clinical-ai-and-health-care-chatbot-privacy/",
-      "link": "https://www.legal500.com/developments/california-enacts-new-safeguards-for-clinical-ai-and-health-care-chatbot-privacy/",
-      "summary": "California has introduced new legislative safeguards governing the use of clinical AI and consumer-facing healthcare chatbots. The regulations mandate strict data privacy standards, requiring developers to ensure that AI models do not retain patient health information for secondary training purposes without explicit, revocable consent. The policy creates a compliance framework for health tech companies operating within the state, effective immediately for new deployments.",
+      "event_key": "openai-shared-ai-safety-standards-2026-11-30",
+      "headline": "OpenAI proposes new shared AI safety standards to keep people in control as models become more capable",
+      "title": "OpenAI proposes new shared AI safety standards to keep people in control as models become more capable",
+      "publisher": "OpenAI",
+      "published": "2026-11-30T00:00:00Z",
+      "published_at": "2026-11-30T00:00:00Z",
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "summary": "OpenAI published a policy essay arguing that people must remain in control as AI becomes more capable. The company said it has paused training and evaluation work at times to complete safety and security work, even at competitive cost. The post argues for shared safety standards and frames human oversight as the central design principle for frontier AI. It is an official position piece rather than a product launch, but it signals how OpenAI wants the next phase of AI governance to be framed.",
       "facts": [
-        "California's new mandate requires explicit, revocable consent for patient data use in AI model training.",
-        "The legislation targets both high-level clinical AI tools and consumer-facing healthcare chatbots.",
-        "Companies are prohibited from retaining patient health information for secondary training without authorization.",
-        "The policy creates a mandatory compliance framework for all health tech entities operating in California."
+        "OpenAI published the post on 2026-11-30.",
+        "The company argues that people must remain in control of the future as AI becomes more capable.",
+        "OpenAI said it has paused training and evaluation work at times to do safety and security work.",
+        "The post calls for shared AI safety standards."
       ],
       "data_points": [
-        "November 25, 2026"
+        "2026-11-30"
       ],
       "limitations_or_qualifiers": [
-        "Geographically limited to operations involving California residents or entities.",
-        "Focuses on data retention and privacy; does not regulate clinical efficacy directly."
+        "This is a policy statement, not a product release or binding rule.",
+        "The post does not itself create a new external standard."
       ],
-      "why_it_matters": "This legislation marks a significant tightening of the regulatory environment for healthcare AI, forcing companies to choose between data-hungry model training and patient privacy.",
+      "why_it_matters": "This matters because OpenAI is trying to shape the governance conversation around frontier systems at the same time the industry is debating safety slowdowns and deployment controls.",
       "editorial_case": {
-        "new_development": "New state-level legislative mandate restricting AI data usage in healthcare.",
-        "affected_listener": "Patients, health tech developers, and hospital administrators in California who must update their data handling practices.",
-        "why_today": "Provides a fresh regulatory counter-balance to the rapid deployment of clinical AI agents reported recently.",
-        "distinct_question": "How do these new state-level privacy rules affect the ability of healthcare AI providers to improve their models through real-world data?",
-        "new_since_prior_coverage": "Confirmed new legal mandate replacing prior voluntary industry guidelines.",
-        "practical_payoff": "Health tech providers should immediately audit their data retention workflows to ensure compliance with the new California consent requirements."
-      },
-      "editorial_scores": {
-        "human_consequence": 5,
-        "novelty": 4,
-        "explanatory_value": 4,
-        "evidence_depth": 4
-      },
-      "story_age_hours": 0.21,
-      "source_tier": 1,
-      "grounded": true,
-      "rank": 4,
-      "story_tier": "supporting",
-      "topic_family": "science_access"
-    },
-    {
-      "event_key": "ai-agent-reliability-benchmark-shellbench-2026-11-25",
-      "headline": "OpenClaw\u2019s ShellBench finds top AI agents still fail about 4 in 10 everyday tasks",
-      "title": "OpenClaw\u2019s ShellBench finds top AI agents still fail about 4 in 10 everyday tasks",
-      "publisher": "Crypto Briefing",
-      "published": "2026-11-25T05:08:28Z",
-      "published_at": "2026-11-25T05:08:28Z",
-      "source_url": "https://cryptobriefing.com/openclaw-shellbench-ai-agent-failure-rates/",
-      "link": "https://cryptobriefing.com/openclaw-shellbench-ai-agent-failure-rates/",
-      "summary": "A new industry benchmark, ShellBench, developed by OpenClaw, has evaluated the performance of leading AI agents in executing everyday digital tasks. The study found that top-tier models currently fail approximately 40% of requested actions involving multi-step workflows, such as file management, email scheduling, and basic research. The findings highlight persistent issues with agentic reasoning, planning, and tool-use reliability despite recent advancements.",
-      "facts": [
-        "ShellBench tested leading AI agents across various multi-step digital workflows.",
-        "The study reports a 40% failure rate for agents when executing common everyday tasks.",
-        "Failures are attributed to weaknesses in long-term planning, multi-step reasoning, and tool-use accuracy.",
-        "The benchmark evaluates performance on tasks like file manipulation, scheduling, and information retrieval."
-      ],
-      "data_points": [
-        "40% failure rate (approx. 4 in 10 tasks)",
-        "November 25, 2026"
-      ],
-      "limitations_or_qualifiers": [
-        "Benchmark performance may vary depending on the specific model architecture and task difficulty.",
-        "The scope is limited to everyday digital tasks; does not reflect performance in specialized domains."
-      ],
-      "why_it_matters": "This benchmark provides a much-needed, sobering counter-narrative to claims of 'agentic' mastery, suggesting that current tools are still prone to significant error rates.",
-      "editorial_case": {
-        "new_development": "Release of a new, evidence-based performance benchmark for AI agents.",
-        "affected_listener": "Enterprise users and developers relying on agentic tools for workflow automation.",
-        "why_today": "Offers a necessary reality check following a period of high-frequency AI agent product launches.",
-        "distinct_question": "Can we trust AI agents to execute multi-step tasks autonomously given the current 40% failure rate?",
-        "new_since_prior_coverage": "Provides concrete failure metrics for agents, contrasting with vague vendor performance claims.",
-        "practical_payoff": "Users should implement manual oversight or 'human-in-the-loop' verification for any agentic workflows, especially those involving file management or scheduling."
+        "new_development": "OpenAI published a fresh public safety framework argument emphasizing human control and shared standards.",
+        "affected_listener": "Policy watchers, enterprise customers, and developers who follow frontier-model governance are affected because the company is signaling how it wants advanced AI to be judged.",
+        "why_today": "It lands in the same cycle as Anthropic's slowdown message, making it a useful counterpoint for listeners tracking whether labs are converging on safety-first rhetoric.",
+        "distinct_question": "What does a leading AI lab think the rules should be when models get too capable for comfort?",
+        "new_since_prior_coverage": "The new fact is OpenAI's latest public articulation of shared safety standards and human control.",
+        "practical_payoff": "Listeners should watch whether this policy position shows up in future product gating, deployment controls, or regulatory lobbying."
       },
       "editorial_scores": {
         "human_consequence": 3,
@@ -300,56 +203,149 @@
         "explanatory_value": 4,
         "evidence_depth": 4
       },
-      "story_age_hours": 3.47,
+      "story_age_hours": 32.6,
+      "source_tier": 3,
+      "grounded": true,
+      "rank": 3,
+      "story_tier": "primary",
+      "topic_family": "products"
+    },
+    {
+      "event_key": "anthropic-google-deeplemind-safety-debate-2026-11-30",
+      "headline": "Anthropic and Google DeepMind push AI safety and speed debates into the mainstream this window",
+      "title": "Anthropic and Google DeepMind push AI safety and speed debates into the mainstream this window",
+      "publisher": "Associated Press",
+      "published": "2026-11-30T15:48:10Z",
+      "published_at": "2026-11-30T15:48:10Z",
+      "source_url": "https://apnews.com/article/e1aa4b628f6991283dc4cae1b7286d1a",
+      "link": "https://apnews.com/article/e1aa4b628f6991283dc4cae1b7286d1a",
+      "summary": "AP reported that UK officials are warning that AI could be speeding beyond human control and that the topic is now central to Britain\u2019s G20 agenda. The article says the prime minister has spoken with Anthropic and Google DeepMind leaders and plans to speak with OpenAI's Sam Altman. It also references Anthropic's new delay in model training as a sign that safety and speed are now active policy issues, not abstract concerns. This is a governance and international-policy story with direct relevance to AI labs and governments.",
+      "facts": [
+        "AP reported on 2026-11-30 that UK officials want AI guardrails to become a major G20 issue.",
+        "The article says the UK prime minister spoke with Anthropic CEO Dario Amodei and Google DeepMind chairman Demis Hassabis.",
+        "The article says the prime minister plans to speak with OpenAI CEO Sam Altman.",
+        "AP linked the story to Anthropic's decision to delay its next model's pretraining by six weeks."
+      ],
+      "data_points": [
+        "2026-11-30",
+        "November 2027 summit",
+        "six weeks"
+      ],
+      "limitations_or_qualifiers": [
+        "This is an official-policy and diplomatic discussion, not a binding international agreement.",
+        "The quoted timetable refers to a future summit and is not a concluded policy outcome."
+      ],
+      "why_it_matters": "This matters because major governments are treating frontier AI as a live international coordination problem, which can shape future rules on deployment and safety.",
+      "editorial_case": {
+        "new_development": "The UK is elevating AI guardrails in its G20 agenda while speaking directly with major AI company leaders.",
+        "affected_listener": "Global AI firms, policymakers, and businesses that depend on the regulatory climate are affected.",
+        "why_today": "It helps explain why frontier-model safety announcements are landing with unusual political force right now.",
+        "distinct_question": "Are governments about to coordinate more aggressively on frontier AI safety?",
+        "new_since_prior_coverage": "The new fact is the UK's active diplomatic engagement with major AI leaders and its stated G20 plan.",
+        "practical_payoff": "Watch for whether this turns into concrete summit language, reporting standards, or testing requirements."
+      },
+      "editorial_scores": {
+        "human_consequence": 4,
+        "novelty": 3,
+        "explanatory_value": 4,
+        "evidence_depth": 4
+      },
+      "story_age_hours": 16.8,
+      "source_tier": 3,
+      "grounded": true,
+      "rank": 4,
+      "story_tier": "supporting",
+      "topic_family": "other"
+    },
+    {
+      "event_key": "rival-security-funding-2026-12-01",
+      "headline": "Security AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Runs",
+      "title": "Security AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Runs",
+      "publisher": "Wowtale",
+      "published": "2026-12-01T02:29:26Z",
+      "published_at": "2026-12-01T02:29:26Z",
+      "source_url": "https://wowtale.com/security-ai-agent-startup-rival-security-raises-10m-seed-charges-only-for-successful-runs",
+      "link": "https://wowtale.com/security-ai-agent-startup-rival-security-raises-10m-seed-charges-only-for-successful-runs",
+      "summary": "Security AI agent startup Rival Security has raised $10 million in seed funding. The company differentiates itself with a 'pay-per-success' model, where clients are billed only when the AI successfully identifies and mitigates security vulnerabilities. The startup focuses on automating the hunt for leaked secrets and misconfigurations within enterprise codebases.",
+      "facts": [
+        "Rival Security raised $10 million in a seed funding round.",
+        "The core offering is a security-focused AI agent.",
+        "The company utilizes a 'charges only for successful runs' business model.",
+        "The AI targets leaked secrets and security misconfigurations in enterprise environments.",
+        "The startup claims the agents can identify vulnerabilities faster than human teams."
+      ],
+      "data_points": [
+        "$10 million seed round"
+      ],
+      "limitations_or_qualifiers": [
+        "The effectiveness of the 'success' billing model depends on the accuracy of the vulnerability definitions.",
+        "The company is in the early seed stage, implying potential scaling and maturity risks."
+      ],
+      "why_it_matters": "This startup is introducing a 'results-based' pricing mechanism to the cybersecurity market, which could force a change in how enterprise security services are valued and procured.",
+      "editorial_case": {
+        "new_development": "Emergence of a high-capitalized security AI agent with a performance-based pricing model.",
+        "affected_listener": "CISOs and security teams, who may find this model easier to justify for budget approvals compared to SaaS subscriptions.",
+        "why_today": "Demonstrates the market trend of aligning AI pricing with tangible business outcomes rather than usage tokens.",
+        "distinct_question": "Can we move toward 'outcome-based' security, where we only pay for AI that actually finds a bug?",
+        "new_since_prior_coverage": "No prior coverage; this is the initial funding announcement.",
+        "practical_payoff": "Watch whether other AI security vendors follow suit with 'pay-for-success' models in the coming quarter."
+      },
+      "editorial_scores": {
+        "human_consequence": 3,
+        "novelty": 4,
+        "explanatory_value": 3,
+        "evidence_depth": 3
+      },
+      "story_age_hours": 6.11,
       "source_tier": 1,
       "grounded": true,
       "rank": 5,
       "story_tier": "supporting",
-      "topic_family": "products"
+      "topic_family": "markets"
     }
   ],
   "selected_editorial_cases": [
     {
-      "headline": "OpenAI releases healthcare model configurations in the API for clinical search and evidence synthesis",
-      "source_url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+      "headline": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
+      "source_url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
       "editorial_analysis_not_verified_facts": {
-        "new_development": "OpenAI introduced a healthcare-specific API configuration that combines model behavior with clinical search and citations.",
-        "affected_listener": "Healthcare software builders, clinicians using decision-support tools, and compliance teams are affected because it changes what can be built on the API today.",
-        "why_today": "It is a fresh product update with immediate developer access and a clearly described medical use case.",
-        "distinct_question": "What can developers now do in OpenAI\u2019s API for healthcare that they could not do before?",
-        "new_since_prior_coverage": "The new fact is API access to healthcare configurations with dedicated medical search.",
-        "practical_payoff": "Healthcare developers can prototype evidence-summarizing tools now, but they must still verify outputs and handle PHI only if their compliance setup allows it."
+        "new_development": "Anthropic publicly postponed the next stage of training for its latest model to buy time for additional safety work.",
+        "affected_listener": "Developers, enterprise buyers, regulators, and AI-watchers who track frontier-model availability and governance are directly affected.",
+        "why_today": "It is the clearest late-breaking frontier-model story in the window because it changes the pace of a major lab's roadmap rather than merely commenting on it.",
+        "distinct_question": "Will frontier AI companies actually slow down when they say safety requires it?",
+        "new_since_prior_coverage": "The material new fact is the explicit six-week-plus delay of the next training phase.",
+        "practical_payoff": "Watch whether other labs follow with similar pauses, and whether this delay reshapes expectations for release timing and safety review in advanced-model development."
       }
     },
     {
-      "headline": "AP reports U.S. stocks fell after AI shares reversed their rally",
-      "source_url": "https://apnews.com/article/6cc4e580290aadf304ee316d6d46dd81",
+      "headline": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
+      "source_url": "https://www.techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled",
       "editorial_analysis_not_verified_facts": {
-        "new_development": "AP reported that the latest AI-stock rally reversed and pulled the Nasdaq down on November 24.",
-        "affected_listener": "Investors, retirement savers, and AI-linked public companies are affected because AI valuation swings are now large enough to move broad markets.",
-        "why_today": "It is a consequential market consequence story that helps explain the scale of AI\u2019s financial footprint.",
-        "distinct_question": "Are AI stocks still moving the whole market after the latest reversal?",
-        "new_since_prior_coverage": "The new fact is the intraday reversal and index decline on November 24.",
-        "practical_payoff": "Listeners should watch whether AI-linked volatility keeps spilling into broad indexes and funding conditions."
+        "new_development": "Documented evidence of circumventing export controls on B300 hardware via third-party storage in Malaysia.",
+        "affected_listener": "Investors in semiconductor supply chains, geopolitical analysts, and enterprise AI buyers concerned about hardware price volatility.",
+        "why_today": "Connects directly to the 'Nvidia security' narrative currently dominating Capitol Hill discussions.",
+        "distinct_question": "Are export controls actually working, or are they just increasing the price for black-market buyers?",
+        "new_since_prior_coverage": "This provides specific proof of hardware staging locations (Malaysia) beyond general accusations.",
+        "practical_payoff": "Watch for any subsequent U.S. Treasury or Commerce Department crackdowns on logistics hubs in Malaysia and surrounding regions."
       }
     },
     {
-      "headline": "Meta and Amazon discuss ending Muse shopping bot blockade",
-      "source_url": "https://fortune.com/2026/11/25/meta-amazon-muse-shopping-bot-blockade-negotiations/",
+      "headline": "OpenAI proposes new shared AI safety standards to keep people in control as models become more capable",
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
       "editorial_analysis_not_verified_facts": {
-        "new_development": "Formal, high-level discussions between Meta and Amazon regarding AI agent access.",
-        "affected_listener": "Consumers using AI agents for shopping and retail competitors concerned about platform lock-in.",
-        "why_today": "Highlights the growing friction between AI agent developers and legacy e-commerce platforms.",
-        "distinct_question": "Will major retailers allow third-party AI agents to interface with their inventory, or will they wall off their ecosystems?",
-        "new_since_prior_coverage": "Moves the story from a reported blockade to an active negotiation phase.",
-        "practical_payoff": "Consumers should watch for platform integration updates; e-commerce sellers should prepare for potential changes in traffic sources."
+        "new_development": "OpenAI published a fresh public safety framework argument emphasizing human control and shared standards.",
+        "affected_listener": "Policy watchers, enterprise customers, and developers who follow frontier-model governance are affected because the company is signaling how it wants advanced AI to be judged.",
+        "why_today": "It lands in the same cycle as Anthropic's slowdown message, making it a useful counterpoint for listeners tracking whether labs are converging on safety-first rhetoric.",
+        "distinct_question": "What does a leading AI lab think the rules should be when models get too capable for comfort?",
+        "new_since_prior_coverage": "The new fact is OpenAI's latest public articulation of shared safety standards and human control.",
+        "practical_payoff": "Listeners should watch whether this policy position shows up in future product gating, deployment controls, or regulatory lobbying."
       }
     }
   ],
   "listener_frames": [
-    "science_access",
-    "markets",
-    "other"
+    "accountability_risk",
+    "other",
+    "accountability_risk"
   ],
   "candidate_target": 5,
   "required_air_stories": 3,
