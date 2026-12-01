@@ -51,3 +51,7 @@ Focus: whether a support agent can finish a return and when a human approves. Ve
 ## Marketing Engine handoff
 Monday public master and exact Spotify episode are verified available; Tuesday publication pending. Use the title/clip caveats above. Native clips, polls, comments, promotion experiments and private audience reporting remain Marketing Engine owned. No uploads/polls/listener submissions or growth claims were made. No private listener data included.
 Priorities: (1) complete and verify this single Tuesday run before deadline, reuse checkpoints if it fails; (2) fix remaining freshness/reserve and recovery gaps based on actual failures, without restoring retired broad dialogue audit gates; (3) shorten repeated practical explanations and require date-matched evidence in quality reports.
+
+## 02:30 Pacific follow-up: completed master, deployment recovery
+Production run 46608235000 completed generation at 09:41:02Z and remains active waiting for public delivery. December 1 master (35,696,493 bytes), transcript, timeline and archive committed at 859670644b91a17fb200813c64e29e9b505ed340. Do not generate again.
+Pages run 46618605022 built successfully but deploy timed out at 09:57:25Z while syncing files. Log warns artifact 7,068,985,434 bytes exceeds allowed 1 GB. Live RSS still November 30 at this check. This record update requests the normal Pages rebuild/deploy only; no production marker changed, assets deleted, hosting changed or second generation run started. An oversized deployment remains a reliability risk, not a proven transient-only failure.
