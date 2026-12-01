@@ -128,7 +128,7 @@ jobs:
             const audio = 'episode_audio/podcast_' + today + '.mp3';
             const feed = fs.readFileSync('feed.xml', 'utf8');
             if (feed.includes('podcast_' + today + '.mp3') && fs.existsSync(audio) && fs.statSync(audio).size > 1000) {
-              core.notice('Today is already published. No generation needed.');
+              core.notice('Dated master and feed are committed. Skip generation; public delivery verification still required.');
               return 'skip';
             }
             if (context.eventName === 'schedule') {
