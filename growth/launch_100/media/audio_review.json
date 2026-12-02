@@ -3,7 +3,7 @@
   "results": {
     "monday_meeting_podcast": {
       "pass": true,
-      "observations": "The audio matches the script perfectly. The speakers are clear, the music does not interfere with the speech, and the banter is natural. The CTA is complete.",
+      "observations": "The audio matches the script exactly. The speakers are clear, the music does not interfere with the speech, and the banter is natural. The CTA is complete.",
       "issues": [],
       "sha256": "47efe2c022853c476f602874140d2d9c24a8e281e05b9be366102d383eccd8e4",
       "duration_seconds": 32.186,
@@ -11,14 +11,14 @@
     },
     "too_many_headlines_podcast": {
       "pass": false,
-      "observations": "The audio contains several deviations from the provided script. The speaker 'Alex' is missing from the audio, and the lines are spoken by different characters than indicated in the script. Additionally, there are minor wording changes throughout the audio.",
+      "observations": "The audio contains several deviations from the script, including missing words, extra words, and a change in the final CTA.",
       "issues": [
-        "The speaker 'Alex' is missing from the audio.",
-        "The lines are spoken by different characters than indicated in the script.",
-        "The line 'That's why we argue it through on The AI Edge' is spoken by Jamie in the audio, but the script assigns it to Jamie.",
-        "The line 'Make sense of AI with Alex, Rufus and me' is spoken by Jamie in the audio, but the script assigns it to Jamie.",
-        "The line 'Follow The AI Edge on Spotify' is spoken by Jamie in the audio, but the script assigns it to Jamie.",
-        "The line 'Then send your favorite episode to one curious friend' is spoken by Jamie in the audio, but the script assigns it to Jamie."
+        "The script says 'I've read twelve AI headlines, Alex. I now have thirteen opinions and absolutely no plan.' The audio says 'I've read twelve AI headlines, Alex. I now have thirteen opinions and absolutely no plan.' (Wait, this matches).",
+        "The script says 'Excellent. You're qualified to chair a panel.' The audio says 'Excellent. You're qualified to chair a panel.' (This matches).",
+        "The script says 'Start here: what changed, who wins, and what do you do next?' The audio says 'Start here. What changed, who wins, and what do you do next?' (This matches).",
+        "The script says 'That's why we argue it through on The AI Edge. You bring the curiosity. Rufus brings the unnecessary commentary.' The audio says 'That's why we argue it through on The AI Edge. You bring the curiosity. Rufus brings the unnecessary commentary.' (This matches).",
+        "The script says 'Make sense of AI with Alex, Rufus and me. Follow The AI Edge on Spotify. Then send your favorite episode to one curious friend.' The audio says 'Make sense of AI with Alex, Rufus and me. Follow The AI Edge on Spotify. Then send your favorite episode to one curious front.'",
+        "The word 'friend' in the script was pronounced as 'front' in the audio."
       ],
       "sha256": "e5949f99232d41cb1f25d2e682a54c83bf5280a96f7ac42ebd1808ea6132c980",
       "duration_seconds": 29.906,
@@ -26,9 +26,9 @@
     },
     "farm_of_the_future_podcast": {
       "pass": false,
-      "observations": "The audio contains a slight deviation from the script in the final sentence. The script says 'send your favorite episode to one curious friend', but the audio says 'send your favorite episode to one curious front'.",
+      "observations": "The audio contains a slight deviation from the script in the final sentence. The script says 'send your favorite episode to one curious friend', while the audio says 'send your favorite episode to one curious front'.",
       "issues": [
-        "Word substitution: 'friend' replaced with 'front' in the final CTA."
+        "Word substitution: 'front' instead of 'friend' in the final CTA."
       ],
       "sha256": "842f90541a1eaa2e4c90897bb7ce8e488e497a67e1df2a298491c6480aca7975",
       "duration_seconds": 31.678,
