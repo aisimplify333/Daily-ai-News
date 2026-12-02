@@ -121,7 +121,8 @@ def main():
     for scene, content in spec['scenes'].items():
         for ending, endturn in spec['endings'].items():
             name = f'{scene}_{ending}'
-            if manifest['outputs'].get(name, {}).get('design_version') == 2 and (ROOT/f'{name}.mp4').exists():
+            fingerprint = hashlib.sha256(json.dumps([content, endturn, CAST, 2], sort_keys=True).encode()).hexdigest()
+            if manifest['outputs'].get(name, {}).get('spec_sha256') == fingerprint and (ROOT/f'{name}.mp4').exists():
                 continue
             joined = AudioSegment.silent(duration=0,frame_rate=44100)
             rows, parts = [], []
@@ -150,7 +151,7 @@ def main():
             run('ffmpeg','-y','-f','concat','-safe','0','-i',str(listing),'-i',str(audiofile),'-vf',f'ass={ass},scale=1080:1920',
                 '-c:v','libx264','-preset','fast','-crf','22','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',str(ROOT/f'{name}.mp4'))
             (ROOT/f'{name}.timeline.json').write_text(json.dumps(rows,indent=2)+'\n')
-            manifest['outputs'][name]={'seconds':len(joined)/1000,'cta':ending,'review':'pending', 'design_version':2, 'soundtrack':'ElevenLabs commissioned welcome music, reused', 'width':1080, 'height':1920}
+            manifest['outputs'][name]={'seconds':len(joined)/1000,'cta':ending,'review':'pending', 'design_version':2, 'spec_sha256':fingerprint, 'soundtrack':'ElevenLabs commissioned welcome music, reused', 'width':1080, 'height':1920}
             save(manifest)
             for p in parts: p.unlink()
             for p in ROOT.glob(f'{name}_*.png'): p.unlink()
