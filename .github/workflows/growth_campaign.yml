@@ -1,0 +1,65 @@
+name: AI Edge first 100 campaign
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['growth/launch_100/campaign.json', 'growth/launch_100/BUILD_ONCE']
+permissions:
+  contents: write
+concurrency:
+  group: ai-edge-growth-campaign
+  cancel-in-progress: false
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            specialty_audio
+            growth
+            assets
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install requests pydub Pillow google-genai
+      - name: Produce campaign with current cast and ElevenLabs soundtrack
+        id: render
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TTS_MODEL: gemini-3.8-flash-tts
+          GEMINI_TTS_MIN_INTERVAL: '20'
+          GEMINI_TTS_MAX_RETRIES: '2'
+        run: python specialty_audio/build_growth_campaign.py
+      - name: Review rendered speech and mix
+        if: steps.render.outcome == 'success'
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python specialty_audio/review_growth_campaign.py
+      - name: Preserve produced campaign
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add growth/launch_100/media
+          if ! git diff --cached --quiet; then
+            git commit -m 'Produce first-100 campaign media and measured review results'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ai-edge-first-100-campaign
+          path: growth/launch_100
+          retention-days: 30
+          compression-level: 0
+      - if: steps.render.outcome == 'failure'
+        run: exit 1
