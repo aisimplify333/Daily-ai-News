@@ -1,0 +1,69 @@
+name: Publish completed December 2 correction without generation
+on:
+  push:
+    branches: [main]
+    paths: ['DEC02_CORRECTION_DELIVERY_ONCE']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: daily-podcast-socials
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*.py
+            /feed.xml
+            /sitemap.xml
+            /episode_audio/*.txt
+            /episode_audio/*.json
+            /episode_audio/corrected/
+            /episodes/
+            /producer_desk/
+      - name: Restore exact completed corrected master
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 46906236885 --repo "$GITHUB_REPOSITORY" --name december-2-correction-preserved-takes --dir /tmp/dec02-completed
+          mkdir -p episode_audio/corrected
+          cp /tmp/dec02-completed/episode_audio/corrected/* episode_audio/corrected/
+          cp /tmp/dec02-completed/producer_desk/2026-12-02-audio-repair-result.json producer_desk/
+          python publish_dec02_correction.py
+      - name: Commit recovered publication
+        run: |
+          git config user.name 'AI Edge production'
+          git config user.email 'production@users.noreply.github.com'
+          git add --sparse feed.xml sitemap.xml episodes episode_audio/corrected episode_audio/podcast_2026-12-02.txt episode_audio/podcast_2026-12-02.json producer_desk/2026-12-02-audio-repair-result.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish preserved corrected December 2 master without generation'
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
+      - name: Verify public corrected MP3 hash and RSS
+        run: |
+          python - <<'PY'
+          import time, hashlib, urllib.request
+          from verify_publication import check
+          expected='56c505e5486296012583ee9016155ff8112f01346a0042bcbd09374bba9ea657'
+          for attempt in range(60):
+              try:
+                  report=check('2026-12-02')
+                  assert '/corrected/' in report['audio_url']
+                  with urllib.request.urlopen(report['audio_url'],timeout=60) as response:
+                      assert hashlib.sha256(response.read()).hexdigest()==expected
+                  print('Verified corrected public audio',report,flush=True)
+                  break
+              except Exception as error:
+                  print(type(error).__name__,str(error)[:150],flush=True)
+                  if attempt==59: raise
+                  time.sleep(20)
+          PY
