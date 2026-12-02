@@ -1,0 +1,38 @@
+{
+  "basis": "automated audio model plus decoded measurements; not human listening",
+  "results": {
+    "monday_meeting_podcast": {
+      "pass": true,
+      "observations": "The audio matches the script perfectly. The speakers are clear, the music does not interfere with the speech, and the banter is natural. The CTA is complete.",
+      "issues": [],
+      "sha256": "47efe2c022853c476f602874140d2d9c24a8e281e05b9be366102d383eccd8e4",
+      "duration_seconds": 32.186,
+      "sample_peak_dbfs": -1.2444671392305486
+    },
+    "too_many_headlines_podcast": {
+      "pass": false,
+      "observations": "The audio contains several deviations from the provided script. The speaker 'Alex' is missing from the audio, and the lines are spoken by different characters than indicated in the script. Additionally, there are minor wording changes throughout the audio.",
+      "issues": [
+        "The speaker 'Alex' is missing from the audio.",
+        "The lines are spoken by different characters than indicated in the script.",
+        "The line 'That's why we argue it through on The AI Edge' is spoken by Jamie in the audio, but the script assigns it to Jamie.",
+        "The line 'Make sense of AI with Alex, Rufus and me' is spoken by Jamie in the audio, but the script assigns it to Jamie.",
+        "The line 'Follow The AI Edge on Spotify' is spoken by Jamie in the audio, but the script assigns it to Jamie.",
+        "The line 'Then send your favorite episode to one curious friend' is spoken by Jamie in the audio, but the script assigns it to Jamie."
+      ],
+      "sha256": "e5949f99232d41cb1f25d2e682a54c83bf5280a96f7ac42ebd1808ea6132c980",
+      "duration_seconds": 29.906,
+      "sample_peak_dbfs": -1.7641466545736417
+    },
+    "farm_of_the_future_podcast": {
+      "pass": false,
+      "observations": "The audio contains a slight deviation from the script in the final sentence. The script says 'send your favorite episode to one curious friend', but the audio says 'send your favorite episode to one curious front'.",
+      "issues": [
+        "Word substitution: 'friend' replaced with 'front' in the final CTA."
+      ],
+      "sha256": "842f90541a1eaa2e4c90897bb7ce8e488e497a67e1df2a298491c6480aca7975",
+      "duration_seconds": 31.678,
+      "sample_peak_dbfs": -1.7084656089940737
+    }
+  }
+}
