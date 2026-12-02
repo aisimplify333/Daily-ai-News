@@ -192,7 +192,7 @@ def _rejection_reason(raw: Any, now: dt.datetime) -> str:
         return "invalid_publication_time"
     url = str(raw["source_url"])
     if (not url.startswith("https://") or not _domain(url) or "news.google.com" in url
-            or urlparse(url).path.strip("/").lower() in {"", "news", "blog", "technology", "news/safety-alignment"}):
+            or urlparse(url).path.strip("/").lower() in {"", "news", "blog", "technology", "news/safety-alignment", "news/announcements", "announcements"}):
         return "invalid_source_url"
     age = (now - published).total_seconds() / 3600
     if age < -6 or age > MAX_AGE_HOURS:
@@ -281,6 +281,10 @@ Return STRICT JSON only:
 
 Return {candidate_count} ranked candidates so validation can retain the best five.
 Rules:
+- Open the specific article, not its news index. Record the event date separately
+  from publication date in facts. For lawsuits, include any response in the article,
+  distinguish allegations from court findings, and never infer an injunction or
+  discovery order from the filing. A publication timestamp is not the filing date.
 - For useful tools and applications, capture in the existing verified facts the
   actual task, intended user, current availability (public, limited or research-only),
   a documented usage example and a material limitation. Seek accessible AI uses in
@@ -411,7 +415,7 @@ def _normalize_story(raw: Dict[str, Any], now: dt.datetime) -> Optional[Dict[str
     if not all((headline, publisher, source_url, summary, published)):
         return None
     if (not source_url.startswith("https://") or "news.google.com" in source_url
-            or urlparse(source_url).path.strip("/").lower() in {"", "news", "blog", "technology", "news/safety-alignment"}
+            or urlparse(source_url).path.strip("/").lower() in {"", "news", "blog", "technology", "news/safety-alignment", "news/announcements", "announcements"}
             or "archive" in urlparse(source_url).path.strip("/").lower().split("/")):
         return None
     age_hours = (now - published).total_seconds() / 3600.0
