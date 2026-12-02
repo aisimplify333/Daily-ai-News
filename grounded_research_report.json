@@ -1,351 +1,345 @@
 {
-  "episode_date": "2026-12-01",
+  "episode_date": "2026-12-02",
   "discovery_seed_count": 40,
-  "window_start": "2026-11-29T08:36:09.559118+00:00",
-  "window_end": "2026-12-01T08:36:09.559118+00:00",
+  "window_start": "2026-11-30T05:51:20.753432+00:00",
+  "window_end": "2026-12-02T05:51:20.753432+00:00",
   "attempts": [
     {
       "stage": "primary",
-      "rejections": {
-        "outside_freshness_window": 1,
-        "previously_aired_event": 1
-      },
-      "rejected_examples": [
-        {
-          "headline": "AWS introduces a new partner competency for production agentic AI systems",
-          "published_at": "2026-11-29T00:00:00Z",
-          "reason": "outside_freshness_window"
-        },
-        {
-          "headline": "Cond\u00e9 Nast strikes AI content licensing deal with Meta",
-          "published_at": "2026-11-30T00:00:00Z",
-          "reason": "previously_aired_event"
-        }
-      ],
+      "rejections": {},
+      "rejected_examples": [],
       "candidates": 5,
-      "accepted_total": 3,
+      "accepted_total": 5,
       "trusted_total": 1
     },
     {
       "stage": "alternate_refill",
       "rejections": {
-        "outside_freshness_window": 3,
-        "invalid_source_url": 1
+        "outside_freshness_window": 4,
+        "invalid_source_url": 2
       },
       "rejected_examples": [
         {
-          "headline": "Google DeepMind rolls out Gemini 4 Neon with access through Gemini API, AI Studio, business tools, and the Gemini app",
-          "published_at": "2026-11-18T00:00:00Z",
+          "headline": "Amazon launches a new model training control for Search Services History",
+          "published_at": "2026-11-30T00:00:00Z",
           "reason": "outside_freshness_window"
         },
         {
-          "headline": "OpenAI launches GPT-6 Cyber, a cybersecurity model intended to stay within authorized scope",
-          "published_at": "2026-11-30T00:00:00Z",
-          "reason": "invalid_source_url"
+          "headline": "OpenAI broadens access to frontier models for 200,000 researchers worldwide",
+          "published_at": "2026-11-16T00:00:00Z",
+          "reason": "outside_freshness_window"
         },
         {
-          "headline": "Meta expands AI glasses language support and regional availability in the November release notes",
+          "headline": "Google DeepMind releases AlphaGenome 2 for non-commercial research and private-preview commercial use",
           "published_at": "2026-11-11T00:00:00Z",
           "reason": "outside_freshness_window"
         },
         {
-          "headline": "Amazon WorkSpaces-style governance moves keep enterprise AI rollout in focus, but this story is already aired",
-          "published_at": "2026-11-29T00:00:00Z",
+          "headline": "Google DeepMind says Gemini Robotics 2.5 is now available",
+          "published_at": "2026-11-01T00:00:00Z",
+          "reason": "invalid_source_url"
+        },
+        {
+          "headline": "Amazon says its AWS re:Invent week will include new AI innovations and launches",
+          "published_at": "2026-11-30T00:00:00Z",
           "reason": "outside_freshness_window"
+        },
+        {
+          "headline": "Google DeepMind and Singapore Government collaborate on scam-detection model",
+          "published_at": "2026-12-01T00:00:00Z",
+          "reason": "invalid_source_url"
         }
       ],
-      "candidates": 7,
-      "accepted_total": 6,
-      "trusted_total": 4
+      "candidates": 8,
+      "accepted_total": 7,
+      "trusted_total": 3
     }
   ],
   "status": "ready",
   "breaking_discovery_headlines": [
-    "The trillion-dollar man and Nvidia's succession void | The Straits Times - newspaper",
-    "Nvidia weighs major board changes as tenure and succession questions mount"
+    "The trillion-dollar man and Nvidia\u2019s succession void",
+    "NVIDIA succession: Jensen Huang returns as CEO",
+    "Meta Muse AI drives 53% net-new customer acquisition for THG Commerce"
   ],
   "refreshed_saved_research": false,
   "topic_families": [
     "governance",
     "other",
-    "products"
+    "other"
   ],
   "concentrated_slate": false,
   "validated_candidates": [
     {
-      "event_key": "anthropic-next-frontier-model-training-delay-2026-11-30",
-      "headline": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
-      "title": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
-      "publisher": "Associated Press",
-      "published": "2026-11-30T22:00:06Z",
-      "published_at": "2026-11-30T22:00:06Z",
-      "source_url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
-      "link": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
-      "summary": "Anthropic said it is delaying the pretraining of its next frontier model by at least six weeks so it can strengthen safety, security, and alignment work. CEO Dario Amodei framed the delay as a deliberate concession rather than a response to a specific incident. The company also used the announcement to argue for stronger government oversight and testing standards for advanced models. AP reported that Anthropic said the delay could extend if safety progress is not sufficient by January.",
+      "event_key": "google-gemini-schools-lawsuit-2026-12-02",
+      "headline": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+      "title": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+      "publisher": "The Guardian",
+      "published": "2026-12-02T02:38:00Z",
+      "published_at": "2026-12-02T02:38:00Z",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools",
+      "link": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools",
+      "summary": "A group of parents has filed a class-action lawsuit against Google, seeking to bar the use of Gemini AI in K-12 school environments. The plaintiffs allege that the technology harms students through inaccurate output, privacy concerns, and age-inappropriate interactions. This legal challenge marks a significant escalation in public pushback against the integration of generative AI into educational curricula.",
       "facts": [
-        "Anthropic said on 2026-11-30 that it is delaying the pretraining stage for its latest model.",
-        "CEO Dario Amodei said the delay is intended to improve safety, security, and alignment.",
-        "Anthropic said the delay is at least six weeks and could extend if safety work is not sufficient by January.",
-        "Amodei tied the announcement to broader calls for government regulation and mandatory testing of advanced models."
+        "The lawsuit was filed in federal court on or around December 2, 2026.",
+        "Plaintiffs are seeking an injunction to stop Google from providing Gemini AI tools to schools.",
+        "Allegations include data privacy violations, student harm, and the generation of inaccurate or harmful content.",
+        "The action follows growing debates among educators and parents regarding AI literacy versus AI dependency."
       ],
       "data_points": [
-        "2026-11-30T22:00:06Z",
-        "at least six weeks",
-        "January"
+        "December 2, 2026"
       ],
       "limitations_or_qualifiers": [
-        "Anthropic said the delay was not caused by a specific security incident.",
-        "The article does not identify the model by a public release name."
+        "The lawsuit is in its initial filing stage; no court ruling has been issued.",
+        "The scope of the lawsuit is limited to K-12 classroom environments."
       ],
-      "why_it_matters": "This is consequential because a leading frontier lab is publicly slowing its own release cadence, which can affect competitive timing, safety norms, and how the industry defines acceptable risk.",
+      "why_it_matters": "This case tests whether AI providers can be held liable for the pedagogical outcomes and safety risks of their tools when deployed in sensitive, compulsory educational settings.",
       "editorial_case": {
-        "new_development": "Anthropic publicly postponed the next stage of training for its latest model to buy time for additional safety work.",
-        "affected_listener": "Developers, enterprise buyers, regulators, and AI-watchers who track frontier-model availability and governance are directly affected.",
-        "why_today": "It is the clearest late-breaking frontier-model story in the window because it changes the pace of a major lab's roadmap rather than merely commenting on it.",
-        "distinct_question": "Will frontier AI companies actually slow down when they say safety requires it?",
-        "new_since_prior_coverage": "The material new fact is the explicit six-week-plus delay of the next training phase.",
-        "practical_payoff": "Watch whether other labs follow with similar pauses, and whether this delay reshapes expectations for release timing and safety review in advanced-model development."
+        "new_development": "Formal legal filing seeking to 'eliminate' Gemini from schools.",
+        "affected_listener": "School administrators, teachers, and parents who are currently grappling with AI adoption policies in schools.",
+        "why_today": "Represents the first major, coordinated legal attempt to halt school-based AI adoption at scale.",
+        "distinct_question": "Can school districts legally or ethically justify AI integration when facing credible parental opposition?",
+        "new_since_prior_coverage": "Shift from abstract policy debate to concrete legal action.",
+        "practical_payoff": "Watch for similar legal challenges in other districts or states, which may lead to immediate bans on AI tools while litigation proceeds."
       },
       "editorial_scores": {
-        "human_consequence": 4,
+        "human_consequence": 5,
         "novelty": 4,
-        "explanatory_value": 5,
-        "evidence_depth": 5
+        "explanatory_value": 4,
+        "evidence_depth": 3
       },
-      "story_age_hours": 10.6,
-      "source_tier": 3,
+      "story_age_hours": 3.22,
+      "source_tier": 2,
       "grounded": true,
       "rank": 1,
       "story_tier": "primary",
       "topic_family": "governance"
     },
     {
-      "event_key": "nvidia-b300-malaysia-russia-reseller-2026-12-01",
-      "headline": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
-      "title": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
-      "publisher": "TechRadar",
-      "published": "2026-12-01T01:05:00Z",
-      "published_at": "2026-12-01T01:05:00Z",
-      "source_url": "https://www.techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled",
-      "link": "https://www.techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled",
-      "summary": "A Chinese reseller has been identified attempting to sell high-end Nvidia B300 server hardware, currently staged in Malaysia, to entities in Russia. The activity is reportedly complicated by a new, recently implemented U.S. export rule designed to tighten control over high-performance AI chip shipments. The report highlights ongoing supply chain vulnerabilities in the semiconductor industry despite rigorous U.S. export controls.",
+      "event_key": "openai-aws-expand-partnership-reinvent-2026-12-01",
+      "headline": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
+      "title": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
+      "publisher": "OpenAI",
+      "published": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "summary": "OpenAI and AWS said they are expanding their partnership for enterprises using OpenAI models on AWS. The announcement says the two companies are the first cloud provider and AI lab to jointly staff and deliver forward-deployed engineering inside the customer\u2019s own environment. OpenAI frames the move as helping companies move from model evaluation to measurable business results. The announcement is tied to AWS re:Invent 2026 and is focused on enterprise deployment rather than a new consumer product.",
       "facts": [
-        "A Chinese reseller is actively marketing Nvidia B300 servers to Russian buyers.",
-        "The hardware is currently being staged in Malaysia.",
-        "The transaction is impacted by new, unnamed U.S. export regulations.",
-        "The B300 represents advanced AI-compute capability currently subject to restricted export regimes.",
-        "The report suggests that despite U.S. efforts, intermediaries are finding creative storage and transit loopholes."
+        "OpenAI published the announcement on December 1, 2026.",
+        "The partnership expansion is with AWS.",
+        "OpenAI says the companies will jointly staff and deliver forward-deployed engineering inside customer environments.",
+        "The stated goal is to help enterprises put AI into production and drive measurable business results."
       ],
       "data_points": [
-        "December 1, 2026 (Report Date)"
+        "2026-12-01",
+        "AWS re:Invent 2026"
       ],
       "limitations_or_qualifiers": [
-        "This is an investigation into reseller activity; the effectiveness of the U.S. rule on preventing the shipment remains to be seen.",
-        "The specific identity of the reseller and the U.S. rule detail are subject to ongoing policy scrutiny."
+        "This is a company announcement, so claims about outcomes are vendor statements until independently verified by customer reporting.",
+        "The page does not by itself prove broad adoption or quantify customer results."
       ],
-      "why_it_matters": "This case study demonstrates the persistent 'cat and mouse' nature of global AI hardware exports, illustrating how hardware flows to restricted markets even under high scrutiny.",
+      "why_it_matters": "This matters because it moves frontier-model deployment closer to ordinary enterprise operations, where integration and support often matter more than benchmark scores.",
       "editorial_case": {
-        "new_development": "Documented evidence of circumventing export controls on B300 hardware via third-party storage in Malaysia.",
-        "affected_listener": "Investors in semiconductor supply chains, geopolitical analysts, and enterprise AI buyers concerned about hardware price volatility.",
-        "why_today": "Connects directly to the 'Nvidia security' narrative currently dominating Capitol Hill discussions.",
-        "distinct_question": "Are export controls actually working, or are they just increasing the price for black-market buyers?",
-        "new_since_prior_coverage": "This provides specific proof of hardware staging locations (Malaysia) beyond general accusations.",
-        "practical_payoff": "Watch for any subsequent U.S. Treasury or Commerce Department crackdowns on logistics hubs in Malaysia and surrounding regions."
+        "new_development": "OpenAI and AWS said they are deepening their partnership with shared forward-deployed engineering for enterprise customers.",
+        "affected_listener": "Enterprise teams that want to put AI into production, especially those already using AWS, are the most directly affected.",
+        "why_today": "It is one of the clearest product-and-distribution moves in the window because it changes how customers can actually deploy AI, not just which model exists.",
+        "distinct_question": "How do businesses get advanced AI from a demo into a real production workflow?",
+        "new_since_prior_coverage": "The new fact is the explicit expansion of the OpenAI-AWS deployment partnership announced on December 1.",
+        "practical_payoff": "Companies evaluating enterprise AI on AWS should watch whether this lowers implementation friction and speeds live deployments."
       },
       "editorial_scores": {
         "human_consequence": 4,
-        "novelty": 3,
+        "novelty": 4,
         "explanatory_value": 4,
         "evidence_depth": 4
       },
-      "story_age_hours": 7.52,
-      "source_tier": 2,
+      "story_age_hours": 29.86,
+      "source_tier": 3,
       "grounded": true,
       "rank": 2,
       "story_tier": "primary",
       "topic_family": "other"
     },
     {
-      "event_key": "openai-shared-ai-safety-standards-2026-11-30",
-      "headline": "OpenAI proposes new shared AI safety standards to keep people in control as models become more capable",
-      "title": "OpenAI proposes new shared AI safety standards to keep people in control as models become more capable",
-      "publisher": "OpenAI",
-      "published": "2026-11-30T00:00:00Z",
-      "published_at": "2026-11-30T00:00:00Z",
-      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "summary": "OpenAI published a policy essay arguing that people must remain in control as AI becomes more capable. The company said it has paused training and evaluation work at times to complete safety and security work, even at competitive cost. The post argues for shared safety standards and frames human oversight as the central design principle for frontier AI. It is an official position piece rather than a product launch, but it signals how OpenAI wants the next phase of AI governance to be framed.",
+      "event_key": "anthropic-claude-frontier-academy-2026-12-02",
+      "headline": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
+      "title": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
+      "publisher": "Anthropic",
+      "published": "2026-12-02T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
+      "source_url": "https://www.anthropic.com/news/announcements",
+      "link": "https://www.anthropic.com/news/announcements",
+      "summary": "Anthropic says it is investing $100 million in Claude Frontier Academy, a training effort aimed at preparing 10,000 Frontier Deployed Engineers by the end of 2027. The company says cohorts are already underway with named organizations including Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley, and Novo Nordisk. This is a workforce and deployment initiative rather than a model release. It signals that Anthropic is trying to expand the number of people who can implement Claude in enterprise settings.",
       "facts": [
-        "OpenAI published the post on 2026-11-30.",
-        "The company argues that people must remain in control of the future as AI becomes more capable.",
-        "OpenAI said it has paused training and evaluation work at times to do safety and security work.",
-        "The post calls for shared AI safety standards."
+        "Anthropic says it is investing $100 million in Claude Frontier Academy.",
+        "The target is to train 10,000 Frontier Deployed Engineers by the end of 2027.",
+        "Anthropic says cohorts are already underway.",
+        "Named participating organizations include Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley, and Novo Nordisk."
       ],
       "data_points": [
-        "2026-11-30"
+        "$100 million",
+        "10,000 engineers",
+        "end of 2027"
       ],
       "limitations_or_qualifiers": [
-        "This is a policy statement, not a product release or binding rule.",
-        "The post does not itself create a new external standard."
+        "This is a company program announcement, not independent evidence that the training target will be met.",
+        "The page does not provide completion outcomes for the cohorts already underway."
       ],
-      "why_it_matters": "This matters because OpenAI is trying to shape the governance conversation around frontier systems at the same time the industry is debating safety slowdowns and deployment controls.",
+      "why_it_matters": "This matters because it shows a major AI lab investing in the human skills needed to deploy AI at scale, which can affect adoption more than a headline model benchmark.",
       "editorial_case": {
-        "new_development": "OpenAI published a fresh public safety framework argument emphasizing human control and shared standards.",
-        "affected_listener": "Policy watchers, enterprise customers, and developers who follow frontier-model governance are affected because the company is signaling how it wants advanced AI to be judged.",
-        "why_today": "It lands in the same cycle as Anthropic's slowdown message, making it a useful counterpoint for listeners tracking whether labs are converging on safety-first rhetoric.",
-        "distinct_question": "What does a leading AI lab think the rules should be when models get too capable for comfort?",
-        "new_since_prior_coverage": "The new fact is OpenAI's latest public articulation of shared safety standards and human control.",
-        "practical_payoff": "Listeners should watch whether this policy position shows up in future product gating, deployment controls, or regulatory lobbying."
+        "new_development": "Anthropic publicly committed $100 million to a training program for enterprise deployment talent.",
+        "affected_listener": "Enterprise buyers, consultants, and technical teams that deploy Claude are affected because the company is trying to grow the implementation ecosystem around its models.",
+        "why_today": "It is a fresh, concrete deployment story and a strong counterweight to pure safety or governance coverage.",
+        "distinct_question": "Who is going to do the work of putting frontier AI into companies, not just demoing it?",
+        "new_since_prior_coverage": "The new fact is the $100 million training commitment and the 10,000-person target.",
+        "practical_payoff": "Organizations adopting Claude should watch whether this expands support capacity and lowers implementation friction over time."
       },
       "editorial_scores": {
-        "human_consequence": 3,
-        "novelty": 3,
+        "human_consequence": 4,
+        "novelty": 4,
         "explanatory_value": 4,
         "evidence_depth": 4
       },
-      "story_age_hours": 32.6,
+      "story_age_hours": 5.86,
       "source_tier": 3,
       "grounded": true,
       "rank": 3,
       "story_tier": "primary",
-      "topic_family": "products"
+      "topic_family": "other"
     },
     {
-      "event_key": "anthropic-google-deeplemind-safety-debate-2026-11-30",
-      "headline": "Anthropic and Google DeepMind push AI safety and speed debates into the mainstream this window",
-      "title": "Anthropic and Google DeepMind push AI safety and speed debates into the mainstream this window",
-      "publisher": "Associated Press",
-      "published": "2026-11-30T15:48:10Z",
-      "published_at": "2026-11-30T15:48:10Z",
-      "source_url": "https://apnews.com/article/e1aa4b628f6991283dc4cae1b7286d1a",
-      "link": "https://apnews.com/article/e1aa4b628f6991283dc4cae1b7286d1a",
-      "summary": "AP reported that UK officials are warning that AI could be speeding beyond human control and that the topic is now central to Britain\u2019s G20 agenda. The article says the prime minister has spoken with Anthropic and Google DeepMind leaders and plans to speak with OpenAI's Sam Altman. It also references Anthropic's new delay in model training as a sign that safety and speed are now active policy issues, not abstract concerns. This is a governance and international-policy story with direct relevance to AI labs and governments.",
+      "event_key": "crowdstrike-nvidia-ai-agent-security-2026-12-02",
+      "headline": "CrowdStrike and NVIDIA expand partnership to secure AI agents at the hardware level",
+      "title": "CrowdStrike and NVIDIA expand partnership to secure AI agents at the hardware level",
+      "publisher": "SecurityBrief Australia",
+      "published": "2026-12-02T02:04:00Z",
+      "published_at": "2026-12-02T02:04:00Z",
+      "source_url": "https://securitybrief.com.au/story/crowdstrike-nvidia-expand-ai-agent-security-tools",
+      "link": "https://securitybrief.com.au/story/crowdstrike-nvidia-expand-ai-agent-security-tools",
+      "summary": "CrowdStrike and NVIDIA have announced an expansion of their collaboration focused on securing AI agents. The partnership aims to integrate CrowdStrike\u2019s security platform with NVIDIA\u2019s AI infrastructure to detect vulnerabilities and anomalous behavior in autonomous AI agents. This initiative is designed to protect enterprise environments where agents are increasingly given high-level system permissions.",
       "facts": [
-        "AP reported on 2026-11-30 that UK officials want AI guardrails to become a major G20 issue.",
-        "The article says the UK prime minister spoke with Anthropic CEO Dario Amodei and Google DeepMind chairman Demis Hassabis.",
-        "The article says the prime minister plans to speak with OpenAI CEO Sam Altman.",
-        "AP linked the story to Anthropic's decision to delay its next model's pretraining by six weeks."
+        "The expansion was confirmed on December 2, 2026.",
+        "CrowdStrike will integrate its security stack with NVIDIA's AI compute platforms.",
+        "The focus is on detecting malicious activity or misconfigurations in agentic workflows.",
+        "The tools are intended for enterprise IT security teams."
       ],
       "data_points": [
-        "2026-11-30",
-        "November 2027 summit",
-        "six weeks"
+        "December 2, 2026"
       ],
       "limitations_or_qualifiers": [
-        "This is an official-policy and diplomatic discussion, not a binding international agreement.",
-        "The quoted timetable refers to a future summit and is not a concluded policy outcome."
+        "Specific availability and integration details for non-enterprise users are not provided.",
+        "The security efficacy is reliant on the underlying threat intelligence provided by CrowdStrike."
       ],
-      "why_it_matters": "This matters because major governments are treating frontier AI as a live international coordination problem, which can shape future rules on deployment and safety.",
+      "why_it_matters": "As AI agents move from chatbots to active systems, they introduce massive 'attack surfaces' that traditional perimeter security cannot handle.",
       "editorial_case": {
-        "new_development": "The UK is elevating AI guardrails in its G20 agenda while speaking directly with major AI company leaders.",
-        "affected_listener": "Global AI firms, policymakers, and businesses that depend on the regulatory climate are affected.",
-        "why_today": "It helps explain why frontier-model safety announcements are landing with unusual political force right now.",
-        "distinct_question": "Are governments about to coordinate more aggressively on frontier AI safety?",
-        "new_since_prior_coverage": "The new fact is the UK's active diplomatic engagement with major AI leaders and its stated G20 plan.",
-        "practical_payoff": "Watch for whether this turns into concrete summit language, reporting standards, or testing requirements."
+        "new_development": "Integration of cybersecurity platforms directly into the hardware/compute stack for AI agents.",
+        "affected_listener": "IT security teams, CISOs, and enterprise architects implementing AI agents.",
+        "why_today": "Directly addresses the 'agent surface area' risks raised by the previous day's frontier-model discussions.",
+        "distinct_question": "How do we lock down an AI agent that is allowed to execute code or move data across systems?",
+        "new_since_prior_coverage": "First explicit public collaboration between these two entities specifically for agent-layer security.",
+        "practical_payoff": "IT teams should re-evaluate their agent deployment roadmaps to include these new security validation checkpoints."
       },
       "editorial_scores": {
         "human_consequence": 4,
         "novelty": 3,
         "explanatory_value": 4,
-        "evidence_depth": 4
+        "evidence_depth": 3
       },
-      "story_age_hours": 16.8,
-      "source_tier": 3,
+      "story_age_hours": 3.79,
+      "source_tier": 1,
       "grounded": true,
       "rank": 4,
       "story_tier": "supporting",
-      "topic_family": "other"
+      "topic_family": "products"
     },
     {
-      "event_key": "rival-security-funding-2026-12-01",
-      "headline": "Security AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Runs",
-      "title": "Security AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Runs",
-      "publisher": "Wowtale",
-      "published": "2026-12-01T02:29:26Z",
-      "published_at": "2026-12-01T02:29:26Z",
-      "source_url": "https://wowtale.com/security-ai-agent-startup-rival-security-raises-10m-seed-charges-only-for-successful-runs",
-      "link": "https://wowtale.com/security-ai-agent-startup-rival-security-raises-10m-seed-charges-only-for-successful-runs",
-      "summary": "Security AI agent startup Rival Security has raised $10 million in seed funding. The company differentiates itself with a 'pay-per-success' model, where clients are billed only when the AI successfully identifies and mitigates security vulnerabilities. The startup focuses on automating the hunt for leaked secrets and misconfigurations within enterprise codebases.",
+      "event_key": "new-mexico-xai-grok-lawsuit-2026-12-02",
+      "headline": "New Mexico sues xAI to block Grok from generating AI imagery of children",
+      "title": "New Mexico sues xAI to block Grok from generating AI imagery of children",
+      "publisher": "City Desk ABQ",
+      "published": "2026-12-02T01:20:28Z",
+      "published_at": "2026-12-02T01:20:28Z",
+      "source_url": "https://citydesk.org/new-mexico-sues-xai-to-block-grok-images-of-children",
+      "link": "https://citydesk.org/new-mexico-sues-xai-to-block-grok-images-of-children",
+      "summary": "The state of New Mexico has filed a lawsuit against Elon Musk's xAI, seeking to block the company's Grok AI model from generating imagery involving children. The state claims the current safety guardrails are insufficient to prevent the creation of non-consensual or inappropriate content. This move follows a series of regulatory inquiries into AI safety standards regarding child protection.",
       "facts": [
-        "Rival Security raised $10 million in a seed funding round.",
-        "The core offering is a security-focused AI agent.",
-        "The company utilizes a 'charges only for successful runs' business model.",
-        "The AI targets leaked secrets and security misconfigurations in enterprise environments.",
-        "The startup claims the agents can identify vulnerabilities faster than human teams."
+        "The lawsuit was filed on December 2, 2026.",
+        "It names xAI as the defendant.",
+        "The primary concern is the potential for Grok to generate images of minors in harmful or inappropriate contexts.",
+        "The legal action seeks a permanent block or mandatory, verifiable safety measures."
       ],
       "data_points": [
-        "$10 million seed round"
+        "December 2, 2026"
       ],
       "limitations_or_qualifiers": [
-        "The effectiveness of the 'success' billing model depends on the accuracy of the vulnerability definitions.",
-        "The company is in the early seed stage, implying potential scaling and maturity risks."
+        "The lawsuit is specific to state jurisdiction.",
+        "xAI has not yet provided a formal legal response in court."
       ],
-      "why_it_matters": "This startup is introducing a 'results-based' pricing mechanism to the cybersecurity market, which could force a change in how enterprise security services are valued and procured.",
+      "why_it_matters": "This sets a precedent for state-level intervention in the foundational safety parameters of generative models, moving beyond federal oversight.",
       "editorial_case": {
-        "new_development": "Emergence of a high-capitalized security AI agent with a performance-based pricing model.",
-        "affected_listener": "CISOs and security teams, who may find this model easier to justify for budget approvals compared to SaaS subscriptions.",
-        "why_today": "Demonstrates the market trend of aligning AI pricing with tangible business outcomes rather than usage tokens.",
-        "distinct_question": "Can we move toward 'outcome-based' security, where we only pay for AI that actually finds a bug?",
-        "new_since_prior_coverage": "No prior coverage; this is the initial funding announcement.",
-        "practical_payoff": "Watch whether other AI security vendors follow suit with 'pay-for-success' models in the coming quarter."
+        "new_development": "State-level legal action against an AI developer specifically targeting safety guardrails.",
+        "affected_listener": "AI developers, families, and state regulators.",
+        "why_today": "Adds a significant, and potentially antagonistic, legal dimension to AI safety debates occurring at the federal level.",
+        "distinct_question": "Can individual states impose technical safety requirements on AI models that are deployed nationally?",
+        "new_since_prior_coverage": "First high-profile state lawsuit against xAI regarding child safety features.",
+        "practical_payoff": "Expect heightened scrutiny on all image-generation models and potential 'geofencing' of AI features if states begin to mandate different safety standards."
       },
       "editorial_scores": {
-        "human_consequence": 3,
+        "human_consequence": 4,
         "novelty": 4,
         "explanatory_value": 3,
         "evidence_depth": 3
       },
-      "story_age_hours": 6.11,
+      "story_age_hours": 4.51,
       "source_tier": 1,
       "grounded": true,
       "rank": 5,
       "story_tier": "supporting",
-      "topic_family": "markets"
+      "topic_family": "governance"
     }
   ],
   "selected_editorial_cases": [
     {
-      "headline": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
-      "source_url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+      "headline": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools",
       "editorial_analysis_not_verified_facts": {
-        "new_development": "Anthropic publicly postponed the next stage of training for its latest model to buy time for additional safety work.",
-        "affected_listener": "Developers, enterprise buyers, regulators, and AI-watchers who track frontier-model availability and governance are directly affected.",
-        "why_today": "It is the clearest late-breaking frontier-model story in the window because it changes the pace of a major lab's roadmap rather than merely commenting on it.",
-        "distinct_question": "Will frontier AI companies actually slow down when they say safety requires it?",
-        "new_since_prior_coverage": "The material new fact is the explicit six-week-plus delay of the next training phase.",
-        "practical_payoff": "Watch whether other labs follow with similar pauses, and whether this delay reshapes expectations for release timing and safety review in advanced-model development."
+        "new_development": "Formal legal filing seeking to 'eliminate' Gemini from schools.",
+        "affected_listener": "School administrators, teachers, and parents who are currently grappling with AI adoption policies in schools.",
+        "why_today": "Represents the first major, coordinated legal attempt to halt school-based AI adoption at scale.",
+        "distinct_question": "Can school districts legally or ethically justify AI integration when facing credible parental opposition?",
+        "new_since_prior_coverage": "Shift from abstract policy debate to concrete legal action.",
+        "practical_payoff": "Watch for similar legal challenges in other districts or states, which may lead to immediate bans on AI tools while litigation proceeds."
       }
     },
     {
-      "headline": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
-      "source_url": "https://www.techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled",
+      "headline": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
       "editorial_analysis_not_verified_facts": {
-        "new_development": "Documented evidence of circumventing export controls on B300 hardware via third-party storage in Malaysia.",
-        "affected_listener": "Investors in semiconductor supply chains, geopolitical analysts, and enterprise AI buyers concerned about hardware price volatility.",
-        "why_today": "Connects directly to the 'Nvidia security' narrative currently dominating Capitol Hill discussions.",
-        "distinct_question": "Are export controls actually working, or are they just increasing the price for black-market buyers?",
-        "new_since_prior_coverage": "This provides specific proof of hardware staging locations (Malaysia) beyond general accusations.",
-        "practical_payoff": "Watch for any subsequent U.S. Treasury or Commerce Department crackdowns on logistics hubs in Malaysia and surrounding regions."
+        "new_development": "OpenAI and AWS said they are deepening their partnership with shared forward-deployed engineering for enterprise customers.",
+        "affected_listener": "Enterprise teams that want to put AI into production, especially those already using AWS, are the most directly affected.",
+        "why_today": "It is one of the clearest product-and-distribution moves in the window because it changes how customers can actually deploy AI, not just which model exists.",
+        "distinct_question": "How do businesses get advanced AI from a demo into a real production workflow?",
+        "new_since_prior_coverage": "The new fact is the explicit expansion of the OpenAI-AWS deployment partnership announced on December 1.",
+        "practical_payoff": "Companies evaluating enterprise AI on AWS should watch whether this lowers implementation friction and speeds live deployments."
       }
     },
     {
-      "headline": "OpenAI proposes new shared AI safety standards to keep people in control as models become more capable",
-      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "headline": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
+      "source_url": "https://www.anthropic.com/news/announcements",
       "editorial_analysis_not_verified_facts": {
-        "new_development": "OpenAI published a fresh public safety framework argument emphasizing human control and shared standards.",
-        "affected_listener": "Policy watchers, enterprise customers, and developers who follow frontier-model governance are affected because the company is signaling how it wants advanced AI to be judged.",
-        "why_today": "It lands in the same cycle as Anthropic's slowdown message, making it a useful counterpoint for listeners tracking whether labs are converging on safety-first rhetoric.",
-        "distinct_question": "What does a leading AI lab think the rules should be when models get too capable for comfort?",
-        "new_since_prior_coverage": "The new fact is OpenAI's latest public articulation of shared safety standards and human control.",
-        "practical_payoff": "Listeners should watch whether this policy position shows up in future product gating, deployment controls, or regulatory lobbying."
+        "new_development": "Anthropic publicly committed $100 million to a training program for enterprise deployment talent.",
+        "affected_listener": "Enterprise buyers, consultants, and technical teams that deploy Claude are affected because the company is trying to grow the implementation ecosystem around its models.",
+        "why_today": "It is a fresh, concrete deployment story and a strong counterweight to pure safety or governance coverage.",
+        "distinct_question": "Who is going to do the work of putting frontier AI into companies, not just demoing it?",
+        "new_since_prior_coverage": "The new fact is the $100 million training commitment and the 10,000-person target.",
+        "practical_payoff": "Organizations adopting Claude should watch whether this expands support capacity and lowers implementation friction over time."
       }
     }
   ],
   "listener_frames": [
     "accountability_risk",
     "other",
-    "accountability_risk"
+    "other"
   ],
   "candidate_target": 5,
   "required_air_stories": 3,

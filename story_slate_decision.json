@@ -1,53 +1,54 @@
 {
   "version": "v3.3-grounded-top-ai-events-no-sector-quota",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "selection_rule": "rank all AI stories by importance, authority, receipts, conflict, human stakes, recency, and seven-episode editorial freshness; repeated leads stay available as supporting stories",
   "editorial_freshness": {
-    "changed": true,
+    "changed": false,
     "lookback_episodes": 7,
-    "previous_lead_actor": "Amazon",
-    "previous_argument_family": "security",
-    "original_lead": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
-    "selected_lead": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
+    "previous_lead_actor": "Anthropic",
+    "previous_argument_family": "models",
+    "original_lead": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+    "selected_lead": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
     "candidates": [
       {
-        "headline": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
-        "score": 90.0,
-        "actor": "NVIDIA",
-        "argument_family": "infrastructure",
+        "headline": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+        "score": 100.0,
+        "actor": "Google",
+        "argument_family": "policy",
         "penalties": []
       },
       {
-        "headline": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
-        "score": 73.0,
-        "actor": "Anthropic",
-        "argument_family": "security",
-        "penalties": [
-          "same argument family as previous episode"
-        ]
-      },
-      {
-        "headline": "Anthropic and Google DeepMind push AI safety and speed debates into the mainstream this window",
-        "score": 70.0,
+        "headline": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
+        "score": 72.0,
         "actor": "OpenAI",
         "argument_family": "models",
-        "penalties": []
-      },
-      {
-        "headline": "OpenAI proposes new shared AI safety standards to keep people in control as models become more capable",
-        "score": 62.0,
-        "actor": "OpenAI",
-        "argument_family": "security",
         "penalties": [
           "same argument family as previous episode"
         ]
       },
       {
-        "headline": "Security AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Runs",
-        "score": 42.0,
-        "actor": "SEC",
+        "headline": "CrowdStrike and NVIDIA expand partnership to secure AI agents at the hardware level",
+        "score": 70.0,
+        "actor": "NVIDIA",
         "argument_family": "security",
+        "penalties": []
+      },
+      {
+        "headline": "New Mexico sues xAI to block Grok from generating AI imagery of children",
+        "score": 42.0,
+        "actor": "AWS",
+        "argument_family": "models",
         "penalties": [
+          "same argument family as previous episode"
+        ]
+      },
+      {
+        "headline": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
+        "score": 11.0,
+        "actor": "Anthropic",
+        "argument_family": "models",
+        "penalties": [
+          "same lead actor as previous episode",
           "same argument family as previous episode"
         ]
       }
@@ -56,61 +57,61 @@
   "selected": [
     {
       "rank": 1,
-      "headline": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
-      "publisher": "Associated Press",
+      "headline": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+      "publisher": "The Guardian",
       "top_event_score": null,
-      "story_age_hours": 10.6,
-      "source_tier": 3,
+      "story_age_hours": 3.22,
+      "source_tier": 2,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81"
+      "source_url": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools"
     },
     {
       "rank": 2,
-      "headline": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
-      "publisher": "TechRadar",
+      "headline": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
+      "publisher": "OpenAI",
       "top_event_score": null,
-      "story_age_hours": 7.52,
-      "source_tier": 2,
+      "story_age_hours": 29.86,
+      "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://www.techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled"
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/"
     },
     {
       "rank": 3,
-      "headline": "Anthropic and Google DeepMind push AI safety and speed debates into the mainstream this window",
-      "publisher": "Associated Press",
+      "headline": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
+      "publisher": "Anthropic",
       "top_event_score": null,
-      "story_age_hours": 16.8,
+      "story_age_hours": 5.86,
       "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://apnews.com/article/e1aa4b628f6991283dc4cae1b7286d1a"
+      "source_url": "https://www.anthropic.com/news/announcements"
     },
     {
       "rank": 4,
-      "headline": "OpenAI proposes new shared AI safety standards to keep people in control as models become more capable",
-      "publisher": "OpenAI",
+      "headline": "CrowdStrike and NVIDIA expand partnership to secure AI agents at the hardware level",
+      "publisher": "SecurityBrief Australia",
       "top_event_score": null,
-      "story_age_hours": 32.6,
-      "source_tier": 3,
+      "story_age_hours": 3.79,
+      "source_tier": 1,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      "source_url": "https://securitybrief.com.au/story/crowdstrike-nvidia-expand-ai-agent-security-tools"
     },
     {
       "rank": 5,
-      "headline": "Security AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Runs",
-      "publisher": "Wowtale",
+      "headline": "New Mexico sues xAI to block Grok from generating AI imagery of children",
+      "publisher": "City Desk ABQ",
       "top_event_score": null,
-      "story_age_hours": 6.11,
+      "story_age_hours": 4.51,
       "source_tier": 1,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://wowtale.com/security-ai-agent-startup-rival-security-raises-10m-seed-charges-only-for-successful-runs"
+      "source_url": "https://citydesk.org/new-mexico-sues-xai-to-block-grok-images-of-children"
     }
   ],
   "v3_3_debate_board": {
     "format": "hard_debate_hybrid",
-    "published_title": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
-    "central_fight": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns: what actually changes, who benefits, and what remains uncertain?",
-    "opening_question": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns: what actually changes, who benefits, and what remains uncertain?",
-    "listener_question": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns: what actually changes, who benefits, and what remains uncertain?",
+    "published_title": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+    "central_fight": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms: what actually changes, who benefits, and what remains uncertain?",
+    "opening_question": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms: what actually changes, who benefits, and what remains uncertain?",
+    "listener_question": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms: what actually changes, who benefits, and what remains uncertain?",
     "poll_options": [
       "Necessary progress",
       "Too much control",
@@ -146,45 +147,45 @@
     "story_scenes": [
       {
         "source_index": 1,
-        "source_url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
-        "new_development": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
+        "source_url": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools",
+        "new_development": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
         "receipt": [
-          "Anthropic said on 2026-11-30 that it is delaying the pretraining stage for its latest model.",
-          "CEO Dario Amodei said the delay is intended to improve safety, security, and alignment."
+          "The lawsuit was filed in federal court on or around December 2, 2026.",
+          "Plaintiffs are seeking an injunction to stop Google from providing Gemini AI tools to schools."
         ],
         "unknown": [
-          "Anthropic said the delay was not caused by a specific security incident.",
-          "The article does not identify the model by a public release name."
+          "The lawsuit is in its initial filing stage; no court ruling has been issued.",
+          "The scope of the lawsuit is limited to K-12 classroom environments."
         ]
       },
       {
         "source_index": 2,
-        "source_url": "https://www.techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled",
-        "new_development": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled",
+        "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+        "new_development": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
         "receipt": [
-          "A Chinese reseller is actively marketing Nvidia B300 servers to Russian buyers.",
-          "The hardware is currently being staged in Malaysia."
+          "OpenAI published the announcement on December 1, 2026.",
+          "The partnership expansion is with AWS."
         ],
         "unknown": [
-          "This is an investigation into reseller activity; the effectiveness of the U.S. rule on preventing the shipment remains to be seen.",
-          "The specific identity of the reseller and the U.S. rule detail are subject to ongoing policy scrutiny."
+          "This is a company announcement, so claims about outcomes are vendor statements until independently verified by customer reporting.",
+          "The page does not by itself prove broad adoption or quantify customer results."
         ]
       },
       {
         "source_index": 3,
-        "source_url": "https://apnews.com/article/e1aa4b628f6991283dc4cae1b7286d1a",
-        "new_development": "Anthropic and Google DeepMind push AI safety and speed debates into the mainstream this window",
+        "source_url": "https://www.anthropic.com/news/announcements",
+        "new_development": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
         "receipt": [
-          "AP reported on 2026-11-30 that UK officials want AI guardrails to become a major G20 issue.",
-          "The article says the UK prime minister spoke with Anthropic CEO Dario Amodei and Google DeepMind chairman Demis Hassabis."
+          "Anthropic says it is investing $100 million in Claude Frontier Academy.",
+          "The target is to train 10,000 Frontier Deployed Engineers by the end of 2027."
         ],
         "unknown": [
-          "This is an official-policy and diplomatic discussion, not a binding international agreement.",
-          "The quoted timetable refers to a future summit and is not a concluded policy outcome."
+          "This is a company program announcement, not independent evidence that the training target will be met.",
+          "The page does not provide completion outcomes for the cohorts already underway."
         ]
       }
     ],
     "planning_status": "source_only_fallback",
-    "_episode_date": "2026-12-01"
+    "_episode_date": "2026-12-02"
   }
 }
