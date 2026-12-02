@@ -62,7 +62,7 @@ class JamieTests(unittest.TestCase):
             result = add_feature(core, {}, lambda _: json.dumps({'dialogue': dialogue}))
         self.assertNotIn(' ALEX —\n', result)
 
-    def test_long_complete_feature_is_retained_without_paid_rewrite(self):
+    def test_new_long_feature_gets_one_bounded_rewrite_then_is_retained(self):
         core = '### SEGMENT 5 — Close\nALEX: Keep the close.\n'
         dialogue = '\n'.join(name + ': ' + 'useful ' * 48
                              for name in ('JAMIE', 'ALEX', 'RUFUS') * 4)
@@ -76,7 +76,7 @@ class JamieTests(unittest.TestCase):
             result = add_feature(core, {}, request)
         self.assertTrue(status(result)['pass'])
         self.assertTrue(status(result)['length_advisory'])
-        self.assertEqual(len(calls), 1)
+        self.assertEqual(len(calls), 2)
         self.assertEqual(result.count('useful'), dialogue.count('useful'))
 
     def test_contractions_do_not_bypass_turn_length_split(self):
