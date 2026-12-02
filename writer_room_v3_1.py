@@ -1400,7 +1400,8 @@ write it here or shorten any of the three stories to make room for it.
 ### SEGMENT 5 — Payoff
 Answer the opening question with what we know and what remains uncertain. One useful
 checkable prediction, one listener question, one show-follow CTA. Keep the ending
-180-240 words. Do not replay all three debates. Existing end sponsor and outro remain.
+180-240 words. Do not introduce another Jamie case, practical feature, hypothetical
+scenario or before-and-after story here; the separately sourced feature owns that job. Do not replay all three debates. Existing end sponsor and outro remain.
 
 LENGTH AND EDIT:
 Target 3,700-4,200 spoken words; acceptable planning range 3,150-4,800. Actual audio
@@ -3197,6 +3198,8 @@ def install_v3_1(g: Dict[str, Any]) -> None:
         )
         script = stabilize(_split_long_turns(script, max_words=55))
         script = _repair_relative_dates(script, date_str)
+        from listener_quality import clean as clean_listener_quality
+        script = clean_listener_quality(script)
         assessment = _assess(script, stories, board, fuel)
 
         if not jamie_status(script)['pass']:
