@@ -9,7 +9,7 @@ def choose_bed(text):
     if not re.search(r'\b(?:picture|imagine)\b', text, re.I):
         return None
     for name, pattern in [('office', r'\b(?:office|compliance floor|trading floor|financial services firm|boardroom|risk committee meeting|board meeting|conference room|software company|(?:large )?tech company|developer team)\b'),
-                          ('conference', r'\b(?:conference|convention|dreamforce|oracle (?:event|cloudworld)|vc (?:event|summit)|trade show)\b'),
+                          ('conference', r'\b(?:conferences?|conventions?|re:invent|dreamforce|oracle (?:event|cloudworld)|vc (?:event|summit)|trade show)\b'),
                           ('factory', r'factory|manufacturing floor'),
                           ('server_room', r'server room|data[ -]?cent' ),
                           ('legislative_hall', r'legislative hall|parliament|congressional hall|capitol corridor' ),
