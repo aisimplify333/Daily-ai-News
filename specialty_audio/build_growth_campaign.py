@@ -12,7 +12,7 @@ import subprocess
 import sys
 import textwrap
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 from pydub import AudioSegment, effects
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -38,12 +38,16 @@ def font(size):
 def card(speaker, hook):
     im = Image.new('RGB', (720, 1280), '#071624')
     source = Image.open(f'assets/{speaker.lower()}_master.png').convert('RGB')
-    source.thumbnail((720, 780))
-    im.paste(source, ((720-source.width)//2, 210+(780-source.height)//2))
+    source = ImageOps.fit(source, (720, 690), centering=(0.70, 0.5))
+    im.paste(source, (0, 225))
     d = ImageDraw.Draw(im)
-    d.text((40, 35), 'THE AI EDGE', font=font(27), fill='#58dcf3')
-    d.multiline_text((40, 95), '\n'.join(textwrap.wrap(hook, 32)), font=font(34), fill='white', spacing=8)
-    d.text((40, 900), speaker.title(), font=font(30), fill='#58dcf3')
+    d.rounded_rectangle((38, 35, 44, 67), radius=3, fill='#58dcf3')
+    d.text((59, 34), 'THE AI EDGE', font=font(27), fill='#58dcf3')
+    d.multiline_text((40, 95), '\n'.join(textwrap.wrap(hook, 28)), font=font(38), fill='white', spacing=8)
+    d.rectangle((0, 857, 720, 915), fill='#071624')
+    d.text((40, 869), speaker.title(), font=font(27), fill='#58dcf3')
+    d.rounded_rectangle((40, 943, 680, 1001), radius=16, fill='#58dcf3')
+    d.text((128, 956), 'FOLLOW ON SPOTIFY', font=font(28), fill='#071624')
     d.text((40, 1215), 'AI-voiced cast • Original conversation', font=font(20), fill='#a9bbc9')
     return im
 
@@ -117,7 +121,7 @@ def main():
     for scene, content in spec['scenes'].items():
         for ending, endturn in spec['endings'].items():
             name = f'{scene}_{ending}'
-            if name in manifest['outputs'] and (ROOT/f'{name}.mp4').exists():
+            if manifest['outputs'].get(name, {}).get('design_version') == 2 and (ROOT/f'{name}.mp4').exists():
                 continue
             joined = AudioSegment.silent(duration=0,frame_rate=44100)
             rows, parts = [], []
@@ -146,7 +150,7 @@ def main():
             run('ffmpeg','-y','-f','concat','-safe','0','-i',str(listing),'-i',str(audiofile),'-vf',f'ass={ass},scale=1080:1920',
                 '-c:v','libx264','-preset','fast','-crf','22','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',str(ROOT/f'{name}.mp4'))
             (ROOT/f'{name}.timeline.json').write_text(json.dumps(rows,indent=2)+'\n')
-            manifest['outputs'][name]={'seconds':len(joined)/1000,'cta':ending,'review':'pending', 'soundtrack':'ElevenLabs commissioned welcome music, reused', 'width':1080, 'height':1920}
+            manifest['outputs'][name]={'seconds':len(joined)/1000,'cta':ending,'review':'pending', 'design_version':2, 'soundtrack':'ElevenLabs commissioned welcome music, reused', 'width':1080, 'height':1920}
             save(manifest)
             for p in parts: p.unlink()
             for p in ROOT.glob(f'{name}_*.png'): p.unlink()
