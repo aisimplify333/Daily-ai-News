@@ -321,8 +321,8 @@ jobs:
           STORY_BOARD_FALLBACK_MODEL: "gemini-3-flash-preview"
 
           SCENE_WRITER_PROVIDER: "anthropic"
-          SCENE_WRITER_MODEL: "claude-sonnet-4-6"
-          SCENE_WRITER_FALLBACK_MODEL: "claude-opus-4-7"
+          SCENE_WRITER_MODEL: "claude-opus-5-5"
+          SCENE_WRITER_FALLBACK_MODEL: "claude-sonnet-5-5"
 
           PUNCHUP_PROVIDER: "xai"
           PUNCHUP_MODEL: "grok-4.3"
@@ -336,7 +336,8 @@ jobs:
           ENABLE_GROK_PUNCHUP: "true"
           # One dedicated Sonnet dialogue edit replaces the optional Grok pass.
           ENABLE_DIALOGUE_EDITOR: "true"
-          DIALOGUE_EDITOR_MODEL: "claude-sonnet-4-6"
+          DIALOGUE_EDITOR_MODEL: "claude-sonnet-5-5"
+          PERFORMANCE_DIRECTOR_MODEL: "claude-sonnet-5-5"
           DIALOGUE_DIRECTION_ENABLED: "true"
           ENABLE_OPENAI_RESCUE: "false"
           ANTHROPIC_SCRIPT_MAX_TOKENS: "8000"
