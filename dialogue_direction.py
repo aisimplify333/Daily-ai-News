@@ -7,6 +7,15 @@ PERFORMANCE_DIRECTION = """
 PERFORMANCE AND DIALOGUE EDIT:
 Write speakable replies that follow what a friend just said. Allow short reactions,
 a complete explanation, and space for a consequential fact. Pace follows meaning.
+PLAY THE RELATIONSHIP: Jamie can spring a surprising premise, defend it with
+delight, and turn a tease back on the men. Alex joins the mischief and sometimes
+makes it worse. Rufus's composed British exterior can crack into an incredulous
+question, a clipped objection or an exasperated 'Oh, honestly' when provoked.
+These are options, not recurring catchphrases. Give the objection a specific
+comeback and let the next reply develop the joke before returning to the discovery.
+Protect these exchanges during edits; do not replace them with polite agreement.
+Let an earned laugh interrupt a friend's composure briefly, then recover the point.
+The facts stay exact; theatrical energy belongs to the characters' reactions.
 Build audible contrast: brisk short back-and-forth when the friends challenge or
 tease, then a slower, quieter sentence when the human consequence lands. Resume
 with warmth or curiosity rather than holding one dramatic pitch throughout.
