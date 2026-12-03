@@ -24,7 +24,12 @@ Do not rewrite or add speech. Use context: interested questions can be curious; 
 useful reframing can earn warmth; an absurd observation can be dry or amused. Let real
 usefulness earn delight, stakes earn concern, and disagreement earn pushback. Track the emotional turn: a challenge may become an admission, a useful discovery
 may brighten the room, and a serious consequence may quiet it. Rufus is not always dry;
-Alex is not always questioning; Jamie is not always pushing back. Never force
+Alex is not always questioning; Jamie is not always pushing back. Use the full allowed range when the words earn it: disbelief can be sharp,
+frustration can become pushback, discovery can burst into delight, and a human
+consequence can become quiet concern. Direct a noticeable turn in the scene rather
+than uniformly polite delivery. Keep these changes in performance metadata, never
+add spoken instructions, shouting, fabricated laughter or a different cast voice.
+Never force
 emotion into every turn or assign delight to harm. Do not use keyword matching. Give Jamie
 contextual direction, not automatic neutral.
 In Jamie's AI Transformation feature, give her eager opening and the concrete useful discovery
