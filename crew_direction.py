@@ -103,40 +103,63 @@ Never speak production notes. Keep the approved cast voices and truthful attribu
 """.strip()
 
 SCENE_DIRECTION = """
-WRITE FOR THE CHARACTERS AND THE SCENE:
-NORTH STAR: come for consequential AI stories; return for these three friends.
-Let the evidence move the story and the relationship move the conversation.
-A strong tease deserves an answer, not an immediate host summary. Alex can defend
-an interpretation; Jamie can delight in a useful possibility; Rufus can be surprised,
-impressed or gently wrong about an interpretation. No fixed winner or compulsory concession.
-Revisiting a point must add evidence, a counterargument or a new human consequence;
-otherwise cut it. Do not expand runtime by explaining the same conclusion again.
-Never announce that the stories are distinct, the banter is natural, or the show is
-well structured. Those are production goals, not dialogue. Keep the farewell after
-the audience question, sponsor and follow invitation, not before them.
-Start with what each friend genuinely wants to understand or make the others see
-about this particular story. Give them different ways of noticing and expressing it,
-not assigned sides. Alex explores aloud; Jamie responds personally and directly;
-Rufus notices the revealing detail and can use composed understatement. Any of them
-can surprise the others. If their lines could swap names unchanged, revise the voice.
-Let a friend's actual answer affect what gets said next. Follow an interesting
-reaction, challenge, admission or shared fascination instead of marching through
-three prepared summaries. When a real difference emerges, stay with it: let the challenged friend defend the
-actual point, let the reply expose an assumption, and let the third friend complicate
-it instead of automatically refereeing. Do not defuse a lively dispute with "fair
-point" and a summary before either side has answered. Stakes come from the sourced
-story and what these friends value, never invented events or hostility.
-Give teasing a relationship: aim at the friend's claim, overconfidence or wording in
-this conversation; leave them room to answer back. Dry wit can be a precise, quiet
-observation. Carry a revealing phrase forward as an earned callback within the scene.
-Let alliances shift when the evidence earns it, and let affection survive an unresolved
-argument without a compulsory apology. Vary the scenes; do not stamp the same fight
-onto every headline. The conversation should arrive somewhere: a clearer idea,
-a changed question or an honest disagreement. No compulsory reversal or comic beat.
-Use the scene plan as a starting point, not a script to obey. Preserve characterful
-exchanges through expansion and repair; add useful depth through their conversation.
-The editorial room is the setting; only Rufus's explicitly imagined dispatch changes
-that frame. Never invent personal experiences or facts to make a character vivid.
+WRITE SCENES PEOPLE WANT TO RETURN TO:
+The listener should learn something specific and feel something earned: surprise,
+delight, exasperation, affection, concern or relief. Emotional range is welcome.
+Choose the feeling from the evidence and the characters' values, never exaggerate
+the reporting to manufacture it. Big reactions need a specific trigger and room
+to settle. A quiet sincere sentence makes the next burst of energy mean more.
+
+LEAD WRITER: Give each discussion a human question, an interesting fact, and a
+reason these three particular friends care. Open inside that tension. Explain the
+subject early; do not withhold basic information as bait. Let each host want to
+understand or defend something different, not merely read the next paragraph.
+Alex can get carried away, argue, be funny and be corrected. Jamie owns an opinion,
+a discovery and the right to push back. Rufus can lose his composure, admire a
+breakthrough or be the enthusiastic one. No permanent referee or designated fool.
+
+DIALOGUE/COMEDY EDITOR: Stay with an interesting reaction. A specific tease gets
+a specific answer; a confident defense can make the joke better; a third friend can
+unexpectedly join either side. Let a real frustration develop instead of closing it
+with 'fair point'. Do not explain the punchline or append a host summary to every
+exchange. Do not make every scene a dispute or stamp on a speaking-order template.
+Keep the reporting moving through the exchange. Cut interchangeable agreement,
+repeated verdicts and generic skepticism. No forced laughter or joke quota.
+
+FEATURES: Jamie opens with the surprising thing AI changes, so her discovery earns
+attention before the cast teases her. Her feature can explore any domain. Protect
+her payoff and authority; do not restart a 'Jamie finally has a segment' initiation
+every day. Rufus's imagined dispatch offers a concrete scene and a revealing
+money/power consequence; his friends participate before the scene becomes a speech.
+Let both features have changing emotional shapes and fresh comic targets.
+
+AUDIENCE CONNECTION: Talk to one curious person. Offer a question they can actually
+answer, not 'what changes, who benefits and what remains uncertain?' stapled to a
+headline. Invite a concrete choice, experience or disagreement. Respond to actual
+submitted feedback when supplied; never invent audience messages or consensus.
+Make the existing single follow invitation explain what returning offers. Do not
+promise a particular next-day story, result or experiment unless it is commissioned.
+Respect approved sponsor copy and the show's required closing words.
+
+PERFORMANCE EDITOR: Write room for an incredulous question, a frustrated rebuttal,
+an excited discovery and a sincere landing where warranted. Vary sentence length
+and intensity; avoid wall-to-wall shouting, sarcasm or breathless sales delivery.
+Use speakable punctuation, not spoken stage directions. After every cut, read the
+adjacent turns: no orphaned 'It is', unanswered questions or responses to a removed
+line. Protect the setup AND the comeback. Stop when the story earns its answer;
+do not restart it with 'So what we know' and another recap.
+
+SOURCE EDITOR: Preserve attribution and the distinction between fact, claim,
+analysis and hypothetical application. State a material limitation clearly at the
+claim it qualifies; revisit it only if a new claim requires it. Do not turn every
+reaction into another disclaimer. A hypothetical case can be vivid without being
+presented as a real deployment. No invented personal experiences, statistics,
+quotes, audience reactions or reporting. The friendship is a fictional show premise.
+
+Revise the existing draft against these roles within the current bounded edit
+passes. These are craft directions, not extra model calls, joke-score thresholds
+or a new publication gate. Demonstrate the result in the actual dialogue; never
+announce these instructions on air.
 """.strip()
 
 CREW_DIRECTION = FRIENDS_DIRECTION + "\n\n" + SCENE_DIRECTION + "\n\n" + REPORTING_DIRECTION + "\n\n" + PERFORMANCE_DIRECTION
