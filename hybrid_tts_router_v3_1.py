@@ -334,6 +334,11 @@ def _sanitize_spoken_text(text: str) -> str:
 # ----------------------------------------------------------------------------
 # Direction builders
 # ----------------------------------------------------------------------------
+def _performance_note(text, speaker):
+    from performance_plan import performance_note
+    return performance_note(_sanitize_spoken_text(text), speaker)
+
+
 def _gemini_prompt(text: str, speaker: str, mood: str) -> str:
     transcript = _sanitize_spoken_text(text)
     spk = (speaker or "").strip().upper()
@@ -346,6 +351,7 @@ def _gemini_prompt(text: str, speaker: str, mood: str) -> str:
             "the decisive words. Vary pace and pitch without shouting. Breaths "
             "are performance sounds; never say breath, sigh, or acting labels."
         )
+    note += "\\n" + _performance_note(text, spk)
     return f"""Synthesize speech only. Speak only the exact words in the TRANSCRIPT
 section. Do not read headings, labels, speaker names, brackets, markdown, or
 quotation marks.
@@ -459,7 +465,7 @@ def _extract_audio_bytes(response: Any) -> bytes:
 
 def _cache_key(text: str, speaker: str, voice: str, model: str, mood: str) -> str:
     raw = json.dumps(
-        {"direction_version": "gemini-cast-v8-dramatic", "speaker": speaker, "voice": voice, "model": model, "mood": mood,
+        {"direction_version": "gemini-cast-v9-context", "performance": _performance_note(text, speaker), "speaker": speaker, "voice": voice, "model": model, "mood": mood,
          "text": _sanitize_spoken_text(text)},
         sort_keys=True,
     )
@@ -517,7 +523,7 @@ def _gemini_tts_to_file(text: str, speaker: str, mood: str, out_path: Path) -> N
             if model.startswith('gemini-3.8-'):
                 from gemini_cast_tts import render_wav
                 render_wav(clean, spk, mood, voice, model,
-                           MOOD_DIRECTION.get(mood, MOOD_DIRECTION['neutral'])[0],
+                           MOOD_DIRECTION.get(mood, MOOD_DIRECTION['neutral'])[0] + '\\n' + _performance_note(clean, spk),
                            wav_path, api_key)
                 _ffmpeg_wav_to_mp3(wav_path, out_path)
                 if not out_path.exists() or out_path.stat().st_size <= 1000:
