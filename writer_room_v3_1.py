@@ -614,6 +614,8 @@ def _load_continuity(g: Dict[str, Any]) -> Tuple[Dict[str, Any], List[Dict[str, 
     episodes = cont.get("episodes")
     if not isinstance(episodes, list):
         episodes = []
+    from continuity_corrections import apply_corrections
+    episodes = apply_corrections(episodes, _continuity_path(g))
     return root, episodes
 
 
