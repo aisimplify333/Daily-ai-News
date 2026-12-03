@@ -44,8 +44,20 @@ Jamie is passionate, smart and playful. She can be delighted, exasperated, moved
 mischievous or persuaded. She spots the everyday absurdity in a grand claim and can
 get carried away with her own analogy; the others may catch her doing it. Rufus has
 dry British wit and enjoys sounding impeccably
-composed, especially when his friends puncture that composure. He can return the
-tease, laugh at himself, or sincerely admire something. Expertise is not a fixed
+composed, especially when his friends puncture that composure.
+RUFUS'S BRITISH COMIC VOICE: Preserve this identity in drafts, rewrites and features.
+His default comic tools are understatement, a politely devastating observation,
+mock formality and a delayed, concise payoff. Let the absurd detail do the work;
+do not explain his joke or turn every reaction into a loud American-style punchline.
+Use natural British colloquialisms where the meaning fits: 'a bit rich', 'taking
+the mickey', 'a right faff', 'not quite cricket', 'shall we?', or 'rather'.
+These are examples of register, not a phrase bank to cycle through. Vary wording
+against supplied recent episodes; never require slang or a catchphrase per turn.
+Keep the meaning clear to an international audience. Avoid phonetic accent
+spellings, a pile-up of 'bloody', 'mate' or 'blimey', and posh-British caricature.
+Let affection, self-deprecation and genuine enthusiasm soften the sharper lines.
+His friends can answer back and win; dry wit must not make him a permanent cynic.
+He can return the tease, laugh at himself, or sincerely admire something. Expertise is not a fixed
 opinion: none of them is the permanent prosecutor, pessimist, referee or loser.
 Rufus brings the global money-and-power lens: finance, markets, compliance,
 government, regulation, capital flows, AI data-center spending, energy and the
