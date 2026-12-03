@@ -266,9 +266,10 @@ MOOD_DIRECTION = {
     ),
     "amused": (
         "Something just landed as absurd or funny. A real smile in the voice, light, a "
-        "beat of genuine amusement — never a performed or canned laugh.",
-        "Light and warm with a genuine smile in the voice — something here is absurd "
-        "and you find it funny.",
+        "brief audible chuckle or laugh when the line earns it, then recover cleanly into "
+        "the words. Vary its size; never add a laugh track or laugh after every sentence.",
+        "Respond with audible amusement: a brief chuckle when earned, then clear speech. "
+        "Do not laugh mechanically or add words.",
     ),
     "concern": (
         "Real stakes for real people. Slow down. More weight, more sincerity. This is "
@@ -376,7 +377,9 @@ def _openai_instructions(speaker: str, mood: str) -> str:
         "RUFUS": (
             "You are Rufus, a precise British analyst. Keep a natural contemporary British "
             "accent and unhurried cadence, with clean emphasis on money, liability, and "
-            "power. Land euphemisms and dry wit through restraint, never caricature."
+            "power. Land euphemisms and dry wit through timing. When provoked, let a clipped "
+            "British objection or audible exasperation briefly break the composure, then "
+            "recover. Follow the line mood; do not flatten every reaction into dry wit."
         ),
     }.get(spk, f"You are {PERSONA_SHORT.get(spk, 'a podcast co-host')}.")
     overlay = MOOD_DIRECTION.get(mood, MOOD_DIRECTION["neutral"])[1]
@@ -443,7 +446,7 @@ def _extract_audio_bytes(response: Any) -> bytes:
 
 def _cache_key(text: str, speaker: str, voice: str, model: str, mood: str) -> str:
     raw = json.dumps(
-        {"direction_version": "gemini-cast-v6-jamie" if speaker == "JAMIE" else "gemini-cast-v5-inflection", "speaker": speaker, "voice": voice, "model": model, "mood": mood,
+        {"direction_version": "gemini-cast-v7-responsive", "speaker": speaker, "voice": voice, "model": model, "mood": mood,
          "text": _sanitize_spoken_text(text)},
         sort_keys=True,
     )
