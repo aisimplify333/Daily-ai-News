@@ -339,6 +339,13 @@ def _gemini_prompt(text: str, speaker: str, mood: str) -> str:
     spk = (speaker or "").strip().upper()
     persona = PERSONA.get(spk, PERSONA["JAMIE"])
     note = MOOD_DIRECTION.get(mood, MOOD_DIRECTION["neutral"])[0]
+    if mood in {"pressure", "pushback", "disbelief", "interruption"}:
+        note += (
+            " Let the challenge have audible stakes: crisp emphasis, a natural "
+            "intake or release of breath where earned, and a brief pause before "
+            "the decisive words. Vary pace and pitch without shouting. Breaths "
+            "are performance sounds; never say breath, sigh, or acting labels."
+        )
     return f"""Synthesize speech only. Speak only the exact words in the TRANSCRIPT
 section. Do not read headings, labels, speaker names, brackets, markdown, or
 quotation marks.
@@ -383,6 +390,12 @@ def _openai_instructions(speaker: str, mood: str) -> str:
         ),
     }.get(spk, f"You are {PERSONA_SHORT.get(spk, 'a podcast co-host')}.")
     overlay = MOOD_DIRECTION.get(mood, MOOD_DIRECTION["neutral"])[1]
+    if mood in {"pressure", "pushback", "disbelief", "interruption"}:
+        overlay += (
+            " Use crisp emphasis, a natural breath where earned and a brief "
+            "pause before the decisive words. Make the challenge audible without "
+            "shouting or speaking acting labels."
+        )
     return (
         f"{performance} You are mid-conversation on a premium daily AI debate podcast. "
         f"{overlay} Sound responsive to the other two people in the room, not like a narrator."
@@ -446,7 +459,7 @@ def _extract_audio_bytes(response: Any) -> bytes:
 
 def _cache_key(text: str, speaker: str, voice: str, model: str, mood: str) -> str:
     raw = json.dumps(
-        {"direction_version": "gemini-cast-v7-responsive", "speaker": speaker, "voice": voice, "model": model, "mood": mood,
+        {"direction_version": "gemini-cast-v8-dramatic", "speaker": speaker, "voice": voice, "model": model, "mood": mood,
          "text": _sanitize_spoken_text(text)},
         sort_keys=True,
     )
