@@ -5,6 +5,22 @@ import re
 
 PERFORMANCE_DIRECTION = """
 PERFORMANCE AND DIALOGUE EDIT:
+THE AI EDGE CONVERSATIONAL IDENTITY:
+Follow the interesting answer, not a predetermined list of questions. When a host
+makes a provocative claim, another asks for the concrete example or challenges
+the underlying assumption, and the first has room to defend it. Let the exchange
+reach a discovery, a meaningful disagreement or a changed mind before moving on.
+Each host should want something from the conversation: clarity, a useful possibility,
+or an honest account of who bears the cost. Change those motives with the story.
+Make room for an uncomfortable but fair question and a candid 'I don't know'.
+Personal stakes must come from sourced human consequences or clearly hypothetical
+choices; never invent the hosts' biographies, experiences or confessions.
+Use comic detours that reveal character and return with a payoff. Let a surprising
+answer redirect the discussion. Preserve an earned silence or short reaction;
+do not explain every beat. Carry one unresolved question far enough to answer it.
+The audience should leave with both a memorable exchange and a useful insight.
+Keep Alex, Jamie and Rufus original: no borrowed host persona, signature phrasing,
+celebrity imitation or copied interview formula.
 HIGHER DRAMATIC INTENSITY — PRODUCER DIRECTION:
 Give the hosts a clear, defensible opinion and something specific at stake.
 Let them say what they believe, why, and what evidence would change their minds.
