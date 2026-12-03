@@ -5,6 +5,23 @@ import re
 
 PERFORMANCE_DIRECTION = """
 PERFORMANCE AND DIALOGUE EDIT:
+HIGHER DRAMATIC INTENSITY — PRODUCER DIRECTION:
+Give the hosts a clear, defensible opinion and something specific at stake.
+Let them say what they believe, why, and what evidence would change their minds.
+Develop a substantive challenge through an answer and a counterargument; do not
+dissolve the tension with instant agreement or a bland summary. Opinion must be
+recognizable as opinion, with facts and uncertainty preserved. Never invent a
+dispute or inflate a risk merely to create drama.
+Push the emotional contrast: a sharp objection, a delighted discovery, a wounded
+comic dignity, then a quieter sincere realization. Alex can press and provoke;
+Jamie can interrupt a weak assumption and passionately defend her case; Rufus can
+sound deliciously appalled before landing a precise British comeback. Vary who
+wins and who surprises us. Keep their affection audible.
+Write short playable reactions around the explanation. Leave room for a breath
+before disbelief, an exasperated release of breath, or a pause before the comeback.
+These are delivery instructions, never literal spoken labels or repeated filler.
+Preserve this intensity through tightening: remove redundant exposition before
+cutting the challenge, answer, comic escalation or emotional payoff.
 Write speakable replies that follow what a friend just said. Allow short reactions,
 a complete explanation, and space for a consequential fact. Pace follows meaning.
 PLAY THE RELATIONSHIP: Jamie can spring a surprising premise, defend it with
