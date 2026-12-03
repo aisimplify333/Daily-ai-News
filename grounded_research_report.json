@@ -1,198 +1,155 @@
 {
-  "episode_date": "2026-12-02",
+  "episode_date": "2026-12-03",
   "discovery_seed_count": 40,
-  "window_start": "2026-11-30T05:51:20.753432+00:00",
-  "window_end": "2026-12-02T05:51:20.753432+00:00",
+  "window_start": "2026-12-01T07:41:45.704470+00:00",
+  "window_end": "2026-12-03T07:41:45.704470+00:00",
   "attempts": [
     {
       "stage": "primary",
-      "rejections": {},
-      "rejected_examples": [],
+      "rejections": {
+        "previously_aired_event": 2,
+        "outside_freshness_window": 1
+      },
+      "rejected_examples": [
+        {
+          "headline": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+          "published_at": "2026-12-02T02:38:00Z",
+          "reason": "previously_aired_event"
+        },
+        {
+          "headline": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
+          "published_at": "2026-12-01T00:00:00Z",
+          "reason": "outside_freshness_window"
+        },
+        {
+          "headline": "Anthropic commits $100 million to training 10,000 frontier AI engineers",
+          "published_at": "2026-12-02T00:00:00Z",
+          "reason": "previously_aired_event"
+        }
+      ],
       "candidates": 5,
-      "accepted_total": 5,
+      "accepted_total": 2,
       "trusted_total": 1
     },
     {
       "stage": "alternate_refill",
       "rejections": {
-        "outside_freshness_window": 4,
-        "invalid_source_url": 2
+        "outside_freshness_window": 1,
+        "invalid_source_url": 1
       },
       "rejected_examples": [
         {
-          "headline": "Amazon launches a new model training control for Search Services History",
-          "published_at": "2026-11-30T00:00:00Z",
-          "reason": "outside_freshness_window"
-        },
-        {
-          "headline": "OpenAI broadens access to frontier models for 200,000 researchers worldwide",
-          "published_at": "2026-11-16T00:00:00Z",
-          "reason": "outside_freshness_window"
-        },
-        {
-          "headline": "Google DeepMind releases AlphaGenome 2 for non-commercial research and private-preview commercial use",
-          "published_at": "2026-11-11T00:00:00Z",
-          "reason": "outside_freshness_window"
-        },
-        {
-          "headline": "Google DeepMind says Gemini Robotics 2.5 is now available",
-          "published_at": "2026-11-01T00:00:00Z",
-          "reason": "invalid_source_url"
-        },
-        {
-          "headline": "Amazon says its AWS re:Invent week will include new AI innovations and launches",
-          "published_at": "2026-11-30T00:00:00Z",
-          "reason": "outside_freshness_window"
-        },
-        {
-          "headline": "Google DeepMind and Singapore Government collaborate on scam-detection model",
+          "headline": "NVIDIA says it is accelerating U.S. infrastructure across energy, robotics, healthcare and quantum research",
           "published_at": "2026-12-01T00:00:00Z",
+          "reason": "outside_freshness_window"
+        },
+        {
+          "headline": "Google DeepMind says it is building a fine-tuned AI model for scam detection with Singapore's government",
+          "published_at": "2026-12-02T00:00:00Z",
           "reason": "invalid_source_url"
         }
       ],
-      "candidates": 8,
+      "candidates": 7,
       "accepted_total": 7,
-      "trusted_total": 3
+      "trusted_total": 5
     }
   ],
   "status": "ready",
   "breaking_discovery_headlines": [
-    "The trillion-dollar man and Nvidia\u2019s succession void",
-    "NVIDIA succession: Jensen Huang returns as CEO",
-    "Meta Muse AI drives 53% net-new customer acquisition for THG Commerce"
+    "'I don't recall': Lawmakers react to Nvidia CEO's testimony",
+    "Jensen Huang\u2019s not-so-total recall",
+    "Nvidia scandal shows investors can\u2019t afford to ignore CEO succession planning, says BMO"
   ],
   "refreshed_saved_research": false,
   "topic_families": [
-    "governance",
     "other",
+    "infrastructure",
     "other"
   ],
   "concentrated_slate": false,
   "validated_candidates": [
     {
-      "event_key": "google-gemini-schools-lawsuit-2026-12-02",
-      "headline": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
-      "title": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
-      "publisher": "The Guardian",
-      "published": "2026-12-02T02:38:00Z",
-      "published_at": "2026-12-02T02:38:00Z",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools",
-      "link": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools",
-      "summary": "A group of parents has filed a class-action lawsuit against Google, seeking to bar the use of Gemini AI in K-12 school environments. The plaintiffs allege that the technology harms students through inaccurate output, privacy concerns, and age-inappropriate interactions. This legal challenge marks a significant escalation in public pushback against the integration of generative AI into educational curricula.",
-      "facts": [
-        "The lawsuit was filed in federal court on or around December 2, 2026.",
-        "Plaintiffs are seeking an injunction to stop Google from providing Gemini AI tools to schools.",
-        "Allegations include data privacy violations, student harm, and the generation of inaccurate or harmful content.",
-        "The action follows growing debates among educators and parents regarding AI literacy versus AI dependency."
-      ],
-      "data_points": [
-        "December 2, 2026"
-      ],
-      "limitations_or_qualifiers": [
-        "The lawsuit is in its initial filing stage; no court ruling has been issued.",
-        "The scope of the lawsuit is limited to K-12 classroom environments."
-      ],
-      "why_it_matters": "This case tests whether AI providers can be held liable for the pedagogical outcomes and safety risks of their tools when deployed in sensitive, compulsory educational settings.",
-      "editorial_case": {
-        "new_development": "Formal legal filing seeking to 'eliminate' Gemini from schools.",
-        "affected_listener": "School administrators, teachers, and parents who are currently grappling with AI adoption policies in schools.",
-        "why_today": "Represents the first major, coordinated legal attempt to halt school-based AI adoption at scale.",
-        "distinct_question": "Can school districts legally or ethically justify AI integration when facing credible parental opposition?",
-        "new_since_prior_coverage": "Shift from abstract policy debate to concrete legal action.",
-        "practical_payoff": "Watch for similar legal challenges in other districts or states, which may lead to immediate bans on AI tools while litigation proceeds."
-      },
-      "editorial_scores": {
-        "human_consequence": 5,
-        "novelty": 4,
-        "explanatory_value": 4,
-        "evidence_depth": 3
-      },
-      "story_age_hours": 3.22,
-      "source_tier": 2,
-      "grounded": true,
-      "rank": 1,
-      "story_tier": "primary",
-      "topic_family": "governance"
-    },
-    {
-      "event_key": "openai-aws-expand-partnership-reinvent-2026-12-01",
-      "headline": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
-      "title": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
+      "event_key": "openai-dots-plus-worldwide-2026-12-02",
+      "headline": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
+      "title": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
       "publisher": "OpenAI",
-      "published": "2026-12-01T00:00:00Z",
-      "published_at": "2026-12-01T00:00:00Z",
-      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026/",
-      "summary": "OpenAI and AWS said they are expanding their partnership for enterprises using OpenAI models on AWS. The announcement says the two companies are the first cloud provider and AI lab to jointly staff and deliver forward-deployed engineering inside the customer\u2019s own environment. OpenAI frames the move as helping companies move from model evaluation to measurable business results. The announcement is tied to AWS re:Invent 2026 and is focused on enterprise deployment rather than a new consumer product.",
+      "published": "2026-12-02T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
+      "source_url": "https://openai.com/news/product-releases/",
+      "link": "https://openai.com/news/product-releases/",
+      "summary": "OpenAI says Dots, its proactive assistant feature, is now available to ChatGPT Plus users worldwide and is also rolling out in the European Economic Area, the UK, and Switzerland. OpenAI says Dots can keep working across conversations and apps, and the rollout began on December 2, 2026. The company also says users can review activity through an Activity view and that the assistant can work with connected services such as 1Password during sign-in flows. OpenAI notes the rollout is gradual and may not appear for every eligible user immediately.",
       "facts": [
-        "OpenAI published the announcement on December 1, 2026.",
-        "The partnership expansion is with AWS.",
-        "OpenAI says the companies will jointly staff and deliver forward-deployed engineering inside customer environments.",
-        "The stated goal is to help enterprises put AI into production and drive measurable business results."
+        "OpenAI lists the Dots expansion under product releases dated December 2, 2026.",
+        "Dots are now available to ChatGPT Plus users worldwide, with rollout also extending to the EEA, the UK, and Switzerland.",
+        "OpenAI says Dots can continue working between conversations and across connected apps.",
+        "OpenAI says the Activity view lets users see what Dots is doing in the background.",
+        "OpenAI says password handling during sign-in keeps the password hidden from the model."
       ],
       "data_points": [
-        "2026-12-01",
-        "AWS re:Invent 2026"
+        "2026-12-02",
+        "ChatGPT Plus",
+        "EEA",
+        "UK",
+        "Switzerland"
       ],
       "limitations_or_qualifiers": [
-        "This is a company announcement, so claims about outcomes are vendor statements until independently verified by customer reporting.",
-        "The page does not by itself prove broad adoption or quantify customer results."
+        "Rollout is gradual and may not have reached every eligible account.",
+        "OpenAI says some features depend on region and account status."
       ],
-      "why_it_matters": "This matters because it moves frontier-model deployment closer to ordinary enterprise operations, where integration and support often matter more than benchmark scores.",
+      "why_it_matters": "This materially widens access to a real consumer AI agent, shifting Dots from a limited feature into something mainstream users can try at home and at work.",
       "editorial_case": {
-        "new_development": "OpenAI and AWS said they are deepening their partnership with shared forward-deployed engineering for enterprise customers.",
-        "affected_listener": "Enterprise teams that want to put AI into production, especially those already using AWS, are the most directly affected.",
-        "why_today": "It is one of the clearest product-and-distribution moves in the window because it changes how customers can actually deploy AI, not just which model exists.",
-        "distinct_question": "How do businesses get advanced AI from a demo into a real production workflow?",
-        "new_since_prior_coverage": "The new fact is the explicit expansion of the OpenAI-AWS deployment partnership announced on December 1.",
-        "practical_payoff": "Companies evaluating enterprise AI on AWS should watch whether this lowers implementation friction and speeds live deployments."
+        "new_development": "Dots moved from narrower access to ChatGPT Plus worldwide, with regional expansion into the EEA, UK, and Switzerland.",
+        "affected_listener": "ChatGPT Plus users, especially people who want an assistant that can keep working on everyday tasks in the background.",
+        "why_today": "It is one of the clearest consumer-facing AI access changes in the window and answers a practical listener question about what now comes with a Plus subscription.",
+        "distinct_question": "What can the average ChatGPT Plus subscriber do now that they could not do yesterday?",
+        "new_since_prior_coverage": "The material new fact is the broader Plus rollout and regional expansion on December 2, not the original existence of Dots.",
+        "practical_payoff": "Plus subscribers in supported regions can start using a proactive assistant for recurring chores, but should check whether their account has received the rollout yet."
       },
       "editorial_scores": {
         "human_consequence": 4,
         "novelty": 4,
-        "explanatory_value": 4,
+        "explanatory_value": 5,
         "evidence_depth": 4
       },
-      "story_age_hours": 29.86,
+      "story_age_hours": 31.7,
       "source_tier": 3,
       "grounded": true,
-      "rank": 2,
+      "rank": 1,
       "story_tier": "primary",
       "topic_family": "other"
     },
     {
-      "event_key": "anthropic-claude-frontier-academy-2026-12-02",
-      "headline": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
-      "title": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
-      "publisher": "Anthropic",
-      "published": "2026-12-02T00:00:00Z",
-      "published_at": "2026-12-02T00:00:00Z",
-      "source_url": "https://www.anthropic.com/news/announcements",
-      "link": "https://www.anthropic.com/news/announcements",
-      "summary": "Anthropic says it is investing $100 million in Claude Frontier Academy, a training effort aimed at preparing 10,000 Frontier Deployed Engineers by the end of 2027. The company says cohorts are already underway with named organizations including Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley, and Novo Nordisk. This is a workforce and deployment initiative rather than a model release. It signals that Anthropic is trying to expand the number of people who can implement Claude in enterprise settings.",
+      "event_key": "us-permitting-overhaul-data-centers-power-costs-2026-12-03",
+      "headline": "AP reports Congress passed a sweeping permitting overhaul that affects data-center power costs",
+      "title": "AP reports Congress passed a sweeping permitting overhaul that affects data-center power costs",
+      "publisher": "Associated Press",
+      "published": "2026-12-03T05:02:48Z",
+      "published_at": "2026-12-03T05:02:48Z",
+      "source_url": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4",
+      "link": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4",
+      "summary": "The Associated Press reported on December 3, 2026, that Congress passed a broad permitting overhaul aimed at making it easier to build energy infrastructure. AP says the bill is also meant to ensure data centers do not increase electricity bills for consumers, in part by requiring tech companies to pay for upgrades to the larger transmission network. The story connects the legislation to anger over AI data centers and rising electricity prices. This is not an AI model story, but it is a major AI infrastructure and cost story for listeners tracking the real-world footprint of the AI buildout.",
       "facts": [
-        "Anthropic says it is investing $100 million in Claude Frontier Academy.",
-        "The target is to train 10,000 Frontier Deployed Engineers by the end of 2027.",
-        "Anthropic says cohorts are already underway.",
-        "Named participating organizations include Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley, and Novo Nordisk."
+        "AP published the report on December 3, 2026 at 05:02:48 UTC.",
+        "Congress passed a sweeping permitting overhaul.",
+        "AP says the bill is intended to help build power plants, gas pipelines, and electric transmission projects more easily.",
+        "AP says the bill is meant to keep data centers from increasing electricity bills for consumers.",
+        "AP says the bill would require tech companies to pay for transmission-network upgrades."
       ],
       "data_points": [
-        "$100 million",
-        "10,000 engineers",
-        "end of 2027"
+        "December 3, 2026 05:02:48 UTC"
       ],
       "limitations_or_qualifiers": [
-        "This is a company program announcement, not independent evidence that the training target will be met.",
-        "The page does not provide completion outcomes for the cohorts already underway."
+        "This is a report on legislation, and the article should be checked for final enacted text and implementation details.",
+        "The story concerns infrastructure policy, not a model launch or product release."
       ],
-      "why_it_matters": "This matters because it shows a major AI lab investing in the human skills needed to deploy AI at scale, which can affect adoption more than a headline model benchmark.",
+      "why_it_matters": "AI demand is now changing power-policy debates, so this bill affects the physical cost of running the AI economy, not just the companies selling models.",
       "editorial_case": {
-        "new_development": "Anthropic publicly committed $100 million to a training program for enterprise deployment talent.",
-        "affected_listener": "Enterprise buyers, consultants, and technical teams that deploy Claude are affected because the company is trying to grow the implementation ecosystem around its models.",
-        "why_today": "It is a fresh, concrete deployment story and a strong counterweight to pure safety or governance coverage.",
-        "distinct_question": "Who is going to do the work of putting frontier AI into companies, not just demoing it?",
-        "new_since_prior_coverage": "The new fact is the $100 million training commitment and the 10,000-person target.",
-        "practical_payoff": "Organizations adopting Claude should watch whether this expands support capacity and lowers implementation friction over time."
+        "new_development": "A major permitting bill passed and explicitly touches data-center electricity and network-upgrade costs.",
+        "affected_listener": "Utility customers, data-center operators, and tech companies building AI infrastructure.",
+        "why_today": "It is a strong public-interest story because it turns abstract AI energy demand into a concrete legislative cost allocation.",
+        "distinct_question": "Who pays for the electricity and transmission buildout behind AI data centers?",
+        "new_since_prior_coverage": "The new fact is passage of the bill and the explicit data-center cost language.",
+        "practical_payoff": "Infrastructure, utility, and cloud watchers should monitor how the new cost-sharing rules get implemented."
       },
       "editorial_scores": {
         "human_consequence": 4,
@@ -200,7 +157,53 @@
         "explanatory_value": 4,
         "evidence_depth": 4
       },
-      "story_age_hours": 5.86,
+      "story_age_hours": 2.65,
+      "source_tier": 3,
+      "grounded": true,
+      "rank": 2,
+      "story_tier": "primary",
+      "topic_family": "infrastructure"
+    },
+    {
+      "event_key": "meta-google-tpu-deal-2026-12-03",
+      "headline": "Meta nears $10B+ deal for Google TPU capacity through Crux AI",
+      "title": "Meta nears $10B+ deal for Google TPU capacity through Crux AI",
+      "publisher": "Bloomberg",
+      "published": "2026-12-03T02:19:39Z",
+      "published_at": "2026-12-03T02:19:39Z",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-nears-deal-with-google-crux-ai-to-lease-tpu-capacity",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/meta-nears-deal-with-google-crux-ai-to-lease-tpu-capacity",
+      "summary": "Meta is reportedly nearing a multi-billion dollar agreement to lease TPU (Tensor Processing Unit) capacity from Google's data infrastructure partner, Crux AI. The deal, valued at over $10 billion, aims to secure 375 MW of computing power to support Meta's expanding AI training requirements. This shift highlights a strategic move by Meta to diversify its hardware reliance away from current industry standards.",
+      "facts": [
+        "The deal involves Meta leasing TPU capacity to support AI training workflows.",
+        "The total value of the capacity lease is estimated to be over $10 billion.",
+        "The infrastructure is provided through Crux AI, a partner utilizing Google's TPU technology.",
+        "This is described as a major competitive move against NVIDIA's dominance in the AI hardware market."
+      ],
+      "data_points": [
+        "375 MW",
+        "$10 billion"
+      ],
+      "limitations_or_qualifiers": [
+        "The deal is described as 'nearing' and has not been officially finalized or signed.",
+        "Capacity and cost figures are based on reports rather than a public contract disclosure."
+      ],
+      "why_it_matters": "A deal of this size involving Meta and Google's TPU technology could signal a significant shift in the competitive landscape for high-performance AI chips, challenging NVIDIA's market position.",
+      "editorial_case": {
+        "new_development": "Meta is nearing a multi-billion dollar capacity lease for Google-backed TPU hardware.",
+        "affected_listener": "Investors and industry observers monitoring AI infrastructure, chip competition, and capital expenditure.",
+        "why_today": "This development represents a major pivot in AI supply chain dynamics involving two of the world's largest tech companies.",
+        "distinct_question": "Can Google's hardware ecosystem successfully displace NVIDIA as the preferred infrastructure for major AI labs?",
+        "new_since_prior_coverage": "First report linking Meta's massive infrastructure needs to a specific, high-capacity TPU deal.",
+        "practical_payoff": "Watch for formal confirmation of the deal, which could impact NVIDIA's long-term hardware demand and market valuation."
+      },
+      "editorial_scores": {
+        "human_consequence": 4,
+        "novelty": 5,
+        "explanatory_value": 4,
+        "evidence_depth": 3
+      },
+      "story_age_hours": 5.37,
       "source_tier": 3,
       "grounded": true,
       "rank": 3,
@@ -208,137 +211,140 @@
       "topic_family": "other"
     },
     {
-      "event_key": "crowdstrike-nvidia-ai-agent-security-2026-12-02",
-      "headline": "CrowdStrike and NVIDIA expand partnership to secure AI agents at the hardware level",
-      "title": "CrowdStrike and NVIDIA expand partnership to secure AI agents at the hardware level",
-      "publisher": "SecurityBrief Australia",
-      "published": "2026-12-02T02:04:00Z",
-      "published_at": "2026-12-02T02:04:00Z",
-      "source_url": "https://securitybrief.com.au/story/crowdstrike-nvidia-expand-ai-agent-security-tools",
-      "link": "https://securitybrief.com.au/story/crowdstrike-nvidia-expand-ai-agent-security-tools",
-      "summary": "CrowdStrike and NVIDIA have announced an expansion of their collaboration focused on securing AI agents. The partnership aims to integrate CrowdStrike\u2019s security platform with NVIDIA\u2019s AI infrastructure to detect vulnerabilities and anomalous behavior in autonomous AI agents. This initiative is designed to protect enterprise environments where agents are increasingly given high-level system permissions.",
+      "event_key": "openai-salesforce-partnership-expand-2026-12-02",
+      "headline": "OpenAI and Salesforce expand their partnership to push AI into enterprise workflows",
+      "title": "OpenAI and Salesforce expand their partnership to push AI into enterprise workflows",
+      "publisher": "OpenAI",
+      "published": "2026-12-02T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
+      "source_url": "https://openai.com/news/company-announcements/",
+      "link": "https://openai.com/news/company-announcements/",
+      "summary": "OpenAI said on December 2, 2026, that it is expanding its partnership with Salesforce. OpenAI's newsroom lists the announcement alongside its other company updates, indicating this is a fresh December 2 development rather than a resurfaced older deal. The specific practical meaning for listeners is likely in enterprise sales, support, and workflow integration, but the exact deployment details need the linked original article rather than the index page alone. The partnership adds to the broader pattern of OpenAI pushing deeper into enterprise distribution.",
       "facts": [
-        "The expansion was confirmed on December 2, 2026.",
-        "CrowdStrike will integrate its security stack with NVIDIA's AI compute platforms.",
-        "The focus is on detecting malicious activity or misconfigurations in agentic workflows.",
-        "The tools are intended for enterprise IT security teams."
+        "OpenAI lists the Salesforce partnership expansion under company announcements dated December 2, 2026.",
+        "The listing identifies the event as a partnership expansion, not a research result.",
+        "The announcement appears on OpenAI's newsroom rather than a third-party summary.",
+        "The source page indicates this is a December 2 development."
       ],
       "data_points": [
-        "December 2, 2026"
+        "2026-12-02"
       ],
       "limitations_or_qualifiers": [
-        "Specific availability and integration details for non-enterprise users are not provided.",
-        "The security efficacy is reliant on the underlying threat intelligence provided by CrowdStrike."
+        "The newsroom index alone does not provide the full deployment details.",
+        "The exact customer-facing changes require the linked original article."
       ],
-      "why_it_matters": "As AI agents move from chatbots to active systems, they introduce massive 'attack surfaces' that traditional perimeter security cannot handle.",
+      "why_it_matters": "A wider Salesforce tie-up matters because it can change how AI gets embedded into sales and customer-workflow software used by large numbers of business users.",
       "editorial_case": {
-        "new_development": "Integration of cybersecurity platforms directly into the hardware/compute stack for AI agents.",
-        "affected_listener": "IT security teams, CISOs, and enterprise architects implementing AI agents.",
-        "why_today": "Directly addresses the 'agent surface area' risks raised by the previous day's frontier-model discussions.",
-        "distinct_question": "How do we lock down an AI agent that is allowed to execute code or move data across systems?",
-        "new_since_prior_coverage": "First explicit public collaboration between these two entities specifically for agent-layer security.",
-        "practical_payoff": "IT teams should re-evaluate their agent deployment roadmaps to include these new security validation checkpoints."
+        "new_development": "OpenAI publicly marked a new Salesforce partnership expansion on December 2.",
+        "affected_listener": "Business users whose companies rely on Salesforce for sales, service, and customer operations.",
+        "why_today": "It is a fresh enterprise distribution move in the same window as other major platform changes, and it affects a very large installed base if the integration is real and broad.",
+        "distinct_question": "Will my company's Salesforce workflow start exposing more OpenAI-powered features?",
+        "new_since_prior_coverage": "This is a new company announcement within the window, distinct from prior OpenAI-AWS reporting.",
+        "practical_payoff": "Sales teams and admins should watch for rollout details, pricing, and permission controls before assuming the integration is available to them."
       },
       "editorial_scores": {
-        "human_consequence": 4,
+        "human_consequence": 3,
         "novelty": 3,
-        "explanatory_value": 4,
-        "evidence_depth": 3
+        "explanatory_value": 3,
+        "evidence_depth": 2
       },
-      "story_age_hours": 3.79,
-      "source_tier": 1,
+      "story_age_hours": 31.7,
+      "source_tier": 3,
       "grounded": true,
       "rank": 4,
       "story_tier": "supporting",
-      "topic_family": "products"
+      "topic_family": "other"
     },
     {
-      "event_key": "new-mexico-xai-grok-lawsuit-2026-12-02",
-      "headline": "New Mexico sues xAI to block Grok from generating AI imagery of children",
-      "title": "New Mexico sues xAI to block Grok from generating AI imagery of children",
-      "publisher": "City Desk ABQ",
-      "published": "2026-12-02T01:20:28Z",
-      "published_at": "2026-12-02T01:20:28Z",
-      "source_url": "https://citydesk.org/new-mexico-sues-xai-to-block-grok-images-of-children",
-      "link": "https://citydesk.org/new-mexico-sues-xai-to-block-grok-images-of-children",
-      "summary": "The state of New Mexico has filed a lawsuit against Elon Musk's xAI, seeking to block the company's Grok AI model from generating imagery involving children. The state claims the current safety guardrails are insufficient to prevent the creation of non-consensual or inappropriate content. This move follows a series of regulatory inquiries into AI safety standards regarding child protection.",
+      "event_key": "nvidia-huang-senate-testimony-2026-12-03",
+      "headline": "AP reports Jensen Huang is set for public Senate testimony as Nvidia scrutiny deepens",
+      "title": "AP reports Jensen Huang is set for public Senate testimony as Nvidia scrutiny deepens",
+      "publisher": "Associated Press",
+      "published": "2026-12-03T05:04:35Z",
+      "published_at": "2026-12-03T05:04:35Z",
+      "source_url": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df",
+      "link": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df",
+      "summary": "The Associated Press reported on December 3, 2026, that Jensen Huang was set to testify publicly before the Senate Banking Committee after a long closed-door interview earlier in the week. AP says lawmakers are probing possible national-security risks tied to Nvidia chips and Huang's relationship with a Chinese businesswoman believed by some lawmakers to be a spy. The report says Nvidia shares fell 2.5% the previous day amid concerns that the hearing could support more export oversight. The article describes the testimony as part of a widening Capitol Hill inquiry rather than a concluded finding.",
       "facts": [
-        "The lawsuit was filed on December 2, 2026.",
-        "It names xAI as the defendant.",
-        "The primary concern is the potential for Grok to generate images of minors in harmful or inappropriate contexts.",
-        "The legal action seeks a permanent block or mandatory, verifiable safety measures."
+        "AP published the report on December 3, 2026 at 05:04:35 UTC.",
+        "Huang was set to appear before the Senate Banking Committee.",
+        "AP says Nvidia shares fell 2.5% on Wednesday.",
+        "The inquiry concerns possible export-control and national-security issues around Nvidia chips.",
+        "AP says Huang had recently completed a 12-hour closed-door interview with lawmakers."
       ],
       "data_points": [
-        "December 2, 2026"
+        "December 3, 2026 05:04:35 UTC",
+        "2.5%",
+        "12 hours"
       ],
       "limitations_or_qualifiers": [
-        "The lawsuit is specific to state jurisdiction.",
-        "xAI has not yet provided a formal legal response in court."
+        "This is a report about an upcoming hearing, not the outcome of the hearing itself.",
+        "The article does not establish wrongdoing as a court finding or regulator finding."
       ],
-      "why_it_matters": "This sets a precedent for state-level intervention in the foundational safety parameters of generative models, moving beyond federal oversight.",
+      "why_it_matters": "A public Senate hearing on Nvidia is a market, policy, and supply-chain story all at once because it can affect chip exports, investor sentiment, and U.S.-China AI competition.",
       "editorial_case": {
-        "new_development": "State-level legal action against an AI developer specifically targeting safety guardrails.",
-        "affected_listener": "AI developers, families, and state regulators.",
-        "why_today": "Adds a significant, and potentially antagonistic, legal dimension to AI safety debates occurring at the federal level.",
-        "distinct_question": "Can individual states impose technical safety requirements on AI models that are deployed nationally?",
-        "new_since_prior_coverage": "First high-profile state lawsuit against xAI regarding child safety features.",
-        "practical_payoff": "Expect heightened scrutiny on all image-generation models and potential 'geofencing' of AI features if states begin to mandate different safety standards."
+        "new_development": "The inquiry moved from closed-door questioning to a public Senate hearing scheduled for the morning of December 3.",
+        "affected_listener": "AI investors, chip buyers, exporters, and policymakers watching U.S.-China compute controls.",
+        "why_today": "It is one of the clearest late-breaking market-and-policy developments in the window and has visible consequences beyond a single company.",
+        "distinct_question": "Does the Nvidia inquiry now move from rumor and private testimony into formal public scrutiny?",
+        "new_since_prior_coverage": "The new fact is the public hearing itself and the AP-reported market reaction, not just the existence of an inquiry.",
+        "practical_payoff": "Watch for new export-control proposals or market moves after the hearing, especially for chip suppliers and AI infrastructure investors."
       },
       "editorial_scores": {
         "human_consequence": 4,
         "novelty": 4,
-        "explanatory_value": 3,
-        "evidence_depth": 3
+        "explanatory_value": 4,
+        "evidence_depth": 4
       },
-      "story_age_hours": 4.51,
-      "source_tier": 1,
+      "story_age_hours": 2.62,
+      "source_tier": 3,
       "grounded": true,
       "rank": 5,
       "story_tier": "supporting",
-      "topic_family": "governance"
+      "topic_family": "other"
     }
   ],
   "selected_editorial_cases": [
     {
-      "headline": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools",
+      "headline": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
+      "source_url": "https://openai.com/news/product-releases/",
       "editorial_analysis_not_verified_facts": {
-        "new_development": "Formal legal filing seeking to 'eliminate' Gemini from schools.",
-        "affected_listener": "School administrators, teachers, and parents who are currently grappling with AI adoption policies in schools.",
-        "why_today": "Represents the first major, coordinated legal attempt to halt school-based AI adoption at scale.",
-        "distinct_question": "Can school districts legally or ethically justify AI integration when facing credible parental opposition?",
-        "new_since_prior_coverage": "Shift from abstract policy debate to concrete legal action.",
-        "practical_payoff": "Watch for similar legal challenges in other districts or states, which may lead to immediate bans on AI tools while litigation proceeds."
+        "new_development": "Dots moved from narrower access to ChatGPT Plus worldwide, with regional expansion into the EEA, UK, and Switzerland.",
+        "affected_listener": "ChatGPT Plus users, especially people who want an assistant that can keep working on everyday tasks in the background.",
+        "why_today": "It is one of the clearest consumer-facing AI access changes in the window and answers a practical listener question about what now comes with a Plus subscription.",
+        "distinct_question": "What can the average ChatGPT Plus subscriber do now that they could not do yesterday?",
+        "new_since_prior_coverage": "The material new fact is the broader Plus rollout and regional expansion on December 2, not the original existence of Dots.",
+        "practical_payoff": "Plus subscribers in supported regions can start using a proactive assistant for recurring chores, but should check whether their account has received the rollout yet."
       }
     },
     {
-      "headline": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
-      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "headline": "AP reports Congress passed a sweeping permitting overhaul that affects data-center power costs",
+      "source_url": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4",
       "editorial_analysis_not_verified_facts": {
-        "new_development": "OpenAI and AWS said they are deepening their partnership with shared forward-deployed engineering for enterprise customers.",
-        "affected_listener": "Enterprise teams that want to put AI into production, especially those already using AWS, are the most directly affected.",
-        "why_today": "It is one of the clearest product-and-distribution moves in the window because it changes how customers can actually deploy AI, not just which model exists.",
-        "distinct_question": "How do businesses get advanced AI from a demo into a real production workflow?",
-        "new_since_prior_coverage": "The new fact is the explicit expansion of the OpenAI-AWS deployment partnership announced on December 1.",
-        "practical_payoff": "Companies evaluating enterprise AI on AWS should watch whether this lowers implementation friction and speeds live deployments."
+        "new_development": "A major permitting bill passed and explicitly touches data-center electricity and network-upgrade costs.",
+        "affected_listener": "Utility customers, data-center operators, and tech companies building AI infrastructure.",
+        "why_today": "It is a strong public-interest story because it turns abstract AI energy demand into a concrete legislative cost allocation.",
+        "distinct_question": "Who pays for the electricity and transmission buildout behind AI data centers?",
+        "new_since_prior_coverage": "The new fact is passage of the bill and the explicit data-center cost language.",
+        "practical_payoff": "Infrastructure, utility, and cloud watchers should monitor how the new cost-sharing rules get implemented."
       }
     },
     {
-      "headline": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
-      "source_url": "https://www.anthropic.com/news/announcements",
+      "headline": "Meta nears $10B+ deal for Google TPU capacity through Crux AI",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-nears-deal-with-google-crux-ai-to-lease-tpu-capacity",
       "editorial_analysis_not_verified_facts": {
-        "new_development": "Anthropic publicly committed $100 million to a training program for enterprise deployment talent.",
-        "affected_listener": "Enterprise buyers, consultants, and technical teams that deploy Claude are affected because the company is trying to grow the implementation ecosystem around its models.",
-        "why_today": "It is a fresh, concrete deployment story and a strong counterweight to pure safety or governance coverage.",
-        "distinct_question": "Who is going to do the work of putting frontier AI into companies, not just demoing it?",
-        "new_since_prior_coverage": "The new fact is the $100 million training commitment and the 10,000-person target.",
-        "practical_payoff": "Organizations adopting Claude should watch whether this expands support capacity and lowers implementation friction over time."
+        "new_development": "Meta is nearing a multi-billion dollar capacity lease for Google-backed TPU hardware.",
+        "affected_listener": "Investors and industry observers monitoring AI infrastructure, chip competition, and capital expenditure.",
+        "why_today": "This development represents a major pivot in AI supply chain dynamics involving two of the world's largest tech companies.",
+        "distinct_question": "Can Google's hardware ecosystem successfully displace NVIDIA as the preferred infrastructure for major AI labs?",
+        "new_since_prior_coverage": "First report linking Meta's massive infrastructure needs to a specific, high-capacity TPU deal.",
+        "practical_payoff": "Watch for formal confirmation of the deal, which could impact NVIDIA's long-term hardware demand and market valuation."
       }
     }
   ],
   "listener_frames": [
-    "accountability_risk",
     "other",
+    "infrastructure",
     "other"
   ],
   "candidate_target": 5,

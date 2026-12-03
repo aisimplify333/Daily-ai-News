@@ -1,80 +1,130 @@
 {
   "scene_context": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "scenes": [
       {
-        "source_index": 1,
-        "source_url": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools",
-        "new_development": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
-        "receipt": [
-          "The lawsuit was filed in federal court on or around December 2, 2026.",
-          "Plaintiffs are seeking an injunction to stop Google from providing Gemini AI tools to schools."
+        "story_index": 1,
+        "source_url": "https://openai.com/news/product-releases/",
+        "new_development": "OpenAI's 'Dots' proactive assistant feature is now available to ChatGPT Plus users globally, including the UK, EEA, and Switzerland.",
+        "why_today": "It marks a significant shift from limited testing to a broad, consumer-facing rollout of agentic features.",
+        "question": "What can the average ChatGPT Plus subscriber do now that they could not do yesterday?",
+        "competing_readings": [
+          "A useful productivity leap for recurring tasks.",
+          "A privacy-invasive step that automates background activity."
         ],
-        "unknown": [
-          "The lawsuit is in its initial filing stage; no court ruling has been issued.",
-          "The scope of the lawsuit is limited to K-12 classroom environments."
-        ]
+        "receipt": "The rollout started December 2, 2026, and includes an Activity view for transparency.",
+        "unknown": "The exact reliability of the assistant across different third-party services.",
+        "listener_payoff": "Subscribers can now offload recurring chores, but should check their Activity view to monitor what the model is doing.",
+        "exchange_premise": "Alex tests the utility of the assistant while Jamie questions the 'black box' nature of background automation.",
+        "cast_direction": {
+          "alex": "Wants to know if this actually saves time or just creates more management.",
+          "jamie": "Concerned about the transparency of background actions.",
+          "rufus": "Interested in the integration with services like 1Password."
+        },
+        "relationship_beat": "Jamie teases Alex for wanting an AI to do his laundry before he's even mastered his calendar.",
+        "scene_movement": "Starts with the excitement of a new tool; moves toward the reality of managing AI permissions.",
+        "scene_shape": "Test a tempting claim: Does this actually make me more productive?",
+        "sustained_exchange": {
+          "trigger": "The assistant works across apps in the background.",
+          "challenge": "How do I know what it's doing when I'm not looking?",
+          "answer": "OpenAI introduced an Activity view to track background tasks.",
+          "complication": "Rufus notes that 'transparency' in a UI isn't the same as 'control' over the model's logic.",
+          "landing": "It's a step toward utility, but users need to audit their settings."
+        },
+        "turning_point": "The inclusion of an Activity view for user auditing.",
+        "pace_contrast": "Fast banter about 'AI butlers' followed by a quiet, serious discussion on data privacy.",
+        "portable_exchange": "Alex: 'My AI is finally doing my sign-ins.' Jamie: 'Great, until it signs you into a life you didn't choose.'",
+        "ending_answer": "It is a proactive assistant for chores; watch your Activity view to see what it's actually accessing.",
+        "discovery": "The ability to handle password flows securely via 1Password integration."
       },
       {
-        "source_index": 2,
-        "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
-        "new_development": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
-        "receipt": [
-          "OpenAI published the announcement on December 1, 2026.",
-          "The partnership expansion is with AWS."
+        "story_index": 2,
+        "source_url": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4",
+        "new_development": "Congress passed a permitting overhaul requiring tech companies to pay for transmission upgrades for data centers.",
+        "why_today": "It turns abstract AI energy demand into a concrete legislative cost-sharing rule.",
+        "question": "Who pays for the electricity and transmission buildout behind AI data centers?",
+        "competing_readings": [
+          "A necessary check on corporate infrastructure costs.",
+          "A potential bottleneck for future AI scaling."
         ],
-        "unknown": [
-          "This is a company announcement, so claims about outcomes are vendor statements until independently verified by customer reporting.",
-          "The page does not by itself prove broad adoption or quantify customer results."
-        ]
+        "receipt": "The bill aims to prevent data centers from increasing electricity bills for everyday consumers.",
+        "unknown": "How effectively the cost-sharing will be enforced in practice.",
+        "listener_payoff": "Utility customers might see less upward pressure on bills, while tech firms face higher infrastructure costs.",
+        "exchange_premise": "Rufus explains the market impact; Alex and Jamie debate the fairness of the cost shift.",
+        "cast_direction": {
+          "alex": "Surprised that Congress is actually legislating on infrastructure.",
+          "jamie": "Wants to ensure this isn't just a tax that gets passed back to users.",
+          "rufus": "Excited by the shift in capital responsibility."
+        },
+        "relationship_beat": "Alex jokes that Rufus finally found a bill he likes because it involves 'transmission networks'.",
+        "scene_movement": "Starts with the legislative win; ends with the reality of utility pricing.",
+        "scene_shape": "Work through an explicitly hypothetical decision: If you were a utility regulator, how would you split the bill?",
+        "sustained_exchange": {
+          "trigger": "Tech companies must pay for transmission upgrades.",
+          "challenge": "Won't they just raise their cloud prices to cover it?",
+          "answer": "The bill is specifically designed to isolate those costs from consumer utility bills.",
+          "complication": "Alex points out that 'isolated' costs in a ledger often find their way into service fees.",
+          "landing": "It's a major policy shift, but the market will find a way to re-allocate the cost."
+        },
+        "turning_point": "The explicit requirement for tech companies to fund network upgrades.",
+        "pace_contrast": "Detailed policy breakdown followed by a quick, sharp debate on corporate pricing power.",
+        "portable_exchange": "Rufus: 'The days of free infrastructure lunch are over.' Alex: 'And the bill is being sent to the cloud.'",
+        "ending_answer": "Tech companies now bear the cost of grid upgrades; watch for changes in cloud service pricing.",
+        "discovery": "The legislative recognition that AI infrastructure is a public utility burden."
       },
       {
-        "source_index": 3,
-        "source_url": "https://www.anthropic.com/news/announcements",
-        "new_development": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
-        "receipt": [
-          "Anthropic says it is investing $100 million in Claude Frontier Academy.",
-          "The target is to train 10,000 Frontier Deployed Engineers by the end of 2027."
+        "story_index": 3,
+        "source_url": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df",
+        "new_development": "Jensen Huang is set for public Senate testimony regarding national security and export controls.",
+        "why_today": "The inquiry is moving from private, closed-door questioning to formal public scrutiny.",
+        "question": "Does the Nvidia inquiry now move from rumor into formal public scrutiny?",
+        "competing_readings": [
+          "A necessary step for national security oversight.",
+          "A political theater that could destabilize chip supply chains."
         ],
-        "unknown": [
-          "This is a company program announcement, not independent evidence that the training target will be met.",
-          "The page does not provide completion outcomes for the cohorts already underway."
-        ]
+        "receipt": "Nvidia shares fell 2.5% following the announcement.",
+        "unknown": "The actual findings of the Senate committee.",
+        "listener_payoff": "Investors and tech watchers should monitor the hearing for potential new export-control signals.",
+        "exchange_premise": "Rufus provides the market context; Jamie and Alex discuss the implications of public testimony.",
+        "cast_direction": {
+          "alex": "Wants to know if this changes the availability of chips.",
+          "jamie": "Interested in the 'spy' allegations mentioned in the report.",
+          "rufus": "Focused on the market reaction and the threat to Nvidia's dominance."
+        },
+        "relationship_beat": "Jamie asks if Rufus has his popcorn ready for the hearing; Rufus replies he has his portfolio ready for the volatility.",
+        "scene_movement": "Starts with the market drop; ends with the broader geopolitical stakes.",
+        "scene_shape": "Unpack a surprising mechanism: How does public testimony affect global chip supply?",
+        "sustained_exchange": {
+          "trigger": "Huang's public testimony after a 12-hour closed-door session.",
+          "challenge": "Is this just political theater, or will it actually change export rules?",
+          "answer": "The market reaction suggests investors fear real regulatory tightening.",
+          "complication": "Jamie notes that public testimony often forces companies to reveal more than they want about their supply chains.",
+          "landing": "It's a high-stakes moment for Nvidia and the broader AI hardware market."
+        },
+        "turning_point": "The 12-hour closed-door interview preceding the public hearing.",
+        "pace_contrast": "Quiet, intense analysis of the market impact followed by a brisk debate on geopolitical risk.",
+        "portable_exchange": "Alex: '12 hours behind closed doors?' Rufus: 'And now the public gets to see if the chips are as secure as the company claims.'",
+        "ending_answer": "The inquiry is now public; watch for new export-control signals from the Senate committee.",
+        "discovery": "The shift from private investigation to public accountability for chip giants."
       }
     ],
     "rufus_global_markets_desk": {
-      "market_or_region": "the market most directly affected by today's sourced events",
-      "companies_or_assets": [],
-      "capital_policy_or_infrastructure_move": "the sourced financial, policy, chip, power, or data-center consequence",
-      "dated_market_receipts": []
+      "market_or_region": "Wall Street/New York",
+      "source_url": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4",
+      "why_this_location_today": "The legislative impact on data center costs is a major concern for the tech-heavy Nasdaq.",
+      "beat": "market mover",
+      "companies_or_assets": [
+        "Nasdaq",
+        "Nvidia",
+        "Microsoft",
+        "Google"
+      ],
+      "capital_policy_or_infrastructure_move": "The new permitting law forcing tech companies to pay for transmission upgrades.",
+      "dated_market_receipts": [
+        "December 3, 2026"
+      ]
     },
     "recent_patterns": [
-      {
-        "date": "2026-11-20",
-        "title": "Can Gemini’s New Mac Agent Actually Handle Your Daily Admin Tasks?",
-        "lead_actor": "Google",
-        "argument_family": "infrastructure",
-        "central_fight": "Whether the shift toward agentic AI is a manageable evolution or a surrender of human oversight.",
-        "positions": {
-          "alex": "Believes we are in a 'growing pains' phase where we must build the tools to manage the agents we've already unleashed.",
-          "jamie": "Argues that until systems are legible to the people they affect, these 'agentic' launches are just new ways to hide risk.",
-          "rufus": "Observes that the market is currently paying for the 'infrastructure of control' because it's the only way to keep the AI boom going without a catastrophic failure."
-        },
-        "planned_rufus_dispatch": {
-          "market_or_region": "Wall Street/New York",
-          "source_url": "https://www.reuters.com/technology/spacexs-cursor-weighs-phasing-out-chinese-ai-models-2026-11-20/",
-          "why_this_location_today": "SpaceX's decision reflects a broader shift in how high-security firms are managing AI supply chain risks.",
-          "beat": "compliance",
-          "companies_or_assets": [
-            "SpaceX",
-            "Cursor"
-          ],
-          "capital_policy_or_infrastructure_move": "The move toward 'sovereign AI' supply chains to mitigate geopolitical data risks.",
-          "dated_market_receipts": [
-            "November 20, 2026"
-          ]
-        }
-      },
       {
         "date": "2026-11-23",
         "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO, and Board Director",
@@ -208,1423 +258,1070 @@
           "capital_policy_or_infrastructure_move": "the sourced financial, policy, chip, power, or data-center consequence",
           "dated_market_receipts": []
         }
+      },
+      {
+        "date": "2026-12-02",
+        "title": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+        "lead_actor": "Google",
+        "argument_family": "policy",
+        "central_fight": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms: what actually changes, who benefits, and what remains uncertain?",
+        "positions": {
+          "alex": "Asks what changed and what the evidence means for the listener.",
+          "jamie": "Tests the strongest claim against concrete human benefits and costs.",
+          "rufus": "Examines incentives and uncertainty; never assumes the outcome is known."
+        },
+        "planned_rufus_dispatch": {
+          "market_or_region": "the market most directly affected by today's sourced events",
+          "companies_or_assets": [],
+          "capital_policy_or_infrastructure_move": "the sourced financial, policy, chip, power, or data-center consequence",
+          "dated_market_receipts": []
+        }
       }
     ]
   },
-  "script_sha256": "627c423b90d13917b0977c27aafe17bf1848fe402214946c5aa44132e921dfaa",
+  "script_sha256": "da2256e1fecfdd9234497012b13ea3b5c8885c91515c3aa1417811ad4dcad314",
   "basis": "requested performance, not listening",
   "listened": false,
   "directions": [
     {
       "id": 0,
       "speaker": "ALEX",
-      "text": "Parents just sued Google to get Gemini out of every K-12 classroom in America. Not a letter to the school board. A federal class-action, filed today, asking a court to ban the tool entirely.",
+      "text": "OpenAI just made its proactive assistant — the one that keeps working while you're doing something else — available to ChatGPT Plus users around the world. Including, finally, the UK and Europe.",
       "mood": "curiosity",
-      "reason": "Alex opens with a sharp contrast to draw listeners in"
+      "reason": "Alex opens with a genuinely surprising geographic detail"
     },
     {
       "id": 1,
       "speaker": "JAMIE",
-      "text": "That's not a complaint. That's a signal flare.",
-      "mood": "concern",
-      "reason": "Jamie reframes the lawsuit's gravity with a vivid metaphor"
+      "text": "That's not a small thing. That's your AI doing your chores without being asked.",
+      "mood": "delight",
+      "reason": "Jamie lands on the vivid concrete consequence with relish"
     },
     {
       "id": 2,
       "speaker": "RUFUS",
-      "text": "And it lands the same week OpenAI and AWS are telling enterprises how well they've solved deployment.",
+      "text": "And Congress, separately, just handed tech companies a bill for the electricity.",
       "mood": "dry_wit",
-      "reason": "Rufus lands a pointed irony connecting the two stories"
+      "reason": "Rufus drops the electricity bill as a deadpan counterpoint"
     },
     {
       "id": 3,
       "speaker": "ALEX",
-      "text": "Welcome to The AI Edge. I'm Alex, with Jamie and Rufus. December second, twenty-twenty-six. Three stories, different stakes. Let's get into it.",
-      "mood": "neutral",
-      "reason": "Alex delivers the standard show opening and date"
+      "text": "Welcome to The AI Edge. I'm Alex, with Jamie and Rufus. It's December 3rd, 2026. Three stories today that all ask the same underlying question from completely different angles: who's actually in charge of AI, and who's paying for it?",
+      "mood": "curiosity",
+      "reason": "Alex frames the unifying question with real interest"
     },
     {
       "id": 4,
       "speaker": "ALEX",
       "text": "Today’s episode is brought to you by The Ledger. What changed in AI, and what does it mean for your next decision?",
       "mood": "neutral",
-      "reason": "Sponsor introduction, clean read"
+      "reason": "Sponsor read"
     },
     {
       "id": 5,
       "speaker": "ALEX",
       "text": "The Ledger turns the noise into five focused briefings. Subscribe at T-H-E-L-E-D-G-R dot I-O. That’s LEDGR, with no E between G and R. Find the link in our show notes.",
       "mood": "neutral",
-      "reason": "Sponsor URL and show notes, clean read"
+      "reason": "Sponsor read continues"
     },
     {
       "id": 6,
       "speaker": "ALEX",
-      "text": "So. Parents sue Google. Filed in federal court on or around today, December second. They want an injunction — a court order — that would stop Google from providing Gemini AI tools to K-12 schools while this plays out. The allegations: data privacy violations, inaccurate or harmful content, and what they describe as age-inappropriate interactions.",
-      "mood": "explainer",
-      "reason": "Alex lays out the factual filing details methodically"
+      "text": "So. December 2nd. ChatGPT Plus subscribers open their app and something's different. OpenAI expanded Dots — their proactive assistant — to Plus users worldwide, including the UK, the EEA, and Switzerland. Jamie, what actually changed for someone sitting there with a Plus subscription?",
+      "mood": "neutral",
+      "reason": "Alex invites Jamie to explain a specific user change"
     },
     {
       "id": 7,
       "speaker": "JAMIE",
-      "text": "That last one is doing a lot of work in the complaint. Because age-inappropriate interactions could mean a ten-year-old getting confident wrong answers about the Civil War. Or it could mean something genuinely alarming. Those are very different cases.",
-      "mood": "concern",
-      "reason": "Jamie distinguishes two very different levels of harm in the allegation"
+      "text": "The core shift is that Dots doesn't wait to be asked. It keeps working between conversations, across connected apps. So if you've given it access to your calendar or your sign-in flows, it's doing things in the background while you're off making coffee.",
+      "mood": "explainer",
+      "reason": "Jamie lays out the functional shift clearly and concretely"
     },
     {
       "id": 8,
       "speaker": "ALEX",
-      "text": "The filing doesn't specify the most serious examples publicly yet, based on the Guardian's reporting. But the framing — federal court, class-action — that's not a strongly-worded letter to a school board. That's trying to create precedent.",
+      "text": "Most AI tools right now are purely reactive — you ask, it answers. This is more like a standing instruction. Which is exciting, and also slightly terrifying.",
       "mood": "curiosity",
-      "reason": "Alex notes the precedent-seeking framing as the significant detail"
+      "reason": "Alex tests the standing-instruction framing with honest ambivalence"
     },
     {
       "id": 9,
-      "speaker": "RUFUS",
-      "text": "Which is the actual development. This is the first coordinated legal attempt to halt school-based AI adoption at scale in the United States. Everything before this was policy debate. This is a docket number.",
-      "mood": "explainer",
-      "reason": "Rufus identifies the procedural milestone as the real news"
+      "speaker": "JAMIE",
+      "text": "It's the difference between a calculator and an assistant who already moved your meeting before you remembered to ask.",
+      "mood": "delight",
+      "reason": "Jamie's analogy lands as a satisfying clarification"
     },
     {
       "id": 10,
-      "speaker": "JAMIE",
-      "text": "And the difference matters enormously to administrators. A letter from parents you answer in a newsletter. A federal injunction shuts the tool down while you wait for a judge.",
-      "mood": "concern",
-      "reason": "Jamie draws the practical consequence for administrators"
+      "speaker": "ALEX",
+      "text": "I love that. I want that. I also slightly don't trust that.",
+      "mood": "amused",
+      "reason": "Alex catches himself in a contradictory reaction"
     },
     {
       "id": 11,
-      "speaker": "ALEX",
-      "text": "Right — that's what an injunction does. Pause the thing we're complaining about while the court decides if we have a case. If a judge grants it, schools lose access to Gemini regardless of where the final ruling lands. Could be months either way.",
-      "mood": "explainer",
-      "reason": "Alex clarifies how an injunction works for the listener"
+      "speaker": "JAMIE",
+      "text": "Those two feelings can coexist, yes.",
+      "mood": "warmth",
+      "reason": "Jamie accepts his contradiction with gentle affection"
     },
     {
       "id": 12,
-      "speaker": "JAMIE",
-      "text": "So the lawsuit doesn't have to win to have an effect.",
+      "speaker": "RUFUS",
+      "text": "Can I flag the 1Password detail, because I think it's the most architecturally interesting part? OpenAI says that when Dots handles sign-in flows, the password itself stays hidden from the model. That's a deliberate design choice, not an oversight.",
       "mood": "curiosity",
-      "reason": "Jamie surfaces the asymmetric pressure the suit creates"
+      "reason": "Rufus flags a specific architectural detail he finds genuinely interesting"
     },
     {
       "id": 13,
-      "speaker": "RUFUS",
-      "text": "That's exactly right.",
-      "mood": "warmth",
-      "reason": "Rufus agrees simply, affirming Jamie's exact point"
+      "speaker": "ALEX",
+      "text": "Which sounds almost too convenient, honestly.",
+      "mood": "pushback",
+      "reason": "Alex voices healthy skepticism about a convenient-sounding claim"
     },
     {
       "id": 14,
-      "speaker": "ALEX",
-      "text": "Which Google's legal team is presumably very aware of.",
-      "mood": "dry_wit",
-      "reason": "Alex observes the obvious with quiet understatement"
+      "speaker": "JAMIE",
+      "text": "It does. \"The AI does your sign-ins but never sees the password\" — that's a specific technical claim, and I'd want to understand it properly before I hand Dots the keys to my password manager.",
+      "mood": "concern",
+      "reason": "Jamie raises a concrete trust question before she'd act on it"
     },
     {
       "id": 15,
       "speaker": "RUFUS",
-      "text": "Google hadn't issued a public response as of the reporting we have. Their stated position on AI in education has been that these tools support learning when used properly. That framing is now going to face a courtroom.",
+      "text": "Which is exactly what the Activity view is for. OpenAI says users can see what Dots has been doing in the background through that log.",
       "mood": "explainer",
-      "reason": "Rufus states Google's position and how it now faces scrutiny"
+      "reason": "Rufus points to the Activity view as the direct answer"
     },
     {
       "id": 16,
-      "speaker": "JAMIE",
-      "text": "Can we talk about the substance for a moment? Because privacy, inaccuracy, age-inappropriate content — those aren't three versions of the same complaint. They're three different legal theories.",
-      "mood": "pushback",
-      "reason": "Jamie redirects to separate three distinct legal theories"
+      "speaker": "ALEX",
+      "text": "So there is a window. It's not entirely opaque.",
+      "mood": "curiosity",
+      "reason": "Alex tests whether the window actually resolves the opacity concern"
     },
     {
       "id": 17,
-      "speaker": "ALEX",
-      "text": "Walk us through it.",
-      "mood": "curiosity",
-      "reason": "Alex invites Jamie to explain without preempting her"
+      "speaker": "JAMIE",
+      "text": "There's a window. The question is whether anyone opens it. Alex, if Dots appeared in your account today — do you check the Activity view before letting it run, or after it's already done six things?",
+      "mood": "dry_wit",
+      "reason": "Jamie turns the question back on Alex with a knowing setup"
     },
     {
       "id": 18,
-      "speaker": "JAMIE",
-      "text": "Privacy is probably the strongest established path. COPPA and FERPA are existing federal laws protecting children's data. If Gemini is collecting or processing student information in ways that violate those, there's a known legal framework waiting. Inaccuracy is harder — an AI being wrong isn't automatically illegal.",
-      "mood": "explainer",
-      "reason": "Jamie maps COPPA and FERPA as the strongest established path"
+      "speaker": "ALEX",
+      "text": "...After. Obviously after.",
+      "mood": "amused",
+      "reason": "Alex's self-aware confession earns the laugh he walked into"
     },
     {
       "id": 19,
       "speaker": "JAMIE",
-      "text": "And age-inappropriate content depends entirely on what the specific examples turn out to be.",
-      "mood": "explainer",
-      "reason": "Jamie completes the third theory with a factual caveat"
+      "text": "That's everyone.",
+      "mood": "warmth",
+      "reason": "Jamie widens it to everyone without cruelty"
     },
     {
       "id": 20,
       "speaker": "RUFUS",
-      "text": "Which is why discovery will be fascinating. Google will have to produce information about how Gemini actually behaves in classroom deployments. What it logged. What it generated. That's the part that makes any tech company nervous regardless of outcome.",
-      "mood": "curiosity",
-      "reason": "Rufus zeroes in on discovery as the genuinely revealing mechanism"
+      "text": "Although — and I say this as someone with complicated feelings about AI doing my errands — the fact that they built the Activity view at all suggests they knew \"invisible background assistant\" was going to be a difficult pitch. It's not proof the system is safe, but it is evidence they anticipated the concern.",
+      "mood": "concession",
+      "reason": "Rufus admits ambivalence then offers a measured defence"
     },
     {
       "id": 21,
       "speaker": "ALEX",
-      "text": "So even if the injunction isn't granted, the plaintiffs have opened a process that forces Google to show its work.",
-      "mood": "curiosity",
-      "reason": "Alex tests whether the process itself is the real consequence"
+      "text": "Fair. What about the rollout itself? Because I've seen Plus subscribers saying they can't find it yet.",
+      "mood": "neutral",
+      "reason": "Alex raises a practical rollout discrepancy he has actually noticed"
     },
     {
       "id": 22,
       "speaker": "JAMIE",
-      "text": "Exactly. And every other AI company with an education product just watched that happen and quietly updated their legal calendar.",
-      "mood": "concern",
-      "reason": "Jamie widens the implication to the entire edtech industry"
+      "text": "OpenAI is upfront about this — it's gradual. Started December 2nd, but not every eligible account has it yet, and some features depend on region and account status. So if you're in the UK, subscribed, and completely baffled by what we're describing — you may just need a few more days.",
+      "mood": "neutral",
+      "reason": "Jamie answers the rollout question with specific sourced detail"
     },
     {
       "id": 23,
       "speaker": "RUFUS",
-      "text": "One imagines a few urgent Slack messages being sent right now.",
-      "mood": "dry_wit",
-      "reason": "Rufus pictures the behind-the-scenes corporate scramble with quiet amusement"
+      "text": "The regional piece is worth pausing on. There's been a long pattern of features launching in the US and reaching European users months later, usually because of regulatory caution. EEA and UK being in this initial wave is genuinely notable.",
+      "mood": "delight",
+      "reason": "Rufus identifies the European inclusion as genuinely notable progress"
     },
     {
       "id": 24,
-      "speaker": "ALEX",
-      "text": "The debate around AI in classrooms has always had two camps. Camp one: AI literacy is a real skill, students need to learn alongside these tools, banning them makes kids less prepared. Camp two: these systems aren't ready for children, they produce confident errors, they build dependency before critical thinking is established.",
-      "mood": "explainer",
-      "reason": "Alex lays out two established positions with clarity"
+      "speaker": "JAMIE",
+      "text": "Though I'd want to know how they've handled GDPR for background processing specifically. That's not in what we have — it's a live question for European users.",
+      "mood": "concern",
+      "reason": "Spots a real gap in confirmed facts for European users."
     },
     {
       "id": 25,
       "speaker": "ALEX",
-      "text": "That argument has lived on school board agendas for a couple of years now.",
-      "mood": "neutral",
-      "reason": "Alex adds flat historical context, no charge to it"
+      "text": "And OpenAI's announcement doesn't address it?",
+      "mood": "curiosity",
+      "reason": "Genuinely surprised the announcement leaves compliance unanswered."
     },
     {
       "id": 26,
       "speaker": "JAMIE",
-      "text": "And neither camp had leverage. You could be passionately on either side and districts just kept deploying, or not, based on whoever shouted loudest locally.",
-      "mood": "pushback",
-      "reason": "Jamie sharpens the stalemate: passion without leverage"
+      "text": "Not in what we can confirm. The rollout, the Activity view, the password-handling claim — those are the confirmed facts. The compliance detail is something you'd want to investigate separately before fully activating this on a European account.",
+      "mood": "explainer",
+      "reason": "Draws a clear line between confirmed facts and open questions."
     },
     {
       "id": 27,
-      "speaker": "RUFUS",
-      "text": "This filing gives the second camp leverage. Not certainty — the case could be dismissed — but leverage. That's a material shift.",
-      "mood": "dry_wit",
-      "reason": "Rufus delivers a precise, quietly significant observation"
+      "speaker": "ALEX",
+      "text": "Okay. So practically: Dots is coming, it's already arrived for some of you, and the one thing worth doing before you let it run is finding the Activity view and understanding what it's connected to. Don't just click through setup.",
+      "mood": "neutral",
+      "reason": "Practical landing; wrapping the story with actionable advice."
     },
     {
       "id": 28,
-      "speaker": "ALEX",
-      "text": "I want to push on the scope, though. This is limited to K-12. Not higher education, not adult training. The argument isn't that Gemini harms everyone. It's specifically about children in classrooms.",
-      "mood": "curiosity",
-      "reason": "Alex probes a specific limitation in the filing's scope"
+      "speaker": "JAMIE",
+      "text": "It's not \"don't use it.\" It's \"look at what you're agreeing to first.\"",
+      "mood": "pushback",
+      "reason": "Corrects Alex's framing before it hardens into the wrong takeaway."
     },
     {
       "id": 29,
-      "speaker": "JAMIE",
-      "text": "Which is a smarter legal framing. Children have more statutory protections. Courts have been more willing to intervene. The protect-the-kids argument has a track record.",
-      "mood": "explainer",
-      "reason": "Jamie maps the legal logic behind the K-12 framing"
+      "speaker": "RUFUS",
+      "text": "And if the 1Password integration tempts you — read the password-hidden-from-model claim carefully before you connect them. It may well be sound. It deserves a closer look than most people will give it.",
+      "mood": "dry_wit",
+      "reason": "Understated caution delivered with composed precision."
     },
     {
       "id": 30,
       "speaker": "RUFUS",
-      "text": "And practically — picture yourself as a school IT director right now. Even if no injunction arrives for months, do you expand your Gemini rollout while a federal class-action is live? Or do you quietly pause the roadmap?",
-      "mood": "pressure",
-      "reason": "Rufus poses a pointed practical dilemma to the room"
+      "text": "And the rollout being gradual isn't a stall — it's also cover for fixing things quietly before the whole user base notices.",
+      "mood": "dry_wit",
+      "reason": "Quiet, slightly cynical observation lands without asking for a laugh."
     },
     {
       "id": 31,
       "speaker": "ALEX",
-      "text": "Most of them pause.",
-      "mood": "concession",
-      "reason": "Alex answers the dilemma plainly, no argument left"
+      "text": "Second story — electricity, infrastructure, and the question of who actually pays when AI decides it needs a lot of power. Rufus, take us on location.",
+      "mood": "neutral",
+      "reason": "Clean story transition; functional handoff to Rufus."
     },
     {
       "id": 32,
       "speaker": "RUFUS",
-      "text": "And the ones that don't will be explaining that decision to their board if anything goes wrong before a ruling arrives.",
-      "mood": "dry_wit",
-      "reason": "Rufus extends the consequence with composed understatement"
+      "text": "Picture the floor of a Nasdaq trading desk in New York, morning of December 3rd. The AP story has just moved across the wire. Congress passed a sweeping permitting overhaul —",
+      "mood": "explainer",
+      "reason": "Sets the scene and grounds the news in a specific place and moment."
     },
     {
       "id": 33,
-      "speaker": "JAMIE",
-      "text": "There's something worth sitting with, though. This is an initial filing. No ruling, no finding, nothing established except that someone filed and a judge accepted it onto a docket. And the conversation has already shifted.",
-      "mood": "concern",
-      "reason": "Jamie slows the room to flag what hasn't actually been established"
+      "speaker": "RUFUS",
+      "text": "and buried inside it is a provision explicitly requiring tech companies to pay for upgrades to the broader transmission network when they build data centers. That desk is suddenly doing a very different kind of math.",
+      "mood": "delight",
+      "reason": "The buried provision is the discovery; genuine interest in the mechanism."
     },
     {
       "id": 34,
-      "speaker": "ALEX",
-      "text": "That's the thing about lawsuits against large technology companies involving children. The filing itself is the news.",
-      "mood": "neutral",
-      "reason": "Alex states a plain truth that lands without flourish"
+      "speaker": "JAMIE",
+      "text": "Okay, but when you say \"pay for transmission upgrades\" — what does that actually mean? Because tech companies already pay for their own connection to the grid. Is this genuinely new?",
+      "mood": "pushback",
+      "reason": "Challenges whether this is actually new before accepting the framing."
     },
     {
       "id": 35,
       "speaker": "RUFUS",
-      "text": "So what do we watch for?",
-      "mood": "curiosity",
-      "reason": "Rufus opens the floor to what comes next"
+      "text": "It is. The distinction AP is drawing is between your direct hookup — the cable from the data center to the nearest substation — and the wider regional transmission infrastructure that everyone shares. The argument is that large data centers have been drawing enough power to strain those shared grids, which forces upgrades —",
+      "mood": "explainer",
+      "reason": "Draws the precise distinction that answers Jamie's challenge."
     },
     {
       "id": 36,
-      "speaker": "ALEX",
-      "text": "Whether a judge grants a preliminary injunction — that's the immediate fork. Granted means schools lose access now. Denied means the case proceeds more slowly, more quietly. And then whether other parent groups file similar actions targeting Gemini or other AI tools. This may be the first of several.",
-      "mood": "explainer",
-      "reason": "Alex maps the two concrete forks the case could take"
+      "speaker": "RUFUS",
+      "text": "which then get distributed across all electricity consumers as higher bills.",
+      "mood": "concern",
+      "reason": "The consequence lands on ordinary consumers; tone quiets accordingly."
     },
     {
       "id": 37,
       "speaker": "JAMIE",
-      "text": "One more thing. The filing follows what the Guardian describes as a growing debate about AI literacy versus AI dependency. That question doesn't get resolved by a lawsuit. Even if parents win, the problem of how kids should learn alongside these systems doesn't disappear.",
-      "mood": "concern",
-      "reason": "Jamie reminds the room the underlying question outlasts any ruling"
+      "text": "So the anger driving this is ordinary people opening their electricity bill and being told it went up because there's a server farm two towns over running language models.",
+      "mood": "disbelief",
+      "reason": "The concrete human image — a stranger's server farm on your bill — hits her."
     },
     {
       "id": 38,
-      "speaker": "ALEX",
-      "text": "It just gets more complicated.",
-      "mood": "neutral",
-      "reason": "Alex closes the thought quietly, no lift needed"
+      "speaker": "RUFUS",
+      "text": "Precisely. And the bill is specifically designed to cut that chain. AP's framing is that it's meant to prevent data centers from increasing electricity bills for consumers. The mechanism is requiring the tech companies to fund those transmission upgrades directly, before a utility can file for a rate increase.",
+      "mood": "explainer",
+      "reason": "Confirms Jamie's reading and spells out the mechanism clearly."
     },
     {
       "id": 39,
-      "speaker": "RUFUS",
-      "text": "And, as I say, more expensive for the courts.",
-      "mood": "dry_wit",
-      "reason": "Rufus adds a wry coda on institutional cost"
+      "speaker": "ALEX",
+      "text": "Back to the wider story.",
+      "mood": "neutral",
+      "reason": "Duplicate line; no emotional direction needed."
     },
     {
       "id": 40,
       "speaker": "ALEX",
-      "text": "Our second story — and it's a genuine contrast with what we just covered. While parents are trying to pull AI out of one environment, OpenAI and AWS are doing everything they can to push it deeper into another one. Enterprise production. Rufus, take us on location.",
-      "mood": "neutral",
-      "reason": "Alex frames the transition as a deliberate editorial contrast"
+      "text": "Back to the wider story — but I want to push on that, because there's an obvious retort.",
+      "mood": "pressure",
+      "reason": "Alex has spotted the obvious counter-argument and is ready to press it."
     },
     {
       "id": 41,
       "speaker": "RUFUS",
-      "text": "Right. Imagine you're on the floor at AWS re:Invent 2026 — one of the biggest cloud conferences of the year, thousands of enterprise IT and engineering teams, every vendor with a booth and an extremely confident claim. The announcement from OpenAI and AWS, published December first, says they're expanding their partnership with something specific —",
-      "mood": "explainer",
-      "reason": "Rufus sets the re:Invent scene and introduces the specific claim"
+      "text": "Go on.",
+      "mood": "curiosity",
+      "reason": "Brief, open invitation; Rufus genuinely wants to hear the challenge."
     },
     {
       "id": 42,
-      "speaker": "RUFUS",
-      "text": "jointly staffing and delivering what they call forward-deployed engineering inside the customer's own environment. OpenAI says this makes them the first cloud provider and AI lab to offer that jointly.",
-      "mood": "explainer",
-      "reason": "Rufus continues unpacking the mechanism of the partnership"
+      "speaker": "ALEX",
+      "text": "If Microsoft or Google has to pay an extra few hundred million to upgrade a transmission corridor, don't they just fold it into Azure pricing? The cost moves. It doesn't disappear.",
+      "mood": "pushback",
+      "reason": "Alex presses the cost-shifting retort with real conviction."
     },
     {
       "id": 43,
-      "speaker": "JAMIE",
-      "text": "What does forward-deployed actually mean?",
-      "mood": "curiosity",
-      "reason": "Jamie asks a direct, genuine clarifying question"
+      "speaker": "RUFUS",
+      "text": "Almost certainly, to some degree. Anyone claiming this bill permanently insulates consumers from AI energy costs is overstating it. What it changes is who files the check first. Right now the path is: data center draws power, grid strains, utility files for a rate increase, consumer pays.",
+      "mood": "concession",
+      "reason": "Rufus grants Alex's point before reframing what the bill actually changes."
     },
     {
       "id": 44,
       "speaker": "RUFUS",
-      "text": "Engineers from both companies, working inside your infrastructure. Not sending documentation. Not a support line. Embedded — physically or virtually — to help you get the model running in production.",
+      "text": "The bill tries to insert tech companies into that chain before the rate increase ever gets filed.",
       "mood": "explainer",
-      "reason": "Rufus defines the term precisely and concretely"
+      "reason": "Delivers the precise mechanism that qualifies the concession."
     },
     {
       "id": 45,
       "speaker": "JAMIE",
-      "text": "I'll take \"vendor claim\" for two hundred, Rufus.",
-      "mood": "amused",
-      "reason": "Jamie's game-show quip punctures the vendor language playfully"
+      "text": "Which is a real shift in accountability, even if it's not a sealed room.",
+      "mood": "warmth",
+      "reason": "Jamie affirms Rufus's reframe without overstating it; quiet agreement."
     },
     {
       "id": 46,
-      "speaker": "RUFUS",
-      "text": "Ha. Entirely fair. It is a company announcement, and the outcomes are vendor statements until customer reporting independently verifies them. But the mechanism is specific — it's a staffing and delivery model, not a vague partnership press release.",
-      "mood": "amused",
-      "reason": "Rufus laughs then recovers to defend the specific detail"
+      "speaker": "ALEX",
+      "text": "And the bill is broader than data centers, right? It's a permitting overhaul — power plants, gas pipelines, transmission projects. The data center provision is one piece of something bigger.",
+      "mood": "curiosity",
+      "reason": "Alex broadens the frame, genuinely interested in the bill's full scope."
     },
     {
       "id": 47,
-      "speaker": "ALEX",
-      "text": "Back to the wider story. So what problem is this actually solving? Because enterprise AI has been in a strange place for a couple of years. Companies run pilots, evaluate the models, and then — stall.",
-      "mood": "curiosity",
-      "reason": "Alex steps back to ask what real problem this partnership solves"
+      "speaker": "RUFUS",
+      "text": "Right, AP frames it as a wide infrastructure bill. The permitting piece addresses how long it takes to approve new energy infrastructure at all — which has been a genuine bottleneck for AI companies trying to bring capacity online. So the two parts sit in a slight tension with each other.",
+      "mood": "explainer",
+      "reason": "Rufus maps the tension between the bill's two halves with measured clarity."
     },
     {
       "id": 48,
       "speaker": "JAMIE",
-      "text": "The gap between demo and production is brutal. A model in a sandboxed environment can look extraordinary. The same model inside your authentication layer, your compliance requirements, your legacy data — that's a completely different thing.",
-      "mood": "explainer",
-      "reason": "Jamie unpacks the demo-to-production gap with precise technical detail"
+      "text": "One part says we'll make it faster to build what you need. The other part says you're going to pay for it.",
+      "mood": "dry_wit",
+      "reason": "Crisp summary lands the tension with quiet satisfaction"
     },
     {
       "id": 49,
       "speaker": "RUFUS",
-      "text": "Which is exactly why \"measurable business results\" — their phrase — deserves some scrutiny. Every enterprise vendor promises that at every conference. What's new here is the delivery mechanism. If shared engineering resources are genuinely embedded in the customer environment at scale, that lowers a real friction point.",
-      "mood": "pushback",
-      "reason": "Rufus scrutinizes the vendor phrase while crediting the specific mechanism"
+      "text": "That's exactly it. And for the trading desk I was asking you to imagine — the concern isn't the bill passing. It's what the cost-sharing rules look like once they're implemented. That's where it gets specific for individual companies, and that's what nobody knows yet.",
+      "mood": "explainer",
+      "reason": "Rufus pins the real uncertainty after Jamie's neat distillation"
     },
     {
       "id": 50,
-      "speaker": "JAMIE",
-      "text": "The keyword being \"if.\" The announcement doesn't quantify results. It doesn't say how many companies are in this program, how long deployments take, or what the success rate looks like. We have the architecture of the promise.",
-      "mood": "pressure",
-      "reason": "Jamie tightens the skepticism, naming exactly what the announcement omits"
+      "speaker": "ALEX",
+      "text": "Which is the honest answer. The bill passed. The cost language is in there. But AP is clear this is a report on legislation — the final enacted text and implementation details still matter a great deal.",
+      "mood": "neutral",
+      "reason": "Alex grounds the moment with honest legislative caveats"
     },
     {
       "id": 51,
-      "speaker": "ALEX",
-      "text": "So for a business actually evaluating this right now — what changes?",
+      "speaker": "JAMIE",
+      "text": "So if you work in cloud infrastructure, or you're a utility investor, or you just pay an electricity bill —",
       "mood": "curiosity",
-      "reason": "Alex steers toward practical consequence for a real evaluator"
+      "reason": "Jamie opens the net wide, naming who should be paying attention"
     },
     {
       "id": 52,
-      "speaker": "JAMIE",
-      "text": "If you're already on AWS — and a lot of enterprise infrastructure is — you're not choosing between your cloud provider and your AI provider anymore. They're presenting as a package. That's useful even before you get into the specifics.",
-      "mood": "explainer",
-      "reason": "Jamie identifies the concrete AWS integration advantage for existing customers"
+      "speaker": "RUFUS",
+      "text": "Which is most people.",
+      "mood": "dry_wit",
+      "reason": "Rufus interjects a deadpan aside before she finishes"
     },
     {
       "id": 53,
-      "speaker": "RUFUS",
-      "text": "The timing against Anthropic's announcement today is interesting, actually. Same problem — getting AI into enterprise production — but a different mechanism. Training more people to do implementation rather than sending their own engineers in.",
-      "mood": "dry_wit",
-      "reason": "Rufus notes the timing contrast with quiet, composed precision"
+      "speaker": "JAMIE",
+      "text": "— this is worth following. Not because anything changed on your bill this morning. Because the policy direction just moved, and in a fairly concrete way.",
+      "mood": "warmth",
+      "reason": "Jamie lands the practical takeaway with quiet conviction"
     },
     {
       "id": 54,
       "speaker": "ALEX",
-      "text": "We'll come to that. But I want to flag something about the commitment here. OpenAI jointly staffing deployments is a significant operational pledge. It implies a professional services capacity they haven't publicly offered in this form before.",
-      "mood": "curiosity",
-      "reason": "Alex flags an operational implication he wants the others to examine"
+      "text": "The signal here is that the question of who pays for AI's electricity is now a legislative one, with an answer on the books. The implementation is where it becomes real.",
+      "mood": "explainer",
+      "reason": "Alex settles the story with a clear signal-versus-implementation distinction"
     },
     {
       "id": 55,
       "speaker": "JAMIE",
-      "text": "Which means either they've built that quietly, or this is partly aspirational positioning at a major conference.",
-      "mood": "pushback",
-      "reason": "Jamie offers two competing explanations, neither flattering to the announcement"
+      "text": "If today's stories are making your head spin a little — that's not a bug. Three separate things happened in roughly twenty-four hours that individually would have been a week's worth of discussion two years ago.",
+      "mood": "concern",
+      "reason": "Jamie names the cognitive weight of the news cycle honestly"
     },
     {
       "id": 56,
-      "speaker": "RUFUS",
-      "text": "Both can be true simultaneously. Conference announcements often lead actual capacity by several months. The question for enterprises is whether the engineers are there when they need them.",
-      "mood": "concession",
-      "reason": "Rufus accepts both possibilities and redirects to the practical enterprise question"
+      "speaker": "JAMIE",
+      "text": "A short sponsor break for The Ledger. Rufus, can we agree that people need something more useful than another argument about AI?",
+      "mood": "neutral",
+      "reason": "Sponsor transition, matter-of-fact handoff"
     },
     {
       "id": 57,
-      "speaker": "ALEX",
-      "text": "And that's exactly what to watch. Not the announcement — the case studies. When a company using this partnership publishes what actually changed in their production environment, that's when we learn whether the model works.",
+      "speaker": "RUFUS",
+      "text": "Certainly. Although I object to the implication that our arguments aren't exquisite. The Ledger offers five focused briefings to help connect news with decisions.",
       "mood": "neutral",
-      "reason": "Alex lands the story on a clear, practical watch-point without drama"
+      "reason": "Rufus defends the show's arguments with composed self-regard"
     },
     {
       "id": 58,
       "speaker": "ALEX",
-      "text": "Sponsor break. Jamie, what's the difference between following AI news and actually knowing what to do with it?",
+      "text": "That's the point of The Ledger: think about what matters for your work and your team, beyond the headline. The link is in our show notes.",
       "mood": "neutral",
-      "reason": "Alex pivots cleanly to sponsor break"
+      "reason": "Alex delivers sponsor copy plainly"
     },
     {
       "id": 59,
-      "speaker": "ALEX",
-      "text": "A short sponsor break for The Ledger. Jamie, what's the difference between following AI news and actually knowing what to do with it?",
+      "speaker": "JAMIE",
+      "text": "The Ledger. Briefings there, exquisite disagreements here. Right, let's get back to it.",
       "mood": "neutral",
-      "reason": "Sponsor read introduction, functional and direct"
+      "reason": "Jamie echoes Rufus's word back with a light play on it"
     },
     {
       "id": 60,
-      "speaker": "JAMIE",
-      "text": "Asking what changes for you. The Ledger brings five focused briefings to that question, connecting the news with decisions about your work and your team.",
+      "speaker": "ALEX",
+      "text": "Third story — OpenAI announced on December 2nd that it's expanding its partnership with Salesforce. That's on OpenAI's newsroom, dated December 2nd, labeled as a partnership expansion. Not a research result, not a rumor.",
       "mood": "neutral",
-      "reason": "Jamie delivers sponsor copy sincerely and straight"
+      "reason": "Alex states the sourced fact cleanly, no editorialising yet"
     },
     {
       "id": 61,
-      "speaker": "RUFUS",
-      "text": "The Ledger. A useful distinction. Being able to pronounce the new model's name is not, regrettably, a business strategy.",
-      "mood": "neutral",
-      "reason": "Rufus lands a quiet, composed line about pronouncing model names"
+      "speaker": "JAMIE",
+      "text": "Salesforce is the CRM — customer relationship management software — that most large sales teams and support operations run on. So \"OpenAI pushing deeper into Salesforce\" is not a niche move. That's pushing into the daily workflow of a genuinely enormous number of people.",
+      "mood": "explainer",
+      "reason": "Jamie contextualises Salesforce scale before the analysis begins"
     },
     {
       "id": 62,
-      "speaker": "ALEX",
-      "text": "Though we do appreciate the effort. Find The Ledger in our show notes. Back to today's stories.",
-      "mood": "neutral",
-      "reason": "Alex responds to Rufus's dry line before returning to the show"
+      "speaker": "RUFUS",
+      "text": "And that's what makes this interesting from a business angle. OpenAI isn't just selling a model anymore. It's becoming a distribution story. You reach enterprise customers by going where enterprise workflows already live.",
+      "mood": "delight",
+      "reason": "Rufus spots the distribution insight and is visibly taken with it"
     },
     {
       "id": 63,
       "speaker": "ALEX",
-      "text": "Story three. Anthropic just announced something called Claude Frontier Academy — a hundred million dollars, ten thousand trained engineers targeted by end of 2027. And the companies already in the first cohorts: Accenture, Bain, Deloitte, McKinsey, Morgan Stanley, Novo Nordisk, CBA.",
+      "text": "Which, when you put it that way, sounds obvious. But it's a real shift.",
       "mood": "curiosity",
-      "reason": "Alex presents the Anthropic program details and notable partner list"
+      "reason": "Alex tests his own reaction, genuinely turning the idea over"
     },
     {
       "id": 64,
       "speaker": "JAMIE",
-      "text": "That is not a list you assemble by accident.",
-      "mood": "delight",
-      "reason": "Jamie's immediate reaction registers genuine surprise at the calibre of the cohort"
+      "text": "Picture the sales rep who opens Salesforce every morning — writing up call notes, logging opportunities, drafting follow-up emails. They've never thought about which language model is running underneath anything. If OpenAI is natively embedded in that screen, it just... changes their Tuesday.",
+      "mood": "warmth",
+      "reason": "Jamie grounds the abstract in one person's ordinary morning"
     },
     {
       "id": 65,
       "speaker": "RUFUS",
-      "text": "No. McKinsey and Bain are inside every boardroom that matters. Morgan Stanley gets you into financial services. Novo Nordisk is pharma. CBA — Commonwealth Bank of Australia — is Asia-Pacific banking. If you want Claude in enterprises, you don't sell to enterprises. You train the consultants who sell to enterprises.",
-      "mood": "explainer",
-      "reason": "Rufus maps each firm to its strategic value with composed precision"
+      "text": "Without them necessarily choosing it, or even noticing it happened.",
+      "mood": "dry_wit",
+      "reason": "Rufus adds the quiet implication without flourish"
     },
     {
       "id": 66,
       "speaker": "ALEX",
-      "text": "That's the whole play, isn't it. Not \"build the best model and hope companies find it.\" Build an army of people who know how to put it to work.",
-      "mood": "curiosity",
-      "reason": "Alex names the underlying strategic logic he's just seen"
+      "text": "Is that a good thing?",
+      "mood": "pushback",
+      "reason": "Alex's question is a real challenge, not rhetorical"
     },
     {
       "id": 67,
       "speaker": "JAMIE",
-      "text": "Which is exactly what the name tells you. Frontier Deployed Engineers. Not users. Not subscribers. Deployed. People whose actual job is taking this model and getting it running inside a client's production environment.",
-      "mood": "neutral",
-      "reason": "Jamie finds the word 'Deployed' genuinely revealing and runs with it"
+      "text": "Depends entirely on what it's doing and whether anyone told them.",
+      "mood": "pressure",
+      "reason": "Jamie holds the concern without softening it"
     },
     {
       "id": 68,
       "speaker": "RUFUS",
-      "text": "And it's a genuinely different bet from OpenAI's approach. OpenAI's answer to the deployment gap — we'll send our own engineers to you. Anthropic's answer — we'll train ten thousand engineers who already work at your consulting firm.",
-      "mood": "explainer",
-      "reason": "Rufus draws the contrast between the two approaches clearly and without flourish"
+      "text": "Which is why I'd keep the champagne on ice. We're drawing from the newsroom index listing here — the confirmed fact is that an expansion is announced. The specific features, pricing, rollout timeline for existing customers — that's in the full article, which the index alone doesn't give us.",
+      "mood": "neutral",
+      "reason": "Rufus flags the sourcing limit calmly before anyone over-claims"
     },
     {
       "id": 69,
       "speaker": "ALEX",
-      "text": "One of those scales. One of them doesn't.",
-      "mood": "dry_wit",
-      "reason": "Alex's short observation lands as a quiet, deliberate point"
+      "text": "So the honest position is: something changed, and it's worth finding out if it's reached your organization yet.",
+      "mood": "explainer",
+      "reason": "Alex converts the limitation into a practical listener action"
     },
     {
       "id": 70,
-      "speaker": "RUFUS",
-      "text": "Precisely. You cannot deploy OpenAI engineers to every enterprise simultaneously. You can train consultants from every major firm, and they go wherever their clients go.",
+      "speaker": "JAMIE",
+      "text": "And what your admin has actually switched on. The integration being announced is not the same as it being live in your Salesforce instance.",
       "mood": "explainer",
-      "reason": "Rufus confirms and expands Alex's point with the consulting-firm distribution logic"
+      "reason": "Jamie sharpens the distinction between announcement and live deployment"
     },
     {
       "id": 71,
-      "speaker": "JAMIE",
-      "text": "Although — and I'm going to be the one to say this — ten thousand engineers by end of 2027 is what Anthropic says the target is. Cohorts are underway, they say. We don't have completion numbers, and this is a company announcement, not an independent audit.",
-      "mood": "pushback",
-      "reason": "Jamie applies the same scrutiny to Anthropic's numbers that she applied to OpenAI's"
+      "speaker": "RUFUS",
+      "text": "Admins should probably get ahead of this one. Because the moment a sales rep asks why their CRM is suddenly writing their emails for them, you want to have an answer ready.",
+      "mood": "amused",
+      "reason": "Rufus's admin advice has a wry edge of inevitability to it"
     },
     {
       "id": 72,
       "speaker": "ALEX",
-      "text": "Right. A hundred million is real money. Whether it produces ten thousand people who can actually deploy Claude effectively — that's proven over time, not announced into existence.",
-      "mood": "pushback",
-      "reason": "Alex challenges the gap between money spent and results proven"
+      "text": "Preferably before they've sent one.",
+      "mood": "amused",
+      "reason": "Dry punchline lands cleanly off Jamie's setup"
     },
     {
       "id": 73,
-      "speaker": "RUFUS",
-      "text": "Those consulting firms will be asking exactly that internally. If McKinsey puts its name on a program, the graduates need to deliver. McKinsey does not hand out participation certificates.",
-      "mood": "dry_wit",
-      "reason": "Rufus invokes McKinsey's reputation to sharpen the same skepticism"
+      "speaker": "JAMIE",
+      "text": "To a client.",
+      "mood": "amused",
+      "reason": "Jamie sharpens the punchline with one word"
     },
     {
       "id": 74,
-      "speaker": "JAMIE",
-      "text": "There's also the question of what \"deployed engineer\" actually means. Trained to what standard? Certified by whom? Able to work across all the enterprise environments their clients actually use?",
-      "mood": "pressure",
-      "reason": "Jamie presses further, stacking unanswered definitional questions"
+      "speaker": "RUFUS",
+      "text": "Heh. Yes. Ideally before that.",
+      "mood": "amused",
+      "reason": "Rufus recovers composure while conceding the joke"
     },
     {
       "id": 75,
       "speaker": "ALEX",
-      "text": "We just don't know yet. And the page doesn't tell us.",
+      "text": "So if you're in a Salesforce environment — sales, support, ops — watch for rollout details, specifically around pricing and permission controls. And if you're the person who manages those settings, now's the time to know what's coming.",
       "mood": "neutral",
-      "reason": "Alex lands the plain conclusion; the page simply doesn't answer"
+      "reason": "Practical wrap-up after comedy has settled"
     },
     {
       "id": 76,
-      "speaker": "RUFUS",
-      "text": "Fair. But I'd also note — we talked yesterday about Anthropic pausing frontier model training for six weeks over safety concerns. The timing here is interesting. While the next model isn't ready, they're building the ecosystem that absorbs it when it is.",
-      "mood": "curiosity",
-      "reason": "Rufus notices an interesting timing pattern across two stories"
+      "speaker": "ALEX",
+      "text": "Jamie, show us the AI transformation.",
+      "mood": "neutral",
+      "reason": "Clean handoff, no heightened emotion needed"
     },
     {
       "id": 77,
-      "speaker": "ALEX",
-      "text": "That's a generous reading.",
-      "mood": "pushback",
-      "reason": "Alex flags Rufus's framing as charitable rather than proven"
+      "speaker": "JAMIE",
+      "text": "The thing that stopped me was realizing the tool has no idea whether the word it just rescued was the funny one.",
+      "mood": "delight",
+      "reason": "Jamie eager to share her specific discovery"
     },
     {
       "id": 78,
       "speaker": "RUFUS",
-      "text": "It's also consistent with the evidence.",
-      "mood": "concession",
-      "reason": "Rufus holds his ground calmly without overclaiming"
+      "text": "I'm sorry, what?",
+      "mood": "disbelief",
+      "reason": "Rufus genuinely wrong-footed by the opening claim"
     },
     {
       "id": 79,
       "speaker": "JAMIE",
-      "text": "Both, Rufus. Both can be true.",
-      "mood": "warmth",
-      "reason": "Jamie mediates without dismissing either side"
+      "text": "Adobe Podcast Enhance Speech processes audio. It does not know that the final word of your line is load-bearing. It cannot tell a punchline from a conjunction.",
+      "mood": "explainer",
+      "reason": "Jamie clarifies the precise technical limitation"
     },
     {
       "id": 80,
       "speaker": "ALEX",
-      "text": "Okay — so what does someone actually evaluating Claude for enterprise use do with this?",
+      "text": "So it might save the wrong word.",
       "mood": "curiosity",
-      "reason": "Alex pivots to the practical listener question"
+      "reason": "Alex follows the logic to its concrete consequence"
     },
     {
       "id": 81,
       "speaker": "JAMIE",
-      "text": "You ask your implementation partner — probably one of these firms — whether they're in the first cohort, and what that training actually certifies their people to do. Because the program being announced is not the program being completed.",
-      "mood": "explainer",
-      "reason": "Jamie gives concrete, actionable guidance for enterprise buyers"
+      "text": "It might clean everything equally and still leave you with a joke that doesn't land, because the pause got compressed or the emphasis shifted. That's the actual problem worth solving here.",
+      "mood": "delight",
+      "reason": "Jamie lands the real insight she came to share"
     },
     {
       "id": 82,
       "speaker": "RUFUS",
-      "text": "And if you're a mid-size company without a McKinsey relationship, you're likely not in the first wave. These named organizations serve large enterprise. The real question for smaller buyers is when — or whether — this scales to firms that work with them.",
-      "mood": "explainer",
-      "reason": "Rufus adds the mid-market caveat with a steady analytical lens"
+      "text": "This is a lot of drama for a community theatre announcement.",
+      "mood": "dry_wit",
+      "reason": "Rufus deflates the scenario with composed understatement"
     },
     {
       "id": 83,
-      "speaker": "ALEX",
-      "text": "So: watch the graduate numbers, and watch whether you start hearing from actual companies that their Claude deployments went better because of this. That's the signal worth waiting for.",
-      "mood": "neutral",
-      "reason": "Alex closes the story with a clear signal to watch for"
+      "speaker": "JAMIE",
+      "text": "The community theatre is a scenario, Rufus. A fictional one.",
+      "mood": "pushback",
+      "reason": "Jamie firmly corrects the misread of her scenario"
     },
     {
       "id": 84,
       "speaker": "ALEX",
-      "text": "One more thing before the payoff. Jamie's been digging into an AI transformation story that deserves its own space — and it's right after the close. Stay for it.",
-      "mood": "neutral",
-      "reason": "Alex transitions to the feature with a straightforward tease"
+      "text": "What is the before state? What's going wrong before any tool gets involved?",
+      "mood": "curiosity",
+      "reason": "Alex steers toward the concrete problem"
     },
     {
       "id": 85,
-      "speaker": "ALEX",
-      "text": "Jamie, show us the AI transformation.",
-      "mood": "neutral",
-      "reason": "Alex hands off the segment simply and directly"
+      "speaker": "JAMIE",
+      "text": "Someone records a rehearsal announcement in a room with a fan running. The delivery is good, the timing is there, and then the last word, the one the entire sentence was built to deliver, gets swallowed by background noise. The audience hears the setup and then hears the fan.",
+      "mood": "warmth",
+      "reason": "Jamie's specific human detail earns quiet attention"
     },
     {
       "id": 86,
       "speaker": "RUFUS",
-      "text": "Jamie's AI Transformation. The segment where Jamie opens on something that makes me feel like I should be wearing a lanyard and carrying a museum brochure.",
+      "text": "Structurally identical to the fan getting the last laugh.",
       "mood": "dry_wit",
-      "reason": "Rufus delivers a deadpan lanyard image to tease the feature"
+      "reason": "Rufus reframes absurdly but accurately"
     },
     {
       "id": 87,
       "speaker": "JAMIE",
-      "text": "You say that like it is an insult.",
+      "text": "The fan has earned nothing.",
       "mood": "amused",
-      "reason": "Jamie bats back the tease with light confidence"
+      "reason": "Jamie's indignant one-liner is a earned comic beat"
     },
     {
       "id": 88,
-      "speaker": "RUFUS",
-      "text": "I say it like someone who has absolutely been handed a museum brochure he did not want.",
-      "mood": "dry_wit",
-      "reason": "Rufus elaborates the unwanted brochure image with straight-faced commitment"
+      "speaker": "ALEX",
+      "text": "So what does the proposed workflow actually do about it?",
+      "mood": "curiosity",
+      "reason": "Alex presses toward practical resolution"
     },
     {
       "id": 89,
-      "speaker": "ALEX",
-      "text": "I have done the same thing. You take it, you fold it once, you put it in your pocket, and then you never look at it again.",
-      "mood": "amused",
-      "reason": "Alex piles on with his own brochure memory, enjoying the bit"
+      "speaker": "JAMIE",
+      "text": "This is a hypothetical technique drawn from Adobe's own documentation for Enhance Speech. Their guide was updated November 20th, 2026, reverified November 30th. Single attributed source, vendor documentation, fictional scenario, no measured result, no independent endorsement. I want that on the table.",
+      "mood": "explainer",
+      "reason": "Jamie delivers careful attribution with steady authority"
     },
     {
       "id": 90,
-      "speaker": "JAMIE",
-      "text": "That brochure is exactly what this feature replaces. So thank you both for the segue.",
-      "mood": "delight",
-      "reason": "Jamie flips their joke into her own setup and wins the exchange"
+      "speaker": "RUFUS",
+      "text": "Table noted.",
+      "mood": "dry_wit",
+      "reason": "Rufus acknowledges without fanfare"
     },
     {
       "id": 91,
-      "speaker": "RUFUS",
-      "text": "Did she just weaponize our bit?",
-      "mood": "amused",
-      "reason": "Rufus registers genuine surprise at being outmaneuvered by their own riff"
+      "speaker": "JAMIE",
+      "text": "The sequence starts with a fifteen-second recording of your own invented line, your own voice, with the noise genuinely present. Then you save the original file before you touch anything. That step is not a suggestion.",
+      "mood": "explainer",
+      "reason": "Jamie walks through the first concrete step precisely"
     },
     {
       "id": 92,
       "speaker": "ALEX",
-      "text": "She did. Carry on.",
-      "mood": "amused",
-      "reason": "Alex concedes cheerfully and clears the runway for Jamie"
+      "text": "Because you might need it back.",
+      "mood": "curiosity",
+      "reason": "Alex follows the reasoning to its implication"
     },
     {
       "id": 93,
       "speaker": "JAMIE",
-      "text": "Here is the detail that actually made me stop when I read this. The constraint is not the artwork itself, and it is not the size of the museum's collection, and it is not even the quality of the audio recordings.",
-      "mood": "delight",
-      "reason": "Jamie is visibly keen; she's found the specific detail that hooked her"
+      "text": "Because processing can introduce artifacts. It can recover the word and change the voice quality in ways that are immediately noticeable. No guaranteed improvement is explicit in what Adobe documents. The original is your safety net, not a formality.",
+      "mood": "concern",
+      "reason": "Jamie names real artifact risk calmly but seriously"
     },
     {
       "id": 94,
-      "speaker": "JAMIE",
-      "text": "The constraint is that the moment a blind or low-vision visitor wants to ask something specific, something that just occurred to them while standing in front of a particular painting, the pre-recorded guide has nothing left to offer. The script is finished. The question hangs in the air.",
+      "speaker": "RUFUS",
+      "text": "The first responsible act is to protect the thing you might return to.",
       "mood": "warmth",
-      "reason": "Jamie describes the human moment with real feeling, not just analysis"
+      "reason": "Rufus genuinely affirms the principle she just stated"
     },
     {
       "id": 95,
-      "speaker": "ALEX",
-      "text": "So the technology works fine until the visitor has an actual thought.",
-      "mood": "curiosity",
-      "reason": "Alex distills the problem cleanly, following Jamie's lead with interest"
+      "speaker": "JAMIE",
+      "text": "Exactly. Then you process a copy through the web upload. The step most people skip is level-matching the two files before comparing them. Your ear will hear louder as clearer and that will skew what you decide.",
+      "mood": "explainer",
+      "reason": "Jamie delivers the skipped step with quiet emphasis"
     },
     {
       "id": 96,
-      "speaker": "JAMIE",
-      "text": "Right. And the visitor absolutely will have an actual thought, because that is what people do in front of a seventeenth-century harbor scene with three ships in it. They notice something. They want to know why the light looks the way it does, or whether that figure on the dock is significant —",
-      "mood": "delight",
-      "reason": "Jamie builds vivid detail; genuine enthusiasm for a specific human moment"
+      "speaker": "ALEX",
+      "text": "Volume matching before the judgment, not after.",
+      "mood": "curiosity",
+      "reason": "Alex distilling the rule, testing he has it right"
     },
     {
       "id": 97,
       "speaker": "JAMIE",
-      "text": "or what is happening in the background that the main description skipped over.",
-      "mood": "warmth",
-      "reason": "quiet continuation; the unfinished thought lands with sincere weight"
+      "text": "Before. Then you listen for two things independently: whether the final word is now intelligible, and whether the comic pause still reads the way you intended. Those are separate checkpoints.",
+      "mood": "explainer",
+      "reason": "Jamie confirms and adds two distinct checkpoints methodically"
     },
     {
       "id": 98,
       "speaker": "RUFUS",
-      "text": "And the guide says, for more information, please visit the gift shop.",
+      "text": "Enhancement that recovers the syllable but flattens the beat has improved the audio and broken the joke simultaneously.",
       "mood": "dry_wit",
-      "reason": "Rufus delivers a deadpan punchline directly answering Jamie's setup"
+      "reason": "Rufus nails the paradox in one deadpan clause"
     },
     {
       "id": 99,
       "speaker": "JAMIE",
-      "text": "Approximately.",
-      "mood": "amused",
-      "reason": "Jamie's single-word concession acknowledges the joke with a wry smile"
+      "text": "Which is why both have to pass on their own terms. The honest method is a blind comparison. Label the files A and B, step away, come back, play them at matched volume, and choose which preserves both the word and the pause before you check which label is which.",
+      "mood": "explainer",
+      "reason": "Jamie lays out the blind-comparison protocol with quiet precision"
     },
     {
       "id": 100,
-      "speaker": "RUFUS",
-      "text": "So what is the proposed fix?",
-      "mood": "curiosity",
-      "reason": "Rufus moves the conversation forward with a plain, interested question"
+      "speaker": "ALEX",
+      "text": "What about familiarity? You wrote the line. You already know where the funny is.",
+      "mood": "pushback",
+      "reason": "Alex spots a real flaw in the method"
     },
     {
       "id": 101,
       "speaker": "JAMIE",
-      "text": "I want to be clear before I go further that this is a hypothetical capability, conceptualized as of December 2026 according to the case framing I am working from. This is not a deployed museum system. It is a proposed application of current multimodal AI technology, specifically vision-language models —",
-      "mood": "explainer",
-      "reason": "Jamie carefully frames the hypothetical before proceeding with the case"
+      "text": "Real limitation. For higher stakes, a fresh ear runs the comparison. Someone who hasn't heard the line doesn't already know what they're listening for.",
+      "mood": "concession",
+      "reason": "Jamie grants the limitation honestly without deflecting"
     },
     {
       "id": 102,
-      "speaker": "JAMIE",
-      "text": "described in relation to OpenAI's GPT-4o documentation. Single attributed source. I am presenting it on exactly those terms.",
-      "mood": "explainer",
-      "reason": "Jamie completes the attribution; measured, precise, no shift in tone"
+      "speaker": "RUFUS",
+      "text": "Adobe does the acoustic work. The ear that hasn't heard it makes the call.",
+      "mood": "neutral",
+      "reason": "Rufus restates the division cleanly, no editorial heat"
     },
     {
       "id": 103,
-      "speaker": "ALEX",
-      "text": "Understood. So what would the workflow actually look like?",
-      "mood": "curiosity",
-      "reason": "Alex accepts the framing and immediately wants the practical detail"
+      "speaker": "JAMIE",
+      "text": "That's the division. And if that ear chooses the original, the original is what you use. Knowing the original holds up is information, not failure.",
+      "mood": "warmth",
+      "reason": "Jamie reframes the original holding up as a good outcome"
     },
     {
       "id": 104,
-      "speaker": "JAMIE",
-      "text": "A visitor carries a smartphone, or wears a camera that can capture whatever is directly in front of them. That feed goes to a vision-language model in real time. The model describes what it sees. Not a pre-written script, an actual live read of the visual content in front of the visitor at that moment.",
-      "mood": "delight",
-      "reason": "Jamie describes the live-read workflow with visible enthusiasm for the mechanism"
+      "speaker": "ALEX",
+      "text": "Do they need a subscription?",
+      "mood": "curiosity",
+      "reason": "Alex asks the practical access question directly"
     },
     {
       "id": 105,
       "speaker": "JAMIE",
-      "text": "Something like: to your left is an oil painting from the seventeenth century depicting a harbor with three distinct ships.",
-      "mood": "delight",
-      "reason": "the specific example lands as the payoff Jamie has been building toward"
+      "text": "Basic Enhance Speech is available as a web upload. Verify file size and account limits before you record because those details can change. Adjustable enhancement strength is a Premium feature, but standard processing is enough for the test.",
+      "mood": "explainer",
+      "reason": "Jamie gives the access detail with a careful caveat"
     },
     {
       "id": 106,
       "speaker": "RUFUS",
-      "text": "That is remarkably specific.",
-      "mood": "curiosity",
-      "reason": "Rufus responds to the precision with genuine interest, not scepticism"
+      "text": "And if the fan wins anyway?",
+      "mood": "dry_wit",
+      "reason": "Rufus poses the failure case with quiet comic fatalism"
     },
     {
       "id": 107,
       "speaker": "JAMIE",
-      "text": "That is the point. It is specific because the model is looking at what the visitor is looking at, not pulling from a general file. And then, because it is a conversational system rather than a recording, the visitor can ask a follow-up. What is on the far ship? Who painted this?",
-      "mood": "delight",
-      "reason": "Jamie explains why specificity matters; the follow-up questions excite her"
+      "text": "Then the fan wins and you find a quieter room. The tool is a comparison method that is honest about its own limits, not a guarantee. The proposed exercise is our application of Adobe's documentation. Evergreen technique, not a new launch.",
+      "mood": "warmth",
+      "reason": "Jamie accepts the limit gracefully and grounds the tool's honest scope"
     },
     {
       "id": 108,
-      "speaker": "JAMIE",
-      "text": "Why are the colors in the lower corner different from the rest?",
-      "mood": "delight",
-      "reason": "Jamie continues; each question she names is a real gain she is enjoying"
+      "speaker": "RUFUS",
+      "text": "I find it oddly moving that the whole question is whether one specific word survived a ceiling fan.",
+      "mood": "warmth",
+      "reason": "Rufus finds something genuinely touching in the smallness of the stakes"
     },
     {
       "id": 109,
       "speaker": "ALEX",
-      "text": "And the system can answer that in the moment.",
-      "mood": "curiosity",
-      "reason": "Alex tests the claim directly but without challenge; he wants to confirm"
+      "text": "That is either very specific or a surprisingly large category of problem.",
+      "mood": "amused",
+      "reason": "Alex catches the specificity and broadens it with a half-smile"
     },
     {
       "id": 110,
       "speaker": "JAMIE",
-      "text": "Within the limits of what it can accurately see and what it has been connected to in terms of a museum knowledge base. Which is exactly where the limitation becomes critical, and I will come to that.",
-      "mood": "explainer",
-      "reason": "Jamie acknowledges the limit clearly and signals she will return to it"
+      "text": "It is both. The fan stands in for every room that was not built for recording. The punchline stands in for whatever word your line was built to deliver. The comparison tells you which version actually earns it.",
+      "mood": "delight",
+      "reason": "Jamie lands the metaphor and earns her payoff fully"
     },
     {
       "id": 111,
-      "speaker": "RUFUS",
-      "text": "Can I make an observation that is only slightly irreverent?",
-      "mood": "dry_wit",
-      "reason": "Rufus requests permission with self-conscious understatement"
+      "speaker": "ALEX",
+      "text": "That's Jamie's AI transformation.",
+      "mood": "warmth",
+      "reason": "Alex closes the feature with quiet affection for it"
     },
     {
       "id": 112,
-      "speaker": "JAMIE",
-      "text": "You can try.",
-      "mood": "amused",
-      "reason": "Jamie's reply is a light challenge; she is happy to be entertained"
+      "speaker": "ALEX",
+      "text": "Alright. We opened by asking what an average ChatGPT Plus subscriber can actually do now that they couldn't do yesterday. Here's the honest answer.",
+      "mood": "neutral",
+      "reason": "Alex pivots to recap with straightforward signposting"
     },
     {
       "id": 113,
-      "speaker": "RUFUS",
-      "text": "This is essentially giving the visitor a companion who is both deeply knowledgeable about art history and legally required to describe everything in the room.",
-      "mood": "dry_wit",
-      "reason": "Rufus delivers a precise, straight-faced characterisation as his observation"
+      "speaker": "JAMIE",
+      "text": "The question I'd leave people with is actually practical. Before you connect Dots to anything — calendar, password manager, any app — spend two minutes in the Activity view first. Just to understand what the interface looks like before there's anything in it. Because making that decision from a standing start —",
+      "mood": "explainer",
+      "reason": "Jamie gives the practical takeaway with considered urgency"
     },
     {
       "id": 114,
       "speaker": "JAMIE",
-      "text": "That is not irreverent, that is actually a fair characterization.",
-      "mood": "warmth",
-      "reason": "Jamie accepts the framing; the affection in the concession is genuine"
+      "text": "with a list of things it's already done, is a worse position than making it in advance.",
+      "mood": "concern",
+      "reason": "Jamie completes the thought; the consequence of not checking lands seriously"
     },
     {
       "id": 115,
-      "speaker": "ALEX",
-      "text": "I want to push on the before-state more, because I think it is easy to underestimate how significant the gap is. What does the current audio tour experience actually involve for someone who cannot see the work?",
-      "mood": "curiosity",
-      "reason": "Alex slows the room down with a sincere question about lived experience"
+      "speaker": "RUFUS",
+      "text": "And on the infrastructure story — the permitting bill is worth following because the implementation details will matter more than the passage. The cost-sharing language is in there. How it gets enforced, and whether cloud providers absorb or pass on those costs, is a story that will develop over months, not days.",
+      "mood": "explainer",
+      "reason": "Rufus flags enforcement as the real story with measured forward-looking tone"
     },
     {
       "id": 116,
       "speaker": "JAMIE",
-      "text": "The traditional guide is recorded in advance, often by the museum or a voice actor, and it covers what the curator decided was most important about each piece. It describes what the institution wants you to know. It runs at a fixed pace. It cannot slow down when you need more time.",
-      "mood": "explainer",
-      "reason": "Jamie describes the before-state methodically; this is information, not performance"
+      "text": "Thanks for spending part of your day with us.",
+      "mood": "warmth",
+      "reason": "Jamie closes with simple, sincere thanks"
     },
     {
       "id": 117,
-      "speaker": "JAMIE",
-      "text": "It cannot answer the question you just thought of. It cannot tell you that the thing you are accidentally facing right now is actually the more interesting work in the room.",
-      "mood": "concern",
-      "reason": "Jamie names real exclusions; the stakes quietly enter the room"
+      "speaker": "ALEX",
+      "text": "The AI Edge. We'll be back.",
+      "mood": "neutral",
+      "reason": "Alex delivers the sign-off clean"
     },
     {
       "id": 118,
       "speaker": "JAMIE",
-      "text": "It is a one-size script delivered to everyone regardless of their interests, their background, or what just caught their attention.",
-      "mood": "concern",
-      "reason": "Jamie completes the picture of the gap; the seriousness holds"
+      "text": "Okay. My feature today, and I want to be specific about the setting before I explain what surprised me.",
+      "mood": "delight",
+      "reason": "Jamie is visibly keen to share her discovery and sets the scene with energy"
     },
     {
       "id": 119,
-      "speaker": "RUFUS",
-      "text": "One-size-fits-all, except it fits nobody perfectly.",
-      "mood": "dry_wit",
-      "reason": "Rufus distils the point in one precise, quietly wry line"
+      "speaker": "ALEX",
+      "text": "And that's just the setup cost before any actual work begins.",
+      "mood": "curiosity",
+      "reason": "Alex registers the hidden cost with genuine surprise"
     },
     {
       "id": 120,
       "speaker": "JAMIE",
-      "text": "That is the right frame. And the gap between what the script provides and what a sighted visitor can gather just by looking around and asking a companion is significant. This proposed workflow is an attempt to close that gap.",
-      "mood": "explainer",
-      "reason": "Closing Rufus's frame and pivoting to the solution with quiet purpose."
+      "text": "Hours of it. And it's not glamorous work, so it falls to whoever's newest or least senior. The irony being that it's actually quite consequential — because if the brief is wrong, the campaign brief is wrong, and you don't discover that until two weeks later.",
+      "mood": "concern",
+      "reason": "Quiet weight lands on 'you don't discover that until two weeks later.'"
     },
     {
       "id": 121,
-      "speaker": "ALEX",
-      "text": "So the human role in this workflow, what does that look like? Because I assume it is not just the visitor and the model and nothing else.",
+      "speaker": "RUFUS",
+      "text": "I'm going to ask the obvious question here, because I want to make sure I understand. What's the AI doing differently?",
       "mood": "curiosity",
-      "reason": "Genuinely probing the human layer before Jamie has explained it."
+      "reason": "Rufus genuinely needs the mechanism clarified before going further."
     },
     {
       "id": 122,
       "speaker": "JAMIE",
-      "text": "This is the part I want to spend real time on, because it is where the safety architecture lives. The model's visual interpretation needs to be grounded in a curated knowledge base that the museum builds and maintains. The reason is hallucination. A vision-language model can describe what it sees —",
+      "text": "So what this agency has started doing — and this is a real operational shift, not a hypothetical — is using a model with document processing to ingest the client materials and generate a first draft of the internal brief automatically. The account manager reviews it, corrects it, adds judgment calls the model can't make.",
       "mood": "explainer",
-      "reason": "Jamie signals this is the serious part; measured, deliberate setup."
+      "reason": "Jamie lays out the operational shift precisely and without embellishment."
     },
     {
       "id": 123,
       "speaker": "JAMIE",
-      "text": "but it can also generate plausible-sounding details that are not actually present in the artwork. For a sighted visitor, that is a nuisance. For a blind visitor who has no independent visual check, it is a genuine safety risk.",
-      "mood": "concern",
-      "reason": "The blind visitor safety risk lands as a genuine stake, not abstract."
+      "text": "But the extraction work — pulling the relevant constraints and preferences from a 40-page brand document — that's the part that disappears.",
+      "mood": "delight",
+      "reason": "Jamie lands the specific payoff — the extraction work simply disappears."
     },
     {
       "id": 124,
       "speaker": "RUFUS",
-      "text": "The model could confidently describe a detail that does not exist.",
-      "mood": "disbelief",
-      "reason": "Rufus states the alarming implication plainly, letting it settle."
+      "text": "How long does the extraction used to take versus now?",
+      "mood": "curiosity",
+      "reason": "Rufus wants the concrete number before drawing any conclusion."
     },
     {
       "id": 125,
       "speaker": "JAMIE",
-      "text": "It could. So the proposed design requires a human-in-the-loop curation layer. Museum staff, conservators, art historians, people with actual domain knowledge, build and verify the knowledge base the model draws on. The model's visual descriptions are generated in real time, but the factual grounding they connect to is human-vetted.",
-      "mood": "explainer",
-      "reason": "Jamie lays out the curation architecture with careful, grounded detail."
+      "text": "Anecdotally, they're describing it as going from three to four hours down to under an hour for the review step. Which, at an agency billing by the hour, has an immediate financial implication.",
+      "mood": "warmth",
+      "reason": "Jamie shares a real finding; the financial implication lands as genuine discovery."
     },
     {
       "id": 126,
       "speaker": "ALEX",
-      "text": "So the model handles the live visual interpretation and the humans handle the accuracy layer underneath it.",
-      "mood": "curiosity",
-      "reason": "Alex tests his own understanding aloud, checking he has followed correctly."
+      "text": "Wait — does that mean the client is billed less? Or does the agency just keep the margin?",
+      "mood": "pushback",
+      "reason": "Alex spots the gap between efficiency and benefit immediately."
     },
     {
       "id": 127,
       "speaker": "JAMIE",
-      "text": "That is the division. The model sees what is in front of the visitor right now. The curated base provides what is reliably known about that work. And where those two things do not cleanly connect, the system should acknowledge uncertainty rather than fill the gap with something plausible-sounding.",
+      "text": "That's the question, isn't it. And honestly, it's probably different in every agency. Some are absorbing the efficiency as margin. Some are using it to take on more clients with the same headcount. A few are exploring whether this means they can offer faster onboarding as a differentiator.",
       "mood": "explainer",
-      "reason": "Jamie confirms the division and adds the harder design requirement clearly."
+      "reason": "Jamie maps three distinct real outcomes without picking a winner."
     },
     {
       "id": 128,
       "speaker": "RUFUS",
-      "text": "That is a harder design problem than it looks.",
-      "mood": "dry_wit",
-      "reason": "Rufus's quiet understatement lands on the design complexity without fanfare."
+      "text": "That last one is interesting. Because if your onboarding is measurably faster than a competitor's, that's not an internal efficiency story — it's a sales story.",
+      "mood": "delight",
+      "reason": "Rufus catches the competitive angle and is visibly keen on it."
     },
     {
       "id": 129,
       "speaker": "JAMIE",
-      "text": "It is. And accuracy may still vary. The limitation is explicit in this framing. Hallucination is a documented risk and it does not disappear because there is a knowledge base underneath the model. It is managed, not eliminated.",
-      "mood": "concern",
-      "reason": "Jamie insists the risk is managed not removed; a sober correction of optimism."
+      "text": "Exactly. And that's the shift I find genuinely surprising. Because when most people talk about AI in creative services, they're talking about generating copy or producing images. The unsexy version — which is actually where a lot of the operational leverage is — is in the information processing that happens before the creative work starts.",
+      "mood": "warmth",
+      "reason": "Jamie's genuine surprise at the unsexy truth earns a sincere settled tone."
     },
     {
       "id": 130,
       "speaker": "ALEX",
-      "text": "I want to ask about the measurement side, because you mentioned evaluation. What would actually be tested if this were deployed?",
+      "text": "So the brief-writing is just the visible part. What else is in this category?",
       "mood": "curiosity",
-      "reason": "Alex shifts angle to measurement, following a thread Jamie introduced earlier."
+      "reason": "Alex follows the thread and wants the fuller map."
     },
     {
       "id": 131,
       "speaker": "JAMIE",
-      "text": "The proposed evaluation would look at two things: user satisfaction and what they called object-understanding depth, meaning how much the visitor actually came away knowing about a specific work compared to what they would have learned from a traditional guide. Both of those would be compared against the standard audio tour experience.",
+      "text": "Competitive analysis summaries. Status reports from multiple project management tools. Contract extraction — pulling the specific obligations from a client contract into a checklist. All of this is work that someone was doing manually, that is genuinely well-suited to document processing, and that is not the work people got into marketing to do.",
       "mood": "explainer",
-      "reason": "Jamie describes proposed evaluation criteria with precise, careful language."
+      "reason": "Jamie lists concrete examples; the closing observation carries quiet relief."
     },
     {
       "id": 132,
-      "speaker": "JAMIE",
-      "text": "This is proposed measurement, not completed research. No outcomes to report.",
-      "mood": "neutral",
-      "reason": "A deliberate, calm caveat: proposed, not completed."
+      "speaker": "RUFUS",
+      "text": "I want to flag a caveat, because I think it's real and not just obligatory. The brief review step — the account manager checking the AI's output — that only works if the account manager actually reads it critically rather than approving it because it looks complete.",
+      "mood": "concern",
+      "reason": "Rufus raises the rubber-stamp risk as a real, not performative, warning."
     },
     {
       "id": 133,
-      "speaker": "RUFUS",
-      "text": "So we do not know yet whether it works better.",
-      "mood": "pushback",
-      "reason": "Rufus presses the absence of evidence directly and without softening."
+      "speaker": "JAMIE",
+      "text": "That is the central challenge. And it's not unique to this use case. It's the challenge of working with AI output at any level of complexity. The model can produce something that is well-formatted and confident and partially wrong. And a tired account manager on a Thursday afternoon might not catch it.",
+      "mood": "concern",
+      "reason": "Jamie sharpens the risk with a specific human scenario — tired reviewer, wrong brief."
     },
     {
       "id": 134,
-      "speaker": "JAMIE",
-      "text": "We know the problem is real, we know the technology is capable of the core tasks involved, and we know there are legitimate risks that require institutional investment to manage. That is where this sits as of December 2026.",
-      "mood": "explainer",
-      "reason": "Jamie holds the honest middle ground: real problem, real capability, real limits."
+      "speaker": "ALEX",
+      "text": "So the efficiency gain depends on the quality of the review.",
+      "mood": "neutral",
+      "reason": "Alex distills the logic cleanly, no rhetorical edge needed."
     },
     {
       "id": 135,
-      "speaker": "ALEX",
-      "text": "That feels like the honest version of the story.",
-      "mood": "warmth",
-      "reason": "Alex affirms Jamie's honesty with quiet appreciation, not celebration."
+      "speaker": "JAMIE",
+      "text": "Which depends on the person doing it having enough context to know what a wrong brief looks like. And that's actually an argument for not removing the most junior people from this process entirely —",
+      "mood": "curiosity",
+      "reason": "Jamie opens an unexpected implication, following her own thought."
     },
     {
       "id": 136,
-      "speaker": "RUFUS",
-      "text": "Can I say the thing that I find quietly moving about this?",
+      "speaker": "JAMIE",
+      "text": "because the act of doing the extraction manually is how they learned what a good brief looks like in the first place.",
       "mood": "warmth",
-      "reason": "Rufus asks permission to be moved; unexpected and genuine."
+      "reason": "The realisation about junior learning lands with quiet conviction."
     },
     {
       "id": 137,
-      "speaker": "JAMIE",
-      "text": "I genuinely was not expecting that sentence from you.",
-      "mood": "amused",
-      "reason": "Jamie's surprise at Rufus's sincerity is fond, not mocking."
+      "speaker": "RUFUS",
+      "text": "That's the part I'd want any agency leader to sit with. If you automate the learning process, you may be producing account managers who can review briefs but have never had to construct one from scratch.",
+      "mood": "concern",
+      "reason": "Rufus names the generational skills gap as a genuine risk worth sitting with."
     },
     {
       "id": 138,
-      "speaker": "RUFUS",
-      "text": "I contain multitudes. The thing is, every sighted person in a museum already has this. They look around, they notice something, they read a placard, they ask a companion. The experience is naturally interactive. This is a proposal to give someone who cannot see that same quality of spontaneous curiosity. Not a fixed path.",
-      "mood": "warmth",
-      "reason": "Rufus articulates the human value of spontaneous curiosity with real feeling."
+      "speaker": "JAMIE",
+      "text": "Which is a real tension. And I don't think there's a clean answer. The practical payoff is that this category of work — document ingestion, extraction, translation into internal formats — is available now to any team with a document-processing model and existing templates.",
+      "mood": "explainer",
+      "reason": "Jamie pivots to practical availability; tone steadies after the tension."
     },
     {
       "id": 139,
-      "speaker": "RUFUS",
-      "text": "Just —",
-      "mood": "warmth",
-      "reason": "The pause before the final thought holds the emotional weight quietly."
+      "speaker": "JAMIE",
+      "text": "The question of how you train people alongside that automation is one that organizations are going to have to answer for themselves.",
+      "mood": "neutral",
+      "reason": "Jamie closes the tension honestly — no clean answer, just the real question."
     },
     {
       "id": 140,
-      "speaker": "RUFUS",
-      "text": "I wonder about this, let me ask.",
-      "mood": "warmth",
-      "reason": "The simple phrase lands as the whole point, delivered with stillness."
+      "speaker": "ALEX",
+      "text": "What's the starting point for a team that wants to try this?",
+      "mood": "curiosity",
+      "reason": "Alex wants the concrete first step, not the theory."
     },
     {
       "id": 141,
       "speaker": "JAMIE",
-      "text": "That is the right way to describe what is at stake. And it is why the hallucination risk matters so much specifically in this context. Because the spontaneous question deserves an accurate answer, not a confident-sounding approximation.",
-      "mood": "concern",
-      "reason": "Jamie returns the warmth but redirects to why accuracy matters so much here."
+      "text": "Pick the most tedious document translation task you have — the thing that's clearly information processing rather than creative judgment — and try it on a single real example. See how much review the output needs. That tells you whether your existing templates are precise enough to guide the model —",
+      "mood": "explainer",
+      "reason": "Jamie gives a specific, actionable starting point with calm authority."
     },
     {
       "id": 142,
-      "speaker": "ALEX",
-      "text": "Where does someone start if they want to understand what this would actually feel like?",
-      "mood": "curiosity",
-      "reason": "Alex moves toward the practical, inviting listeners to find a starting point."
+      "speaker": "JAMIE",
+      "text": "and whether your team is equipped to catch what it gets wrong.",
+      "mood": "warmth",
+      "reason": "The closing condition lands as honest care for the team doing the work."
     },
     {
       "id": 143,
-      "speaker": "JAMIE",
-      "text": "The concrete first step available right now is to open any multimodal chat app with vision capability, point your camera at something genuinely complex, a cluttered room, a detailed illustration, an old photograph, and ask for a description. Then ask a follow-up question about a specific detail.",
-      "mood": "explainer",
-      "reason": "Jamie gives a concrete, usable first step with genuine enthusiasm for trying it."
+      "speaker": "RUFUS",
+      "text": "That's a more honest entry point than 'deploy an AI workflow.' And a better one.",
+      "mood": "dry_wit",
+      "reason": "Rufus's approval is genuine but delivered with characteristic understatement."
     },
     {
       "id": 144,
-      "speaker": "JAMIE",
-      "text": "What you are testing is exactly the interaction pattern this workflow proposes. You will also quickly find the edges where the model guesses rather than knows.",
-      "mood": "explainer",
-      "reason": "Jamie clarifies the test's purpose and its honest limits"
+      "speaker": "ALEX",
+      "text": "Today’s question for you: Which AI change are you most concerned about: background automation or infrastructure costs?",
+      "mood": "curiosity",
+      "reason": "Alex opens a genuine listener question, inviting reflection"
     },
     {
       "id": 145,
       "speaker": "RUFUS",
-      "text": "So you are testing the technology and the limitation at the same time.",
-      "mood": "curiosity",
-      "reason": "Rufus sharpens the implication, testing whether he has understood correctly"
+      "text": "A quick final note: today’s episode was brought to you by The Ledger—decision-grade AI signal for people who cannot afford to be late.",
+      "mood": "neutral",
+      "reason": "Sponsor read delivered sincerely, clean and unadorned"
     },
     {
       "id": 146,
-      "speaker": "JAMIE",
-      "text": "At the same time. That is the most honest version of the experiment. Access to the vision APIs that would underpin this is available to developers now, but integrating them with a museum's collection database to avoid hallucinations is a substantial institutional project. This is not something a museum implements on a weekend.",
-      "mood": "explainer",
-      "reason": "Jamie confirms then introduces the real institutional obstacle"
+      "speaker": "ALEX",
+      "text": "What changed. Who wins. What you do next. That’s The AI Edge.",
+      "mood": "neutral",
+      "reason": "Show tagline stated plainly as a closing statement"
     },
     {
       "id": 147,
       "speaker": "ALEX",
-      "text": "The technology is accessible. The deployment is not trivial.",
-      "mood": "neutral",
-      "reason": "Alex lands the distinction plainly, no colour needed"
-    },
-    {
-      "id": 148,
-      "speaker": "JAMIE",
-      "text": "Right. And that gap between what is technically possible and what is institutionally ready is where this proposal currently lives. The case is conceptualized as of December 2026. OpenAI's GPT-4o documentation is the single attributed source. No deployed system, no measured outcomes, no independent verification of this specific application.",
-      "mood": "explainer",
-      "reason": "Jamie states the evidential ceiling clearly and without drama"
-    },
-    {
-      "id": 149,
-      "speaker": "RUFUS",
-      "text": "So the visitor with the question is still waiting.",
-      "mood": "dry_wit",
-      "reason": "Rufus reduces the gap to one quiet human image"
-    },
-    {
-      "id": 150,
-      "speaker": "JAMIE",
-      "text": "Still waiting. But the question itself is now a design requirement rather than a gap that gets quietly accepted. Someone standing in front of a seventeenth-century harbor scene with three ships and a detail they just noticed in the lower corner, that person's curiosity is the whole problem the proposal is trying to solve.",
-      "mood": "warmth",
-      "reason": "Jamie grounds the design problem in a specific person's curiosity"
-    },
-    {
-      "id": 151,
-      "speaker": "JAMIE",
-      "text": "Getting that right, accurately, without filling the gaps with invention, is what makes it worth the institutional effort.",
-      "mood": "warmth",
-      "reason": "Jamie names what makes the effort worthwhile, sincerely"
-    },
-    {
-      "id": 152,
-      "speaker": "ALEX",
-      "text": "And the brochure stays in your pocket.",
-      "mood": "amused",
-      "reason": "Alex lands the callback with quiet satisfaction"
-    },
-    {
-      "id": 153,
-      "speaker": "RUFUS",
-      "text": "Where it belongs.",
-      "mood": "dry_wit",
-      "reason": "Rufus echoes the verdict with composed understatement"
-    },
-    {
-      "id": 154,
-      "speaker": "JAMIE",
-      "text": "Where it always belonged.",
-      "mood": "warmth",
-      "reason": "Jamie closes the loop with gentle finality"
-    },
-    {
-      "id": 155,
-      "speaker": "ALEX",
-      "text": "That's Jamie's AI transformation.",
-      "mood": "neutral",
-      "reason": "Alex marks the transition cleanly, no extra colour"
-    },
-    {
-      "id": 156,
-      "speaker": "ALEX",
-      "text": "We opened with parents filing a federal class-action to force Gemini out of K-12 classrooms. So what actually changed today, who wins, and what do you do next?",
-      "mood": "curiosity",
-      "reason": "Alex opens the recap segment with a direct structural question"
-    },
-    {
-      "id": 157,
-      "speaker": "JAMIE",
-      "text": "What changed: the parental opposition to AI in classrooms went from opinion to legal filing. That's a different kind of pressure on school districts.",
-      "mood": "explainer",
-      "reason": "Jamie states the precise legal shift without editorialising"
-    },
-    {
-      "id": 158,
-      "speaker": "RUFUS",
-      "text": "Who's affected: every school administrator currently running an AI tool in classrooms just watched the first federal class-action land. Even without a ruling, that changes the risk calculus.",
-      "mood": "concern",
-      "reason": "Rufus names the immediate consequence for school administrators"
-    },
-    {
-      "id": 159,
-      "speaker": "ALEX",
-      "text": "What to watch: whether the judge grants a preliminary injunction, and whether similar filings appear in other states. If this is the first of many, we're looking at a genuinely contested legal landscape for educational AI. If it stays isolated, it's a significant precedent attempt that gets absorbed quietly.",
-      "mood": "curiosity",
-      "reason": "Alex maps the two possible trajectories, still genuinely uncertain"
-    },
-    {
-      "id": 160,
-      "speaker": "JAMIE",
-      "text": "The honest uncertainty: the case is in its initial filing stage. We don't know what the specific examples of harm are, we don't know the judge's timeline, and we don't know how Google will respond. The lawsuit is real. The outcome is entirely open.",
-      "mood": "explainer",
-      "reason": "Jamie itemises what remains unknown with measured honesty"
-    },
-    {
-      "id": 161,
-      "speaker": "ALEX",
-      "text": "For the broader day: the OpenAI-AWS story and the Anthropic Frontier Academy story are both trying to solve the same problem from different angles — getting AI from announcement into actual enterprise production. One is deploying its own people, one is training an ecosystem. We'll see which model the market validates.",
-      "mood": "curiosity",
-      "reason": "Alex notices the shared underlying problem across both stories"
-    },
-    {
-      "id": 162,
-      "speaker": "RUFUS",
-      "text": "My prediction: the distributed model wins the volume game. You cannot staff every enterprise deployment from one company's engineering team. If the Frontier Academy graduates are competent, that scales.",
-      "mood": "dry_wit",
-      "reason": "Rufus delivers a confident prediction with composed authority"
-    },
-    {
-      "id": 163,
-      "speaker": "JAMIE",
-      "text": "If. Big if.",
-      "mood": "pushback",
-      "reason": "Jamie punctures the confidence with a single pointed word"
-    },
-    {
-      "id": 164,
-      "speaker": "RUFUS",
-      "text": "Noted with characteristic precision.",
-      "mood": "amused",
-      "reason": "Rufus accepts the correction with dry self-awareness"
-    },
-    {
-      "id": 165,
-      "speaker": "ALEX",
-      "text": "Right, Jamie has been looking at something specific. Set it up.",
-      "mood": "neutral",
-      "reason": "Alex hands to Jamie straightforwardly"
-    },
-    {
-      "id": 166,
-      "speaker": "JAMIE",
-      "text": "Okay. Picture the finance department at a mid-sized hospital system. Twelve people, responsible for processing invoices from hundreds of medical suppliers. Their problem: each supplier sends invoices in a completely different format. Different fields in different places, different line-item descriptions for the same product, some PDFs, some scanned paper —",
-      "mood": "delight",
-      "reason": "Jamie is visibly keen to share the scenario she has found"
-    },
-    {
-      "id": 167,
-      "speaker": "JAMIE",
-      "text": "some XML files the accountants can't read without IT help.",
-      "mood": "delight",
-      "reason": "Jamie continues the setup with evident relish at the detail"
-    },
-    {
-      "id": 168,
-      "speaker": "RUFUS",
-      "text": "The kind of operation where someone has built an extremely elaborate spreadsheet that is now held together by institutional memory and one person named Carol.",
-      "mood": "dry_wit",
-      "reason": "Rufus delivers a precise, deadpan observation about Carol."
-    },
-    {
-      "id": 169,
-      "speaker": "JAMIE",
-      "text": "Exactly Carol. Very accurate. What one of these health systems did — and this is the actual story — is they deployed a document-processing AI to ingest incoming invoices regardless of format, extract the relevant fields, flag discrepancies against purchase orders, and route exceptions to a human reviewer.",
-      "mood": "delight",
-      "reason": "Jamie confirms the Carol detail and pivots to the actual useful discovery."
-    },
-    {
-      "id": 170,
-      "speaker": "ALEX",
-      "text": "So not replacing the humans. Triaging the work.",
-      "mood": "curiosity",
-      "reason": "Alex tests his own framing, genuinely checking if he has it right."
-    },
-    {
-      "id": 171,
-      "speaker": "JAMIE",
-      "text": "That's the right frame. The AI handles the ones it's confident about. The ones with mismatches, missing data, or anything outside its training distribution — those go to a person.",
-      "mood": "explainer",
-      "reason": "Jamie affirms and adds the precise mechanic of exception routing."
-    },
-    {
-      "id": 172,
-      "speaker": "ALEX",
-      "text": "What was the before and after?",
-      "mood": "curiosity",
-      "reason": "Alex wants the concrete before-and-after evidence."
-    },
-    {
-      "id": 173,
-      "speaker": "JAMIE",
-      "text": "Before: processing time per invoice averaged several minutes of human attention, plus a backlog that pushed payment timelines out. After deployment, the team is reviewing exceptions rather than processing everything. Volume throughput went up. Payment timelines shortened. The staff are spending their time on the genuinely ambiguous cases rather than the routine ones.",
-      "mood": "explainer",
-      "reason": "Jamie lays out the measurable outcomes with calm, specific detail."
-    },
-    {
-      "id": 174,
-      "speaker": "RUFUS",
-      "text": "What happened to the staff? Because \"volume throughput went up and the team is reviewing exceptions\" can mean: team is now doing more interesting work. Or it can mean: team is now smaller.",
-      "mood": "pushback",
-      "reason": "Rufus surfaces the ambiguity in the efficiency claim — smaller team or not?"
-    },
-    {
-      "id": 175,
-      "speaker": "JAMIE",
-      "text": "That's the right challenge. In this case, the team stayed the same size — the capacity gain was absorbed by growth in invoice volume as the system expanded. But Rufus, you're right that this is not a universal outcome. The honest answer is that in a stable-volume environment —",
-      "mood": "concession",
-      "reason": "Jamie grants the challenge is fair before giving the honest qualified answer."
-    },
-    {
-      "id": 176,
-      "speaker": "JAMIE",
-      "text": "the same efficiency gain could be used to reduce headcount. That decision is made by the organization, not by the AI.",
-      "mood": "concern",
-      "reason": "Jamie names the real workforce consequence in a stable-volume environment."
-    },
-    {
-      "id": 177,
-      "speaker": "RUFUS",
-      "text": "The AI doesn't restructure departments. CFOs do.",
-      "mood": "dry_wit",
-      "reason": "Rufus lands a precise, quiet line about where restructuring decisions actually live."
-    },
-    {
-      "id": 178,
-      "speaker": "JAMIE",
-      "text": "Yes. And that's worth being clear about.",
-      "mood": "warmth",
-      "reason": "Jamie affirms the point with quiet sincerity, not deflection."
-    },
-    {
-      "id": 179,
-      "speaker": "ALEX",
-      "text": "What does Carol think about all of this?",
-      "mood": "amused",
-      "reason": "Alex brings Carol back as a playful but pointed human question."
-    },
-    {
-      "id": 180,
-      "speaker": "JAMIE",
-      "text": "I mean, hypothetically, Carol probably has very mixed feelings. On one hand, the pile on her desk is smaller. On the other hand, the thing that made her irreplaceable — knowing the quirks of every supplier's format — is now partly encoded in a model.",
-      "mood": "warmth",
-      "reason": "Jamie gives Carol genuine empathy — the pile is smaller but her value is encoded."
-    },
-    {
-      "id": 181,
-      "speaker": "RUFUS",
-      "text": "Her expertise trained the system, in a sense.",
-      "mood": "curiosity",
-      "reason": "Rufus notices the irony that Carol's knowledge trained its own replacement."
-    },
-    {
-      "id": 182,
-      "speaker": "JAMIE",
-      "text": "Which is a genuinely complicated position to be in. The practical takeaway from this, for anyone running a similar operation: the value of this kind of deployment is not in the technology announcement. It's in the exception-handling design. What does the AI flag? Who reviews it? What happens when it's wrong?",
-      "mood": "explainer",
-      "reason": "Jamie pivots to the practical design questions that determine the outcome."
-    },
-    {
-      "id": 183,
-      "speaker": "JAMIE",
-      "text": "Those decisions determine whether this makes the team better or just faster at a thing that was already breaking.",
-      "mood": "concern",
-      "reason": "Jamie sharpens the stakes: better team or just faster at something breaking."
-    },
-    {
-      "id": 184,
-      "speaker": "ALEX",
-      "text": "The AI is as good as what you ask it to escalate.",
-      "mood": "curiosity",
-      "reason": "Alex distills the principle and checks his own read against Jamie's."
-    },
-    {
-      "id": 185,
-      "speaker": "JAMIE",
-      "text": "Exactly that.",
-      "mood": "warmth",
-      "reason": "Jamie confirms Alex has landed the right frame."
-    },
-    {
-      "id": 186,
-      "speaker": "RUFUS",
-      "text": "And presumably if you train it on bad data — if the original invoices had systematic errors that nobody caught — the model learns the errors too.",
-      "mood": "pushback",
-      "reason": "Rufus raises the bad-training-data risk as a logical extension of the design concern."
-    },
-    {
-      "id": 187,
-      "speaker": "JAMIE",
-      "text": "That is the number one implementation failure mode. Garbage in, confident garbage out. The model doesn't know it's learned a bad habit. It just processes.",
-      "mood": "explainer",
-      "reason": "Jamie names it the number-one failure mode with calm, direct authority."
-    },
-    {
-      "id": 188,
-      "speaker": "ALEX",
-      "text": "So what does someone do if they're being asked to evaluate this kind of tool for their own department?",
-      "mood": "curiosity",
-      "reason": "Alex asks for the actionable listener takeaway."
-    },
-    {
-      "id": 189,
-      "speaker": "JAMIE",
-      "text": "First question: what are you asking it to handle, and what are you asking it to escalate? If that answer is \"everything routine, nothing complicated\" — that's good. If the answer is \"it handles everything and we review samples\" — push back on the sampling strategy. Second question: how was it trained —",
-      "mood": "explainer",
-      "reason": "Jamie works through the first two evaluation questions methodically."
-    },
-    {
-      "id": 190,
-      "speaker": "JAMIE",
-      "text": "and on whose historical data? Third: what does failure look like? Not in a catastrophic way, but in a Tuesday afternoon way. An invoice that gets misparsed, a payment that goes to the wrong account. Walk through the mundane failure scenario before you sign anything.",
-      "mood": "concern",
-      "reason": "Jamie names the mundane failure scenario — Tuesday-afternoon stakes, not catastrophe."
-    },
-    {
-      "id": 191,
-      "speaker": "RUFUS",
-      "text": "The Carol question.",
-      "mood": "dry_wit",
-      "reason": "Rufus condenses the whole framework into the Carol question with quiet wit."
-    },
-    {
-      "id": 192,
-      "speaker": "JAMIE",
-      "text": "What?",
-      "mood": "curiosity",
-      "reason": "Jamie genuinely hasn't followed Rufus's shorthand"
-    },
-    {
-      "id": 193,
-      "speaker": "RUFUS",
-      "text": "You should always ask: what happens to Carol? Not because the answer is always bad. But because if the organization hasn't thought about it, that's information.",
-      "mood": "explainer",
-      "reason": "Rufus unpacks the Carol framing with calm precision"
-    },
-    {
-      "id": 194,
-      "speaker": "JAMIE",
-      "text": "That's genuinely good advice. Add it to the list.",
-      "mood": "warmth",
-      "reason": "Jamie sincerely receives useful advice from a friend"
-    },
-    {
-      "id": 195,
-      "speaker": "ALEX",
-      "text": "The AI Edge. Where Rufus occasionally says the most useful thing of the day.",
-      "mood": "amused",
-      "reason": "Alex teases Rufus's moment of usefulness with affection"
-    },
-    {
-      "id": 196,
-      "speaker": "RUFUS",
-      "text": "Occasionally. I ration it.",
-      "mood": "dry_wit",
-      "reason": "Rufus deflects the compliment with composed self-deprecation"
-    },
-    {
-      "id": 197,
-      "speaker": "ALEX",
-      "text": "Today’s question for you: U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms: what actually changes, who benefits, and what remains uncertain?",
-      "mood": "neutral",
-      "reason": "Alex delivers the audience question as a straight handoff"
-    },
-    {
-      "id": 198,
-      "speaker": "JAMIE",
-      "text": "A quick final note: today’s episode was brought to you by The Ledger—decision-grade AI signal for people who cannot afford to be late.",
-      "mood": "neutral",
-      "reason": "Jamie reads sponsor copy cleanly"
-    },
-    {
-      "id": 199,
-      "speaker": "ALEX",
-      "text": "What changed. Who wins. What you do next. That’s The AI Edge.",
-      "mood": "neutral",
-      "reason": "Alex delivers the show sign-off line"
-    },
-    {
-      "id": 200,
-      "speaker": "ALEX",
       "text": "Follow The AI Edge now. Join us next episode for what changes next.",
-      "mood": "neutral",
-      "reason": "Alex delivers the follow invitation"
+      "mood": "warmth",
+      "reason": "Final invitation to return carries quiet affection for the audience"
     }
   ],
   "issues": [],
-  "requested_calls": 9,
+  "requested_calls": 7,
   "attempts": [
     {
       "start": 0,
@@ -1664,18 +1361,6 @@
     },
     {
       "start": 144,
-      "attempt": 1,
-      "provider": "primary",
-      "missing_ids": []
-    },
-    {
-      "start": 168,
-      "attempt": 1,
-      "provider": "primary",
-      "missing_ids": []
-    },
-    {
-      "start": 192,
       "attempt": 1,
       "provider": "primary",
       "missing_ids": []

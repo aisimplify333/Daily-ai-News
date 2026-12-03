@@ -1,55 +1,50 @@
 {
   "version": "v3.3-grounded-top-ai-events-no-sector-quota",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "selection_rule": "rank all AI stories by importance, authority, receipts, conflict, human stakes, recency, and seven-episode editorial freshness; repeated leads stay available as supporting stories",
   "editorial_freshness": {
     "changed": false,
     "lookback_episodes": 7,
-    "previous_lead_actor": "Anthropic",
-    "previous_argument_family": "models",
-    "original_lead": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
-    "selected_lead": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+    "previous_lead_actor": "Google",
+    "previous_argument_family": "policy",
+    "original_lead": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
+    "selected_lead": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
     "candidates": [
       {
-        "headline": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
+        "headline": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
         "score": 100.0,
-        "actor": "Google",
-        "argument_family": "policy",
+        "actor": "OpenAI",
+        "argument_family": "consumer",
         "penalties": []
       },
       {
-        "headline": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
-        "score": 72.0,
-        "actor": "OpenAI",
+        "headline": "AP reports Congress passed a sweeping permitting overhaul that affects data-center power costs",
+        "score": 90.0,
+        "actor": "",
         "argument_family": "models",
-        "penalties": [
-          "same argument family as previous episode"
-        ]
+        "penalties": []
       },
       {
-        "headline": "CrowdStrike and NVIDIA expand partnership to secure AI agents at the hardware level",
+        "headline": "OpenAI and Salesforce expand their partnership to push AI into enterprise workflows",
         "score": 70.0,
+        "actor": "OpenAI",
+        "argument_family": "money",
+        "penalties": []
+      },
+      {
+        "headline": "AP reports Jensen Huang is set for public Senate testimony as Nvidia scrutiny deepens",
+        "score": 60.0,
         "actor": "NVIDIA",
         "argument_family": "security",
         "penalties": []
       },
       {
-        "headline": "New Mexico sues xAI to block Grok from generating AI imagery of children",
-        "score": 42.0,
-        "actor": "AWS",
-        "argument_family": "models",
+        "headline": "Meta nears $10B+ deal for Google TPU capacity through Crux AI",
+        "score": 38.0,
+        "actor": "Google",
+        "argument_family": "money",
         "penalties": [
-          "same argument family as previous episode"
-        ]
-      },
-      {
-        "headline": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
-        "score": 11.0,
-        "actor": "Anthropic",
-        "argument_family": "models",
-        "penalties": [
-          "same lead actor as previous episode",
-          "same argument family as previous episode"
+          "same lead actor as previous episode"
         ]
       }
     ]
@@ -57,135 +52,224 @@
   "selected": [
     {
       "rank": 1,
-      "headline": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
-      "publisher": "The Guardian",
+      "headline": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
+      "publisher": "OpenAI",
       "top_event_score": null,
-      "story_age_hours": 3.22,
-      "source_tier": 2,
+      "story_age_hours": 31.7,
+      "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools"
+      "source_url": "https://openai.com/news/product-releases/"
     },
     {
       "rank": 2,
-      "headline": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
-      "publisher": "OpenAI",
+      "headline": "AP reports Congress passed a sweeping permitting overhaul that affects data-center power costs",
+      "publisher": "Associated Press",
       "top_event_score": null,
-      "story_age_hours": 29.86,
+      "story_age_hours": 2.65,
       "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/"
+      "source_url": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4"
     },
     {
       "rank": 3,
-      "headline": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
-      "publisher": "Anthropic",
+      "headline": "OpenAI and Salesforce expand their partnership to push AI into enterprise workflows",
+      "publisher": "OpenAI",
       "top_event_score": null,
-      "story_age_hours": 5.86,
+      "story_age_hours": 31.7,
       "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://www.anthropic.com/news/announcements"
+      "source_url": "https://openai.com/news/company-announcements/"
     },
     {
       "rank": 4,
-      "headline": "CrowdStrike and NVIDIA expand partnership to secure AI agents at the hardware level",
-      "publisher": "SecurityBrief Australia",
+      "headline": "AP reports Jensen Huang is set for public Senate testimony as Nvidia scrutiny deepens",
+      "publisher": "Associated Press",
       "top_event_score": null,
-      "story_age_hours": 3.79,
-      "source_tier": 1,
+      "story_age_hours": 2.62,
+      "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://securitybrief.com.au/story/crowdstrike-nvidia-expand-ai-agent-security-tools"
+      "source_url": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df"
     },
     {
       "rank": 5,
-      "headline": "New Mexico sues xAI to block Grok from generating AI imagery of children",
-      "publisher": "City Desk ABQ",
+      "headline": "Meta nears $10B+ deal for Google TPU capacity through Crux AI",
+      "publisher": "Bloomberg",
       "top_event_score": null,
-      "story_age_hours": 4.51,
-      "source_tier": 1,
+      "story_age_hours": 5.37,
+      "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://citydesk.org/new-mexico-sues-xai-to-block-grok-images-of-children"
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-nears-deal-with-google-crux-ai-to-lease-tpu-capacity"
     }
   ],
   "v3_3_debate_board": {
     "format": "hard_debate_hybrid",
-    "published_title": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
-    "central_fight": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms: what actually changes, who benefits, and what remains uncertain?",
-    "opening_question": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms: what actually changes, who benefits, and what remains uncertain?",
-    "listener_question": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms: what actually changes, who benefits, and what remains uncertain?",
+    "published_title": "OpenAI’s Proactive Assistant Expansion and What It Means for Your Daily Chores",
+    "central_fight": "Whether the rapid growth of AI infrastructure and tools is outpacing our ability to govern their costs, privacy, and security.",
+    "opening_question": "With OpenAI expanding its proactive assistant and Congress cracking down on data center costs, are we finally seeing the 'grown-up' phase of the AI boom?",
+    "listener_question": "Which AI change are you most concerned about: background automation or infrastructure costs?",
     "poll_options": [
-      "Necessary progress",
-      "Too much control",
-      "Too early to tell"
+      "Background AI automation",
+      "Rising data center costs",
+      "Geopolitical chip risks",
+      "None of the above"
     ],
-    "listener_promise": "What changed. Who wins. What you do next.",
+    "listener_promise": "You will understand the new capabilities of ChatGPT Plus, the impact of the new data center permitting law, and the stakes of Jensen Huang's Senate testimony.",
     "positions": {
-      "alex": "Asks what changed and what the evidence means for the listener.",
-      "jamie": "Tests the strongest claim against concrete human benefits and costs.",
-      "rufus": "Examines incentives and uncertainty; never assumes the outcome is known."
+      "alex": "Believes we are in a 'growing pains' phase where we must build the tools to manage the agents we've already unleashed.",
+      "jamie": "Argues that until systems are legible to the people they affect, these 'agentic' launches are just new ways to hide risk.",
+      "rufus": "Observes that the market is currently paying for the 'infrastructure of control' because it's the only way to keep the AI boom going without a catastrophic failure."
     },
-    "concession": {},
-    "who_wins": "whoever controls distribution, permissions, data, or trust",
-    "who_is_exposed": "the operators, users, doctors, developers, or families who inherit the risk without seeing the handoff",
-    "normal_person_payoff": "AI matters when it touches work, money, health, privacy, family, safety, or trust — not when a press release says so.",
+    "concession": {
+      "host": "alex",
+      "gives_ground_on": "The reality that infrastructure costs will eventually be passed to the consumer despite legislative intent."
+    },
+    "who_wins": "The regulators who are finally forcing transparency on both AI agents and data center energy usage.",
+    "who_is_exposed": "Tech companies that have relied on 'move fast and break things' for both software deployment and infrastructure buildout.",
+    "normal_person_payoff": "You'll know how to audit your AI tools and why your cloud or utility bills might shift in the coming months.",
     "jamie_rufus_value_conflict": {
-      "jamie_value": "",
-      "rufus_value": "",
-      "point_of_collision": ""
+      "jamie_value": "Transparency and user control over AI agents.",
+      "rufus_value": "Market stability and infrastructure sustainability.",
+      "point_of_collision": "Whether regulation is a necessary safeguard or a market-stifling burden."
     },
     "rufus_global_markets_desk": {
-      "market_or_region": "the market most directly affected by today's sourced events",
-      "companies_or_assets": [],
-      "capital_policy_or_infrastructure_move": "the sourced financial, policy, chip, power, or data-center consequence",
-      "dated_market_receipts": []
+      "market_or_region": "Wall Street/New York",
+      "source_url": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4",
+      "why_this_location_today": "The legislative impact on data center costs is a major concern for the tech-heavy Nasdaq.",
+      "beat": "market mover",
+      "companies_or_assets": [
+        "Nasdaq",
+        "Nvidia",
+        "Microsoft",
+        "Google"
+      ],
+      "capital_policy_or_infrastructure_move": "The new permitting law forcing tech companies to pay for transmission upgrades.",
+      "dated_market_receipts": [
+        "December 3, 2026"
+      ]
     },
     "mandatory_receipts": [
-      "Use the lead story's concrete numbers and named institutions",
-      "Use at least six specific figures, dates, or named bodies across the episode",
-      "Explain why each number changes someone's incentives"
+      "OpenAI's Dots rollout began December 2, 2026.",
+      "Congress passed the permitting overhaul on December 3, 2026.",
+      "Nvidia shares fell 2.5% on December 2, 2026."
     ],
-    "forwardable_targets": [],
+    "forwardable_targets": [
+      "The AI assistant is now proactive, but the Activity view is your only shield.",
+      "Congress just sent the bill for the AI grid to the tech giants."
+    ],
     "story_scenes": [
       {
-        "source_index": 1,
-        "source_url": "https://www.theguardian.com/technology/2026/dec/02/us-parents-sue-google-gemini-ai-schools",
-        "new_development": "U.S. parents file class-action lawsuit to force removal of Google Gemini AI from classrooms",
-        "receipt": [
-          "The lawsuit was filed in federal court on or around December 2, 2026.",
-          "Plaintiffs are seeking an injunction to stop Google from providing Gemini AI tools to schools."
+        "story_index": 1,
+        "source_url": "https://openai.com/news/product-releases/",
+        "new_development": "OpenAI's 'Dots' proactive assistant feature is now available to ChatGPT Plus users globally, including the UK, EEA, and Switzerland.",
+        "why_today": "It marks a significant shift from limited testing to a broad, consumer-facing rollout of agentic features.",
+        "question": "What can the average ChatGPT Plus subscriber do now that they could not do yesterday?",
+        "competing_readings": [
+          "A useful productivity leap for recurring tasks.",
+          "A privacy-invasive step that automates background activity."
         ],
-        "unknown": [
-          "The lawsuit is in its initial filing stage; no court ruling has been issued.",
-          "The scope of the lawsuit is limited to K-12 classroom environments."
-        ]
+        "receipt": "The rollout started December 2, 2026, and includes an Activity view for transparency.",
+        "unknown": "The exact reliability of the assistant across different third-party services.",
+        "listener_payoff": "Subscribers can now offload recurring chores, but should check their Activity view to monitor what the model is doing.",
+        "exchange_premise": "Alex tests the utility of the assistant while Jamie questions the 'black box' nature of background automation.",
+        "cast_direction": {
+          "alex": "Wants to know if this actually saves time or just creates more management.",
+          "jamie": "Concerned about the transparency of background actions.",
+          "rufus": "Interested in the integration with services like 1Password."
+        },
+        "relationship_beat": "Jamie teases Alex for wanting an AI to do his laundry before he's even mastered his calendar.",
+        "scene_movement": "Starts with the excitement of a new tool; moves toward the reality of managing AI permissions.",
+        "scene_shape": "Test a tempting claim: Does this actually make me more productive?",
+        "sustained_exchange": {
+          "trigger": "The assistant works across apps in the background.",
+          "challenge": "How do I know what it's doing when I'm not looking?",
+          "answer": "OpenAI introduced an Activity view to track background tasks.",
+          "complication": "Rufus notes that 'transparency' in a UI isn't the same as 'control' over the model's logic.",
+          "landing": "It's a step toward utility, but users need to audit their settings."
+        },
+        "turning_point": "The inclusion of an Activity view for user auditing.",
+        "pace_contrast": "Fast banter about 'AI butlers' followed by a quiet, serious discussion on data privacy.",
+        "portable_exchange": "Alex: 'My AI is finally doing my sign-ins.' Jamie: 'Great, until it signs you into a life you didn't choose.'",
+        "ending_answer": "It is a proactive assistant for chores; watch your Activity view to see what it's actually accessing.",
+        "discovery": "The ability to handle password flows securely via 1Password integration."
       },
       {
-        "source_index": 2,
-        "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
-        "new_development": "OpenAI and AWS expand partnership at re:Invent to put enterprise AI into production",
-        "receipt": [
-          "OpenAI published the announcement on December 1, 2026.",
-          "The partnership expansion is with AWS."
+        "story_index": 2,
+        "source_url": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4",
+        "new_development": "Congress passed a permitting overhaul requiring tech companies to pay for transmission upgrades for data centers.",
+        "why_today": "It turns abstract AI energy demand into a concrete legislative cost-sharing rule.",
+        "question": "Who pays for the electricity and transmission buildout behind AI data centers?",
+        "competing_readings": [
+          "A necessary check on corporate infrastructure costs.",
+          "A potential bottleneck for future AI scaling."
         ],
-        "unknown": [
-          "This is a company announcement, so claims about outcomes are vendor statements until independently verified by customer reporting.",
-          "The page does not by itself prove broad adoption or quantify customer results."
-        ]
+        "receipt": "The bill aims to prevent data centers from increasing electricity bills for everyday consumers.",
+        "unknown": "How effectively the cost-sharing will be enforced in practice.",
+        "listener_payoff": "Utility customers might see less upward pressure on bills, while tech firms face higher infrastructure costs.",
+        "exchange_premise": "Rufus explains the market impact; Alex and Jamie debate the fairness of the cost shift.",
+        "cast_direction": {
+          "alex": "Surprised that Congress is actually legislating on infrastructure.",
+          "jamie": "Wants to ensure this isn't just a tax that gets passed back to users.",
+          "rufus": "Excited by the shift in capital responsibility."
+        },
+        "relationship_beat": "Alex jokes that Rufus finally found a bill he likes because it involves 'transmission networks'.",
+        "scene_movement": "Starts with the legislative win; ends with the reality of utility pricing.",
+        "scene_shape": "Work through an explicitly hypothetical decision: If you were a utility regulator, how would you split the bill?",
+        "sustained_exchange": {
+          "trigger": "Tech companies must pay for transmission upgrades.",
+          "challenge": "Won't they just raise their cloud prices to cover it?",
+          "answer": "The bill is specifically designed to isolate those costs from consumer utility bills.",
+          "complication": "Alex points out that 'isolated' costs in a ledger often find their way into service fees.",
+          "landing": "It's a major policy shift, but the market will find a way to re-allocate the cost."
+        },
+        "turning_point": "The explicit requirement for tech companies to fund network upgrades.",
+        "pace_contrast": "Detailed policy breakdown followed by a quick, sharp debate on corporate pricing power.",
+        "portable_exchange": "Rufus: 'The days of free infrastructure lunch are over.' Alex: 'And the bill is being sent to the cloud.'",
+        "ending_answer": "Tech companies now bear the cost of grid upgrades; watch for changes in cloud service pricing.",
+        "discovery": "The legislative recognition that AI infrastructure is a public utility burden."
       },
       {
-        "source_index": 3,
-        "source_url": "https://www.anthropic.com/news/announcements",
-        "new_development": "Anthropic says Claude Frontier Academy will train 10,000 deployed engineers by the end of 2027",
-        "receipt": [
-          "Anthropic says it is investing $100 million in Claude Frontier Academy.",
-          "The target is to train 10,000 Frontier Deployed Engineers by the end of 2027."
+        "story_index": 3,
+        "source_url": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df",
+        "new_development": "Jensen Huang is set for public Senate testimony regarding national security and export controls.",
+        "why_today": "The inquiry is moving from private, closed-door questioning to formal public scrutiny.",
+        "question": "Does the Nvidia inquiry now move from rumor into formal public scrutiny?",
+        "competing_readings": [
+          "A necessary step for national security oversight.",
+          "A political theater that could destabilize chip supply chains."
         ],
-        "unknown": [
-          "This is a company program announcement, not independent evidence that the training target will be met.",
-          "The page does not provide completion outcomes for the cohorts already underway."
-        ]
+        "receipt": "Nvidia shares fell 2.5% following the announcement.",
+        "unknown": "The actual findings of the Senate committee.",
+        "listener_payoff": "Investors and tech watchers should monitor the hearing for potential new export-control signals.",
+        "exchange_premise": "Rufus provides the market context; Jamie and Alex discuss the implications of public testimony.",
+        "cast_direction": {
+          "alex": "Wants to know if this changes the availability of chips.",
+          "jamie": "Interested in the 'spy' allegations mentioned in the report.",
+          "rufus": "Focused on the market reaction and the threat to Nvidia's dominance."
+        },
+        "relationship_beat": "Jamie asks if Rufus has his popcorn ready for the hearing; Rufus replies he has his portfolio ready for the volatility.",
+        "scene_movement": "Starts with the market drop; ends with the broader geopolitical stakes.",
+        "scene_shape": "Unpack a surprising mechanism: How does public testimony affect global chip supply?",
+        "sustained_exchange": {
+          "trigger": "Huang's public testimony after a 12-hour closed-door session.",
+          "challenge": "Is this just political theater, or will it actually change export rules?",
+          "answer": "The market reaction suggests investors fear real regulatory tightening.",
+          "complication": "Jamie notes that public testimony often forces companies to reveal more than they want about their supply chains.",
+          "landing": "It's a high-stakes moment for Nvidia and the broader AI hardware market."
+        },
+        "turning_point": "The 12-hour closed-door interview preceding the public hearing.",
+        "pace_contrast": "Quiet, intense analysis of the market impact followed by a brisk debate on geopolitical risk.",
+        "portable_exchange": "Alex: '12 hours behind closed doors?' Rufus: 'And now the public gets to see if the chips are as secure as the company claims.'",
+        "ending_answer": "The inquiry is now public; watch for new export-control signals from the Senate committee.",
+        "discovery": "The shift from private investigation to public accountability for chip giants."
       }
     ],
-    "planning_status": "source_only_fallback",
-    "_episode_date": "2026-12-02"
+    "title_candidates": [
+      "OpenAI’s Proactive Assistant Expansion and What It Means for Your Daily Chores",
+      "New Congressional Permitting Rules: Who Really Pays for AI’s Massive Power Bill?",
+      "Is Jensen Huang’s Public Senate Testimony the End of the AI Hardware Gold Rush?"
+    ],
+    "episode_hook": "OpenAI is rolling out its proactive assistant to users worldwide, but as Congress moves to shift data center costs onto tech giants, the real price of AI is finally hitting the ledger. We’re breaking down what these changes mean for your subscription and your utility bill.",
+    "planning_status": "model_plan",
+    "_episode_date": "2026-12-03"
   }
 }
