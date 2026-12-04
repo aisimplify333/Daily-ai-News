@@ -19,9 +19,11 @@ def clean(script):
     # Known legacy extra feature: only excise with BOTH exact boundaries, in
     # segment 5, and only when the approved standalone feature already exists.
     if 'Jamie, show us the AI transformation.' in result and "That's Jamie's AI transformation." in result:
-        closing = re.search(r'^###\s*SEGMENT\s*5\b', result, re.M)
+        closing = re.search(r'^(?:###\s*)?SEGMENT\s*5\b', result, re.M)
         if closing:
             head, tail = result[:closing.start()], result[closing.start():]
             tail = re.sub(r"^ALEX: Right, Jamie has been looking at something specific\. Set it up\.\n.*?(?=^ALEX: Today[’']s question for you:)", '', tail, flags=re.M | re.S)
+            tail = re.sub(r"^JAMIE: Okay\. My feature today, and I want to be specific about the setting before I explain what surprised me\.\n.*?(?=^ALEX: Today[’']s question for you:)", '', tail, flags=re.M | re.S)
             result = head + tail
+    result = re.sub(r'^ALEX: Back to the wider story\.\n(?=ALEX: Back to the wider story)', '', result, flags=re.M)
     return result
