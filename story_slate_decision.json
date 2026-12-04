@@ -1,48 +1,53 @@
 {
   "version": "v3.3-grounded-top-ai-events-no-sector-quota",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "selection_rule": "rank all AI stories by importance, authority, receipts, conflict, human stakes, recency, and seven-episode editorial freshness; repeated leads stay available as supporting stories",
   "editorial_freshness": {
-    "changed": false,
+    "changed": true,
     "lookback_episodes": 7,
-    "previous_lead_actor": "Google",
-    "previous_argument_family": "policy",
-    "original_lead": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
-    "selected_lead": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
+    "previous_lead_actor": "OpenAI",
+    "previous_argument_family": "security",
+    "original_lead": "Tech companies back US call to upgrade digital security standards as AI fears mount",
+    "selected_lead": "Google’s newest app is a collaborative game builder, Pillowfort",
     "candidates": [
       {
-        "headline": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
-        "score": 100.0,
-        "actor": "OpenAI",
-        "argument_family": "consumer",
-        "penalties": []
-      },
-      {
-        "headline": "AP reports Congress passed a sweeping permitting overhaul that affects data-center power costs",
+        "headline": "Google’s newest app is a collaborative game builder, Pillowfort",
         "score": 90.0,
-        "actor": "",
+        "actor": "Google",
         "argument_family": "models",
         "penalties": []
       },
       {
-        "headline": "OpenAI and Salesforce expand their partnership to push AI into enterprise workflows",
-        "score": 70.0,
-        "actor": "OpenAI",
-        "argument_family": "money",
-        "penalties": []
-      },
-      {
-        "headline": "AP reports Jensen Huang is set for public Senate testimony as Nvidia scrutiny deepens",
-        "score": 60.0,
+        "headline": "Trump to tout TSMC’s Arizona chip expansion after Nvidia scrutiny",
+        "score": 80.0,
         "actor": "NVIDIA",
-        "argument_family": "security",
+        "argument_family": "models",
         "penalties": []
       },
       {
-        "headline": "Meta nears $10B+ deal for Google TPU capacity through Crux AI",
-        "score": 38.0,
-        "actor": "Google",
-        "argument_family": "money",
+        "headline": "Tech companies back US call to upgrade digital security standards as AI fears mount",
+        "score": 31.0,
+        "actor": "OpenAI",
+        "argument_family": "security",
+        "penalties": [
+          "same lead actor as previous episode",
+          "same argument family as previous episode"
+        ]
+      },
+      {
+        "headline": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "score": 19.0,
+        "actor": "OpenAI",
+        "argument_family": "models",
+        "penalties": [
+          "same lead actor as previous episode"
+        ]
+      },
+      {
+        "headline": "US prosecutors ask tech companies to help stop AI chatbots from encouraging gun violence",
+        "score": 9.0,
+        "actor": "OpenAI",
+        "argument_family": "policy",
         "penalties": [
           "same lead actor as previous episode"
         ]
@@ -52,68 +57,67 @@
   "selected": [
     {
       "rank": 1,
-      "headline": "OpenAI expands Dots to ChatGPT Plus worldwide, including the UK, EEA and Switzerland",
-      "publisher": "OpenAI",
+      "headline": "Tech companies back US call to upgrade digital security standards as AI fears mount",
+      "publisher": "Associated Press",
       "top_event_score": null,
-      "story_age_hours": 31.7,
+      "story_age_hours": 21.86,
       "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://openai.com/news/product-releases/"
+      "source_url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
     },
     {
       "rank": 2,
-      "headline": "AP reports Congress passed a sweeping permitting overhaul that affects data-center power costs",
-      "publisher": "Associated Press",
+      "headline": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "publisher": "TechCrunch",
       "top_event_score": null,
-      "story_age_hours": 2.65,
-      "source_tier": 3,
+      "story_age_hours": 14.83,
+      "source_tier": 2,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4"
+      "source_url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"
     },
     {
       "rank": 3,
-      "headline": "OpenAI and Salesforce expand their partnership to push AI into enterprise workflows",
-      "publisher": "OpenAI",
+      "headline": "Trump to tout TSMC’s Arizona chip expansion after Nvidia scrutiny",
+      "publisher": "Associated Press",
       "top_event_score": null,
-      "story_age_hours": 31.7,
+      "story_age_hours": 3.8,
       "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://openai.com/news/company-announcements/"
+      "source_url": "https://apnews.com/article/66ca03be56e2b6c5606e1bb82b4d3b06"
     },
     {
       "rank": 4,
-      "headline": "AP reports Jensen Huang is set for public Senate testimony as Nvidia scrutiny deepens",
-      "publisher": "Associated Press",
+      "headline": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "publisher": "TechCrunch",
       "top_event_score": null,
-      "story_age_hours": 2.62,
-      "source_tier": 3,
+      "story_age_hours": 30.66,
+      "source_tier": 2,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df"
+      "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
     },
     {
       "rank": 5,
-      "headline": "Meta nears $10B+ deal for Google TPU capacity through Crux AI",
-      "publisher": "Bloomberg",
+      "headline": "US prosecutors ask tech companies to help stop AI chatbots from encouraging gun violence",
+      "publisher": "Associated Press",
       "top_event_score": null,
-      "story_age_hours": 5.37,
+      "story_age_hours": 17.56,
       "source_tier": 3,
       "bucket_original": "grounded_top_ai_event",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-nears-deal-with-google-crux-ai-to-lease-tpu-capacity"
+      "source_url": "https://apnews.com/article/ai-chatbots-gun-violence-shootings-e61c37b7af906dc3852308f993662889"
     }
   ],
   "v3_3_debate_board": {
     "format": "hard_debate_hybrid",
-    "published_title": "OpenAI’s Proactive Assistant Expansion and What It Means for Your Daily Chores",
+    "published_title": "Why OpenAI and Google Are Pushing for New Digital Security Standards Now",
     "central_fight": "Whether the rapid growth of AI infrastructure and tools is outpacing our ability to govern their costs, privacy, and security.",
-    "opening_question": "With OpenAI expanding its proactive assistant and Congress cracking down on data center costs, are we finally seeing the 'grown-up' phase of the AI boom?",
-    "listener_question": "Which AI change are you most concerned about: background automation or infrastructure costs?",
+    "opening_question": "Are we finally seeing a shift from 'move fast and break things' to 'move fast and secure the foundation'?",
+    "listener_question": "Which area of AI infrastructure are you most worried about: digital security, physical chip supply, or creative ownership?",
     "poll_options": [
-      "Background AI automation",
-      "Rising data center costs",
-      "Geopolitical chip risks",
-      "None of the above"
+      "Digital Security",
+      "Physical Chip Supply",
+      "Creative Ownership"
     ],
-    "listener_promise": "You will understand the new capabilities of ChatGPT Plus, the impact of the new data center permitting law, and the stakes of Jensen Huang's Senate testimony.",
+    "listener_promise": "By the end of this episode, you will understand how AI research is forcing a global security upgrade, how to start building with new AI tools, and why the U.S. is doubling down on domestic chip production.",
     "positions": {
       "alex": "Believes we are in a 'growing pains' phase where we must build the tools to manage the agents we've already unleashed.",
       "jamie": "Argues that until systems are legible to the people they affect, these 'agentic' launches are just new ways to hide risk.",
@@ -121,155 +125,154 @@
     },
     "concession": {
       "host": "alex",
-      "gives_ground_on": "The reality that infrastructure costs will eventually be passed to the consumer despite legislative intent."
+      "gives_ground_on": "Admits that the 'growing pains' might be more expensive and disruptive than he initially anticipated."
     },
-    "who_wins": "The regulators who are finally forcing transparency on both AI agents and data center energy usage.",
-    "who_is_exposed": "Tech companies that have relied on 'move fast and break things' for both software deployment and infrastructure buildout.",
-    "normal_person_payoff": "You'll know how to audit your AI tools and why your cloud or utility bills might shift in the coming months.",
+    "who_wins": "The infrastructure providers who are setting the new standards for the AI era.",
+    "who_is_exposed": "Small businesses and developers who will have to bear the cost of upgrading their security and software stacks.",
+    "normal_person_payoff": "You'll be better prepared for the inevitable security updates coming to your digital tools and have a clearer view of why chip manufacturing is dominating the news.",
     "jamie_rufus_value_conflict": {
-      "jamie_value": "Transparency and user control over AI agents.",
-      "rufus_value": "Market stability and infrastructure sustainability.",
-      "point_of_collision": "Whether regulation is a necessary safeguard or a market-stifling burden."
+      "jamie_value": "Transparency and accessibility for the end-user.",
+      "rufus_value": "Market stability and long-term infrastructure viability.",
+      "point_of_collision": "Whether the cost of security should be borne by the tech giants or the end-users."
     },
     "rufus_global_markets_desk": {
       "market_or_region": "Wall Street/New York",
-      "source_url": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4",
-      "why_this_location_today": "The legislative impact on data center costs is a major concern for the tech-heavy Nasdaq.",
+      "source_url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "why_this_location_today": "The market is closely watching how Google and other tech giants monetize their AI labs through new, consumer-facing applications.",
       "beat": "market mover",
       "companies_or_assets": [
-        "Nasdaq",
-        "Nvidia",
-        "Microsoft",
-        "Google"
+        "Google",
+        "Gemini",
+        "AI-related tech stocks"
       ],
-      "capital_policy_or_infrastructure_move": "The new permitting law forcing tech companies to pay for transmission upgrades.",
+      "capital_policy_or_infrastructure_move": "The shift from enterprise-only AI tools to consumer-facing, collaborative applications as a growth strategy.",
       "dated_market_receipts": [
         "December 3, 2026"
       ]
     },
     "mandatory_receipts": [
-      "OpenAI's Dots rollout began December 2, 2026.",
-      "Congress passed the permitting overhaul on December 3, 2026.",
-      "Nvidia shares fell 2.5% on December 2, 2026."
+      "OpenAI, Anthropic, and Google jointly backed a call for upgraded digital security standards.",
+      "Google's Pillowfort is available to users 18+ in seven countries.",
+      "President Trump is visiting an Arizona chip factory to highlight TSMC's expansion."
     ],
     "forwardable_targets": [
-      "The AI assistant is now proactive, but the Activity view is your only shield.",
-      "Congress just sent the bill for the AI grid to the tech giants."
+      "The internet's front door is a bit flimsy, and we're all being asked to pay for the new deadbolt.",
+      "AI-assisted design is lowering the barrier to entry, but raising the bar for curation."
     ],
     "story_scenes": [
       {
         "story_index": 1,
-        "source_url": "https://openai.com/news/product-releases/",
-        "new_development": "OpenAI's 'Dots' proactive assistant feature is now available to ChatGPT Plus users globally, including the UK, EEA, and Switzerland.",
-        "why_today": "It marks a significant shift from limited testing to a broad, consumer-facing rollout of agentic features.",
-        "question": "What can the average ChatGPT Plus subscriber do now that they could not do yesterday?",
+        "source_url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf",
+        "new_development": "OpenAI, Anthropic, and Google jointly backed a government call to update digital security standards following internal encryption research.",
+        "why_today": "It marks the first time these competitors have publicly aligned on a specific, near-term security standards upgrade.",
+        "question": "Are AI advances already forcing security upgrades for the systems that protect the internet?",
         "competing_readings": [
-          "A useful productivity leap for recurring tasks.",
-          "A privacy-invasive step that automates background activity."
+          "This is a proactive, responsible industry move to stay ahead of cryptographic threats.",
+          "This is a defensive signal that current AI models are already stressing existing security protocols."
         ],
-        "receipt": "The rollout started December 2, 2026, and includes an Activity view for transparency.",
-        "unknown": "The exact reliability of the assistant across different third-party services.",
-        "listener_payoff": "Subscribers can now offload recurring chores, but should check their Activity view to monitor what the model is doing.",
-        "exchange_premise": "Alex tests the utility of the assistant while Jamie questions the 'black box' nature of background automation.",
+        "receipt": "The NSA confirmed that leading AI companies disclosed recent findings affecting encryption systems.",
+        "unknown": "The specific nature of the encryption vulnerabilities discovered by the AI firms.",
+        "listener_payoff": "IT and security teams should prepare for upcoming migration timelines for new cryptographic standards.",
+        "exchange_premise": "Alex probes why these firms are suddenly playing nice; Rufus explains the market necessity of 'security as a service'.",
         "cast_direction": {
-          "alex": "Wants to know if this actually saves time or just creates more management.",
-          "jamie": "Concerned about the transparency of background actions.",
-          "rufus": "Interested in the integration with services like 1Password."
+          "alex": "Wants to know if this is a 'fire drill' or a long-term architecture shift.",
+          "jamie": "Focuses on whether this transparency is genuine or a way to control the narrative.",
+          "rufus": "Interested in the cost of re-tooling the internet's security infrastructure."
         },
-        "relationship_beat": "Jamie teases Alex for wanting an AI to do his laundry before he's even mastered his calendar.",
-        "scene_movement": "Starts with the excitement of a new tool; moves toward the reality of managing AI permissions.",
-        "scene_shape": "Test a tempting claim: Does this actually make me more productive?",
+        "relationship_beat": "Rufus gently mocks Alex's surprise that competitors would ever agree on anything.",
+        "scene_movement": "Starts with the news of the joint statement and arrives at the reality that the internet's 'locks' may need changing sooner than planned.",
+        "scene_shape": "Unpack a surprising mechanism: how AI research into math problems creates a ripple effect for global encryption.",
         "sustained_exchange": {
-          "trigger": "The assistant works across apps in the background.",
-          "challenge": "How do I know what it's doing when I'm not looking?",
-          "answer": "OpenAI introduced an Activity view to track background tasks.",
-          "complication": "Rufus notes that 'transparency' in a UI isn't the same as 'control' over the model's logic.",
-          "landing": "It's a step toward utility, but users need to audit their settings."
+          "trigger": "The NSA's involvement in the disclosure.",
+          "challenge": "Jamie asks if the NSA is just using AI firms to get a backdoor into encryption.",
+          "answer": "Alex clarifies that the firms are calling for *upgraded* standards, not weakened ones.",
+          "complication": "Rufus notes that the cost of these upgrades will likely fall on the enterprise users, not the AI labs.",
+          "landing": "They agree that the 'security tax' of the AI era is just beginning."
         },
-        "turning_point": "The inclusion of an Activity view for user auditing.",
-        "pace_contrast": "Fast banter about 'AI butlers' followed by a quiet, serious discussion on data privacy.",
-        "portable_exchange": "Alex: 'My AI is finally doing my sign-ins.' Jamie: 'Great, until it signs you into a life you didn't choose.'",
-        "ending_answer": "It is a proactive assistant for chores; watch your Activity view to see what it's actually accessing.",
-        "discovery": "The ability to handle password flows securely via 1Password integration."
+        "turning_point": "Anthropic's recent progress on a specific encryption-related mathematical problem.",
+        "pace_contrast": "Fast-paced banter on corporate motives followed by a quiet, serious reflection on the fragility of digital trust.",
+        "portable_exchange": "Alex: 'So, the AI firms are basically telling us the internet's front door is a bit flimsy?' Rufus: 'Precisely. And they're asking us to pay for the new deadbolt.'",
+        "ending_answer": "The security standards are being updated; watch for official guidance from security agencies in the coming months.",
+        "discovery": "AI research is acting as a stress-test for the fundamental math that keeps the internet private."
       },
       {
         "story_index": 2,
-        "source_url": "https://apnews.com/article/830611425541bbeb24a71aff2e244df4",
-        "new_development": "Congress passed a permitting overhaul requiring tech companies to pay for transmission upgrades for data centers.",
-        "why_today": "It turns abstract AI energy demand into a concrete legislative cost-sharing rule.",
-        "question": "Who pays for the electricity and transmission buildout behind AI data centers?",
+        "source_url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+        "new_development": "Google launched Pillowfort, a Gemini-powered 2D and 3D game builder, in select countries.",
+        "why_today": "It moves AI-assisted creation from a 'demo' to a live, collaborative tool.",
+        "question": "Can a non-expert use Gemini-powered tools to make and iterate on simple games today?",
         "competing_readings": [
-          "A necessary check on corporate infrastructure costs.",
-          "A potential bottleneck for future AI scaling."
+          "This is a democratization of game design for everyone.",
+          "This is a walled-garden experiment that will struggle to scale."
         ],
-        "receipt": "The bill aims to prevent data centers from increasing electricity bills for everyday consumers.",
-        "unknown": "How effectively the cost-sharing will be enforced in practice.",
-        "listener_payoff": "Utility customers might see less upward pressure on bills, while tech firms face higher infrastructure costs.",
-        "exchange_premise": "Rufus explains the market impact; Alex and Jamie debate the fairness of the cost shift.",
+        "receipt": "Pillowfort supports real-time collaborative editing and background processing.",
+        "unknown": "How well the tool handles complex logic beyond simple 2D/3D templates.",
+        "listener_payoff": "Creators in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines can start building prototypes now.",
+        "exchange_premise": "Jamie tries to build a game on air; Alex and Rufus critique the 'AI-generated' aesthetic.",
         "cast_direction": {
-          "alex": "Surprised that Congress is actually legislating on infrastructure.",
-          "jamie": "Wants to ensure this isn't just a tax that gets passed back to users.",
-          "rufus": "Excited by the shift in capital responsibility."
+          "alex": "Excited about the accessibility of the tool.",
+          "jamie": "Delighted by the creative potential but skeptical of the 'remix' culture.",
+          "rufus": "Wonders about the intellectual property rights of AI-remixed assets."
         },
-        "relationship_beat": "Alex jokes that Rufus finally found a bill he likes because it involves 'transmission networks'.",
-        "scene_movement": "Starts with the legislative win; ends with the reality of utility pricing.",
-        "scene_shape": "Work through an explicitly hypothetical decision: If you were a utility regulator, how would you split the bill?",
+        "relationship_beat": "Jamie teases Rufus for his lack of 'gaming' credentials.",
+        "scene_movement": "From the excitement of instant creation to the practical questions of ownership and quality.",
+        "scene_shape": "Test a tempting claim: that AI makes everyone a game developer.",
         "sustained_exchange": {
-          "trigger": "Tech companies must pay for transmission upgrades.",
-          "challenge": "Won't they just raise their cloud prices to cover it?",
-          "answer": "The bill is specifically designed to isolate those costs from consumer utility bills.",
-          "complication": "Alex points out that 'isolated' costs in a ledger often find their way into service fees.",
-          "landing": "It's a major policy shift, but the market will find a way to re-allocate the cost."
+          "trigger": "The ability to remix and export projects.",
+          "challenge": "Rufus asks who owns the 'soul' of a game built by a model.",
+          "answer": "Jamie argues that the human prompt is the new 'creative spark'.",
+          "complication": "Alex points out that if everyone is a creator, the platform becomes a sea of low-quality noise.",
+          "landing": "They conclude it's a powerful toy, but not yet a professional studio replacement."
         },
-        "turning_point": "The explicit requirement for tech companies to fund network upgrades.",
-        "pace_contrast": "Detailed policy breakdown followed by a quick, sharp debate on corporate pricing power.",
-        "portable_exchange": "Rufus: 'The days of free infrastructure lunch are over.' Alex: 'And the bill is being sent to the cloud.'",
-        "ending_answer": "Tech companies now bear the cost of grid upgrades; watch for changes in cloud service pricing.",
-        "discovery": "The legislative recognition that AI infrastructure is a public utility burden."
+        "turning_point": "The tool's ability to handle background processing while the user plays.",
+        "pace_contrast": "Playful, high-energy exploration of the tool's features followed by a dry, analytical look at the IP implications.",
+        "portable_exchange": "Jamie: 'I just built a platformer in ten minutes.' Rufus: 'And does it have a plot, or is it just a series of unfortunate pixelated events?'",
+        "ending_answer": "It's a functional prototype tool; watch for how Google handles the inevitable flood of user-generated content.",
+        "discovery": "AI-assisted design is lowering the barrier to entry, but raising the bar for curation."
       },
       {
         "story_index": 3,
-        "source_url": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df",
-        "new_development": "Jensen Huang is set for public Senate testimony regarding national security and export controls.",
-        "why_today": "The inquiry is moving from private, closed-door questioning to formal public scrutiny.",
-        "question": "Does the Nvidia inquiry now move from rumor into formal public scrutiny?",
+        "source_url": "https://apnews.com/article/66ca03be56e2b6c5606e1bb82b4d3b06",
+        "new_development": "President Trump is visiting an Arizona chip factory to highlight TSMC’s U.S. expansion.",
+        "why_today": "It signals that chip manufacturing is a central pillar of current U.S. AI policy.",
+        "question": "What does the U.S. government want to signal about AI chip manufacturing right now?",
         "competing_readings": [
-          "A necessary step for national security oversight.",
-          "A political theater that could destabilize chip supply chains."
+          "This is a necessary move to secure domestic supply chains.",
+          "This is political theater that doesn't solve the underlying talent shortage."
         ],
-        "receipt": "Nvidia shares fell 2.5% following the announcement.",
-        "unknown": "The actual findings of the Senate committee.",
-        "listener_payoff": "Investors and tech watchers should monitor the hearing for potential new export-control signals.",
-        "exchange_premise": "Rufus provides the market context; Jamie and Alex discuss the implications of public testimony.",
+        "receipt": "The visit is framed as part of the U.S. competition in AI and semiconductor production.",
+        "unknown": "Whether new manufacturing incentives will be announced during the visit.",
+        "listener_payoff": "Investors and infrastructure planners should watch for new policy commitments regarding chip capacity.",
+        "exchange_premise": "Rufus explains the geopolitical stakes; Alex and Jamie debate if 'made in the USA' chips will actually be cheaper.",
         "cast_direction": {
-          "alex": "Wants to know if this changes the availability of chips.",
-          "jamie": "Interested in the 'spy' allegations mentioned in the report.",
-          "rufus": "Focused on the market reaction and the threat to Nvidia's dominance."
+          "alex": "Focuses on the jobs and economic impact for the average person.",
+          "jamie": "Skeptical of the timeline for these massive infrastructure projects.",
+          "rufus": "Analyzes the global market signal being sent to competitors."
         },
-        "relationship_beat": "Jamie asks if Rufus has his popcorn ready for the hearing; Rufus replies he has his portfolio ready for the volatility.",
-        "scene_movement": "Starts with the market drop; ends with the broader geopolitical stakes.",
-        "scene_shape": "Unpack a surprising mechanism: How does public testimony affect global chip supply?",
+        "relationship_beat": "Alex teases Rufus for his obsession with 'geopolitical signaling'.",
+        "scene_movement": "From the optics of the visit to the hard reality of global chip economics.",
+        "scene_shape": "Work through an explicitly hypothetical decision: if you were a chip investor, does this visit change your long-term outlook?",
         "sustained_exchange": {
-          "trigger": "Huang's public testimony after a 12-hour closed-door session.",
-          "challenge": "Is this just political theater, or will it actually change export rules?",
-          "answer": "The market reaction suggests investors fear real regulatory tightening.",
-          "complication": "Jamie notes that public testimony often forces companies to reveal more than they want about their supply chains.",
-          "landing": "It's a high-stakes moment for Nvidia and the broader AI hardware market."
+          "trigger": "The focus on TSMC's Arizona expansion.",
+          "challenge": "Alex asks if this actually makes our AI infrastructure more resilient.",
+          "answer": "Rufus explains that domestic capacity is a hedge against global supply shocks.",
+          "complication": "Jamie reminds them that building a factory is not the same as having a skilled workforce to run it.",
+          "landing": "They agree that the 'hardware' side of AI is becoming as political as the 'software' side."
         },
-        "turning_point": "The 12-hour closed-door interview preceding the public hearing.",
-        "pace_contrast": "Quiet, intense analysis of the market impact followed by a brisk debate on geopolitical risk.",
-        "portable_exchange": "Alex: '12 hours behind closed doors?' Rufus: 'And now the public gets to see if the chips are as secure as the company claims.'",
-        "ending_answer": "The inquiry is now public; watch for new export-control signals from the Senate committee.",
-        "discovery": "The shift from private investigation to public accountability for chip giants."
+        "turning_point": "The explicit framing of the trip as part of the broader AI industrial policy agenda.",
+        "pace_contrast": "Serious, measured discussion of industrial policy punctuated by lighthearted jabs at the political nature of the event.",
+        "portable_exchange": "Rufus: 'It's a very expensive photo-op.' Alex: 'Maybe, but it's a photo-op that's building a multi-billion dollar factory.'",
+        "ending_answer": "The U.S. is prioritizing domestic chip capacity; watch for any new manufacturing incentives or policy shifts following the visit.",
+        "discovery": "The AI race is increasingly being fought in the physical world of silicon and supply chains."
       }
     ],
     "title_candidates": [
-      "OpenAI’s Proactive Assistant Expansion and What It Means for Your Daily Chores",
-      "New Congressional Permitting Rules: Who Really Pays for AI’s Massive Power Bill?",
-      "Is Jensen Huang’s Public Senate Testimony the End of the AI Hardware Gold Rush?"
+      "AI Firms and the NSA: Why Your Encryption Standards Are Changing",
+      "OpenAI, Google, and Anthropic Join Forces to Upgrade Internet Security",
+      "Are AI Advances Forcing a Global Upgrade to Our Digital Security?"
     ],
-    "episode_hook": "OpenAI is rolling out its proactive assistant to users worldwide, but as Congress moves to shift data center costs onto tech giants, the real price of AI is finally hitting the ledger. We’re breaking down what these changes mean for your subscription and your utility bill.",
+    "episode_hook": "Major tech companies just issued a rare joint call to upgrade encryption standards after AI research uncovered new vulnerabilities. We break down what this means for your data security and whether these upgrades can keep pace with the tech.",
     "planning_status": "model_plan",
-    "_episode_date": "2026-12-03"
+    "_episode_date": "2026-12-04"
   }
 }

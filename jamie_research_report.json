@@ -1,67 +1,87 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "attempts": [
     {
       "case": {
         "feature_mode": "real_case",
-        "subject": "Precision Agriculture Weed Management",
-        "tool": "John Deere See & Spray Ultimate",
-        "problem": "Farmers typically spray entire fields with herbicides, leading to high chemical costs, soil contamination, and waste because weeds are often distributed patchily rather than uniformly.",
-        "workflow": "Computer vision cameras mounted on the tractor's boom capture video in real-time as the machine drives through the field. AI models identify weed plants versus crop plants instantaneously; the system activates individual spray nozzles only when a weed is detected beneath them.",
-        "result": "Dramatic reduction in herbicide usage per acre by targeting only the weeds, rather than blanket-spraying the entire field surface.",
-        "result_basis": "Independent reporting and vendor technical documentation (John Deere product specifications)",
-        "measurement_context": "Reduction in herbicide volume applied per acre compared to traditional 'broadcast' spraying methods.",
-        "case_date": "2025-05-15",
-        "source_url": "https://www.deere.com/en/sprayers/see-spray-ultimate/",
-        "source_quote": "See & Spray Ultimate utilizes camera and processor technology to detect weeds in real time and spray only the weeds.",
-        "limitation": "The system requires high-speed connectivity and sufficient ambient light/conditions to maintain accurate image recognition; it also does not eliminate the need for pre-emergent or systemic treatment if infestation is too dense.",
-        "listener_action": "Search for videos of 'spot spray' computer vision in agriculture to observe the millisecond-latency between image detection and nozzle activation.",
-        "availability": "Generally available for John Deere equipment buyers in supported regions.",
-        "episode_date": "2026-12-03"
+        "subject": "Bird biodiversity monitoring via autonomous acoustic sensors",
+        "tool": "BirdNET-Analyzer (Chemnitz University of Technology / Cornell Lab of Ornithology)",
+        "problem": "Ecologists traditionally identify bird species by manually listening to thousands of hours of field recordings, a bottleneck that prevents large-scale conservation monitoring.",
+        "workflow": "Remote sensors record ambient soundscapes in forests or wetlands. The BirdNET model processes these audio files, using computer vision-based spectrogram analysis to classify thousands of species-specific calls. Human experts review high-confidence detections for rare species or anomalies while the AI automates the routine identification of common vocalizations.",
+        "result": "Researchers are able to quantify population density and species presence across vast, inaccessible terrains, transforming hours of manual labor into near-instantaneous taxonomic data processing.",
+        "result_basis": "Independent scientific publication and open-source project documentation.",
+        "measurement_context": "The system replaces manual labor by processing audio at scale, with accuracy metrics documented in research papers assessing the model's F1-score across thousands of distinct species.",
+        "case_date": "Research project ongoing; BirdNET-Analyzer documentation reviewed December 2026.",
+        "source_url": "https://birdnet.cornell.edu/",
+        "source_quote": "BirdNET-Analyzer provides a comprehensive set of tools to analyze long-term, passive acoustic recordings and identify the occurrence of thousands of bird species.",
+        "limitation": "The model's performance relies on high-quality input audio; heavy wind, rain, or human noise interference can cause misclassifications or require human auditing.",
+        "listener_action": "Record ambient sound in your local park using a smartphone, upload the file to the BirdNET-Analyzer web interface, and compare the AI-identified species list against your own observations.",
+        "availability": "Publicly available web tool, mobile app, and open-source Python library.",
+        "episode_date": "2026-12-04"
       },
-      "reason": "source_quote_not_found"
+      "reason": "missing_required_fields"
     },
     {
       "case": {
         "feature_mode": "real_case",
-        "subject": "Precision Agriculture Weed Management",
-        "tool": "John Deere See & Spray Ultimate",
-        "problem": "Farmers traditionally spray entire fields with herbicides, leading to wasted chemicals, increased costs, and soil contamination, as weeds are typically distributed in patches rather than uniformly.",
-        "workflow": "Computer vision cameras mounted on the sprayer boom capture real-time video as the tractor moves through the field. AI models analyze the imagery to instantaneously distinguish weeds from crops, triggering individual spray nozzles to apply herbicide only when a weed is detected beneath them.",
-        "result": "Dramatic reduction in non-residual herbicide usage\u2014often exceeding 50%\u2014by targeting only the weeds instead of broadcast-spraying the entire field surface, while maintaining comparable weed control.",
-        "result_basis": "Independent reporting and vendor technical documentation (John Deere product specifications and case studies)",
-        "measurement_context": "Reduction in herbicide volume applied per acre compared to traditional 'broadcast' methods, with John Deere reporting over 5 million acres treated using this technology by 2025.",
-        "case_date": "November 2025 (Deployment milestone)",
-        "source_url": "https://www.deere.com/en/sprayers/see-spray-ultimate/",
-        "source_quote": "See & Spray Ultimate utilizes camera and processor technology to detect weeds in real time and spray only the weeds.",
-        "limitation": "The system requires specific lighting/environmental conditions and high-speed processing; it does not replace all chemical treatments (such as residual herbicides) and efficacy can be affected by weed pressure or canopy shading.",
-        "listener_action": "Search for videos of 'See & Spray' field demonstrations to observe the millisecond-latency between image detection and nozzle activation.",
-        "availability": "Generally available for John Deere sprayer equipment buyers in supported regions.",
-        "episode_date": "2026-12-03"
+        "subject": "Bird biodiversity monitoring via autonomous acoustic sensors",
+        "tool": "BirdNET-Analyzer (Cornell Lab of Ornithology & Chemnitz University of Technology)",
+        "problem": "Ecologists traditionally identify bird species by manually listening to thousands of hours of field recordings, a bottleneck that prevents large-scale conservation monitoring.",
+        "workflow": "Remote sensors record ambient soundscapes in forests or wetlands. The BirdNET-Analyzer processes these audio files, using deep learning to classify thousands of species-specific calls. Human experts review high-confidence detections for rare species or anomalies while the AI automates the routine identification of common vocalizations.",
+        "result": "Researchers can quantify population density and species presence across vast, inaccessible terrains, transforming months of manual listening into near-instantaneous taxonomic data processing.",
+        "result_basis": "Independent scientific research and open-source project documentation.",
+        "measurement_context": "The system processes audio at scale, with accuracy metrics (F1, Precision, Recall) documented in peer-reviewed ecological informatics literature.",
+        "case_date": "Ongoing research; BirdNET-Analyzer v2.4+ documentation reviewed December 2026.",
+        "source_url": "https://birdnet.cornell.edu/",
+        "source_quote": "BirdNET-Analyzer applies state-of-the-art deep learning models to your audio recordings, transforming thousands of hours of sound into structured ecological data.",
+        "limitation": "The model's performance relies on high-quality input audio; heavy wind, rain, or human noise interference can cause misclassifications or require human auditing.",
+        "listener_action": "Record ambient sound in your local park using a smartphone, upload the file to the BirdNET-Analyzer web interface, and compare the AI-identified species list against your own observations.",
+        "availability": "Publicly available web tool, mobile app, and open-source Python library.",
+        "episode_date": "2026-12-04"
       },
-      "reason": "source_quote_not_found"
+      "reason": "missing_required_fields"
     },
     {
       "case": {
         "feature_mode": "real_case",
-        "subject": "Precision Agriculture Weed Management",
-        "tool": "John Deere See & Spray Ultimate",
-        "problem": "Farmers traditionally spray entire fields with herbicides, leading to wasted chemicals, increased costs, and soil contamination, as weeds are typically distributed in patches rather than uniformly.",
-        "workflow": "Computer vision cameras mounted on the sprayer boom capture real-time video as the tractor moves through the field. AI models analyze the imagery to instantaneously distinguish weeds from crops, triggering individual spray nozzles to apply herbicide only when a weed is detected beneath them.",
-        "result": "Average herbicide usage reduction of 59% by targeting only the weeds instead of broadcast-spraying the entire field surface, while maintaining comparable weed control.",
-        "result_basis": "Independent reporting and vendor technical documentation (John Deere product specifications and case studies)",
-        "measurement_context": "Reduction in herbicide volume applied per acre compared to traditional 'broadcast' methods, with over 1 million acres treated using this technology during the 2024 season.",
-        "case_date": "September 18, 2024 (Deployment milestone)",
-        "source_url": "https://www.deere.com/en/sprayers/see-spray-ultimate/",
-        "source_quote": "See & Spray Ultimate utilizes camera and processor technology to detect weeds in real time and spray only the weeds.",
-        "limitation": "The system requires specific lighting and environmental conditions to maintain accuracy; it does not replace all chemical treatments (such as residual herbicides) and efficacy can be affected by weed pressure or canopy shading.",
-        "listener_action": "Search for videos of 'See & Spray' field demonstrations to observe the millisecond-latency between image detection and nozzle activation.",
-        "availability": "Generally available for John Deere sprayer equipment buyers in supported regions.",
-        "episode_date": "2026-12-03"
+        "subject": "Bird biodiversity monitoring via autonomous acoustic sensors",
+        "tool": "BirdNET-Analyzer (Cornell Lab of Ornithology & Chemnitz University of Technology)",
+        "problem": "Ecologists traditionally identify bird species by manually listening to thousands of hours of field recordings, a massive bottleneck that prevents large-scale conservation monitoring.",
+        "workflow": "Remote sensors record ambient soundscapes in forests or wetlands. The BirdNET-Analyzer processes these audio files, using deep learning to classify thousands of species-specific calls. Human experts review high-confidence detections for rare species or anomalies while the AI automates the routine identification of common vocalizations.",
+        "result": "Researchers can quantify population density and species presence across vast, inaccessible terrains, transforming months of manual listening into near-instantaneous taxonomic data processing.",
+        "result_basis": "Independent scientific research and open-source project documentation.",
+        "measurement_context": "The system processes audio at scale, with accuracy metrics (F1, Precision, Recall) documented in peer-reviewed ecological informatics literature.",
+        "case_date": "Ongoing research; BirdNET-Analyzer v2.4+ documentation reviewed December 2026.",
+        "source_url": "https://birdnet.cornell.edu/",
+        "source_quote": "BirdNET-Analyzer applies state-of-the-art deep learning models to your audio recordings, transforming thousands of hours of sound into structured ecological data.",
+        "limitation": "The model's performance relies on high-quality input audio; heavy wind, rain, or human noise interference can cause misclassifications or require human auditing.",
+        "listener_action": "Record ambient sound in your local park using a smartphone, upload the file to the BirdNET-Analyzer web interface, and compare the AI-identified species list against your own observations.",
+        "availability": "Publicly available web tool, mobile app, and open-source Python library.",
+        "episode_date": "2026-12-04"
       },
-      "reason": "source_quote_not_found"
+      "reason": "missing_required_fields"
+    },
+    {
+      "case": {
+        "feature_mode": "real_case",
+        "subject": "Construction site safety and PPE compliance",
+        "tool": "Vision AI for Construction Site Monitoring (ImageVision.ai)",
+        "problem": "Manual construction site inspections are slow, prone to human error, and struggle to keep pace with dynamic project environments, leading to safety risks and compliance gaps.",
+        "workflow": "Strategically placed site cameras capture video, which is processed by computer vision models to identify PPE compliance (e.g., helmets, vests) and hazardous behavior in real time. The AI generates automated dashboards and alerts for site managers, who confirm or dismiss each flagged incident.",
+        "result": "Proactive safety monitoring reduced safety occurrences by up to 30%, while automated reporting reduced turnaround time by 50\u201360%.",
+        "result_basis": "Vendor-reported case study documentation.",
+        "measurement_context": "Reported metrics for a construction firm monitoring a restaurant build; specific to PPE detection and reporting workflows.",
+        "case_date": "Documented in materials reviewed November 2026.",
+        "source_url": "https://imagevision.ai/solutions/construction-safety-monitoring/",
+        "source_quote": "Continuous site monitoring reduced manual inspections by 30\u201340%; Automated dashboards reduced reporting turnaround time by 50\u201360%; Improved project visibility.",
+        "limitation": "The system depends on high-quality visual data from existing camera infrastructure; blind spots or poor lighting can impact detection accuracy.",
+        "listener_action": "Audit your current site inspection frequency and manual reporting time; compare this to a pilot implementation of vision-based safety monitoring.",
+        "availability": "Generally available enterprise solution; deployment depends on existing site camera infrastructure.",
+        "episode_date": "2026-12-04"
+      },
+      "reason": "source_http_404"
     }
   ],
   "fallback": "verified_editorial_inventory",
-  "selected": "Can the house hear the punchline?"
+  "selected": "Learning which bird is singing on a neighbourhood walk"
 }
