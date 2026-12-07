@@ -5,497 +5,1094 @@
   "publication_allowed": true,
   "checks": [
     {
-      "pass": true,
-      "failures": [],
+      "pass": false,
+      "failures": [
+        "rufus_scene: The scene is imagined and Jamie interacts with Rufus, and there is dry wit. The payoff is weak: the foyer is mostly decoration and the Blackwell digression is Rufus's own labelled inference about compute. The Blackwell point is not tied to the foyer. The practical takeaway comes after the return and not in the scene.",
+        "single_endings: The closing block has two separate sponsor credits (lines 154 and 157), which is an extra placement. Between them come two different listener questions (155 and 156). Segment 3 also has a false sign-off at 101-102 ('Back to the story, shall we?') before it moves into the midroll. This adds to the abandoned ad fragments and produces more than one ending."
+      ],
       "checks": {
         "responsive_banter": {
           "pass": true,
+          "evidence": [
+            "JAMIE: Hold on. Read that again, because it says two things at once.",
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "JAMIE: That sounds like a claim. Do we know they benefit more than anyone else?",
+            "JAMIE: Hang on. Nvidia is double-checking its own shipments to Taiwan?"
+          ],
+          "reason": "Across all three stories the hosts challenge each other and the challenges get resolved. Rufus withdraws an objection after Jamie's worry about the NSA; Rufus accepts a correction on who benefits from the consortium; Alex argues the opposing side on review. The Taiwan segment is the weakest, with more parallel summaries and a few polite hand-offs. Alex still takes part throughout and is not only moderating. The Ledger break at lines 103-106 and the end of segment 3 are more scripted.",
           "evidence_line_numbers": [
-            2,
-            3,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            21,
             22,
-            23,
-            24,
-            25,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
             33,
-            34,
             35,
             36,
             37,
-            38,
-            39,
             40,
-            41,
+            89,
+            90,
+            121,
+            123,
+            126
+          ],
+          "verified_evidence": [
+            "JAMIE: Hold on. Read that again, because it says two things at once.",
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "JAMIE: That sounds like a claim. Do we know they benefit more than anyone else?",
+            "JAMIE: Hang on. Nvidia is double-checking its own shipments to Taiwan?",
+            "JAMIE: Hold on. Read that again, because it says two things at once.",
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding.",
+            "ALEX: Let me argue the other side, since someone should. If an AI really can find cracks in encryption faster than people can, isn't some kind of review sensible? Open research could hand a map to the wrong people.",
+            "JAMIE: Sensible, maybe. But look who gets to do the research afterwards. Clearance is a gate. Who fits through it?",
+            "RUFUS: I'd put it differently, and I'm not sure which of us is right. The openness argument is strong. But if you believe the capability is real, the cost of a mistake falls on everyone's bank balance, not just the researcher's reputation.",
+            "JAMIE: That sounds like a claim. Do we know they benefit more than anyone else?",
+            "RUFUS: No, we don't. I'll take the correction. It's a plausible expectation, not a reported fact.",
+            "JAMIE: Hang on. Nvidia is double-checking its own shipments to Taiwan?",
+            "JAMIE: So the legitimate buyers get a slower queue because of the illegitimate ones.",
+            "JAMIE: Not unconvinced. I'm wondering who this story's about. Everyone's talking about servers and indexes. Somewhere there's a person at a mid-sized company, refreshing a tracking page."
+          ]
+        },
+        "cast_warmth": {
+          "pass": true,
+          "evidence": [
+            "JAMIE: You'd have taken us with you.",
+            "JAMIE: You can see it without liking it. That's very you.",
+            "RUFUS: It's a hobby. Geopolitical context.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: It has a plant. It's slightly dying, as it should be.",
+            "JAMIE: That slide gets a standing ovation from every compliance officer."
+          ],
+          "reason": "They disagree directly and still tease each other fondly. Rufus can laugh at himself, and Jamie ribs him in a friendly way. Nobody turns hostile, and the exchanges are more than alternating monologues.",
+          "evidence_line_numbers": [
+            28,
             42,
             43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
+            77,
+            85,
+            134
+          ],
+          "verified_evidence": [
+            "JAMIE: You'd have taken us with you.",
+            "JAMIE: You can see it without liking it. That's very you.",
+            "RUFUS: It's a hobby. Geopolitical context.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: It has a plant. It's slightly dying, as it should be.",
+            "JAMIE: That slide gets a standing ovation from every compliance officer.",
+            "JAMIE: You'd have taken us with you.",
+            "JAMIE: You can see it without liking it. That's very you.",
+            "RUFUS: It's a hobby. Geopolitical context.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: It has a plant. It's slightly dying, as it should be.",
+            "JAMIE: That slide gets a standing ovation from every compliance officer."
+          ]
+        },
+        "useful_discovery": {
+          "pass": true,
+          "evidence": [
+            "RUFUS: Correct. Google reportedly brought research to a standstill in November. Anthropic's been on hold since October. And OpenAI and Anthropic put out a joint statement on December fifth.",
+            "RUFUS: Roughly. They're focusing on standardizing how agents exchange data, memories, skills and plugins. How agents \"read\" and \"write\" information.",
+            "RUFUS: Fair, though I'd give them credit first. A shared standard usually helps small players too. A small developer with a common format doesn't have to build a separate connector for every giant.",
+            "JAMIE: Practically, yes, if it works. If my context travels with me, that's a real annoyance gone. But I'd like to hear who gets to define \"my context.\""
+          ],
+          "reason": "The consortium story gives a concrete benefit: a shared format means context can travel between agents and small developers don't have to build a connector for every giant. It adds a vendor question to ask about export and deletion. The benefit is hedged as dependent on adoption rather than invented as an outcome.",
+          "evidence_line_numbers": [
+            60,
             67,
             68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
+            96,
+            98
+          ],
+          "verified_evidence": [
+            "RUFUS: Correct. Google reportedly brought research to a standstill in November. Anthropic's been on hold since October. And OpenAI and Anthropic put out a joint statement on December fifth.",
+            "RUFUS: Roughly. They're focusing on standardizing how agents exchange data, memories, skills and plugins. How agents \"read\" and \"write\" information.",
+            "RUFUS: Fair, though I'd give them credit first. A shared standard usually helps small players too. A small developer with a common format doesn't have to build a separate connector for every giant.",
+            "JAMIE: Practically, yes, if it works. If my context travels with me, that's a real annoyance gone. But I'd like to hear who gets to define \"my context.\"",
+            "RUFUS: Roughly. They're focusing on standardizing how agents exchange data, memories, skills and plugins. How agents \"read\" and \"write\" information.",
+            "JAMIE: Practically, yes, if it works. If my context travels with me, that's a real annoyance gone. But I'd like to hear who gets to define \"my context.\"",
+            "RUFUS: Fair, though I'd give them credit first. A shared standard usually helps small players too. A small developer with a common format doesn't have to build a separate connector for every giant.",
+            "ALEX: That's what I'd ask a vendor. \"If I leave, can I take my context, and can I erase what's left behind?\"",
+            "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels."
+          ]
+        },
+        "rufus_scene": {
+          "pass": false,
+          "evidence": [
+            "RUFUS: One honest note. This is really the global desk, because the reporting gives no location for this announcement. So imagine a generic conference foyer at a developer event, with a coffee queue and a single large slide reading \"Interoperability.\" That's invented for illustration. I'm not claiming to be anywhere.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "JAMIE: Then why bring it up?",
+            "ALEX: Back to the wider story."
+          ],
+          "reason": "The scene is imagined and Jamie interacts with Rufus, and there is dry wit. The payoff is weak: the foyer is mostly decoration and the Blackwell digression is Rufus's own labelled inference about compute. The Blackwell point is not tied to the foyer. The practical takeaway comes after the return and not in the scene.",
+          "evidence_line_numbers": [
             76,
             77,
             78,
             79,
             80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150
+            83
           ],
-          "reason": "The episode is generally dialogic rather than monologic: Jamie and Rufus repeatedly challenge specifics, add skepticism, and riff on Alex's framing, and Alex participates as a real interlocutor rather than just a host. The connection is strongest in Stories 1, 2 and 3 where questions and pushback reshape the discussion, though it sometimes becomes alternating summaries instead of sustained joint discovery.",
-          "story_notes": {
-            "2": "Challenge/response develops around the encryption warning: Alex asks why rivals would line up (14), Rufus jokes and then explains the shared risk (15-17), Jamie presses on what the NSA actually said (18-22), then challenges motive and vagueness (25, 27, 29). The exchange stays engaged through analogies and back-and-forth skepticism (23-24, 28-32, 37-45, 47-58).",
-            "3": "The story opens with Jamie's enthusiasm and Rufus's skepticism about what 'builds' means (61-64), then develops with Alex adding the collaborative workflow angle (65-67). It keeps moving through ownership and platform questions (68-77) and the eligibility/practical-use discussion (78-85). The imaginative Wall Street scene with Rufus's responsive monologue and Jamie's corrective push works well (86-92), though the final stretch after the return becomes more like alternating summaries about who can use it and what it is (94-96).",
-            "4": "This segment has sustained back-and-forth about the meaning of a planned visit: Jamie narrows the claim to 'a visit, not a law' (105), Alex and Rufus distinguish signal from action (106-107), Jamie questions practical relevance (112-123), and Rufus/Alex answer with investor and policy framing (124-137). It stays responsive throughout, with Alex actively debating rather than merely narrating. There is no long dead stretch; the connection holds until the final watch-for-this framing (135-138)."
-          },
           "verified_evidence": [
-            "JAMIE: OpenAI, Anthropic and Google just put out a joint statement. The NSA says leading AI companies disclosed recent discoveries affecting some encryption systems, and now all three back a call to upgrade digital security standards. Rival labs, one message.",
-            "RUFUS: Three cats sharing one sofa. I'd check the sofa for damage.",
-            "JAMIE: Yes. And according to the Associated Press, the NSA said leading AI companies disclosed recent discoveries affecting some encryption systems. Then OpenAI, Anthropic and Google all backed the government's call to adopt the latest security standards.",
-            "RUFUS: \"Rare\" is the word AP used for the joint statement, and it's the right one. These firms compete over everything from benchmarks to office snacks.",
-            "ALEX: So why line up now? I'll admit I'm a bit surprised competitors agreed on anything.",
-            "RUFUS: Alex, you sound like a man who's just learned that tea is also served in America.",
-            "ALEX: Ha! That's not what I meant. They usually fight over who's safest, not over who gets to say the same sentence.",
-            "RUFUS: Fair. But a security upgrade is a different sort of subject. If the locks fail, nobody's customers are safe, and that includes theirs.",
-            "JAMIE: Hold on. Before we get dramatic, what did the NSA actually say about the danger?",
-            "ALEX: This is the important part. The NSA said the threat is not immediate or widespread. It could matter for future cryptographic defenses.",
-            "JAMIE: So nobody has broken in.",
-            "ALEX: Right. The companies' comments are a push on standards, not a claim of a present-day breach.",
-            "JAMIE: Good, because that headline has a whiff of panic if you read it fast.",
-            "RUFUS: Let me offer a hypothetical, and I'm labelling it as one. A locksmith studying your brand of front door lock tells you it's fine today, but the techniques are advancing. You don't move house. You do start pricing new locks, because fitting them across a whole street takes years.",
-            "ALEX: That's why \"now\" matters. It's not the lock failing. It's the length of the changeover.",
-            "JAMIE: Okay, but here's what's bugging me. We don't know what they found. The NSA said discoveries affecting some encryption systems. Some. Which ones? How?",
-            "JAMIE: Then why should I trust a vague warning from companies that sell me AI?",
-            "RUFUS: You can be skeptical of motive and still note what they're asking for. They aren't asking us to trust them. They're asking for upgraded standards, which isn't a request you make if you'd like to keep quiet.",
-            "JAMIE: That's generous. The less generous reading is that it's good PR to be the people who found the problem and then called for the fix. You control the story.",
-            "ALEX: Sure, fair. But if that's the plan, it's a strange PR plan, because it's about as comforting as a smoke alarm.",
-            "JAMIE: Ha. Okay, smoke alarm accepted. But smoke alarm companies do sell smoke alarms.",
-            "RUFUS: Touch\u00e9. Which is exactly why I'd want independent confirmation before anyone writes a victory lap.",
-            "ALEX: One more detail from AP. Anthropic had recently reported progress on an encryption-related mathematical problem.",
-            "JAMIE: Wait. Is that the discovery?",
-            "ALEX: I can't say. Whether it's the same finding the NSA was talking about isn't established, so I'm not connecting them.",
-            "JAMIE: Good. \"AI does math\" and \"AI breaks the internet\" are very different sentences.",
-            "RUFUS: Yet the first is rather the engine of the second. Encryption rests on certain problems being hard. If a machine makes progress on one of them, even a little, the people who guard secrets start paying attention.",
-            "ALEX: That's the mechanism that surprised me. Nobody has to hack anything. A research result about a math problem can make an old lock look older.",
-            "JAMIE: So what changed isn't an attack. It's a better microscope pointed at the lock.",
-            "ALEX: Now, Jamie, the NSA is part of this story. Could this be the government using AI firms to quietly weaken encryption? I've heard that fear.",
-            "JAMIE: That was going to be mine. Does an agency pushing on encryption worry you at all?",
-            "ALEX: In general, it's a reasonable worry. But look at what's being asked. The call is for upgraded, latest standards, which means stronger, not weaker. That's the opposite direction from a backdoor.",
-            "JAMIE: Unless the upgrade is where something gets slipped in.",
-            "RUFUS: One can imagine anything. But nothing reported suggests it, so I'd file it under things to watch rather than things that happened.",
-            "JAMIE: Fair. I'll keep the folder open.",
-            "ALEX: Rufus, you've been waiting to talk about the bill.",
-            "RUFUS: I have, because someone pays for this. Replacing security standards across a bank, a hospital system or a utility is a right faff. Systems have to be inventoried, tested and swapped without taking anything down. My guess, and it's only analysis, is the cost lands mostly on the organizations that run these systems \u2014",
-            "RUFUS: not the labs that spotted the issue.",
-            "JAMIE: So the AI companies get to say \"we told you,\" and the IT department gets the project plan.",
-            "RUFUS: Precisely. And that's the dull, enormous spending that never makes a keynote.",
-            "ALEX: That's what a listener at a small company should hear. Not \"panic,\" but \"find out what you're running.\"",
-            "JAMIE: Practically, then. If you're in security or IT, what do you do this week?",
-            "ALEX: Watch for updated encryption guidance and migration timelines from security agencies. That's the next concrete thing. And it's reasonable to ask your vendors which standards they support and what their plan is.",
-            "JAMIE: And if you're just a person with a phone?",
-            "ALEX: Honestly, nothing dramatic. The NSA said it isn't immediate or widespread. Keep your devices updated, because that's usually how these upgrades reach you.",
-            "RUFUS: I'd add one thing. A rare public statement from rivals and a government agency is worth noticing even when the danger is distant. It tells you which direction the work is heading.",
-            "JAMIE: Okay. I came in thinking this was a company flexing. I'm leaving with \"maybe, but I still want the details.\"",
-            "ALEX: Same here. So, are AI advances already forcing security upgrades? The call to upgrade is real. The threat, per the NSA, isn't here yet.",
-            "JAMIE: And I want to say up front, I am delighted. You can start from a text prompt, upload your own art, or answer guided questions, and the thing builds a game.",
-            "RUFUS: Define \"builds.\"",
-            "JAMIE: Rufus, you've never owned a console.",
-            "RUFUS: I had a perfectly good Spectrum, thank you. I simply played it with dignity.",
-            "ALEX: Dignity and a cassette tape. Okay. What I like is the workflow. Several people can edit the same game in real time, like a shared document.",
-            "JAMIE: And the part I'd have screamed about as a kid: you can keep playing while your edits process in the background.",
-            "ALEX: That's the detail that makes it feel less like a demo. You change something, the world keeps running, and the update lands.",
-            "RUFUS: And then you can publish, remix or export. Remix, I notice, being the word that will keep several lawyers fed.",
-            "JAMIE: Oh, here we go.",
-            "RUFUS: I'm only wondering aloud. If I upload my own art, and a model builds a game around it, and someone remixes that, who owns what? The reporting doesn't say, and I shan't guess.",
-            "JAMIE: Fair question. But I'll defend the creative side. The idea that you type a prompt and that's it is wrong. Someone still decides what the game feels like.",
-            "RUFUS: A prompt as the creative spark.",
-            "JAMIE: Why not? A director doesn't build the set either.",
-            "ALEX: I'll complicate that. If everyone can make a game in an afternoon, there are going to be a lot of games. I don't know how anyone finds the good ones.",
-            "JAMIE: That's a platform problem, not a creator problem.",
-            "ALEX: It's both, if you're the creator trying to be found.",
-            "JAMIE: Hm. Okay. Yes.",
-            "ALEX: Let me ask the practical question. Who can actually use this today?",
-            "JAMIE: Adults, 18 or older, in the U.S., India, Japan, Mexico, Nigeria, Pakistan and the Philippines. Everyone else is on a waitlist.",
-            "RUFUS: And it's an experimental Google Labs release, not a general product. Worth saying out loud before anyone quits their day job.",
-            "JAMIE: Nobody's quitting. I'm building a platformer on my lunch break.",
-            "RUFUS: Does it have a plot, or merely a sequence of unfortunate pixels?",
-            "JAMIE: It has a hero named Gerald and he's afraid of floors.",
-            "ALEX: That's the best game I've ever heard of, and it doesn't exist.",
-            "JAMIE: It might on Friday.",
-            "ALEX: Right. Rufus, take us on location.",
-            "RUFUS: Picture a trading floor in Manhattan, Wall Street, on December 3rd. I'm not there, to be clear. This is an imagined scene. Screens glowing, someone's coffee going cold, and one analyst asking whether a game builder in a Labs test is the first sign of how Google plans to put its AI in front of ordinary people.",
-            "JAMIE: But it's an experiment, in seven countries, for adults only. That's not a business yet. That's a lemonade stand with a Gemini logo.",
-            "RUFUS: A lemonade stand run by one of the world's largest companies, yes. I'd say it's a probe, not a product line. Nobody's counting revenue from it, as far as we know, and I'd never suggest otherwise.",
-            "JAMIE: Then why would anyone on that floor care?",
-            "RUFUS: Because direction matters before size. The shift from \"AI for the enterprise\" to \"AI you can play with\" is the interesting part. I'd simply watch how it expands.",
-            "ALEX: Back to the wider story. Rufus, I love that you got Wall Street out of a game about a floor-phobic hero.",
-            "RUFUS: A sentence I'll treasure.",
-            "JAMIE: So, can a non-expert make and iterate on a simple game today? If you're in one of those countries, apparently yes. Whether it handles anything complicated, we don't know.",
-            "ALEX: Powerful toy, not a studio replacement.",
-            "RUFUS: Though I'll admit playing while it builds is rather clever.",
-            "JAMIE: A short sponsor break for The Ledger. Rufus, another hundred AI headlines before breakfast? People have actual work to do. How do they decide what deserves their attention?",
-            "RUFUS: With The Ledger, Jamie. A longer reading list is hardly a strategy. Five focused briefings help connect the news to decisions.",
-            "JAMIE: So The Ledger gives you a place to start asking better questions about your work and your team?",
-            "RUFUS: Precisely. The Ledger. Find the link in our show notes. Now, back to the discussion.",
-            "ALEX: Our third story. AP reports that President Trump plans to visit a computer chip factory in Arizona on Friday, to highlight Taiwan Semiconductor Manufacturing Company's U.S. expansion plans.",
-            "RUFUS: And AP says the trip follows a week of scrutiny around Nvidia, with Trump using the visit to showcase the AI boom and his economic agenda.",
-            "JAMIE: So what changed? A visit. Not a law, not a factory opening.",
-            "ALEX: Right. It's a planned visit and a political framing story. AP doesn't say any new policy action comes with it.",
-            "RUFUS: Which is itself rather informative. A president doesn't stand in a chip factory for nothing. It's a signal about what Washington wants the AI race to look like.",
-            "ALEX: There it is. Rufus and his \"signals.\"",
-            "RUFUS: I prefer \"geopolitical context.\"",
-            "ALEX: You prefer anything with the word geopolitical in it.",
-            "RUFUS: It's a hobby. Cheaper than sailing.",
-            "JAMIE: Okay, concrete. Why does a chip factory in Arizona matter to someone on a bus?",
-            "ALEX: Because AI runs on chips. If most of them are made far away, a disruption far away shows up in prices and availability here. Picture a bakery that buys all its flour from one mill overseas. One bad harvest, and the bread gets dearer or vanishes.",
-            "RUFUS: And a domestic mill is a hedge. Not a cure. A hedge against supply shocks.",
-            "ALEX: But does it actually make our AI infrastructure more resilient?",
-            "RUFUS: In principle, yes, if more production sits closer to the customers. In practice it takes years, and AP frames this around competition in AI and chip manufacturing, not around any result yet.",
-            "JAMIE: And factories don't run themselves. A building isn't the same as a skilled workforce to operate it.",
-            "ALEX: That's a real constraint. Though AP doesn't get into the workforce question, so that's your analysis.",
-            "JAMIE: It is my analysis, and I'm standing behind it. I'm also skeptical of timelines on enormous construction projects. They have a way of becoming \"next year\" for several years running.",
-            "RUFUS: Have you been reading my Christmas card list?",
-            "JAMIE: Is that the one with the move-in dates on it? And \"made in the USA\" chips: will they even be cheaper? Nobody's promising that.",
-            "ALEX: Not in this reporting, no. It might be about security of supply, not price. Different goal.",
-            "JAMIE: Then say so. That's my whole point. When politicians stand in front of machinery, I want to know what it's meant to fix.",
-            "RUFUS: Let me take the other side. Say you're an investor, and this is purely hypothetical. You're deciding whether to hold chip stocks for a decade. Does one visit change your view?",
-            "ALEX: Honestly, no. One photo doesn't move a decade.",
-            "RUFUS: What would move it is a commitment, an incentive, a timetable. Something with a number attached.",
-            "JAMIE: So the photo-op is just the trailer.",
-            "ALEX: But the factory isn't a prop. TSMC's expansion plans are what he's highlighting. The political framing is the part to treat carefully.",
-            "JAMIE: Fine. I'll take that. Plans are plans. Theater is theater. Both can be in the same room.",
-            "RUFUS: A neat summary. I shall be stealing it.",
-            "ALEX: And yesterday we asked whether infrastructure costs or background automation worried you more. This is the physical side of that. Chips are infrastructure, and somebody's paying.",
-            "JAMIE: Humans exist, Alex. Say it for the bus.",
-            "ALEX: Humans exist. Jobs, prices and supply all hang off a building in a desert.",
-            "RUFUS: A rather thirsty one, but that's another episode.",
-            "JAMIE: So what do we actually watch?",
-            "ALEX: Whether any new manufacturing incentives or policy commitments are announced around the visit. AP doesn't establish any, and that's the open question.",
-            "RUFUS: If incentives appear, it's a policy story. If they don't, it's a signal story. Either way, the chips behind AI are now a political question as well as a technical one.",
-            "JAMIE: And don't confuse a speech with a schedule.",
-            "ALEX: So, the question in our title: why are OpenAI and Google pushing for new security standards now?",
-            "JAMIE: Because AI companies disclosed findings affecting some encryption systems, and upgrading the internet's locks takes a long time. The NSA said the threat isn't immediate or widespread, so this is about starting early.",
-            "RUFUS: What we don't know is the nature of those findings. That's the gap I'd most like closed.",
-            "ALEX: For a checkable prediction, I'd say we'll see more security agencies and vendors talk about upgrade guidance and timelines. If that doesn't happen over the next few months, I'm wrong about the momentum.",
-            "RUFUS: And I'd watch for incentives tied to the Arizona visit. If none appear, my \"signal\" reading stands.",
-            "JAMIE: Mine is simpler. If Pillowfort comes to your country, try it before you form an opinion. Gerald's counting on you.",
-            "RUFUS: And that includes the days I'm wrong about the sofa.",
-            "ALEX: Today\u2019s question for you: Which area of AI infrastructure are you most worried about: digital security, physical chip supply, or creative ownership?",
-            "JAMIE: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
-            "ALEX: What changed. Who wins. What you do next. That\u2019s The AI Edge.",
-            "ALEX: Follow The AI Edge now. Join us next episode for what changes next."
+            "RUFUS: One honest note. This is really the global desk, because the reporting gives no location for this announcement. So imagine a generic conference foyer at a developer event, with a coffee queue and a single large slide reading \"Interoperability.\" That's invented for illustration. I'm not claiming to be anywhere.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "JAMIE: Then why bring it up?",
+            "ALEX: Back to the wider story.",
+            "RUFUS: One honest note. This is really the global desk, because the reporting gives no location for this announcement. So imagine a generic conference foyer at a developer event, with a coffee queue and a single large slide reading \"Interoperability.\" That's invented for illustration. I'm not claiming to be anywhere.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: Quite. Now, the money angle. Bloomberg also cites more than a hundred thousand Blackwell Ultra GPUs in recent infrastructure deployments by Microsoft. Those are chips for running AI. That's a separate data point, and I'm not claiming it's part of this deal.",
+            "JAMIE: Then why bring it up?",
+            "RUFUS: Because it's a reminder of the scale of what's being built underneath. When agents generate more data than people, someone has to store it, move it and pay for it. A standard decides how easily it moves between those places.",
+            "ALEX: Back to the wider story."
+          ]
+        },
+        "single_endings": {
+          "pass": false,
+          "evidence": [
+            "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
+            "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
+            "JAMIE: Rufus, any warmth to add?",
+            "RUFUS: Rationed, but sincerely. Back to the story, shall we?"
+          ],
+          "reason": "The closing block has two separate sponsor credits (lines 154 and 157), which is an extra placement. Between them come two different listener questions (155 and 156). Segment 3 also has a false sign-off at 101-102 ('Back to the story, shall we?') before it moves into the midroll. This adds to the abandoned ad fragments and produces more than one ending.",
+          "evidence_line_numbers": [
+            101,
+            102,
+            154,
+            155,
+            156,
+            157
+          ],
+          "verified_evidence": [
+            "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
+            "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
+            "JAMIE: Rufus, any warmth to add?",
+            "RUFUS: Rationed, but sincerely. Back to the story, shall we?",
+            "JAMIE: Rufus, any warmth to add?",
+            "RUFUS: Rationed, but sincerely. Back to the story, shall we?",
+            "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+            "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
+            "ALEX: Today\u2019s question for you: NSA weighs sweeping restrictions on AI-powered cryptography research: what actually changes, who benefits, and what remains uncertain?",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late."
+          ]
+        }
+      },
+      "feature_word_band_advisory": false,
+      "script_sha256": "e2076abedbcdb110233d28f35f4d4e44ba89cff0de2c5da342005cb4e78f53aa"
+    },
+    {
+      "pass": false,
+      "failures": [
+        "single_endings: The closing block has two sponsor credits (lines 151 and 154), with different wording, before the final tag. It also has two separate listener questions (lines 152 and 153). That is a duplicated ad placement and a duplicated closing question beyond the approved structure. The opening ad and midroll are fine, but the sponsor credit appears twice at the close. Segment 1 also has a muddled start, with a cold-open exchange followed by 'Welcome' and an ad, though this is minor."
+      ],
+      "checks": {
+        "responsive_banter": {
+          "pass": true,
+          "evidence": [
+            "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "JAMIE: That sounds like a claim. Do we know they benefit more than anyone else?",
+            "JAMIE: Hang on. Nvidia is double-checking its own shipments to Taiwan?"
+          ],
+          "reason": "Story 2 has a developed dispute: Jamie raises a worry, Rufus pushes back, Jamie clarifies, and Rufus withdraws the objection. Alex argues the other side and Jamie answers about clearance gates. Story 3 has Jamie questioning who defines context, Rufus defending small players, Alex asking about smaller seats, and Jamie correcting a claim. Story 4 is mostly explanation with some real reactions: Jamie's surprise at Nvidia, the 'who is this about' point, and Rufus's counter on enforcement. It has a stretch of fairly interchangeable summary between lines 106-117, and Jamie's worry about paperwork gets only a teaching fact in reply. Alex takes part with a locksmith analogy, the devil's advocate turn, and teasing, so she is not just a moderator. The connection thins in the closing segment, which is mostly summary.",
+          "story_notes": {
+            "segment_2": "The locksmith analogy leads to a real disagreement over 'tell us first' and what happens after it. The clearance-gate argument is left openly unresolved. It develops well and is a strong segment.",
+            "segment_3": "Challenges on who defines 'my context', whether small players get a seat, and whether the founders benefit more are each answered. The privacy question and the vendor-question idea build on one another. The foyer scene is a mild sag but the segment holds up.",
+            "segment_4": "Early lines 106-117 are mostly explanation passed between speakers. The engagement picks up with Jamie's questions about Nvidia and the person refreshing a tracking page, and with Rufus's enforcement counterpoint. The paperwork worry is acknowledged rather than argued out."
+          },
+          "evidence_line_numbers": [
+            32,
+            33,
+            36,
+            37,
+            67,
+            69,
+            88,
+            118,
+            123,
+            126
+          ],
+          "verified_evidence": [
+            "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "JAMIE: That sounds like a claim. Do we know they benefit more than anyone else?",
+            "JAMIE: Hang on. Nvidia is double-checking its own shipments to Taiwan?",
+            "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "ALEX: Let me argue the other side, since someone should. If an AI really can find cracks in encryption faster than people can, isn't some kind of review sensible? Open research could hand a map to the wrong people.",
+            "JAMIE: Sensible, maybe. But look who gets to do the research afterwards. Clearance is a gate. Who fits through it?",
+            "JAMIE: Practically, yes, if it works. If my context travels with me, that's a real annoyance gone. But I'd like to hear who gets to define \"my context.\"",
+            "ALEX: Do the smaller ones have a seat, though? Four founding members, and several are among the biggest names in the industry.",
+            "JAMIE: That sounds like a claim. Do we know they benefit more than anyone else?",
+            "JAMIE: Hang on. Nvidia is double-checking its own shipments to Taiwan?",
+            "JAMIE: Not unconvinced. I'm wondering who this story's about. Everyone's talking about servers and indexes. Somewhere there's a person at a mid-sized company, refreshing a tracking page.",
+            "RUFUS: Let me give the other side, because I think it deserves a hearing. From the government's view, this is basic enforcement. The rules exist. If goods slip around them through third countries, the rules mean very little. Taiwan cooperating is a sign they take that seriously."
           ]
         },
         "cast_warmth": {
           "pass": true,
-          "evidence_line_numbers": [
-            3,
-            15,
-            16,
-            17,
-            22,
-            30,
-            31,
-            32,
-            57,
-            58,
-            63,
-            64,
-            68,
-            74,
-            77,
-            81,
-            84,
-            85,
-            92,
-            93,
-            97,
-            98,
-            99,
-            100,
-            108,
-            109,
-            110,
-            111,
-            120,
-            121,
-            129,
-            130,
-            134,
-            145,
-            146
+          "evidence": [
+            "JAMIE: You'd have taken us with you.",
+            "JAMIE: You can see it without liking it. That's very you.",
+            "RUFUS: It's a hobby. Geopolitical context.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: It has a plant. It's slightly dying, as it should be."
           ],
-          "reason": "They tease and disagree without turning hostile. Rufus is dry but affectionate, Jamie is playful and skeptical, and Alex joins the banter rather than policing it. The teasing lands as familiar rather than cutting, and several lines show laughter, quick concessions, and self-mockery.",
+          "reason": "They tease each other and disagree directly without hostility. Rufus concedes ('I withdraw the objection', 'I'll take the correction') and laughs at himself ('My warmth is very precisely rationed'). Jamie stays playful and Alex is informal and curious.",
+          "evidence_line_numbers": [
+            28,
+            35,
+            42,
+            43,
+            77,
+            84,
+            89,
+            103
+          ],
           "verified_evidence": [
-            "RUFUS: Three cats sharing one sofa. I'd check the sofa for damage.",
-            "RUFUS: Alex, you sound like a man who's just learned that tea is also served in America.",
-            "ALEX: Ha! That's not what I meant. They usually fight over who's safest, not over who gets to say the same sentence.",
-            "RUFUS: Fair. But a security upgrade is a different sort of subject. If the locks fail, nobody's customers are safe, and that includes theirs.",
-            "JAMIE: Good, because that headline has a whiff of panic if you read it fast.",
-            "ALEX: Sure, fair. But if that's the plan, it's a strange PR plan, because it's about as comforting as a smoke alarm.",
-            "JAMIE: Ha. Okay, smoke alarm accepted. But smoke alarm companies do sell smoke alarms.",
-            "RUFUS: Touch\u00e9. Which is exactly why I'd want independent confirmation before anyone writes a victory lap.",
-            "JAMIE: Okay. I came in thinking this was a company flexing. I'm leaving with \"maybe, but I still want the details.\"",
-            "ALEX: Same here. So, are AI advances already forcing security upgrades? The call to upgrade is real. The threat, per the NSA, isn't here yet.",
-            "JAMIE: Rufus, you've never owned a console.",
-            "RUFUS: I had a perfectly good Spectrum, thank you. I simply played it with dignity.",
-            "RUFUS: And then you can publish, remix or export. Remix, I notice, being the word that will keep several lawyers fed.",
-            "ALEX: I'll complicate that. If everyone can make a game in an afternoon, there are going to be a lot of games. I don't know how anyone finds the good ones.",
-            "JAMIE: Hm. Okay. Yes.",
-            "JAMIE: Nobody's quitting. I'm building a platformer on my lunch break.",
-            "ALEX: That's the best game I've ever heard of, and it doesn't exist.",
-            "JAMIE: It might on Friday.",
-            "ALEX: Back to the wider story. Rufus, I love that you got Wall Street out of a game about a floor-phobic hero.",
-            "RUFUS: A sentence I'll treasure.",
-            "JAMIE: A short sponsor break for The Ledger. Rufus, another hundred AI headlines before breakfast? People have actual work to do. How do they decide what deserves their attention?",
-            "RUFUS: With The Ledger, Jamie. A longer reading list is hardly a strategy. Five focused briefings help connect the news to decisions.",
-            "JAMIE: So The Ledger gives you a place to start asking better questions about your work and your team?",
-            "RUFUS: Precisely. The Ledger. Find the link in our show notes. Now, back to the discussion.",
-            "ALEX: There it is. Rufus and his \"signals.\"",
-            "RUFUS: I prefer \"geopolitical context.\"",
-            "ALEX: You prefer anything with the word geopolitical in it.",
-            "RUFUS: It's a hobby. Cheaper than sailing.",
-            "RUFUS: Have you been reading my Christmas card list?",
-            "JAMIE: Is that the one with the move-in dates on it? And \"made in the USA\" chips: will they even be cheaper? Nobody's promising that.",
-            "JAMIE: Fine. I'll take that. Plans are plans. Theater is theater. Both can be in the same room.",
-            "RUFUS: A neat summary. I shall be stealing it.",
-            "RUFUS: A rather thirsty one, but that's another episode.",
-            "JAMIE: Mine is simpler. If Pillowfort comes to your country, try it before you form an opinion. Gerald's counting on you.",
-            "RUFUS: And that includes the days I'm wrong about the sofa."
+            "JAMIE: You'd have taken us with you.",
+            "JAMIE: You can see it without liking it. That's very you.",
+            "RUFUS: It's a hobby. Geopolitical context.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: It has a plant. It's slightly dying, as it should be.",
+            "JAMIE: You'd have taken us with you.",
+            "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding.",
+            "JAMIE: You can see it without liking it. That's very you.",
+            "RUFUS: It's a hobby. Geopolitical context.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: It has a plant. It's slightly dying, as it should be.",
+            "RUFUS: No, we don't. I'll take the correction. It's a plausible expectation, not a reported fact.",
+            "RUFUS: My warmth is very precisely rationed. The Ledger link is in our show notes. Now, back to the discussion."
           ]
         },
         "useful_discovery": {
           "pass": true,
-          "evidence_line_numbers": [
-            23,
-            24,
-            38,
-            39,
-            42,
-            47,
-            50,
-            51,
-            53,
-            55,
-            56,
-            65,
-            66,
-            67,
-            79,
-            80,
-            91,
-            94,
-            95,
-            113,
-            114,
-            116,
-            122,
-            136,
-            137,
-            143,
-            145
+          "evidence": [
+            "RUFUS: Fair, though I'd give them credit first. A shared standard usually helps small players too. A small developer with a common format doesn't have to build a separate connector for every giant.",
+            "JAMIE: Practically, yes, if it works. If my context travels with me, that's a real annoyance gone. But I'd like to hear who gets to define \"my context.\"",
+            "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels."
           ],
-          "reason": "The episode gives concrete takeaways beyond alarm: watch for updated encryption guidance and migration timelines, ask vendors which standards they support, note that standards shifts can require long changeovers, understand the background-play workflow in Pillowfort, and treat Arizona chip expansion as a supply-chain and policy signal. These are practical uses and insights listeners could act on or further explore.",
+          "reason": "The agent-interoperability story offers a concrete benefit: context that moves between tools, no more re-entering preferences, and lower integration costs for small developers. It comes with a practical vendor test. The claims are hedged and not overstated.",
+          "evidence_line_numbers": [
+            56,
+            67,
+            68,
+            97
+          ],
           "verified_evidence": [
-            "RUFUS: Let me offer a hypothetical, and I'm labelling it as one. A locksmith studying your brand of front door lock tells you it's fine today, but the techniques are advancing. You don't move house. You do start pricing new locks, because fitting them across a whole street takes years.",
-            "ALEX: That's why \"now\" matters. It's not the lock failing. It's the length of the changeover.",
-            "ALEX: That's the mechanism that surprised me. Nobody has to hack anything. A research result about a math problem can make an old lock look older.",
-            "JAMIE: So what changed isn't an attack. It's a better microscope pointed at the lock.",
-            "ALEX: In general, it's a reasonable worry. But look at what's being asked. The call is for upgraded, latest standards, which means stronger, not weaker. That's the opposite direction from a backdoor.",
-            "RUFUS: I have, because someone pays for this. Replacing security standards across a bank, a hospital system or a utility is a right faff. Systems have to be inventoried, tested and swapped without taking anything down. My guess, and it's only analysis, is the cost lands mostly on the organizations that run these systems \u2014",
-            "RUFUS: Precisely. And that's the dull, enormous spending that never makes a keynote.",
-            "ALEX: That's what a listener at a small company should hear. Not \"panic,\" but \"find out what you're running.\"",
-            "ALEX: Watch for updated encryption guidance and migration timelines from security agencies. That's the next concrete thing. And it's reasonable to ask your vendors which standards they support and what their plan is.",
-            "ALEX: Honestly, nothing dramatic. The NSA said it isn't immediate or widespread. Keep your devices updated, because that's usually how these upgrades reach you.",
-            "RUFUS: I'd add one thing. A rare public statement from rivals and a government agency is worth noticing even when the danger is distant. It tells you which direction the work is heading.",
-            "ALEX: Dignity and a cassette tape. Okay. What I like is the workflow. Several people can edit the same game in real time, like a shared document.",
-            "JAMIE: And the part I'd have screamed about as a kid: you can keep playing while your edits process in the background.",
-            "ALEX: That's the detail that makes it feel less like a demo. You change something, the world keeps running, and the update lands.",
-            "JAMIE: Adults, 18 or older, in the U.S., India, Japan, Mexico, Nigeria, Pakistan and the Philippines. Everyone else is on a waitlist.",
-            "RUFUS: And it's an experimental Google Labs release, not a general product. Worth saying out loud before anyone quits their day job.",
-            "RUFUS: Because direction matters before size. The shift from \"AI for the enterprise\" to \"AI you can play with\" is the interesting part. I'd simply watch how it expands.",
-            "JAMIE: So, can a non-expert make and iterate on a simple game today? If you're in one of those countries, apparently yes. Whether it handles anything complicated, we don't know.",
-            "ALEX: Powerful toy, not a studio replacement.",
-            "ALEX: Because AI runs on chips. If most of them are made far away, a disruption far away shows up in prices and availability here. Picture a bakery that buys all its flour from one mill overseas. One bad harvest, and the bread gets dearer or vanishes.",
-            "RUFUS: And a domestic mill is a hedge. Not a cure. A hedge against supply shocks.",
-            "RUFUS: In principle, yes, if more production sits closer to the customers. In practice it takes years, and AP frames this around competition in AI and chip manufacturing, not around any result yet.",
-            "ALEX: Not in this reporting, no. It might be about security of supply, not price. Different goal.",
-            "ALEX: Whether any new manufacturing incentives or policy commitments are announced around the visit. AP doesn't establish any, and that's the open question.",
-            "RUFUS: If incentives appear, it's a policy story. If they don't, it's a signal story. Either way, the chips behind AI are now a political question as well as a technical one.",
-            "ALEX: For a checkable prediction, I'd say we'll see more security agencies and vendors talk about upgrade guidance and timelines. If that doesn't happen over the next few months, I'm wrong about the momentum.",
-            "JAMIE: Mine is simpler. If Pillowfort comes to your country, try it before you form an opinion. Gerald's counting on you."
+            "RUFUS: Fair, though I'd give them credit first. A shared standard usually helps small players too. A small developer with a common format doesn't have to build a separate connector for every giant.",
+            "JAMIE: Practically, yes, if it works. If my context travels with me, that's a real annoyance gone. But I'd like to hear who gets to define \"my context.\"",
+            "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels.",
+            "JAMIE: Imagine this, and it's hypothetical. You tell one assistant you're vegetarian, you hate flying before eight, and you're booking a trip for March. Then you open a different assistant and it knows none of it. You start over.",
+            "JAMIE: Practically, yes, if it works. If my context travels with me, that's a real annoyance gone. But I'd like to hear who gets to define \"my context.\"",
+            "RUFUS: Fair, though I'd give them credit first. A shared standard usually helps small players too. A small developer with a common format doesn't have to build a separate connector for every giant.",
+            "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels."
           ]
         },
         "rufus_scene": {
           "pass": true,
-          "evidence_line_numbers": [
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93
+          "evidence": [
+            "ALEX: Rufus, take us on location.",
+            "RUFUS: One honest note: the reporting gives no location, so this is the global desk. Imagine a conference foyer at a developer event, with a coffee queue and one large slide reading \"Interoperability.\" That's invented for illustration; I'm not claiming to be anywhere.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "JAMIE: So why is it in the foyer?",
+            "RUFUS: As scale. When agents generate more data than people, someone has to store and move it. That's my analysis, not reporting. What's sourced is the alliance, the aim and the open invitation.",
+            "ALEX: So the practical takeaway in the queue is to ask any vendor how export works."
           ],
-          "reason": "The imagined location scene is concrete, responsive, and pays off with a useful point about direction before size. Rufus reacts to Jamie's skepticism and Alex's handoff, then lands the 'probe, not a product line' insight before Alex returns to the wider story.",
+          "reason": "The scene explicitly imagines a conference foyer and labels it invented. Jamie teases and then asks a question, and Rufus answers responsively. There is dry wit ('Of course you're not'), and the payoff is the practical takeaway to ask vendors how export works. The scene runs from the handoff to 'Back to the wider story'. The plant joke comes after the return, so it is not part of the scene.",
+          "evidence_line_numbers": [
+            75,
+            76,
+            77,
+            79,
+            80,
+            81
+          ],
           "verified_evidence": [
-            "ALEX: Right. Rufus, take us on location.",
-            "RUFUS: Picture a trading floor in Manhattan, Wall Street, on December 3rd. I'm not there, to be clear. This is an imagined scene. Screens glowing, someone's coffee going cold, and one analyst asking whether a game builder in a Labs test is the first sign of how Google plans to put its AI in front of ordinary people.",
-            "JAMIE: But it's an experiment, in seven countries, for adults only. That's not a business yet. That's a lemonade stand with a Gemini logo.",
-            "RUFUS: A lemonade stand run by one of the world's largest companies, yes. I'd say it's a probe, not a product line. Nobody's counting revenue from it, as far as we know, and I'd never suggest otherwise.",
-            "JAMIE: Then why would anyone on that floor care?",
-            "RUFUS: Because direction matters before size. The shift from \"AI for the enterprise\" to \"AI you can play with\" is the interesting part. I'd simply watch how it expands.",
-            "ALEX: Back to the wider story. Rufus, I love that you got Wall Street out of a game about a floor-phobic hero.",
-            "RUFUS: A sentence I'll treasure."
+            "ALEX: Rufus, take us on location.",
+            "RUFUS: One honest note: the reporting gives no location, so this is the global desk. Imagine a conference foyer at a developer event, with a coffee queue and one large slide reading \"Interoperability.\" That's invented for illustration; I'm not claiming to be anywhere.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "JAMIE: So why is it in the foyer?",
+            "RUFUS: As scale. When agents generate more data than people, someone has to store and move it. That's my analysis, not reporting. What's sourced is the alliance, the aim and the open invitation.",
+            "ALEX: So the practical takeaway in the queue is to ask any vendor how export works.",
+            "ALEX: Rufus, take us on location.",
+            "RUFUS: One honest note: the reporting gives no location, so this is the global desk. Imagine a conference foyer at a developer event, with a coffee queue and one large slide reading \"Interoperability.\" That's invented for illustration; I'm not claiming to be anywhere.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "JAMIE: So why is it in the foyer?",
+            "RUFUS: As scale. When agents generate more data than people, someone has to store and move it. That's my analysis, not reporting. What's sourced is the alliance, the aim and the open invitation.",
+            "ALEX: So the practical takeaway in the queue is to ask any vendor how export works."
           ]
         },
         "single_endings": {
-          "pass": true,
-          "evidence_line_numbers": [
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150
+          "pass": false,
+          "evidence": [
+            "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+            "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
+            "ALEX: Today\u2019s question for you: NSA weighs sweeping restrictions on AI-powered cryptography research: what actually changes, who benefits, and what remains uncertain?",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late."
           ],
-          "reason": "Each story gets one main payoff, and the episode then moves into a separate end-of-show synthesis and closing block rather than restarting any earlier story. The final sponsor credit, house tag, and follow CTA form one approved closing block, with no duplicated ad fragment or extra ending after it.",
+          "reason": "The closing block has two sponsor credits (lines 151 and 154), with different wording, before the final tag. It also has two separate listener questions (lines 152 and 153). That is a duplicated ad placement and a duplicated closing question beyond the approved structure. The opening ad and midroll are fine, but the sponsor credit appears twice at the close. Segment 1 also has a muddled start, with a cold-open exchange followed by 'Welcome' and an ad, though this is minor.",
+          "evidence_line_numbers": [
+            151,
+            152,
+            153,
+            154,
+            155,
+            156
+          ],
           "verified_evidence": [
-            "ALEX: So, the question in our title: why are OpenAI and Google pushing for new security standards now?",
-            "JAMIE: Because AI companies disclosed findings affecting some encryption systems, and upgrading the internet's locks takes a long time. The NSA said the threat isn't immediate or widespread, so this is about starting early.",
-            "RUFUS: What we don't know is the nature of those findings. That's the gap I'd most like closed.",
-            "ALEX: For a checkable prediction, I'd say we'll see more security agencies and vendors talk about upgrade guidance and timelines. If that doesn't happen over the next few months, I'm wrong about the momentum.",
-            "RUFUS: And I'd watch for incentives tied to the Arizona visit. If none appear, my \"signal\" reading stands.",
-            "JAMIE: Mine is simpler. If Pillowfort comes to your country, try it before you form an opinion. Gerald's counting on you.",
-            "RUFUS: And that includes the days I'm wrong about the sofa.",
-            "ALEX: Today\u2019s question for you: Which area of AI infrastructure are you most worried about: digital security, physical chip supply, or creative ownership?",
-            "JAMIE: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
+            "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+            "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
+            "ALEX: Today\u2019s question for you: NSA weighs sweeping restrictions on AI-powered cryptography research: what actually changes, who benefits, and what remains uncertain?",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
+            "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+            "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
+            "ALEX: Today\u2019s question for you: NSA weighs sweeping restrictions on AI-powered cryptography research: what actually changes, who benefits, and what remains uncertain?",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
             "ALEX: What changed. Who wins. What you do next. That\u2019s The AI Edge.",
             "ALEX: Follow The AI Edge now. Join us next episode for what changes next."
           ]
         }
       },
       "feature_word_band_advisory": false,
-      "script_sha256": "627bb01e1b6b6b5b15b6ef4daadf30d9cd09f9132b82dccad7e790c3a9f6d9be"
+      "script_sha256": "34b1f09dba1f538a685d9dd2e485e9415f46fb1a5a206f51681ed621f462e00c"
+    },
+    {
+      "pass": false,
+      "failures": [
+        "single_endings: The three story endings are clean, and the opening sponsor read and the midroll are approved placements. The show close breaks the rule. It has two separate closing sponsor credits (lines 151 and 154), which is an extra placement and a duplicated ad. It also has two listener questions (152 and 153), and 154 comes after the question, so the closing block is split. The extra credit and the second question count as a repeated ending."
+      ],
+      "checks": {
+        "responsive_banter": {
+          "pass": true,
+          "evidence": [
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding.",
+            "JAMIE: That sounds like a claim. Do we know they benefit more than anyone else?",
+            "RUFUS: No, we don't. I'll take the correction. It's a plausible expectation, not a reported fact.",
+            "JAMIE: Hang on. Nvidia is double-checking its own shipments to Taiwan?"
+          ],
+          "evidence_line_numbers": [
+            33,
+            35,
+            88,
+            89,
+            118
+          ],
+          "reason": "The three react to each other's specific claims throughout. Jamie and Rufus have real disputes that move the discussion, Alex pushes the other side (line 36) and tests the examples, and the group teases each other. The connection thins in a few places: Segment 3 lines 53-65 are mostly alternating explanation, and Segment 4 lines 113-117 are close to interchangeable summaries.",
+          "story_notes": {
+            "segment_2": "Jamie challenges the 'first look' idea (line 32), Rufus calls it a leap (33), Jamie reframes it as a worry (34), and Rufus withdraws the objection (35). Alex then argues the opposing side (36) and Jamie raises the clearance-gate problem (37-39). Rufus admits he is unsure (40). The thread develops well. It fizzles slightly in the practical wrap-up (lines 46-49).",
+            "segment_3": "Jamie questions who defines 'my context' (67), Rufus answers with the small-developer benefit (68), and Alex asks about seats at the table (69). Jamie then catches Rufus's unsupported claim about founding members (88-89), and Alex tests the portability example (90-93). The dispute develops. Lines 53-65 are more explanatory and less contested.",
+            "segment_4": "Jamie presses on the Nvidia re-evaluation (118-121), Rufus argues the government's side (126), and Jamie raises the burden on honest businesses (127). Rufus answers with the 18 outreach sessions (128), which leads to teasing (129-131). Lines 113-117 are largely sequential summary, and the dispute ends in a quick concession and a move to the next point."
+          },
+          "verified_evidence": [
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding.",
+            "JAMIE: That sounds like a claim. Do we know they benefit more than anyone else?",
+            "RUFUS: No, we don't. I'll take the correction. It's a plausible expectation, not a reported fact.",
+            "JAMIE: Hang on. Nvidia is double-checking its own shipments to Taiwan?",
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding.",
+            "JAMIE: That sounds like a claim. Do we know they benefit more than anyone else?",
+            "RUFUS: No, we don't. I'll take the correction. It's a plausible expectation, not a reported fact.",
+            "JAMIE: Hang on. Nvidia is double-checking its own shipments to Taiwan?"
+          ]
+        },
+        "cast_warmth": {
+          "pass": true,
+          "evidence": [
+            "JAMIE: You can see it without liking it. That's very you.",
+            "RUFUS: It's a hobby. Geopolitical context.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: It has a plant. It's slightly dying, as it should be.",
+            "RUFUS: My warmth is very precisely rationed. The Ledger link is in our show notes. Now, back to the discussion."
+          ],
+          "evidence_line_numbers": [
+            42,
+            43,
+            77,
+            84,
+            103
+          ],
+          "reason": "They disagree and correct each other without hostility. Jamie teases Rufus's dryness, and Rufus laughs at himself and takes corrections gracefully. Alex gets teased too (line 28).",
+          "verified_evidence": [
+            "JAMIE: You can see it without liking it. That's very you.",
+            "RUFUS: It's a hobby. Geopolitical context.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: It has a plant. It's slightly dying, as it should be.",
+            "RUFUS: My warmth is very precisely rationed. The Ledger link is in our show notes. Now, back to the discussion.",
+            "JAMIE: You can see it without liking it. That's very you.",
+            "RUFUS: It's a hobby. Geopolitical context.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: It has a plant. It's slightly dying, as it should be.",
+            "RUFUS: My warmth is very precisely rationed. The Ledger link is in our show notes. Now, back to the discussion."
+          ]
+        },
+        "useful_discovery": {
+          "pass": true,
+          "evidence": [
+            "JAMIE: That's the siloed agent problem. Bloomberg says the group wants agents to share data, skills and context across platforms, so you stop re-entering instructions for every new tool.",
+            "RUFUS: Fair, though I'd give them credit first. A shared standard usually helps small players too. A small developer with a common format doesn't have to build a separate connector for every giant.",
+            "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels."
+          ],
+          "evidence_line_numbers": [
+            58,
+            68,
+            97
+          ],
+          "reason": "The agent-interoperability story gives a concrete benefit: context that moves between agents, fewer repeated instructions, and lower integration costs for small developers. It also gives a practical way to evaluate vendors. The script keeps the claims hedged and does not invent an outcome.",
+          "verified_evidence": [
+            "JAMIE: That's the siloed agent problem. Bloomberg says the group wants agents to share data, skills and context across platforms, so you stop re-entering instructions for every new tool.",
+            "RUFUS: Fair, though I'd give them credit first. A shared standard usually helps small players too. A small developer with a common format doesn't have to build a separate connector for every giant.",
+            "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels.",
+            "JAMIE: That's the siloed agent problem. Bloomberg says the group wants agents to share data, skills and context across platforms, so you stop re-entering instructions for every new tool.",
+            "RUFUS: Fair, though I'd give them credit first. A shared standard usually helps small players too. A small developer with a common format doesn't have to build a separate connector for every giant.",
+            "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels."
+          ]
+        },
+        "rufus_scene": {
+          "pass": true,
+          "evidence": [
+            "ALEX: Rufus, take us on location.",
+            "RUFUS: One honest note: the reporting gives no location, so this is the global desk. Imagine a conference foyer at a developer event, with a coffee queue and one large slide reading \"Interoperability.\" That's invented for illustration; I'm not claiming to be anywhere.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "JAMIE: So why is it in the foyer?",
+            "ALEX: Back to the wider story."
+          ],
+          "evidence_line_numbers": [
+            75,
+            76,
+            77,
+            79,
+            82
+          ],
+          "reason": "The scene is explicitly imagined and concrete (a conference foyer with a coffee queue). Jamie teases and asks a question, and Rufus replies dryly each time. The payoff is to ask any vendor how export works. The scene is labelled as invented, and the Blackwell figure is flagged as a separate data point.",
+          "verified_evidence": [
+            "ALEX: Rufus, take us on location.",
+            "RUFUS: One honest note: the reporting gives no location, so this is the global desk. Imagine a conference foyer at a developer event, with a coffee queue and one large slide reading \"Interoperability.\" That's invented for illustration; I'm not claiming to be anywhere.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "JAMIE: So why is it in the foyer?",
+            "ALEX: Back to the wider story.",
+            "ALEX: Rufus, take us on location.",
+            "RUFUS: One honest note: the reporting gives no location, so this is the global desk. Imagine a conference foyer at a developer event, with a coffee queue and one large slide reading \"Interoperability.\" That's invented for illustration; I'm not claiming to be anywhere.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "JAMIE: So why is it in the foyer?",
+            "ALEX: Back to the wider story."
+          ]
+        },
+        "single_endings": {
+          "pass": false,
+          "evidence": [
+            "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+            "ALEX: Today\u2019s question for you: NSA weighs sweeping restrictions on AI-powered cryptography research: what actually changes, who benefits, and what remains uncertain?",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late."
+          ],
+          "evidence_line_numbers": [
+            151,
+            152,
+            153,
+            154
+          ],
+          "reason": "The three story endings are clean, and the opening sponsor read and the midroll are approved placements. The show close breaks the rule. It has two separate closing sponsor credits (lines 151 and 154), which is an extra placement and a duplicated ad. It also has two listener questions (152 and 153), and 154 comes after the question, so the closing block is split. The extra credit and the second question count as a repeated ending.",
+          "verified_evidence": [
+            "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+            "ALEX: Today\u2019s question for you: NSA weighs sweeping restrictions on AI-powered cryptography research: what actually changes, who benefits, and what remains uncertain?",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
+            "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+            "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
+            "ALEX: Today\u2019s question for you: NSA weighs sweeping restrictions on AI-powered cryptography research: what actually changes, who benefits, and what remains uncertain?",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late."
+          ]
+        }
+      },
+      "feature_word_band_advisory": false,
+      "script_sha256": "33d0fa9a2653d42d4bf35ccb951de692ec1fcd2ea0629c2b64005331bce0e566"
     }
   ],
-  "repair": null,
-  "repairs": [],
+  "repair": {
+    "basis": "model editorial review plus local safeguards; not listening",
+    "listened": false,
+    "requested_calls": 1,
+    "accepted_edits": 1,
+    "edits": [
+      {
+        "accepted": false,
+        "reason": "sponsor_protected"
+      },
+      {
+        "accepted": true,
+        "reason": "Trims the duplicated verdict while keeping the pauses point.",
+        "segment": 2
+      }
+    ],
+    "input_sha256": "34b1f09dba1f538a685d9dd2e485e9415f46fb1a5a206f51681ed621f462e00c",
+    "review_before_repairs": {
+      "scenes": [
+        {
+          "segment": 2,
+          "chemistry": "Jamie's 'first look' tease, the Rufus 'that's your leap' exchange with his withdrawal, and 'It's a hobby' show distinct voices and affection.",
+          "discovery": "The locksmith picture makes 'first look' concrete, and Jamie's after-the-look question is a fair concern with the limits stated.",
+          "repetition": "Lines 47-51 give two verdicts on 'proposals, not law' after the story has already landed."
+        },
+        {
+          "segment": 3,
+          "chemistry": "Jamie's vegetarian-trip example, the sales-call joke and the dying plant get specific replies. Jamie catches Rufus's benefit claim.",
+          "discovery": "The siloed-agent example and Zhao's data point explain why a standard matters, with voluntary adoption stated.",
+          "repetition": "Lines 92-99 stack several 'not yet' verdicts."
+        },
+        {
+          "segment": 4,
+          "chemistry": "The pillows joke and the 'Please read the form' slide get specific answers. Jamie's tracking-page image lands gently.",
+          "discovery": "Transshipment is explained plainly. The 5.1% drop and Nvidia's re-evaluation are carefully qualified.",
+          "repetition": "Lines 133-134 and 143 restate qualifiers already given."
+        }
+      ],
+      "rufus_feature": "A real imagined scene: a named foyer, a sourced question, and Jamie and Rufus responding before the return. The Blackwell point is flagged as separate, and the plant joke gives it studio life.",
+      "remaining_issues": [
+        "Closing has two sponsor credits (151, 154) and two listener questions (152, 153).",
+        "Segment 1 has a cold open, then a welcome and an ad, which is slightly muddled.",
+        "Story shapes are similar: explain, qualify, advise.",
+        "Story 1 ends on stacked verdicts."
+      ]
+    },
+    "remaining_production_language": [],
+    "producer_evidence": {
+      "basis": "model observations on input script; citations checked against output",
+      "blocking": false,
+      "listened": false,
+      "quality_score": null,
+      "input_sha256": "34b1f09dba1f538a685d9dd2e485e9415f46fb1a5a206f51681ed621f462e00c",
+      "output_sha256": "33d0fa9a2653d42d4bf35ccb951de692ec1fcd2ea0629c2b64005331bce0e566",
+      "areas": {
+        "opening": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "JAMIE: The NSA is weighing rules that could require security clearances for some AI code-breaking research. Google, OpenAI and Anthropic have already paused certain projects at the agency's request.",
+            "ALEX: Paused? Since when?",
+            "RUFUS: Anthropic since October, Google since November, according to Reuters. So it's rather less hypothetical than it sounds."
+          ],
+          "observation": "Opens on the NSA pauses with a quick question and Rufus's dated answer, giving a concrete reason to stay. The welcome and ad that follow slightly muddle the start.",
+          "next_edit": "Move the welcome and sponsor read ahead of the cold-open exchange, or fold the welcome into line 6."
+        },
+        "cast_identity": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
+            "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding.",
+            "ALEX: Let me argue the other side, since someone should. If an AI really can find cracks in encryption faster than people can, isn't some kind of review sensible? Open research could hand a map to the wrong people.",
+            "RUFUS: I'd put it differently, and I'm not sure which of us is right. The openness argument is strong. But if you believe the capability is real, the cost of a mistake falls on everyone's bank balance, not just the researcher's reputation.",
+            "JAMIE: You can see it without liking it. That's very you.",
+            "RUFUS: It's a hobby. Geopolitical context."
+          ],
+          "observation": "Jamie worries about the aftermath, Rufus challenges her leap and then withdraws, and Alex argues the other side. Perspectives differ and the affection shows.",
+          "next_edit": ""
+        },
+        "responsive_exchange": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
+            "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding."
+          ],
+          "observation": "Jamie's worry draws Rufus's objection, her reply that it's a worry not a claim, and his withdrawal. The challenge develops through answer and response.",
+          "next_edit": ""
+        },
+        "scene_variety": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "ALEX: Let's get the headline straight. Reuters reported Saturday that the NSA is considering new controls on AI-powered cryptography research. Cryptography is the math that scrambles your banking, your messages, your passwords. Controls like what, exactly?",
+            "ALEX: Our second story is one you can feel in daily life. Nvidia, OpenAI, Microsoft and Notion have formed a consortium to standardize how AI agents share data. Bloomberg has it, dated today. An agent is an AI that does tasks for you, not just answers questions.",
+            "ALEX: Our third story is about physical stuff. Taiwan's Ministry of Economic Affairs has confirmed it's cooperating with U.S. authorities to investigate the illegal transshipment of advanced AI servers to mainland China. Reuters reported it Saturday. Transshipment, Rufus?"
+          ],
+          "observation": "The stories differ in subject and in the examples used (lock, memory, shell game), but each follows explain, qualify, advise with similar emotional movement.",
+          "next_edit": "Let one story end on a surprise or a sincere moment instead of a recap."
+        },
+        "comic_payoff": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "JAMIE: A first look. That's a very polite phrase for \"we see it before you publish it.\"",
+            "JAMIE: That's a very careful sentence. Somebody's lawyer had a long Friday.",
+            "ALEX: Eighteen. That's a lot of slideshows about paperwork.",
+            "RUFUS: And one slide, I imagine, that just says \"Please read the form.\"",
+            "JAMIE: That slide gets a standing ovation from every compliance officer.",
+            "JAMIE: I'll add a small joke. If I had to hide a server in a shipping container, I'd label it \"pillows.\"",
+            "RUFUS: Customs would find that rather quickly, Jamie. Pillows don't weigh that much."
+          ],
+          "observation": "The 'first look', lawyer, form-slide and pillows jokes each get a specific reply without explanation.",
+          "next_edit": ""
+        },
+        "discovery": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "ALEX: Let me try a picture, and tell me if it's wrong. Say a locksmith finds that a popular brand of front-door lock opens with a bent paperclip. Who should hear that first?",
+            "JAMIE: The lock company, so it can fix it. Then everybody who owns the lock.",
+            "RUFUS: Now suppose a government agency says, \"Tell us first.\" Because if it can open the lock, so can a burglar, and we'd rather quietly decide what happens next.",
+            "JAMIE: Imagine this, and it's hypothetical. You tell one assistant you're vegetarian, you hate flying before eight, and you're booking a trip for March. Then you open a different assistant and it knows none of it. You start over.",
+            "JAMIE: That's the siloed agent problem. Bloomberg says the group wants agents to share data, skills and context across platforms, so you stop re-entering instructions for every new tool.",
+            "RUFUS: Sending goods through a third country to disguise where they're really going. Here, it's high-end AI servers routed via other countries to get around export controls.",
+            "ALEX: Let me try an everyday version, and this one's hypothetical. A company orders a rack of servers. The paperwork says the destination is a warehouse in country X. But the real buyer is somewhere the seller isn't allowed to ship to."
+          ],
+          "observation": "The lock, vegetarian-trip and shell-game examples each explain a mechanism, with the qualifiers kept.",
+          "next_edit": ""
+        },
+        "rufus_feature": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "RUFUS: Standards are lonely until somebody else turns up. Time for the desk. Alex?",
+            "ALEX: Rufus, take us on location.",
+            "RUFUS: One honest note: the reporting gives no location, so this is the global desk. Imagine a conference foyer at a developer event, with a coffee queue and one large slide reading \"Interoperability.\" That's invented for illustration; I'm not claiming to be anywhere.",
+            "JAMIE: Of course you're not. You've never been anywhere.",
+            "RUFUS: Quite. Now picture someone in that queue asking the sourced question: where does an agent's data live, and can it move? Bloomberg also cites more than a hundred thousand Blackwell Ultra GPUs in recent Microsoft infrastructure deployments. That's a separate data point, not part of this deal.",
+            "JAMIE: So why is it in the foyer?",
+            "RUFUS: As scale. When agents generate more data than people, someone has to store and move it. That's my analysis, not reporting. What's sourced is the alliance, the aim and the open invitation.",
+            "JAMIE: Rufus, I'd have enjoyed it more if the foyer had a plant.",
+            "RUFUS: It has a plant. It's slightly dying, as it should be."
+          ],
+          "observation": "An honest imagined conference foyer with a sourced question, Jamie's teasing and a plant joke. The scene flags the Blackwell data point as separate and the analysis as his own.",
+          "next_edit": "Line 81 could move into the scene so the practical point lands before the return marker."
+        },
+        "listener_value": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "ALEX: Here's my honest question. What changes for a listener tomorrow? Because I do not have a cryptography lab.",
+            "JAMIE: Honestly? Nothing on your phone tomorrow. Nobody's reporting that your encryption broke. The story is who controls the research on whether it could.",
+            "RUFUS: For anyone running security at a company, the useful thing is to watch for guidance. Last week we noted we'd be checking this week for updated encryption guidance and migration timelines from security agencies. Nothing in today's reporting says that has arrived. It does tell us where attention is heading.",
+            "JAMIE: Watch whether the rules get finalized, whether they cover only labs or also universities, and whether anyone says what happens to a finding after the first look.",
+            "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels.",
+            "RUFUS: Ask your suppliers whether their compliance or documentation requirements for high-end server deliveries have changed. Get the answer in writing, early, before a delivery date matters.",
+            "JAMIE: And for investors, I'd watch what Nvidia says about the shipment reviews, and whether Taiwan actually widens its export controls. Not just the headline."
+          ],
+          "observation": "Each story gives something to watch or do: guidance and rule scope, vendor export questions, and supplier documentation.",
+          "next_edit": ""
+        },
+        "portable_exchanges": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "JAMIE: Hold on. Read that again, because it says two things at once.",
+            "RUFUS: It does. \"Don't panic, this isn't an emergency,\" and \"yes, access to our models for this kind of testing is restricted.\"",
+            "JAMIE: That's a very careful sentence. Somebody's lawyer had a long Friday.",
+            "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+            "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+            "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
+            "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding."
+          ],
+          "observation": "The two-things-at-once statement exchange and the 'first look' leap exchange both stand alone, with the NSA, the labs and the qualifiers named.",
+          "next_edit": ""
+        },
+        "closing_payoff": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "ALEX: So, the question we started with. Is the NSA about to clamp down on AI cryptography research?",
+            "JAMIE: Not yet, as far as the reporting goes. It's weighing clearances and a first look, and three labs have paused projects at its request. Whether it becomes a rule is still open.",
+            "RUFUS: By the end of this week, either the NSA or one of the labs says something more specific about what the review would cover, and who it would apply to. If nothing surfaces, the pauses are the story.",
+            "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+            "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
+            "ALEX: What changed. Who wins. What you do next. That\u2019s The AI Edge.",
+            "ALEX: Follow The AI Edge now. Join us next episode for what changes next."
+          ],
+          "observation": "The closing answers the opening question and gives a checkable prediction. It carried duplicate sponsor credits and two questions; the edit leaves one of each and one follow invitation.",
+          "next_edit": "Confirm line 153 is removed so only the concrete listener question remains."
+        }
+      }
+    },
+    "output_sha256": "33d0fa9a2653d42d4bf35ccb951de692ec1fcd2ea0629c2b64005331bce0e566",
+    "status": "repairs_applied_need_audio_review"
+  },
+  "repairs": [
+    {
+      "basis": "model editorial review plus local safeguards; not listening",
+      "listened": false,
+      "requested_calls": 1,
+      "accepted_edits": 3,
+      "edits": [
+        {
+          "accepted": true,
+          "reason": "Ties the Blackwell point to the scene, labels analysis, and moves the takeaway inside the dispatch.",
+          "segment": 3
+        },
+        {
+          "accepted": true,
+          "reason": "Removes a false sign-off before the sponsor break.",
+          "segment": 3
+        },
+        {
+          "accepted": false,
+          "reason": "sponsor_protected"
+        },
+        {
+          "accepted": true,
+          "reason": "Removes the generic stapled listener question; keeps one concrete invitation.",
+          "segment": 5
+        }
+      ],
+      "input_sha256": "e2076abedbcdb110233d28f35f4d4e44ba89cff0de2c5da342005cb4e78f53aa",
+      "review_before_repairs": {
+        "scenes": [
+          {
+            "segment": 2,
+            "chemistry": "Jamie's 'first look' tease, the Rufus/Jamie 'leap' exchange and his withdrawal, and the 'It's a hobby' line show real friction and affection.",
+            "discovery": "The locksmith analogy makes the first-look issue concrete; Jamie's after-the-look question is a specific fair concern with the limits stated.",
+            "repetition": "Several verdict-style recaps near the end (lines 47-51) repeat the earlier 'proposals, not law' point."
+          },
+          {
+            "segment": 3,
+            "chemistry": "Jamie's vegetarian-trip example and the vendor-question joke work. Rufus's plant line is dry and lands.",
+            "discovery": "The siloed-agent example and Zhao's data point explain why a standard matters, with voluntary adoption stated.",
+            "repetition": "Several 'I'd label that inference' beats repeat; the false sign-off at 101-102 duplicates the midroll."
+          },
+          {
+            "segment": 4,
+            "chemistry": "The pillows joke and the 'Please read the form' slide get specific replies. Jamie's refreshing-a-tracking-page image is humane.",
+            "discovery": "Transshipment is explained plainly; the 5.1% drop and Nvidia's re-evaluation are carefully qualified.",
+            "repetition": "Line 146 restates the verdict in a recap."
+          }
+        ],
+        "rufus_feature": "A real imagined scene with a studio response, but the foyer is mostly decoration. The practical point arrives after the return rather than inside the scene; the repair ties the GPU data point to the foyer.",
+        "remaining_issues": [
+          "Line 76 foyer is decoration and the Blackwell point is disconnected from it.",
+          "Two sponsor credits (154, 157) and two listener questions (155, 156) in the closing.",
+          "False sign-off at 101-102 before the midroll.",
+          "Line 156 is a stapled generic question unrelated to the three stories.",
+          "Three stories have similar shapes: explain, qualify, practical advice."
+        ]
+      },
+      "remaining_production_language": [],
+      "producer_evidence": {
+        "basis": "model observations on input script; citations checked against output",
+        "blocking": false,
+        "listened": false,
+        "quality_score": null,
+        "input_sha256": "e2076abedbcdb110233d28f35f4d4e44ba89cff0de2c5da342005cb4e78f53aa",
+        "output_sha256": "34b1f09dba1f538a685d9dd2e485e9415f46fb1a5a206f51681ed621f462e00c",
+        "areas": {
+          "opening": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: The NSA is weighing rules that could require security clearances for some AI code-breaking research. Google, OpenAI and Anthropic have already paused certain projects at the agency's request.",
+              "ALEX: Paused? Since when?",
+              "RUFUS: Anthropic since October, Google since November, according to Reuters. So it's rather less hypothetical than it sounds."
+            ],
+            "observation": "Opens on the NSA pauses with a quick question and Rufus's dated answer, which gives a reason to stay.",
+            "next_edit": ""
+          },
+          "cast_identity": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+              "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+              "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
+              "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding.",
+              "RUFUS: I'd put it differently, and I'm not sure which of us is right. The openness argument is strong. But if you believe the capability is real, the cost of a mistake falls on everyone's bank balance, not just the researcher's reputation.",
+              "JAMIE: You can see it without liking it. That's very you.",
+              "RUFUS: It's a hobby. Geopolitical context."
+            ],
+            "observation": "Jamie worries about the aftermath, Rufus defends fairness then withdraws, and Alex argues the other side. The voices are distinct.",
+            "next_edit": ""
+          },
+          "responsive_exchange": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+              "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+              "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
+              "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding."
+            ],
+            "observation": "Jamie's worry draws Rufus's objection, her reply, and his withdrawal. The challenge develops through an answer and a response.",
+            "next_edit": ""
+          },
+          "scene_variety": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: Let's get the headline straight. Reuters reported Saturday that the NSA is considering new controls on AI-powered cryptography research. Cryptography is the math that scrambles your banking, your messages, your passwords. Controls like what, exactly?",
+              "ALEX: Our second story is one you can feel in daily life. Nvidia, OpenAI, Microsoft and Notion have formed a consortium to standardize how AI agents share data. Bloomberg has it, dated today. An agent is an AI that does tasks for you, not just answers questions.",
+              "ALEX: Our third story is about physical stuff. Taiwan's Ministry of Economic Affairs has confirmed it's cooperating with U.S. authorities to investigate the illegal transshipment of advanced AI servers to mainland China. Reuters reported it Saturday. Transshipment, Rufus?"
+            ],
+            "observation": "The three stories have different subjects but a similar explain, qualify, advise shape, and emotional movement varies little.",
+            "next_edit": "Let one story end on a surprise or a sincere moment instead of a recap."
+          },
+          "comic_payoff": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: A first look. That's a very polite phrase for \"we see it before you publish it.\"",
+              "JAMIE: That's a very careful sentence. Somebody's lawyer had a long Friday.",
+              "RUFUS: And one slide, I imagine, that just says \"Please read the form.\"",
+              "JAMIE: That slide gets a standing ovation from every compliance officer.",
+              "JAMIE: I'll add a small joke. If I had to hide a server in a shipping container, I'd label it \"pillows.\"",
+              "RUFUS: Customs would find that rather quickly, Jamie. Pillows don't weigh that much."
+            ],
+            "observation": "The 'first look', lawyer and form-slide jokes get specific replies without explanation.",
+            "next_edit": ""
+          },
+          "discovery": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: Let me try a picture, and tell me if it's wrong. Say a locksmith finds that a popular brand of front-door lock opens with a bent paperclip. Who should hear that first?",
+              "JAMIE: The lock company, so it can fix it. Then everybody who owns the lock.",
+              "RUFUS: Now suppose a government agency says, \"Tell us first.\" Because if it can open the lock, so can a burglar, and we'd rather quietly decide what happens next.",
+              "JAMIE: Imagine this, and it's hypothetical. You tell one assistant you're vegetarian, you hate flying before eight, and you're booking a trip for March. Then you open a different assistant and it knows none of it. You start over.",
+              "JAMIE: That's the siloed agent problem. Bloomberg says the group wants agents to share data, skills and context across platforms, so you stop re-entering instructions for every new tool.",
+              "RUFUS: Sending goods through a third country to disguise where they're really going. Here, it's high-end AI servers routed via other countries to get around export controls.",
+              "ALEX: Let me try an everyday version, and this one's hypothetical. A company orders a rack of servers. The paperwork says the destination is a warehouse in country X. But the real buyer is somewhere the seller isn't allowed to ship to."
+            ],
+            "observation": "The lock, vegetarian-trip and shell-game examples each explain a mechanism with qualifiers kept.",
+            "next_edit": ""
+          },
+          "rufus_feature": {
+            "status": "changed_by_repair_needs_review",
+            "retained_lines": [
+              "RUFUS: Standards are lonely until somebody else turns up. Time for the desk. Alex?",
+              "ALEX: Rufus, take us on location.",
+              "JAMIE: Of course you're not. You've never been anywhere."
+            ],
+            "observation": "There is an imagined foyer and a studio challenge, but the foyer was decorative and the GPU point disconnected.",
+            "next_edit": "Tie the foyer to the sourced question and put the takeaway inside the scene."
+          },
+          "listener_value": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: Here's my honest question. What changes for a listener tomorrow? Because I do not have a cryptography lab.",
+              "JAMIE: Honestly? Nothing on your phone tomorrow. Nobody's reporting that your encryption broke. The story is who controls the research on whether it could.",
+              "RUFUS: For anyone running security at a company, the useful thing is to watch for guidance. Last week we noted we'd be checking this week for updated encryption guidance and migration timelines from security agencies. Nothing in today's reporting says that has arrived. It does tell us where attention is heading.",
+              "JAMIE: Watch whether the rules get finalized, whether they cover only labs or also universities, and whether anyone says what happens to a finding after the first look.",
+              "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels.",
+              "RUFUS: Ask your suppliers whether their compliance or documentation requirements for high-end server deliveries have changed. Get the answer in writing, early, before a delivery date matters.",
+              "JAMIE: And for investors, I'd watch what Nvidia says about the shipment reviews, and whether Taiwan actually widens its export controls. Not just the headline."
+            ],
+            "observation": "Each story gives something to watch or do: guidance, vendor export questions, and supplier documentation.",
+            "next_edit": ""
+          },
+          "portable_exchanges": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: Hold on. Read that again, because it says two things at once.",
+              "RUFUS: It does. \"Don't panic, this isn't an emergency,\" and \"yes, access to our models for this kind of testing is restricted.\"",
+              "JAMIE: That's a very careful sentence. Somebody's lawyer had a long Friday.",
+              "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+              "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+              "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
+              "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding."
+            ],
+            "observation": "The two-things-at-once statement exchange and the first-look leap exchange stand alone with qualifiers.",
+            "next_edit": ""
+          },
+          "closing_payoff": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: So, the question we started with. Is the NSA about to clamp down on AI cryptography research?",
+              "JAMIE: Not yet, as far as the reporting goes. It's weighing clearances and a first look, and three labs have paused projects at its request. Whether it becomes a rule is still open.",
+              "RUFUS: By the end of this week, either the NSA or one of the labs says something more specific about what the review would cover, and who it would apply to. If nothing surfaces, the pauses are the story.",
+              "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
+              "ALEX: What changed. Who wins. What you do next. That\u2019s The AI Edge.",
+              "ALEX: Follow The AI Edge now. Join us next episode for what changes next."
+            ],
+            "observation": "The closing answers the opening question, but it carried duplicate sponsor credits and two questions, leaving one follow invitation.",
+            "next_edit": "Keep one sponsor credit and one listener question."
+          }
+        }
+      },
+      "output_sha256": "34b1f09dba1f538a685d9dd2e485e9415f46fb1a5a206f51681ed621f462e00c",
+      "status": "repairs_applied_need_audio_review"
+    },
+    {
+      "basis": "model editorial review plus local safeguards; not listening",
+      "listened": false,
+      "requested_calls": 1,
+      "accepted_edits": 1,
+      "edits": [
+        {
+          "accepted": false,
+          "reason": "sponsor_protected"
+        },
+        {
+          "accepted": true,
+          "reason": "Trims the duplicated verdict while keeping the pauses point.",
+          "segment": 2
+        }
+      ],
+      "input_sha256": "34b1f09dba1f538a685d9dd2e485e9415f46fb1a5a206f51681ed621f462e00c",
+      "review_before_repairs": {
+        "scenes": [
+          {
+            "segment": 2,
+            "chemistry": "Jamie's 'first look' tease, the Rufus 'that's your leap' exchange with his withdrawal, and 'It's a hobby' show distinct voices and affection.",
+            "discovery": "The locksmith picture makes 'first look' concrete, and Jamie's after-the-look question is a fair concern with the limits stated.",
+            "repetition": "Lines 47-51 give two verdicts on 'proposals, not law' after the story has already landed."
+          },
+          {
+            "segment": 3,
+            "chemistry": "Jamie's vegetarian-trip example, the sales-call joke and the dying plant get specific replies. Jamie catches Rufus's benefit claim.",
+            "discovery": "The siloed-agent example and Zhao's data point explain why a standard matters, with voluntary adoption stated.",
+            "repetition": "Lines 92-99 stack several 'not yet' verdicts."
+          },
+          {
+            "segment": 4,
+            "chemistry": "The pillows joke and the 'Please read the form' slide get specific answers. Jamie's tracking-page image lands gently.",
+            "discovery": "Transshipment is explained plainly. The 5.1% drop and Nvidia's re-evaluation are carefully qualified.",
+            "repetition": "Lines 133-134 and 143 restate qualifiers already given."
+          }
+        ],
+        "rufus_feature": "A real imagined scene: a named foyer, a sourced question, and Jamie and Rufus responding before the return. The Blackwell point is flagged as separate, and the plant joke gives it studio life.",
+        "remaining_issues": [
+          "Closing has two sponsor credits (151, 154) and two listener questions (152, 153).",
+          "Segment 1 has a cold open, then a welcome and an ad, which is slightly muddled.",
+          "Story shapes are similar: explain, qualify, advise.",
+          "Story 1 ends on stacked verdicts."
+        ]
+      },
+      "remaining_production_language": [],
+      "producer_evidence": {
+        "basis": "model observations on input script; citations checked against output",
+        "blocking": false,
+        "listened": false,
+        "quality_score": null,
+        "input_sha256": "34b1f09dba1f538a685d9dd2e485e9415f46fb1a5a206f51681ed621f462e00c",
+        "output_sha256": "33d0fa9a2653d42d4bf35ccb951de692ec1fcd2ea0629c2b64005331bce0e566",
+        "areas": {
+          "opening": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: The NSA is weighing rules that could require security clearances for some AI code-breaking research. Google, OpenAI and Anthropic have already paused certain projects at the agency's request.",
+              "ALEX: Paused? Since when?",
+              "RUFUS: Anthropic since October, Google since November, according to Reuters. So it's rather less hypothetical than it sounds."
+            ],
+            "observation": "Opens on the NSA pauses with a quick question and Rufus's dated answer, giving a concrete reason to stay. The welcome and ad that follow slightly muddle the start.",
+            "next_edit": "Move the welcome and sponsor read ahead of the cold-open exchange, or fold the welcome into line 6."
+          },
+          "cast_identity": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+              "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+              "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
+              "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding.",
+              "ALEX: Let me argue the other side, since someone should. If an AI really can find cracks in encryption faster than people can, isn't some kind of review sensible? Open research could hand a map to the wrong people.",
+              "RUFUS: I'd put it differently, and I'm not sure which of us is right. The openness argument is strong. But if you believe the capability is real, the cost of a mistake falls on everyone's bank balance, not just the researcher's reputation.",
+              "JAMIE: You can see it without liking it. That's very you.",
+              "RUFUS: It's a hobby. Geopolitical context."
+            ],
+            "observation": "Jamie worries about the aftermath, Rufus challenges her leap and then withdraws, and Alex argues the other side. Perspectives differ and the affection shows.",
+            "next_edit": ""
+          },
+          "responsive_exchange": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+              "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+              "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
+              "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding."
+            ],
+            "observation": "Jamie's worry draws Rufus's objection, her reply that it's a worry not a claim, and his withdrawal. The challenge develops through answer and response.",
+            "next_edit": ""
+          },
+          "scene_variety": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: Let's get the headline straight. Reuters reported Saturday that the NSA is considering new controls on AI-powered cryptography research. Cryptography is the math that scrambles your banking, your messages, your passwords. Controls like what, exactly?",
+              "ALEX: Our second story is one you can feel in daily life. Nvidia, OpenAI, Microsoft and Notion have formed a consortium to standardize how AI agents share data. Bloomberg has it, dated today. An agent is an AI that does tasks for you, not just answers questions.",
+              "ALEX: Our third story is about physical stuff. Taiwan's Ministry of Economic Affairs has confirmed it's cooperating with U.S. authorities to investigate the illegal transshipment of advanced AI servers to mainland China. Reuters reported it Saturday. Transshipment, Rufus?"
+            ],
+            "observation": "The stories differ in subject and in the examples used (lock, memory, shell game), but each follows explain, qualify, advise with similar emotional movement.",
+            "next_edit": "Let one story end on a surprise or a sincere moment instead of a recap."
+          },
+          "comic_payoff": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: A first look. That's a very polite phrase for \"we see it before you publish it.\"",
+              "JAMIE: That's a very careful sentence. Somebody's lawyer had a long Friday.",
+              "ALEX: Eighteen. That's a lot of slideshows about paperwork.",
+              "RUFUS: And one slide, I imagine, that just says \"Please read the form.\"",
+              "JAMIE: That slide gets a standing ovation from every compliance officer.",
+              "JAMIE: I'll add a small joke. If I had to hide a server in a shipping container, I'd label it \"pillows.\"",
+              "RUFUS: Customs would find that rather quickly, Jamie. Pillows don't weigh that much."
+            ],
+            "observation": "The 'first look', lawyer, form-slide and pillows jokes each get a specific reply without explanation.",
+            "next_edit": ""
+          },
+          "discovery": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: Let me try a picture, and tell me if it's wrong. Say a locksmith finds that a popular brand of front-door lock opens with a bent paperclip. Who should hear that first?",
+              "JAMIE: The lock company, so it can fix it. Then everybody who owns the lock.",
+              "RUFUS: Now suppose a government agency says, \"Tell us first.\" Because if it can open the lock, so can a burglar, and we'd rather quietly decide what happens next.",
+              "JAMIE: Imagine this, and it's hypothetical. You tell one assistant you're vegetarian, you hate flying before eight, and you're booking a trip for March. Then you open a different assistant and it knows none of it. You start over.",
+              "JAMIE: That's the siloed agent problem. Bloomberg says the group wants agents to share data, skills and context across platforms, so you stop re-entering instructions for every new tool.",
+              "RUFUS: Sending goods through a third country to disguise where they're really going. Here, it's high-end AI servers routed via other countries to get around export controls.",
+              "ALEX: Let me try an everyday version, and this one's hypothetical. A company orders a rack of servers. The paperwork says the destination is a warehouse in country X. But the real buyer is somewhere the seller isn't allowed to ship to."
+            ],
+            "observation": "The lock, vegetarian-trip and shell-game examples each explain a mechanism, with the qualifiers kept.",
+            "next_edit": ""
+          },
+          "rufus_feature": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "RUFUS: Standards are lonely until somebody else turns up. Time for the desk. Alex?",
+              "ALEX: Rufus, take us on location.",
+              "RUFUS: One honest note: the reporting gives no location, so this is the global desk. Imagine a conference foyer at a developer event, with a coffee queue and one large slide reading \"Interoperability.\" That's invented for illustration; I'm not claiming to be anywhere.",
+              "JAMIE: Of course you're not. You've never been anywhere.",
+              "RUFUS: Quite. Now picture someone in that queue asking the sourced question: where does an agent's data live, and can it move? Bloomberg also cites more than a hundred thousand Blackwell Ultra GPUs in recent Microsoft infrastructure deployments. That's a separate data point, not part of this deal.",
+              "JAMIE: So why is it in the foyer?",
+              "RUFUS: As scale. When agents generate more data than people, someone has to store and move it. That's my analysis, not reporting. What's sourced is the alliance, the aim and the open invitation.",
+              "JAMIE: Rufus, I'd have enjoyed it more if the foyer had a plant.",
+              "RUFUS: It has a plant. It's slightly dying, as it should be."
+            ],
+            "observation": "An honest imagined conference foyer with a sourced question, Jamie's teasing and a plant joke. The scene flags the Blackwell data point as separate and the analysis as his own.",
+            "next_edit": "Line 81 could move into the scene so the practical point lands before the return marker."
+          },
+          "listener_value": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: Here's my honest question. What changes for a listener tomorrow? Because I do not have a cryptography lab.",
+              "JAMIE: Honestly? Nothing on your phone tomorrow. Nobody's reporting that your encryption broke. The story is who controls the research on whether it could.",
+              "RUFUS: For anyone running security at a company, the useful thing is to watch for guidance. Last week we noted we'd be checking this week for updated encryption guidance and migration timelines from security agencies. Nothing in today's reporting says that has arrived. It does tell us where attention is heading.",
+              "JAMIE: Watch whether the rules get finalized, whether they cover only labs or also universities, and whether anyone says what happens to a finding after the first look.",
+              "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels.",
+              "RUFUS: Ask your suppliers whether their compliance or documentation requirements for high-end server deliveries have changed. Get the answer in writing, early, before a delivery date matters.",
+              "JAMIE: And for investors, I'd watch what Nvidia says about the shipment reviews, and whether Taiwan actually widens its export controls. Not just the headline."
+            ],
+            "observation": "Each story gives something to watch or do: guidance and rule scope, vendor export questions, and supplier documentation.",
+            "next_edit": ""
+          },
+          "portable_exchanges": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: Hold on. Read that again, because it says two things at once.",
+              "RUFUS: It does. \"Don't panic, this isn't an emergency,\" and \"yes, access to our models for this kind of testing is restricted.\"",
+              "JAMIE: That's a very careful sentence. Somebody's lawyer had a long Friday.",
+              "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
+              "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
+              "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
+              "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding."
+            ],
+            "observation": "The two-things-at-once statement exchange and the 'first look' leap exchange both stand alone, with the NSA, the labs and the qualifiers named.",
+            "next_edit": ""
+          },
+          "closing_payoff": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: So, the question we started with. Is the NSA about to clamp down on AI cryptography research?",
+              "JAMIE: Not yet, as far as the reporting goes. It's weighing clearances and a first look, and three labs have paused projects at its request. Whether it becomes a rule is still open.",
+              "RUFUS: By the end of this week, either the NSA or one of the labs says something more specific about what the review would cover, and who it would apply to. If nothing surfaces, the pauses are the story.",
+              "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
+              "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
+              "ALEX: What changed. Who wins. What you do next. That\u2019s The AI Edge.",
+              "ALEX: Follow The AI Edge now. Join us next episode for what changes next."
+            ],
+            "observation": "The closing answers the opening question and gives a checkable prediction. It carried duplicate sponsor credits and two questions; the edit leaves one of each and one follow invitation.",
+            "next_edit": "Confirm line 153 is removed so only the concrete listener question remains."
+          }
+        }
+      },
+      "output_sha256": "33d0fa9a2653d42d4bf35ccb951de692ec1fcd2ea0629c2b64005331bce0e566",
+      "status": "repairs_applied_need_audio_review"
+    }
+  ],
   "warnings": [],
-  "pass": true,
-  "status": "review_passed",
-  "unresolved_flags": [],
-  "output_sha256": "627bb01e1b6b6b5b15b6ef4daadf30d9cd09f9132b82dccad7e790c3a9f6d9be"
+  "pass": false,
+  "status": "publish_with_editorial_flags",
+  "unresolved_flags": [
+    "single_endings: The three story endings are clean, and the opening sponsor read and the midroll are approved placements. The show close breaks the rule. It has two separate closing sponsor credits (lines 151 and 154), which is an extra placement and a duplicated ad. It also has two listener questions (152 and 153), and 154 comes after the question, so the closing block is split. The extra credit and the second question count as a repeated ending."
+  ],
+  "output_sha256": "33d0fa9a2653d42d4bf35ccb951de692ec1fcd2ea0629c2b64005331bce0e566"
 }
