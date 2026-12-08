@@ -3270,7 +3270,7 @@ def _segment_prompt(seg_num: int, seg_words_min: int, seg_words_target: int, dat
             "- DO NOT say goodbye, thanks for listening, until tomorrow, or anything that sounds like the end of the show.\n"
             "- Keep the energy open and forward-moving. This is not the close.\n"
             "- CRITICAL: avoid dead monologues, but do NOT rotate turns so fast that nobody can build a case. Let Jamie and Rufus occasionally hold 2-4 connected turns when sharpening an argument.\n"
-            "- Include at least one interruption, one real emotional reaction, and one line that could be clipped and shared.\n"
+            "- Follow an interesting answer with a substantive response. Reactions and interruptions are optional; give complete thoughts room to land.\n"
             "- Keep dialogue alive, conflict-aware, and writer-room sharp, but allow arguments to breathe before Alex cuts back in.\n"
             "- Alex should feel stronger by speaking less often and landing harder when he does step in.\n"
             "- Every segment needs one line that sounds like a text message someone would forward.\n"
@@ -3286,7 +3286,7 @@ def _segment_prompt(seg_num: int, seg_words_min: int, seg_words_target: int, dat
             "- In the cold open and lineup, say at least 3 explicit numbers, dates, dollar amounts, or benchmark figures out loud naturally.\n"
             "- Alex should ask the listener-question everybody is already thinking.\n"
             "- Alex must sound like a Joe Rogan-style instigator: curious, amused, slightly dangerous, and pushing the room forward without sounding rushed.\n"
-            "- Include at least one interruption, one laugh/smirk beat, and one line with genuine tomorrow tension.\n"
+            "- Give the actual development a clear consequence. No required interruption, laugh, or invented tomorrow tension.\n"
             "- Alex must welcome the audience and set up the rest of the episode, not close it.\n"
         )
     elif seg_num == 2:
@@ -3294,7 +3294,7 @@ def _segment_prompt(seg_num: int, seg_words_min: int, seg_words_target: int, dat
             "Alex, Jamie and Rufus may all participate; let Rufus challenge Jamie's human-impact argument when relevant.\n"
             "- Alex must open the segment with a clear setup or turn, then give Jamie room to make the case.\n"
             "- Jamie must not sound like a presenter. She must react to Alex in real time, cut in naturally, and help create banter.\n"
-            "- Include at least two moments where Jamie interrupts, challenges, or reframes Alex in a warm but confident way.\n"
+            "- Let Jamie challenge or reframe a specific claim when useful. Give Alex room to answer; do not count interruptions.\n"
             "- Jamie should sound emotionally alive: amused, incredulous, impressed, concerned, or lightly offended when the line calls for it.\n"
             "- Give Alex and Jamie enough room to actually shape the story before the next interruption. Jamie should sound grounded, highly credible, and formidable next to Alex.\n"
             "- Jamie must land at least one line that feels personal, dangerous, absurd, or darkly funny.\n"
@@ -3302,7 +3302,7 @@ def _segment_prompt(seg_num: int, seg_words_min: int, seg_words_target: int, dat
     elif seg_num == 3:
         extra += (
             "Alex must throw to Rufus in the first spoken exchange, then Rufus takes over.\n"
-            "Rufus should sound like he is on location somewhere real in the world before landing the core receipt.\n"
+            "Rufus defaults to a substantive global-desk exchange. Use an imagined sourced location only when it explains the mechanism; never claim real presence.\n"
             "He must connect the money, the politics, and the geopolitical consequence.\n"
             "Give Alex and Rufus enough runway to build the argument before the next interruption.\n"
             "Include at least one dry British quip or undercut that only Rufus would say, and one memorable British turn of phrase.\n"
@@ -3366,7 +3366,7 @@ SEGMENT REQUIREMENTS:
 - Avoid filler openers like “let’s dive in”.
 - Use many labeled turns with variation in length. This should feel interrupted and alive, but key arguments must have enough room to land before Alex cuts back in.
 - Segment 1 must give Jamie and Rufus real air, not just cameo lines.
-- Segment 3 must give Rufus multiple separate lines so his on-location frame and British wit are audible.
+- Segment 3 gives Rufus a substantive money-and-power exchange with his friends. Scenery and laughter are optional.
 - Segments 4 and 5 must keep all three hosts active.
 - Every segment should contain at least one line that sounds memorable enough to share.
 
