@@ -1,6 +1,6 @@
 # December 8 early producer check and Marketing handoff
 
-Checked 2026-12-08 approximately 10:29–10:37 UTC (02:29–02:37 Pacific). Tuesday; weekly Friday review is not due.
+Checked 2026-12-08 from 10:26 UTC (02:26 Pacific). Tuesday; weekly Friday review is not due.
 
 ## Delivery and authorized action
 - Read README, October 31 growth scorecard, December 7 conversation upgrade, current workflow and marker. No AGENTS.md appeared in the repository tree.
@@ -42,3 +42,12 @@ Practical Jamie candidate: hypothetical ten-row order CSV; ask an AI coding assi
 
 ## Marketing readiness
 Monday master is publicly retrievable and Spotify-playable. Native clip publication is not verified. Root clip_candidates.json is stale (May 8 content), so do not use it as Monday evidence. Prefer a continuous family-photo hook/payoff from the measured Jamie window after actual audio review; do not publish it from this desk. Hold cryptography extracts carrying the corrected wording. Marketing owns native clips, polls, promotion and private analytics. No listener growth, rankings, polls or human listening claimed.
+
+## Recovery update, 10:34 UTC
+Initial run 48040224368 failed at 10:32:10 before scripting/TTS: only two valid fresh stories. Downloaded and inspected artifact 16159206074 (37,769 bytes): research, story scores, storyboard and hybrid TTS reports; no script/master/voice cache. Rejected items were previously aired or outside freshness. Saved valid candidates are Meta Muse EU expansion and Tidal AI music removal policy.
+
+Verified Meta primary announcement https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/ and opened Tidal primary policy https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy . Supplied these alongside NVIDIA December 7 discovery in date-scoped editor_discovery.json. Do not describe vendor safety or benchmark claims as independent findings.
+
+After fresh active and queued lists were both empty, initiated one supervised research recovery via marker commit 9b202e88d0a854725db8c2859d303b6289ed720d, restoring RESEARCH_RECOVERY_RUN_ID=48040224368. No completed takes were regenerated or discarded. This is a materially revised recovery from saved research, not a concurrent duplicate. Do not start another run while recovery is active.
+
+Archive clarification committed but not yet seen on live page at 10:32 UTC; Pages deployment was pending. Therefore distinguish repository repair from public correction. The correction overlay merges by date and preserves identity; the new entry does not change cast or topics. Tuesday recovery will check out the correction, unlike the initial attempt.
