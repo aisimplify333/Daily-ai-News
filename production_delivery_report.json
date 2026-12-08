@@ -4,25 +4,25 @@
   "cost": "zero-model-calls",
   "feed": "feed.xml",
   "newest_episode": {
-    "title": "NSA weighs sweeping restrictions on AI-powered cryptography research",
-    "description_chars": 1697,
-    "guid": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-07.mp3",
-    "pub_date": "Mon, 07 Dec 2026 12:00:00 -0000",
-    "enclosure_url": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-07.mp3"
+    "title": "Meta launches Muse personal AI agent in the European Union",
+    "description_chars": 1617,
+    "guid": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-08.mp3",
+    "pub_date": "Tue, 08 Dec 2026 12:00:00 -0000",
+    "enclosure_url": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-08.mp3"
   },
-  "audio_path": "episode_audio/podcast_2026-12-07.mp3",
-  "duration_minutes": 20.872,
+  "audio_path": "episode_audio/podcast_2026-12-08.mp3",
+  "duration_minutes": 18.432,
   "cost_metrics": {
-    "tts_characters_total": 19588,
+    "tts_characters_total": 16840,
     "tts_characters_by_speaker": {
-      "ALEX": 5073,
-      "JAMIE": 6559,
-      "RUFUS": 7956
+      "ALEX": 5992,
+      "JAMIE": 6058,
+      "RUFUS": 4790
     },
     "grok_estimated_cost_usd": 0.0,
     "grok_cache_hits": 0,
     "fallback_count": 0,
-    "provider_calls": 167
+    "provider_calls": 123
   },
   "checks": {
     "stop_scroll_title": "passed",
@@ -33,9 +33,15 @@
     "listener_poll_payload": "passed",
     "rss_metadata": "passed",
     "duplicate_protection": "passed",
-    "audio_window": "passed"
+    "audio_window": "advisory"
   },
   "failures": [],
-  "warnings": [],
+  "warnings": [
+    {
+      "reason": "duration_outside_publish_window",
+      "found": 18.432,
+      "expected": "19-33"
+    }
+  ],
   "recovery": "Completed audio is preserved. Repair packaging and rerun this gate; do not regenerate TTS."
 }

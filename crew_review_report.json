@@ -2,66 +2,58 @@
   "basis": "model editorial review plus local safeguards; not listening",
   "listened": false,
   "requested_calls": 1,
-  "accepted_edits": 4,
+  "accepted_edits": 3,
   "edits": [
     {
-      "accepted": true,
-      "reason": "Tightens the stacked verdicts and keeps the qualifier.",
-      "segment": 2
-    },
-    {
       "accepted": false,
-      "reason": "invalid_edit"
+      "reason": "new_editorial_warning_original_span_preserved"
     },
     {
       "accepted": true,
-      "reason": "Removes the muddled sponsor banter and restores a clean, sincere read.",
+      "reason": "Removes a sponsor tease and an unrelated joke that interrupt the testing thread.",
       "segment": 3
     },
     {
       "accepted": true,
-      "reason": "Replaces the foyer callback with a fresh joke that answers the prior line.",
-      "segment": 4
-    },
-    {
-      "accepted": true,
-      "reason": "Answers the opening question directly without a recap.",
+      "reason": "Replaces the generic question with a concrete, answerable choice.",
       "segment": 5
     },
     {
-      "accepted": false,
-      "reason": "sponsor_protected"
+      "accepted": true,
+      "reason": "Moves the sign-off after the prediction.",
+      "segment": 5
     }
   ],
-  "input_sha256": "2e639f5e3992cdb5c45a2b3214ac588fb37e9e58d6eb1e3c279469ab79243fa3",
+  "input_sha256": "f6ee26cf4b33d74268a64d301134749d95a1a801a20a6a22ec5dcb0b85a8d70c",
   "review_before_repairs": {
     "scenes": [
       {
         "segment": 2,
-        "chemistry": "Strong: Rufus catches Jamie's leap on the NSA sitting on findings, she reframes it as a worry, he withdraws. The lock exchange and 'That's very you' land. The middle runs long.",
-        "discovery": "The paused labs plus the 'two things at once' statement show how voluntary pressure works before any rule exists.",
-        "repetition": "Several verdict-style wraps at lines 47-51 repeat the 'pauses are already happening' point. Lines 46 and 50 overlap."
+        "chemistry": "Strong: Jamie catches Alex turning silence into a confession (lines 31-35); the turnstile tease gets a specific reply (21-23). Weak: the wrap-up at 44-48 re-recaps.",
+        "discovery": "Agent versus chatbot distinction, labelled hypothetical weekend example, and the point that the ad claim is Meta's own and unverified.",
+        "repetition": "Lines 44-48 restate facts already said at 12-28 and again in segment 5."
       },
       {
         "segment": 3,
-        "chemistry": "Jamie's selfish-interest opening and Rufus's spreadsheet aside are good. Jamie and Rufus trade inference corrections twice, which reads as a pattern. The second half is mostly caveats.",
-        "discovery": "Zhao's line that agents generate more data than humans explains the business case. Memory portability and the exit question are useful.",
-        "repetition": "Rufus labels inferences and Jamie corrects him at lines 81-82 and 89-90, a repeated beat. The foyer plant joke is mild."
+        "chemistry": "Flight-simulator analogy gets Rufus's 'who writes the fake passengers' catch, and Jamie defends humans (56-62). Weak: sponsor handoff at 63-65 interrupts the thread.",
+        "discovery": "Simulated users can run many conversations cheaply, but the test is only as good as whoever designs them. Jamie names evidence that would change her mind on 'replace'.",
+        "repetition": "Jamie's 'supplement first' stance recurs at lines 60, 77 and 78."
       },
       {
         "segment": 4,
-        "chemistry": "Jamie's question about who the story is for and the 'pillows' joke get a specific answer. Alex's tease about eighteen slideshows works. Reactions are measured and warm.",
-        "discovery": "The transshipment definition, the Nvidia re-check, and the 18 outreach sessions show enforcement from several angles.",
-        "repetition": "Lines 117-122 hedge the same stat repeatedly. The Rufus 'foyers' callback reuses the segment 3 foyer."
+        "chemistry": "Library-book tease gets 'nobody fines Nvidia ten pence a day', and Jamie follows with 'shame' (88-90). Calm Jamie and enthusiastic Rufus contrast well.",
+        "discovery": "Delay and drop are correlated, but AP gives no reason and no causal order. Index weight is labelled as Rufus's analysis.",
+        "repetition": "The 'we don't know why' caveat is stated at 91, 93 and 95; Alex's 'commuter question' at 96 is a stray label."
       }
     ],
-    "rufus_feature": "Mostly a scene: it names a conference foyer, labels it invented, and Jamie teases and asks why the GPU figure is included. But the setting is generic, and the Blackwell point is flagged as unrelated, so the money consequence is thin.",
+    "rufus_feature": "A substantive desk exchange (67-71): who writes the synthetic users, why test quality varies, and open method versus proof. Jamie and Rufus both respond before the return. It sits in Story Two and has no imagined scene.",
     "remaining_issues": [
-      "Segment 3 sponsor break (lines 101-104) is self-referential and muddy, and it also repeats the sponsor read at line 152.",
-      "The Rufus dispatch does not open with Picture or Imagine as its first words.",
-      "Segment 5 has two overlapping closing questions (153-154) and two sponsor mentions (152, 155).",
-      "The closing 'What we know' recap in 147 restarts the story.",
-      "Segment 2 ends with two stacked verdicts."
+      "Line 116 is a generic, headline-stapled listener question with no concrete choice.",
+      "Segment 2 closing recap (44-48) duplicates segment 5.",
+      "The sponsor break at 80-83 duplicates the opening ad and the closing credit.",
+      "The segment 5 'Cheerio' sits before the listener question and the credit.",
+      "The Meta segment's opening has no strong hook beyond the facts.",
+      "No prior-episode history was supplied, so repetition checks against recent episodes could not be run and should be flagged to editorial review."
     ]
   },
   "remaining_production_language": [],
@@ -70,147 +62,129 @@
     "blocking": false,
     "listened": false,
     "quality_score": null,
-    "input_sha256": "2e639f5e3992cdb5c45a2b3214ac588fb37e9e58d6eb1e3c279469ab79243fa3",
-    "output_sha256": "e2076abedbcdb110233d28f35f4d4e44ba89cff0de2c5da342005cb4e78f53aa",
+    "input_sha256": "f6ee26cf4b33d74268a64d301134749d95a1a801a20a6a22ec5dcb0b85a8d70c",
+    "output_sha256": "bc9d83a181dbd2833d8a48f7c6f5682db8a671441631d2c2601436d321673d19",
     "areas": {
       "opening": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "JAMIE: The NSA is weighing rules that could require security clearances for some AI code-breaking research. Google, OpenAI and Anthropic have already paused certain projects at the agency's request.",
-          "ALEX: Paused? Since when?",
-          "RUFUS: Anthropic since October, Google since November, according to Reuters. So it's rather less hypothetical than it sounds."
+          "JAMIE: Meta's personal AI agent, Muse, just went live across the European Union. Free to start, on iPhone, Android and the web, for adults only.",
+          "ALEX: And Meta says your chats stay out of its advertising systems. That's Meta saying it, so we're going to poke at it.",
+          "RUFUS: Poking is rather the plan."
         ],
-        "observation": "Opens on the NSA pauses and Alex's 'Paused? Since when?', with a concrete reason to stay. The sponsor read arrives quickly.",
-        "next_edit": ""
+        "observation": "The Muse fact and Meta's ad-system claim open the episode, and Rufus's 'Poking is rather the plan' gives a reason to stay. The hook is mostly facts, with little human stake.",
+        "next_edit": "Open with the concrete question of whether people would hand an agent their errands."
       },
       "cast_identity": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
-          "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
-          "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
-          "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding.",
-          "JAMIE: You can see it without liking it. That's very you.",
-          "RUFUS: It's a hobby. Geopolitical context."
+          "RUFUS: I'm not objecting to free, Jamie. I'm objecting to not knowing where the turnstile is.",
+          "JAMIE: You just turned a sentence into a confession. The statement says ads don't get your Muse conversations. Saying nothing else isn't the same as saying there's something else. A short summary being silent isn't evidence of anything.",
+          "RUFUS: It's a good comparison, with one catch. The simulator was built by people who knew what flying looks like. Whoever writes the fake passengers decides which storms exist.",
+          "JAMIE: Yes, and this is where I get protective of actual humans. Real people are weird in ways nobody predicts. The source itself says simulated feedback may not fully capture human nuance. A synthetic grump is a grump somebody imagined.",
+          "RUFUS: It's rather more serious than a library book. Nobody fines Nvidia ten pence a day."
         ],
-        "observation": "Jamie worries about access, Rufus is dry about geopolitics, and Alex steelmans the other side. Rufus catches Jamie's leap, then withdraws.",
-        "next_edit": ""
+        "observation": "Rufus tracks incentives and the unknown price, Jamie defends useful possibilities and people, and Alex over-reads silence. The Segment 3 and 4 lines are distinct, though Jamie is the human-defender several times.",
+        "next_edit": "Let Rufus or Alex defend the 'replace' side once in segment 3."
       },
       "responsive_exchange": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "RUFUS: Now suppose a government agency says, \"Tell us first.\" Because if it can open the lock, so can a burglar, and we'd rather quietly decide what happens next.",
-          "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
-          "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
-          "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
-          "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding."
+          "ALEX: Here's what I keep landing on. The statement is only about advertising systems. So are they using the data for something else? That sounds like a door left open.",
+          "JAMIE: Alex.",
+          "ALEX: What?",
+          "JAMIE: You just turned a sentence into a confession. The statement says ads don't get your Muse conversations. Saying nothing else isn't the same as saying there's something else. A short summary being silent isn't evidence of anything.",
+          "ALEX: Okay, okay, I got carried away. What I mean is, the sentence answers one question, and I'd want the answers to the others."
         ],
-        "observation": "The challenge to Jamie's leap gets her reply and Rufus's concession, which develops the point.",
+        "observation": "Alex's 'door left open' draws Jamie's challenge, and Alex concedes and refines. Rufus then builds on it. The segment 3 'replace' question at 61 also gets a specific answer at 62.",
         "next_edit": ""
       },
       "scene_variety": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "ALEX: Let me try a picture, and tell me if it's wrong. Say a locksmith finds that a popular brand of front-door lock opens with a bent paperclip. Who should hear that first?",
-          "JAMIE: Imagine this, and it's hypothetical. You tell one assistant you're vegetarian, you hate flying before eight, and you're booking a trip for March. Then you open a different assistant and it knows none of it. You start over.",
-          "ALEX: Let me try an everyday version, and this one's hypothetical. A company orders a rack of servers. The paperwork says the destination is a warehouse in country X. But the real buyer is somewhere the seller isn't allowed to ship to.",
-          "JAMIE: Not unconvinced. I'm wondering who this story's about. Everyone's talking about servers and indexes. Somewhere there's a person at a mid-sized company, refreshing a tracking page."
+          "ALEX: Let's start with Muse, and let's get the plain version out first. On Monday, December 7th, Meta launched its Muse personal AI agent in the European Union. It had already rolled out in the U.S. Now it's open to anyone 18 or older in the EU, on iOS, Android, and a website, muse.ai.",
+          "ALEX: Our second story is a research demo, not a launch, and it's about a problem you might not think about. How do you know an AI agent is safe before it meets real people? At the NeurIPS conference this year, Nvidia demonstrated a model called Sigma —",
+          "ALEX: Our third story is the market one. Stocks fell on Wall Street on Monday, and Nvidia led the way. The Associated Press reported that Nvidia dropped 5.7% after delaying the filing of its quarterly report. The S&P 500 fell 1%, the Dow fell 0.7%, and the Nasdaq slid 1.5%."
         ],
-        "observation": "Each story uses an analogy or hypothetical, and Rufus and Jamie keep correcting inferences in stories two and three. Emotional movement is similar throughout.",
-        "next_edit": "Vary the challenger in story 3."
+        "observation": "Product access, research testing and a market day have different questions. All three still end in a similar 'what to watch, caveat' pattern with a shared 'we don't know' note.",
+        "next_edit": "Let segment 4 end on a sharper insight instead of 'honest unsatisfying answer'."
       },
       "comic_payoff": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "JAMIE: That's a very careful sentence. Somebody's lawyer had a long Friday.",
-          "JAMIE: You can see it without liking it. That's very you.",
-          "RUFUS: It's a hobby. Geopolitical context.",
-          "JAMIE: I'll add a small joke. If I had to hide a server in a shipping container, I'd label it \"pillows.\"",
-          "RUFUS: Customs would find that rather quickly, Jamie. Pillows don't weigh that much."
+          "RUFUS: I'm not objecting to free, Jamie. I'm objecting to not knowing where the turnstile is.",
+          "JAMIE: The turnstile! You've been waiting to say that.",
+          "RUFUS: A little, yes.",
+          "JAMIE: Hold on. What's a filing delay? Because \"delays its quarterly report\" sounds like a late library book.",
+          "RUFUS: It's rather more serious than a library book. Nobody fines Nvidia ten pence a day.",
+          "JAMIE: Shame. I'd have paid to watch that."
         ],
-        "observation": "The 'long Friday' line, 'That's very you' with 'It's a hobby', and the pillows joke each get a specific answer.",
-        "next_edit": "Replace the foyer repeat at 131."
+        "observation": "The turnstile and library-book jokes land with specific replies and are not explained. The line 78 'defended humans three times' tease is a decent callback.",
+        "next_edit": ""
       },
       "discovery": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "JAMIE: Hold on. Read that again, because it says two things at once.",
-          "RUFUS: It does. \"Don't panic, this isn't an emergency,\" and \"yes, access to our models for this kind of testing is restricted.\"",
-          "ALEX: There's a line from Notion's founder, Ivan Zhao, that stuck with me. He noted that their agents now generate more data than human users.",
-          "JAMIE: That's the part I'd have put in the headline. More data from the software than from the people.",
-          "RUFUS: It's the business case in one sentence. If the agents are producing the bulk of the data, then where it lives and whether it can move becomes the central question.",
-          "RUFUS: The ministry confirming joint work with the U.S., and the judicial angle. Reuters links it to earlier indictments in August 2026 involving the illegal export of servers containing Nvidia B300 chips.",
-          "JAMIE: And Taiwan's stock index dropped 5.1 percent following the export scrutiny news.",
-          "RUFUS: It is, and I'll be careful with it. The figure is attached to the market reaction after the scrutiny news. I wouldn't call it a verdict on any company. The reporting also says Nvidia is re-evaluating some shipments to Taiwan to ensure compliance, which is contributing to volatility."
+          "JAMIE: Think of it as the agent's workspace. A contained computer environment where the agent does its work, separate from your own phone. Meta's statement covers your conversations and whatever sits in that workspace.",
+          "ALEX: Hypothetical, here's mine. Say a company builds an agent that rebooks flights. Normally you'd want a lot of real people poking at it: someone confused, someone furious, someone who changes their mind four times. That's slow. A simulated-user setup lets you run a huge number of those conversations without recruiting anybody.",
+          "JAMIE: A flight simulator for the agent. Pilots crash the plane a hundred times on the ground so nobody's on board when it matters.",
+          "RUFUS: It's a good comparison, with one catch. The simulator was built by people who knew what flying looks like. Whoever writes the fake passengers decides which storms exist."
         ],
-        "observation": "The two-part statement, agents generating more data than people, and the transshipment mechanism each add understanding.",
+        "observation": "The virtual machine is explained as a workspace. The simulated-user flight-rebooking hypothetical is labelled and gains Rufus's point that test authors decide which storms exist.",
         "next_edit": ""
       },
       "rufus_feature": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "RUFUS: Standards are lonely until somebody else turns up. Time for the desk. Alex?",
-          "ALEX: Rufus, take us on location.",
-          "RUFUS: One honest note. This is really the global desk, because the reporting gives no location for this announcement. So imagine a generic conference foyer at a developer event, with a coffee queue and a single large slide reading \"Interoperability.\" That's invented for illustration. I'm not claiming to be anywhere.",
-          "JAMIE: Of course you're not. You've never been anywhere.",
-          "RUFUS: Quite. Now, the money angle. Bloomberg also cites more than a hundred thousand Blackwell Ultra GPUs in recent infrastructure deployments by Microsoft. Those are chips for running AI. That's a separate data point, and I'm not claiming it's part of this deal.",
-          "JAMIE: Then why bring it up?",
-          "RUFUS: Because it's a reminder of the scale of what's being built underneath. When agents generate more data than people, someone has to store it, move it and pay for it. A standard decides how easily it moves between those places.",
-          "JAMIE: That's an inference, though. The article doesn't say these companies want to move data to sell compute.",
-          "RUFUS: It doesn't. That's my analysis, and I'd label it as such. What's sourced is the alliance, the aim and the open invitation.",
-          "JAMIE: Rufus, I'd have enjoyed it more if the foyer had a plant.",
-          "RUFUS: It has a plant. It's slightly dying, as it should be."
+          "RUFUS: Thank you. This one is a money-and-power story hiding inside a testing story.",
+          "JAMIE: So who writes the fake people? Because that's the whole game.",
+          "RUFUS: The teams using it, as far as the framework goes. It's a toolkit, so the quality of the test depends on who picks it up. A careful team gets a good test. A hurried team gets a test that mostly flatters the product.",
+          "JAMIE: Which means \"we tested it\" doesn't mean much until you ask how.",
+          "RUFUS: Quite. And I'll say what I actually admire: an open framework means the method can be examined, not just the claim. That's more than most testing stories give you. My caveat is that examining it isn't the same as having proof it works."
         ],
-        "observation": "A real scene with studio responses, but the setting is generic and the money point is disclaimed as unrelated.",
-        "next_edit": "Open with Picture and tie the setting to the consortium."
+        "observation": "A real desk exchange on who designs synthetic users and open methods versus proof. Jamie and Rufus both respond before the return marker at 72. It is thin on money-and-power specifics.",
+        "next_edit": "Add one incentive point, such as who bears the cost of weak testing."
       },
       "listener_value": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "RUFUS: For anyone running security at a company, the useful thing is to watch for guidance. Last week we noted we'd be checking this week for updated encryption guidance and migration timelines from security agencies. Nothing in today's reporting says that has arrived. It does tell us where attention is heading.",
-          "JAMIE: Watch whether the rules get finalized, whether they cover only labs or also universities, and whether anyone says what happens to a finding after the first look.",
-          "RUFUS: A practical rule, then. If you're choosing tools for a team, favour ones that say they'll align with the emerging standards, and ask how export works. Don't assume a promise of compatibility means your data travels.",
-          "RUFUS: Ask your suppliers whether their compliance or documentation requirements for high-end server deliveries have changed. Get the answer in writing, early, before a delivery date matters.",
-          "JAMIE: And for investors, I'd watch what Nvidia says about the shipment reviews, and whether Taiwan actually widens its export controls. Not just the headline."
+          "ALEX: So the practical version for a listener in the EU: try the free tier on a real errand, not a toy question, and see whether you hit a limit before you've finished the thing you came for.",
+          "JAMIE: That's the test. Not \"is it impressive,\" but \"does it finish my errand for free.\"",
+          "ALEX: So here's a listener-sized question. When a company says its agent has been tested, ask: tested by whom? Real people, simulated ones, or both?",
+          "RUFUS: Two things. First, whether the filing delay gets explained or resolved, or becomes a bigger disclosure question. Second, whether AI names keep driving the swings in the big indexes.",
+          "RUFUS: Nothing dramatic. If you hold funds, look at what's actually in them and how much is concentrated in a few names. If you don't, notice that the money behind AI is a story that can turn."
         ],
-        "observation": "Each story ends with something to watch or do: guidance, vendor export questions, supplier documentation.",
+        "observation": "Each story ends with a usable action: test the free tier on an errand, ask 'tested by whom?', and check fund concentration.",
         "next_edit": ""
       },
       "portable_exchanges": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "JAMIE: Hold on. Read that again, because it says two things at once.",
-          "RUFUS: It does. \"Don't panic, this isn't an emergency,\" and \"yes, access to our models for this kind of testing is restricted.\"",
-          "JAMIE: That's a very careful sentence. Somebody's lawyer had a long Friday.",
-          "ALEX: Okay, but what's the fear underneath? Has an AI actually broken encryption?",
-          "RUFUS: Nothing in the reporting says that. The concern, per Reuters, is that AI models could discover weaknesses in the encryption protocols protecting the global digital economy. Could. Not did.",
-          "ALEX: Let me try a picture, and tell me if it's wrong. Say a locksmith finds that a popular brand of front-door lock opens with a bent paperclip. Who should hear that first?",
-          "JAMIE: The lock company, so it can fix it. Then everybody who owns the lock.",
-          "RUFUS: Now suppose a government agency says, \"Tell us first.\" Because if it can open the lock, so can a burglar, and we'd rather quietly decide what happens next.",
-          "JAMIE: That's where I get uncomfortable. \"Tell us first\" is fine if the next step is \"and then we fix it for everyone.\" If the next step is \"and then we sit on it,\" the lock stays broken for the rest of us.",
-          "RUFUS: Careful, Jamie. Nobody has said the NSA would sit on anything. That's your leap.",
-          "JAMIE: It's a worry, not a claim. I'm saying the rule needs a clause about what happens after the first look.",
-          "RUFUS: Then I withdraw the objection. That's a fair thing to ask. We have no detail on what, if anything, the agency would do after reviewing a finding."
+          "JAMIE: A flight simulator for the agent. Pilots crash the plane a hundred times on the ground so nobody's on board when it matters.",
+          "RUFUS: It's a good comparison, with one catch. The simulator was built by people who knew what flying looks like. Whoever writes the fake passengers decides which storms exist.",
+          "JAMIE: Yes, and this is where I get protective of actual humans. Real people are weird in ways nobody predicts. The source itself says simulated feedback may not fully capture human nuance. A synthetic grump is a grump somebody imagined.",
+          "JAMIE: Hold on. What's a filing delay? Because \"delays its quarterly report\" sounds like a late library book.",
+          "RUFUS: It's rather more serious than a library book. Nobody fines Nvidia ten pence a day.",
+          "JAMIE: Shame. I'd have paid to watch that."
         ],
-        "observation": "The 'two things at once' exchange and the lock/first-look exchange stand alone with their qualifiers.",
+        "observation": "The flight-simulator exchange and the library-book filing exchange both stand alone, with Nvidia and Sigma named and the caveats kept. The library-book exchange needs the AP attribution inside it.",
         "next_edit": ""
       },
       "closing_payoff": {
-        "status": "changed_by_repair_needs_review",
+        "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "ALEX: So, the question we started with. Is the NSA about to clamp down on AI cryptography research?",
-          "RUFUS: This episode was also brought to you by The Ledger, practical AI signal for people responsible for real decisions and real consequences. That's LEDGR, with no E between G and R.",
-          "ALEX: Your turn: if your team's data lived with AI agents, would you want the NSA's first look, or a shared standard, to come first?",
-          "ALEX: Today’s question for you: NSA weighs sweeping restrictions on AI-powered cryptography research: what actually changes, who benefits, and what remains uncertain?",
-          "RUFUS: A quick final note: today’s episode was brought to you by The Ledger—decision-grade AI signal for people who cannot afford to be late.",
+          "ALEX: So, back to the opening question: has Meta's Muse actually arrived in the EU, and what do you do about it? Yes. Since Monday it's available to adults on iOS, Android, and muse.ai. It's free with paid plans for heavier use, and Meta says your conversations and virtual-machine data stay out of its advertising systems.",
+          "ALEX: We still don't have prices, limits, or independent confirmation of that claim.",
+          "JAMIE: And the theme sneaking through today is \"how do we know it works?\" Muse asks you to trust a promise. Nvidia's demo is a way to test one. And the market is asking whether the money behind all of it will pay off.",
+          "ALEX: Today’s question for you: Meta launches Muse personal AI agent in the European Union: what actually changes, who benefits, and what remains uncertain?",
           "ALEX: What changed. Who wins. What you do next. That’s The AI Edge.",
           "ALEX: Follow The AI Edge now. Join us next episode for what changes next."
         ],
-        "observation": "The close answers the opening question, but it has duplicate sponsor mentions and two listener questions before the follow invitation.",
-        "next_edit": "Merge sponsor mentions and keep a single listener question."
+        "observation": "The ending answers the Muse opening and links the three stories. The generic question at line 116 weakens it. One follow invitation is present.",
+        "next_edit": "Replace the question at 116 and drop the Muse-only framing."
       }
     }
   },
-  "output_sha256": "e2076abedbcdb110233d28f35f4d4e44ba89cff0de2c5da342005cb4e78f53aa",
+  "output_sha256": "bc9d83a181dbd2833d8a48f7c6f5682db8a671441631d2c2601436d321673d19",
   "status": "repairs_applied_need_audio_review"
 }
