@@ -20,7 +20,8 @@ EDITORIAL BRIEF — The AI Edge:
    No permanent villains, designated loser or required change of mind.
 3. Across each scene, develop evidence, a revealing example or a useful implication.
    Allow brief friendship and humor beats without making every line carry a new fact. If it repeats a settled point, cut it. Do not force one thesis across
-   all stories or pad the runtime. Target roughly 40/30/30 discussion time.
+   all stories or pad the runtime. Use roughly 50/28/22 as flexible discussion guidance when the lead earns it.
+   A worthwhile lead can take more than half; do not force equal depth or pad the others.
 4. Preserve source qualifications. Proposals are not agreements; allegations are not
    findings. A vendor claim is not independent proof. Missing from a short summary
    does not mean nonexistent. Never invent listener submissions, votes or testimonials.
@@ -90,13 +91,17 @@ def editorial_diagnostics(script):
     repeated = [text for text, count in sentences.items() if count > 1]
     flags = []
     if total >= 300:
-        if any(count / total > .50 for count in counts.values()):
-            flags.append('story_pacing_dominance: one discussion exceeds half of editorial words')
+        if any(count / total > .70 for count in counts.values()):
+            flags.append('story_pacing_dominance: one discussion exceeds 70 percent of editorial words; inspect, do not truncate')
         if any(count / total < .15 for count in counts.values()):
             flags.append('story_pacing_thin: one discussion has under 15 percent of editorial words')
     if repeated:
         flags.append('recycled_dialogue: repeated substantial sentences; replace with new evidence or cut')
+    from conversation_craft import diagnose
+    craft = diagnose(script)
+    flags.extend(row['code'] for row in craft['findings'])
     return {
+        'conversation_craft': craft,
         'basis': 'transcript heuristics only; no listening or audience measurement',
         'blocking': False,
         'story_words': counts,
@@ -113,7 +118,7 @@ def expansion_segment(script):
     available = [segment for segment in rows if rows[segment]]
     if not available:
         return None
-    weights = {2: .4, 3: .3, 4: .3}
+    weights = {2: .50, 3: .28, 4: .22}
     return min(available, key=lambda segment: counts[segment] / weights[segment])
 
 

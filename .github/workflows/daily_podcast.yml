@@ -428,6 +428,11 @@ jobs:
         if: success() && steps.release_check.outputs.result != 'blocked'
         run: python verify_publication.py --date "$RECOVERY_RUN_DATE" --attempts 240 --interval 20
 
+      - name: Review recent conversation patterns
+        if: success() && steps.release_check.outputs.result != 'blocked'
+        continue-on-error: true
+        run: python scripts/conversation_window.py
+
       - name: Stage current-run artifacts only
         if: always()
         run: |
@@ -456,6 +461,7 @@ jobs:
             dialogue_editor_candidate.txt \
             storyboard_report.json \
             listener_review_report.json \
+            conversation_window_report.json \
             editorial_contract_report.json \
             performance_plan.json \
             promo_assets_report.json \

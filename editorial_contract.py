@@ -112,8 +112,6 @@ def audit(script):
     issues = ["Spoken production language remains: " + line for line in spoken_leaks(script)]
     if not feature['present']:
         issues.append('Rufus feature missing or incomplete.')
-    elif feature['mode'] == 'global_desk':
-        issues.append('Global-desk fallback delivered; a sourced on-location scene was not verified.')
     if feature['present'] and not feature['duration_in_word_band']:
         issues.append('Rufus feature outside its 100-220 word budget.')
     return {'basis':'transcript structure only; not a listening rating', 'entertainment_rating':None,

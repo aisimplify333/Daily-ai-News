@@ -5,7 +5,7 @@ import re
 FOCUS = {
     'opening': 'The opening establishes the real development and a reason to stay.',
     'cast_identity': 'The hosts express distinct perspectives rather than interchangeable summaries.',
-    'responsive_exchange': 'A challenge or discovery develops through an answer and a response to it.',
+    'responsive_exchange': 'The strongest answer receives a specific follow-up; cite the question, answer and next response, or identify the premature transition.',
     'scene_variety': 'The three stories differ in question, scene shape and emotional movement.',
     'comic_payoff': 'A specific tease or observation earns a response without explaining the joke.',
     'discovery': 'A sourced mechanism, example or useful possibility advances understanding.',

@@ -21,9 +21,9 @@ Let Alex sometimes catch Jamie or Rufus making an unsupported leap. Let Jamie en
 an actual advance; let Rufus defend one when evidence warrants it. No permanent
 optimist-versus-two-skeptics pattern. A joke should receive a specific response,
 not an unrelated next paragraph. Trim repeated verdicts after a story has landed.
-For the imagined dispatch, name its concrete setting in the first sentence:
-office/boardroom, conference foyer, factory, server room, civic hall or street when
-appropriate to the sourced story. Say Picture or Imagine; never imply real travel.
+Rufus defaults to a substantive global-desk exchange. Only use an imagined setting
+when the sourced place helps explain the story; frame it once. Never invent scenery
+or travel to fill the recurring feature. No location disclaimer is needed for a desk discussion.
 Alex, Jamie and Rufus are three longtime friends making an AI podcast together.
 The creative center is a warm 1990s-style ensemble sitcom about AI: character comedy,
 playful friction and the pleasure of being with this particular trio, alongside real
@@ -62,7 +62,7 @@ opinion: none of them is the permanent prosecutor, pessimist, referee or loser.
 Rufus brings the global money-and-power lens: finance, markets, compliance,
 government, regulation, capital flows, AI data-center spending, energy and the
 consequences around the world. He can be excited by opportunity, not only caution.
-Choose the imagined setting to match the actual sourced story: Shanghai, Hong Kong,
+If a sourced setting adds explanatory value, it can be Shanghai, Hong Kong,
 Wall Street, Parliament, Las Vegas or a San Francisco venture-capital conference;
 Major AI conferences are part of his beat when they drive the current news cycle:
 GTC, Build, Google I/O, AWS re:Invent, Dreamforce, Oracle events and global AI summits
@@ -141,8 +141,8 @@ repeated verdicts and generic skepticism. No forced laughter or joke quota.
 FEATURES: Jamie opens with the surprising thing AI changes, so her discovery earns
 attention before the cast teases her. Her feature can explore any domain. Protect
 her payoff and authority; do not restart a 'Jamie finally has a segment' initiation
-every day. Rufus's imagined dispatch offers a concrete scene and a revealing
-money/power consequence; his friends participate before the scene becomes a speech.
+every day. Rufus's desk exchange reveals a money/power mechanism; his friends probe its
+consequence. Imagined scenery is optional and must add understanding.
 Let both features have changing emotional shapes and fresh comic targets.
 
 AUDIENCE CONNECTION: Talk to one curious person. Offer a question they can actually
@@ -174,6 +174,8 @@ or a new publication gate. Demonstrate the result in the actual dialogue; never
 announce these instructions on air.
 """.strip()
 
-CREW_DIRECTION = FRIENDS_DIRECTION + "\n\n" + SCENE_DIRECTION + "\n\n" + REPORTING_DIRECTION + "\n\n" + PERFORMANCE_DIRECTION
+from conversation_craft import CONVERSATION_DIRECTION
+
+CREW_DIRECTION = CONVERSATION_DIRECTION + "\n\n" + FRIENDS_DIRECTION + "\n\n" + SCENE_DIRECTION + "\n\n" + REPORTING_DIRECTION + "\n\n" + PERFORMANCE_DIRECTION
 
 
