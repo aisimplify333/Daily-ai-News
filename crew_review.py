@@ -39,14 +39,14 @@ Keep review notes concise (at most 40 words per field) and edit reasons under 25
 When REQUIRED REPAIRS FROM FINAL REVIEW is supplied, edit only the failing spans.
 Do not rewrite already-passing scenes or duplicate adjacent dialogue.
 For rufus_scene, include Jamie and Rufus responding BEFORE the return marker.
-Review segments 2,3,4 and editorial closing lines in 5. The supplied runtime headroom is binding: when cuts would
-drop below minimum, replace weak exposition with a substantive sourced exchange
-in the same edit. Do not retain repetition merely to pad runtime. At most 12 small, nonoverlapping edits. Improve the weakest
+Review segments 2,3,4 and editorial closing lines in 5. Runtime is advisory:
+cut redundant exposition without requiring replacement words. Give a useful lead
+exchange more room when supported, never invent material to fill time. Do not retain repetition merely to pad runtime. At most 12 small, nonoverlapping edits. Improve the weakest
 exchanges, remove internal production language and repeated endings, and make the
-Rufus feature an honest imagined scene with a responsive studio exchange. Preserve
+Rufus feature a substantive desk exchange or an honestly framed useful imagined scene. Preserve
 numbers, factual qualifications, attribution, sponsor copy, navigation and segment
 boundaries. Never add reporting or merely change a header. Keep the total episode
-within its existing runtime band; prioritize replacing dull text, not adding filler.
+focused on worthwhile conversation; do not pad, truncate or force a runtime band.
 Use source facts only, never planning notes as evidence. A lack of genuinely varied
 stories cannot be repaired by calling regulation exciting: report it as unresolved.
 Do not claim your proposed edits are verified improvements or assign a numeric score.

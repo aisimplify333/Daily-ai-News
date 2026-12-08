@@ -1,0 +1,44 @@
+name: Conversation upgrade audition
+on:
+  workflow_dispatch:
+  push:
+    branches: [upgrade/conversation-dec07]
+    paths: [auditions/CONVERSATION_RUN_ONCE]
+permissions:
+  contents: read
+concurrency:
+  group: conversation-upgrade-audition
+  cancel-in-progress: false
+jobs:
+  audition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*.py
+            /auditions/conversation_upgrade.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install audition dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          pip install requests pydub google-genai
+      - name: Render fourteen takes using established voices
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TTS_MODEL: gemini-3.8-flash-tts
+          GEMINI_TTS_MIN_INTERVAL: '20'
+        run: python auditions/conversation_upgrade.py
+      - name: Preserve preview, individual takes and honest review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: conversation-upgrade-preview
+          path: auditions/conversation_output/
+          retention-days: 30
+          compression-level: 0

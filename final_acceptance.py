@@ -45,8 +45,9 @@ useful_discovery: a concrete supported use, possibility or insight that teaches 
 listener something beyond fear/compliance: at least one substantial beneficial
 application or discovery people could be curious or excited about. Explaining harm
 or adding controls alone does not qualify. Do not invent an uplifting outcome.
-rufus_scene: an explicitly imagined concrete situation, a responsive studio exchange,
-dry wit and a useful payoff. The scene begins at Alex's handoff and ends at Alex's
+rufus_scene: a substantive global-desk discussion OR an explicitly imagined useful
+sourced setting, a responsive exchange and a useful payoff. Both modes are valid.
+Do not demand invented scenery, a location disclaimer or a joke to pass a desk exchange. The scene begins at Alex's handoff and ends at Alex's
 "Back to the wider story" return. A Jamie question, observation or teasing challenge
 ANYWHERE between those boundaries followed by Rufus's responsive reply counts as
 interaction during the scene. Do not demand interruption before the setting is

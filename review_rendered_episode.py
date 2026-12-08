@@ -62,6 +62,11 @@ transcript, filenames, directions, or planned emotion. Assess the sound you hear
 Check clear speech, natural turn-taking, responsive teasing and warmth, pace variation,
 obvious glitches, clipped words, repeated speech, spoken acting tags, distracting
 music, and fatigue. Assess transitions/ending/Rufus feature only if audible in this clip.
+Find whether the answer sounds like it responds to the preceding host, whether an
+important thought has room to land, and whether a serious moment differs from an
+amused one. Give timestamped evidence for flat handoffs, an interrupted payoff,
+forced laughter or uniform intensity if heard. Do not reward more noise or laughter
+as chemistry. A quiet substantive desk exchange is as valid as an imagined location.
 Do not call the clip boundary a cut-off defect: sections overlap ten seconds.
 Do not invent defects or demand jokes during serious facts. Do not fact-check the news.
 Return one JSON object with audio_evaluated:boolean, scores:{intelligibility:1-5,

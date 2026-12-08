@@ -356,6 +356,11 @@ rotation template. Vary the opening, rhythm, alliances and last word. Avoid repe
 "wait" openings and canned catchphrases. Reactions must answer what was just said.
 Prefer short responsive turns; word counts are advisory. No compulsory laugh or instant concession. Finish on a
 useful payoff, not a question awaiting an answer. Do not alter the existing episode.
+Start with the human situation and useful capability. For a hypothetical case,
+say so once before describing the example; attribute the capability in a short
+natural sentence. Put source URL, retrieval date and evidence bookkeeping in the
+case metadata, not a spoken audit recital. Retain event dates when needed to avoid
+misrepresenting old news as new, and all limitations that affect the listener's choice.
 State each material limitation once near the claim it qualifies; repeat it only
 when a new claim needs it. Preserve the wonder, practical payoff and specific
 comeback. After editing, check every reply against the previous turn; no orphaned
