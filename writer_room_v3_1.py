@@ -1756,7 +1756,7 @@ def _ensure_connection_elements(
                 r"The Ledger\b", spoken, re.I
             ):
                 continue
-            if in_closing and (spoken.strip() == board_question or re.match(r"Today[’']s question(?: for (?:you|listeners))?:", spoken, re.I)):
+            if (in_closing and spoken.strip() == board_question) or re.match(r"Today[’']s question(?: for (?:you|listeners))?:", spoken, re.I):
                 if not closing_question_seen:
                     cleaned.append("ALEX: Today’s question for you: " + re.sub(r"^Today[’']s question(?: for (?:you|listeners))?:\s*", "", spoken, flags=re.I))
                     closing_question_seen = True
