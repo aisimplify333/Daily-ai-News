@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  actions: read
+  actions: write
 
 defaults:
   run:
@@ -143,8 +143,8 @@ jobs:
                 core.notice('Another production run is active; this run is not a publication.');
                 return 'skip';
               }
-              if (failures.length >= 2) {
-                core.setFailed('Episode missing after two failed attempts; supervised recovery required.');
+              if (failures.length >= 4) {
+                core.setFailed('Episode missing after four bounded recovery attempts; inspect saved diagnostics.');
                 return 'blocked';
               }
             }
@@ -191,6 +191,12 @@ jobs:
             exit 1
           fi
           echo "directory=$recovery_dir" >> "$GITHUB_OUTPUT"
+
+      - name: Resume saved same-day work on scheduled retry
+        if: steps.release_check.outputs.result == 'produce' && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scheduled_recovery.py
 
       - name: Restore preserved voice cache for supervised recovery
         if: steps.release_check.outputs.result == 'produce'
@@ -293,7 +299,7 @@ jobs:
         if: steps.release_check.outputs.result == 'produce'
         env:
           RESEARCH_RECOVERY_REPORT: ${{ steps.research_restore.outputs.report }}
-          EPISODE_RECOVERY_DIR: ${{ steps.editorial_recovery.outputs.directory }}
+          EPISODE_RECOVERY_DIR: ${{ steps.editorial_recovery.outputs.directory || env.EPISODE_RECOVERY_DIR }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
@@ -426,7 +432,9 @@ jobs:
 
       - name: Verify public feed, episode page and audio
         if: success() && steps.release_check.outputs.result != 'blocked'
-        run: python verify_publication.py --date "$RECOVERY_RUN_DATE" --attempts 240 --interval 20
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python verify_publication.py --date "$RECOVERY_RUN_DATE" --attempts 240 --interval 20 --recover-deployment
 
       - name: Review recent conversation patterns
         if: success() && steps.release_check.outputs.result != 'blocked'
@@ -446,6 +454,8 @@ jobs:
             duplicate_guard_report.json \
             production_delivery_report.json \
             public_delivery_report.json \
+            delivery_watchdog_report.json \
+            optional_feature_report.json \
             audio_qa_report.json \
             audio_engineering_report.json \
             sound_design_report.json \

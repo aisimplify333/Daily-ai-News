@@ -6244,6 +6244,9 @@ def produce_episode() -> None:
                 concat_files.append(sponsor_pause_path)
             else:
                 pause_ms = edit["milliseconds"]
+                if pause_ms == 0:
+                    # A written cut-in joins complete voice takes without an added gap.
+                    continue
                 if pause_ms not in pause_assets:
                     pause_assets[pause_ms] = run_tmp / f"dialogue_pause_{pause_ms}.mp3"
                     AudioSegment.silent(duration=pause_ms).export(pause_assets[pause_ms], format="mp3", bitrate="192k")

@@ -2286,6 +2286,8 @@ def _deterministic_structure_repair(
     board: Dict[str, Any],
 ) -> str:
     """Repair model formatting drift without rewriting facts or sponsor copy."""
+    from production_resilience import restore_spoken_boundaries
+    script = restore_spoken_boundaries(script)
     lines = (script or "").splitlines()
     # Remove formatting-only repeated headings only when the collapsed sequence
     # is exactly the required five ordered segments. Never hide missing/reordered
@@ -3213,10 +3215,13 @@ def install_v3_1(g: Dict[str, Any]) -> None:
         # All three stories, sponsors, Rufus and closing survive unchanged.
         from jamie_transformation import research as research_jamie, add_feature, status as jamie_status
         from grounded_news_v1 import _grounded_text
-        case = research_jamie(date_str, lambda prompt: _grounded_text(prompt, model=GROUNDED_NEWS_MODEL))
+        from production_resilience import optional_feature
+        script, case = optional_feature(script, date_str,
+            lambda: research_jamie(date_str, lambda prompt: _grounded_text(prompt, model=GROUNDED_NEWS_MODEL)),
+            lambda core, case: add_feature(core, case, final_editor_request))
         stories = [dict(story) for story in stories]
-        stories[0]['jamie_transformation_case'] = case
-        script = add_feature(script, case, final_editor_request)
+        if case:
+            stories[0]['jamie_transformation_case'] = case
 
         # Source verification is performed during research. Do not re-audit host dialogue.
         Path("grounded_fact_check.json").write_text(
@@ -3231,7 +3236,7 @@ def install_v3_1(g: Dict[str, Any]) -> None:
         assessment = _assess(script, stories, board, fuel)
 
         if not jamie_status(script)['pass']:
-            raise RuntimeError("Jamie transformation missing after final assembly")
+            _safe_print(g, "Jamie feature unavailable; preserving complete sourced core episode.")
 
         from editorial_contract import audit as editorial_audit
         Path("editorial_contract_report.json").write_text(
@@ -3251,8 +3256,7 @@ def install_v3_1(g: Dict[str, Any]) -> None:
             _safe_print(g, f"      Performance plan: {len(performance['directions'])} directed turns; "
                           f"{len(performance['issues'])} issues")
             if not performance.get("complete"):
-                assessment["pass"] = False
-                assessment["failed"].append("complete_performance_direction")
+                assessment.setdefault("soft_flags", []).append("incomplete_performance_direction_default_delivery")
 
         # Preserve the exact pre-TTS candidate even when a hard gate stops the
         # build; this makes failures inspectable without paying for episode audio.

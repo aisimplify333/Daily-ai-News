@@ -7,7 +7,7 @@ from dialogue_direction import boundary_pause
 class DialogueDirectionTests(unittest.TestCase):
     def test_next_turn_controls_handoff_without_removing_words(self):
         self.assertEqual(boundary_pause("Does that help?", "ALEX", "Yes, for this task.", "JAMIE")["milliseconds"], 85)
-        self.assertEqual(boundary_pause("The useful part is—", "ALEX", "Who can use it?", "JAMIE")["milliseconds"], 25)
+        self.assertEqual(boundary_pause("The useful part is—", "ALEX", "Who can use it?", "JAMIE")["milliseconds"], 0)
         self.assertEqual(boundary_pause("An impressive committee of one.", "RUFUS", "You would chair it.", "JAMIE", "dry_wit")["milliseconds"], 210)
 
     def test_no_joke_pause_for_rufus_question_or_long_explanation(self):

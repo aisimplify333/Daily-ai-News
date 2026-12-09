@@ -1,0 +1,40 @@
+"""Keep optional creative outages from losing a complete sourced core episode."""
+import json
+import re
+from pathlib import Path
+
+
+def restore_spoken_boundaries(script):
+    if re.search(r'^###\s*SEGMENT\s+\d', script or '', re.M | re.I):
+        return script
+    lines = (script or '').splitlines()
+    patterns = [r"^ALEX: (?:Okay, let's start with the plain version\.|Our first story\.)",
+                r'^ALEX: Our second story[.,]', r'^ALEX: Our third story[.,]',
+                r'^ALEX: So, the question we started with\.']
+    anchors = [[i for i,l in enumerate(lines) if re.search(p,l)] for p in patterns]
+    if not all(len(a) == 1 for a in anchors):
+        return script
+    indices = [a[0] for a in anchors]
+    if indices != sorted(set(indices)) or indices[0] == 0:
+        return script
+    # Formatting-only recovery: all spoken words remain exactly in order.
+    for number, index in reversed(list(enumerate(indices, 2))):
+        lines.insert(index, f'### SEGMENT {number}')
+    return '### SEGMENT 1\n' + '\n'.join(lines)
+
+
+def optional_feature(script, date, research, add):
+    report = {'date': date, 'blocking': False}
+    try:
+        case = research()
+        candidate = add(script, case)
+        from jamie_transformation import status
+        if not status(candidate)['pass']:
+            raise ValueError('incomplete_feature')
+        report['status'] = 'included'
+        result = candidate, case
+    except Exception as exc:
+        report.update(status='omitted_core_preserved', error_type=type(exc).__name__)
+        result = script, None
+    Path('optional_feature_report.json').write_text(json.dumps(report, indent=2) + '\n')
+    return result

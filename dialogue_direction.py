@@ -21,6 +21,19 @@ do not explain every beat. Carry one unresolved question far enough to answer it
 The audience should leave with both a memorable exchange and a useful insight.
 Keep Alex, Jamie and Rufus original: no borrowed host persona, signature phrasing,
 celebrity imitation or copied interview formula.
+AUDIBLE CUT-INS — DECEMBER 9 PRODUCER DIRECTION:
+When a defensible opinion creates real tension, let another host enter before the
+first has finished the rhetorical setup. End that setup with an em dash and have
+the next speaker answer its specific claim immediately. The assembler makes this
+a zero-gap handoff. Do not cut names, numbers, negations, attribution or caveats.
+Let the interrupted friend reclaim the point, answer back or change their mind;
+resolve the interrupted thought within the exchange. Use a few well-earned moments,
+not a cut-in on every turn, and never interrupt the sponsor or serious testimony.
+Give a strong exchange several responsive short turns before the explanation lands.
+Avoid an immediate 'fair point' truce. Keep a substantive difference alive when the
+evidence permits it. The third friend can complicate the disagreement or join a side.
+Play surprise, comic indignation and a sharp comeback against a quieter sincere beat.
+No manufactured news, hostility, shouting, repeated filler or scripted laugh tracks.
 HIGHER DRAMATIC INTENSITY — PRODUCER DIRECTION:
 Give the hosts a clear, defensible opinion and something specific at stake.
 Let them say what they believe, why, and what evidence would change their minds.
@@ -90,7 +103,9 @@ def boundary_pause(text, speaker, next_text="", next_speaker="", mood="neutral",
         return {"milliseconds": 90, "reason": "same_speaker"}
     # Written interruption only. Preserve the entire audio and every spoken word.
     if body.endswith(("—", "–")) or reply.startswith(("—", "–")):
-        return {"milliseconds": 25, "reason": "written_interruption"}
+        return {"milliseconds": 0, "reason": "written_interruption"}
+    if mood in {"pushback", "interruption", "disbelief"} and len(reply.split()) <= 18:
+        return {"milliseconds": 35, "reason": "rapid_counterargument"}
     if body.endswith("?"):
         return {"milliseconds": 85, "reason": "question_to_answer"}
     # infer_mood defaults Rufus to dry_wit, so this is deliberately described as

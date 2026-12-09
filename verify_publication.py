@@ -51,6 +51,7 @@ def main():
     parser.add_argument('--date', default=dt.datetime.now(dt.timezone.utc).date().isoformat())
     parser.add_argument('--attempts', type=int, default=1)
     parser.add_argument('--interval', type=float, default=20)
+    parser.add_argument('--recover-deployment', action='store_true')
     args = parser.parse_args()
     for attempt in range(max(1, args.attempts)):
         try:
@@ -62,6 +63,12 @@ def main():
         print(json.dumps(result), flush=True)
         if result['pass']:
             return 0
+        if args.recover_deployment and attempt % 3 == 0:
+            try:
+                from delivery_watchdog import main as recover_delivery
+                recover_delivery()
+            except Exception as error:
+                print(json.dumps({'deployment_recovery_error': type(error).__name__}), flush=True)
         if attempt + 1 < args.attempts:
             time.sleep(max(0, min(args.interval, 60)))
     return 1
