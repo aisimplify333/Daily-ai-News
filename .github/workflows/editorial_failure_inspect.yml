@@ -14,7 +14,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           destination="$(mktemp -d)"
-          gh run download 41459791889 --repo aisimplify333/Daily-ai-News --name the-ai-edge-v3-1-hybrid-tts-artifacts --dir "$destination"
-          cat "$destination/grounded_fact_check.json"
-          cat "$destination/jamie_transformation_case.json"
-          cat "$destination/final_acceptance_report.json"
+          gh run download 48261010404 --repo aisimplify333/Daily-ai-News --name the-ai-edge-v3-1-hybrid-tts-artifacts --dir "$destination"
+          cat "$destination/script_editorial_blocked.txt"
+          cat "$destination/story_slate_decision.json"
