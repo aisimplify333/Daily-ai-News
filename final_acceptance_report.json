@@ -5,144 +5,930 @@
   "publication_allowed": true,
   "checks": [
     {
-      "pass": true,
-      "failures": [],
+      "pass": false,
+      "failures": [
+        "single_endings: The show close has an early thanks, 'Thank you for listening to The AI Edge,' before the listener question, sponsor credit and CTA, which is a false ending. The opening has duplicated sponsor setups, a mangled intro and a repeated 'Welcome' line. The segment 3 midroll is bolted on twice: the first version, lines 80-84, sits in the middle of the story, and a second sponsor break follows at lines 104-107. Two listener questions are also posed at lines 156 and 157."
+      ],
       "checks": {
         "responsive_banter": {
           "pass": true,
           "evidence": [
-            "JAMIE: You just turned a sentence into a confession. The statement says ads don't get your Muse conversations. Saying nothing else isn't the same as saying there's something else. A short summary being silent isn't evidence of anything.",
-            "RUFUS: I'm not objecting to free, Jamie. I'm objecting to not knowing where the turnstile is.",
-            "JAMIE: Yes, and this is where I get protective of actual humans. Real people are weird in ways nobody predicts. The source itself says simulated feedback may not fully capture human nuance. A synthetic grump is a grump somebody imagined.",
-            "JAMIE: Hold on. What's a filing delay? Because \"delays its quarterly report\" sounds like a late library book."
+            "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
+            "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
+            "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+            "ALEX: Jamie, I'm going to be the sceptic for once. Isn't this a feature list? Google tells us it's good. Where's the proof?"
           ],
-          "reason": "The three react to each other's specific points throughout. Alex is a real participant: she gets caught overreading and concedes. Jamie and Rufus tease each other and disagree with substance.",
-          "story_notes": {
-            "segment_2": "Develops well. Jamie challenges Alex's 'confession' reading and Alex concedes with a refined point. Rufus and Jamie also split over free tiers ('turnstile'), and Rufus disagrees about reading first versus trying first. The closing recap runs a bit summary-like.",
-            "segment_3": "Alex's flight-rebooking example, Jamie's simulator analogy and Rufus's catch build on each other. Jamie's 'replace' objection leads to Alex's 'what would change your mind' and Jamie's concrete answer. The desk portion is more cooperative than contested.",
-            "segment_4": "Jamie's library-book question draws a Rufus joke and a careful explanation. Alex's point about causal inference and Jamie's 'which came first' push Rufus to clarify what the report can't say. Jamie's calm-down point gets a measured reply. It's a little more explanatory and less argued than segment 2."
-          },
+          "reason": "The cast listens and reacts to each other across the episode. Alex pushes back and takes part rather than only moderating. Fizzle points: the sponsor segues and the Segment 5 wrap-up are more summary than interplay.",
           "evidence_line_numbers": [
-            21,
-            22,
-            34,
-            58,
-            85
+            23,
+            30,
+            94,
+            128
           ],
+          "story_notes": {
+            "segment_2": "Develops well. Rufus challenges Jamie's bank analogy, Alex catches the return-flow leap, and Rufus concedes. Jamie and Rufus then disagree on how much classification matters, and Alex's 'what would change your mind' question draws out their different positions. It fizzles slightly into a closing letterhead joke.",
+            "segment_3": "Starts as Alex explaining to Jamie, then picks up with Jamie's cost argument and Rufus's 'precaution' point. At the desk, Jamie catches the pattern-versus-sequence inconsistency. The middle stretch of Alex-led explanation is fairly summary-like.",
+            "segment_4": "Jamie's enthusiasm and Rufus's cupcake and slides banter show shared enjoyment. Alex's sceptic challenge gets a real concession. The elbow callback lands, though the sceptic challenge resolves quickly."
+          },
           "verified_evidence": [
-            "JAMIE: You just turned a sentence into a confession. The statement says ads don't get your Muse conversations. Saying nothing else isn't the same as saying there's something else. A short summary being silent isn't evidence of anything.",
-            "RUFUS: I'm not objecting to free, Jamie. I'm objecting to not knowing where the turnstile is.",
-            "JAMIE: Yes, and this is where I get protective of actual humans. Real people are weird in ways nobody predicts. The source itself says simulated feedback may not fully capture human nuance. A synthetic grump is a grump somebody imagined.",
-            "JAMIE: Hold on. What's a filing delay? Because \"delays its quarterly report\" sounds like a late library book.",
-            "RUFUS: I'm not objecting to free, Jamie. I'm objecting to not knowing where the turnstile is.",
-            "JAMIE: The turnstile! You've been waiting to say that.",
-            "JAMIE: You just turned a sentence into a confession. The statement says ads don't get your Muse conversations. Saying nothing else isn't the same as saying there's something else. A short summary being silent isn't evidence of anything.",
-            "JAMIE: Yes, and this is where I get protective of actual humans. Real people are weird in ways nobody predicts. The source itself says simulated feedback may not fully capture human nuance. A synthetic grump is a grump somebody imagined.",
-            "JAMIE: Hold on. What's a filing delay? Because \"delays its quarterly report\" sounds like a late library book."
+            "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
+            "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
+            "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+            "ALEX: Jamie, I'm going to be the sceptic for once. Isn't this a feature list? Google tells us it's good. Where's the proof?",
+            "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
+            "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
+            "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+            "ALEX: Jamie, I'm going to be the sceptic for once. Isn't this a feature list? Google tells us it's good. Where's the proof?"
           ]
         },
         "cast_warmth": {
           "pass": true,
           "evidence": [],
-          "reason": "The cast teases and challenges one another while staying affectionate: 'The turnstile! You've been waiting to say that.' / 'A little, yes.' Alex takes Jamie's rebuke gracefully, Rufus laughs at his own enthusiasm, and he teases Jamie for defending humans ('Someone has to.'). No hostility appears.",
+          "reason": "They tease and challenge each other while staying affectionate: 'I'm touched. I'll have it framed,' 'You'd have flown in specifically to ruin the mood,' 'Rufus is enthusiastic about slides.' Rufus concedes ('Fair catch') and Jamie praises his skepticism. The disagreements are engaged, not hostile.",
           "evidence_line_numbers": [
-            22,
-            23,
-            34,
-            35,
-            43,
-            75,
-            76
+            20,
+            32,
+            33,
+            131,
+            132
           ],
           "verified_evidence": [
-            "JAMIE: The turnstile! You've been waiting to say that.",
-            "RUFUS: A little, yes.",
-            "JAMIE: You just turned a sentence into a confession. The statement says ads don't get your Muse conversations. Saying nothing else isn't the same as saying there's something else. A short summary being silent isn't evidence of anything.",
-            "ALEX: Okay, okay, I got carried away. What I mean is, the sentence answers one question, and I'd want the answers to the others.",
-            "ALEX: She labelled it, to be fair. It's a hypothetical.",
-            "RUFUS: I'd note that Jamie has defended actual humans three times now, and nobody's even asked her to.",
-            "JAMIE: Someone has to."
+            "JAMIE: You'd have flown in specifically to ruin the mood.",
+            "JAMIE: See, I like that. Honestly. That's the version of skepticism that's useful.",
+            "RUFUS: I'm touched. I'll have it framed.",
+            "ALEX: Rufus is enthusiastic about slides.",
+            "RUFUS: I'm enthusiastic about not opening another application. There's a difference."
           ]
         },
         "useful_discovery": {
           "pass": true,
           "evidence": [],
-          "reason": "The Nvidia story supports a real benefit: simulated users let developers stress-test agents at scale without recruiting people, with the open framework available to inspect. The script keeps this within the source's limits and adds the actionable question 'tested by whom?'. The Muse segment adds a practical step: try the free tier on a real errand.",
+          "reason": "The Nano Banana 3 segment explains layered editing with a bake-sale flyer example, covers object removal and reference images, and gives availability details and a concrete try-one-chore test. This is a beneficial application, with Google's claims flagged as unverified.",
           "evidence_line_numbers": [
-            55,
-            56,
-            68,
-            71,
-            73
+            113,
+            115,
+            117,
+            125,
+            138
           ],
           "verified_evidence": [
-            "ALEX: Hypothetical, here's mine. Say a company builds an agent that rebooks flights. Normally you'd want a lot of real people poking at it: someone confused, someone furious, someone who changes their mind four times. That's slow. A simulated-user setup lets you run a huge number of those conversations without recruiting anybody.",
-            "JAMIE: A flight simulator for the agent. Pilots crash the plane a hundred times on the ground so nobody's on board when it matters.",
-            "RUFUS: Quite. And I'll say what I actually admire: an open framework means the method can be examined, not just the claim. That's more than most testing stories give you. My caveat is that examining it isn't the same as having proof it works.",
-            "ALEX: So here's a listener-sized question. When a company says its agent has been tested, ask: tested by whom? Real people, simulated ones, or both?",
-            "ALEX: And if you do build things, the framework is open source. Nvidia's project is associated with NeMo User Sim, and the practical step is to look at the repository and see whether synthetic testing fits your pipeline. It's a research demonstration, not a ready-made consumer tool, and nobody has shown it replaces human testing."
+            "JAMIE: Google lists four things. Layer-based editing, one-click object removal, reference images, and stronger instruction following. And the first one is the one I'm excited about.",
+            "JAMIE: Yes, and here's the idea. Imagine a stack of transparent sheets. Your background's on one, the text on another, the person on a third. You move one without wrecking the rest. Before, with AI-generated images, it was often one flat picture, and changing a detail meant starting again.",
+            "JAMIE: Say you're making a flyer for the school bake sale. The cupcakes are great, the headline's in the wrong place. With layers you nudge the headline. Without them you regenerate the whole thing and hope the cupcakes survive.",
+            "JAMIE: Good instinct. Google says it's rolling out globally in Search. And in Google Pics, it's English-language and for subscribers on specific plans: Google AI Pro, Ultra, and AI Pro for Education. Google also says you can use it from Docs, Slides, Drive and the Pics app.",
+            "JAMIE: Pick one chore you already do. A flyer, a slide, a photo you've been meaning to fix. Do it the old way, then try it with Nano Banana 3. See if it saves you real time."
           ]
         },
         "rufus_scene": {
           "pass": true,
           "evidence": [],
-          "reason": "The desk scene runs from the handoff to 'Back to the wider story'. Jamie asks who writes the fake people, and Rufus replies substantively about who uses the toolkit and how test quality varies. Jamie's follow-up draws a caveat from Rufus, and the payoff is a useful method for judging 'we tested it' claims.",
+          "reason": "The desk scene is a real mechanism discussion (a lab forgoing its own products, sequence versus strategy). Jamie asks 'So they're charging themselves?' and Rufus answers. Jamie's 'Hang on' challenge gets a responsive reply. The payoff is the distinction between a choice and a norm, and the caveat that no market data exists.",
           "evidence_line_numbers": [
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69
+            86,
+            87,
+            88,
+            89,
+            91,
+            94,
+            95
           ],
           "verified_evidence": [
-            "ALEX: Right. Rufus, take us to the global desk.",
-            "RUFUS: Thank you. This one is a money-and-power story hiding inside a testing story.",
-            "JAMIE: So who writes the fake people? Because that's the whole game.",
-            "RUFUS: The teams using it, as far as the framework goes. It's a toolkit, so the quality of the test depends on who picks it up. A careful team gets a good test. A hurried team gets a test that mostly flatters the product.",
-            "JAMIE: Which means \"we tested it\" doesn't mean much until you ask how.",
-            "RUFUS: Quite. And I'll say what I actually admire: an open framework means the method can be examined, not just the claim. That's more than most testing stories give you. My caveat is that examining it isn't the same as having proof it works.",
-            "ALEX: Back to the wider story. So for the person who isn't a developer, why does this matter?"
+            "RUFUS: Thank you. And I should say plainly: there are no market prices or dated moves in this story, so I won't pretend otherwise. What I can talk about is the mechanism, and it's interesting.",
+            "RUFUS: A company that restricts its own newest models is choosing not to sell, or not to use, something it built. That's the cost the lab absorbs. And the reporting says the restrictions cover both the commercial API and the internal experimental models. So it's the product line and the research line at once.",
+            "JAMIE: So they're charging themselves?",
+            "RUFUS: Forgoing, rather. Whether it actually costs them depends on whether competitors ship similar things in the meantime, and that I can't tell you. There's no evidence in what we have either way. It's just where I'd look.",
+            "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
+            "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+            "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy."
+          ]
+        },
+        "single_endings": {
+          "pass": false,
+          "evidence": [],
+          "reason": "The show close has an early thanks, 'Thank you for listening to The AI Edge,' before the listener question, sponsor credit and CTA, which is a false ending. The opening has duplicated sponsor setups, a mangled intro and a repeated 'Welcome' line. The segment 3 midroll is bolted on twice: the first version, lines 80-84, sits in the middle of the story, and a second sponsor break follows at lines 104-107. Two listener questions are also posed at lines 156 and 157.",
+          "evidence_line_numbers": [
+            155,
+            156,
+            157,
+            158,
+            104,
+            82
+          ],
+          "verified_evidence": [
+            "RUFUS: And I'm Rufus. Thank you for listening to The AI Edge.",
+            "ALEX: Here's one for you: if your employer got a classified briefing on a foreign rival, would you want to know it existed, even if you could never see what was in it? Tell us why.",
+            "ALEX: Today\u2019s question for you: CIA is sharing secret economic intelligence with top AI companies, officials say: what actually changes, who benefits, and what remains uncertain?",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
+            "JAMIE: A short sponsor break for The Ledger. Rufus, can we agree that people need something more useful than another argument about AI?",
+            "JAMIE: It's daily decision-grade AI signal for people who actually have to make calls, not just consume headlines. If a release gets paused and you've a roadmap hanging on it, that's the kind of thing you'd want sorted from noise."
+          ]
+        }
+      },
+      "feature_word_band_advisory": true,
+      "script_sha256": "d626a0e6b4020ad34a889c617606b6f41fce2b245ec8704647240afda39a425f"
+    },
+    {
+      "pass": true,
+      "failures": [],
+      "checks": {
+        "responsive_banter": {
+          "pass": true,
+          "evidence_line_numbers": [
+            14,
+            15,
+            19,
+            20,
+            21,
+            23,
+            25,
+            26,
+            28,
+            30,
+            31,
+            32,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            45,
+            47,
+            49,
+            51,
+            53,
+            54,
+            57,
+            58,
+            59,
+            63,
+            65,
+            68,
+            69,
+            70,
+            71,
+            73,
+            74,
+            76,
+            77,
+            78,
+            79,
+            83,
+            85,
+            86,
+            88,
+            89,
+            90,
+            93,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            102,
+            106,
+            108,
+            109,
+            110,
+            112,
+            113,
+            114,
+            116,
+            118,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            133,
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "reason": "Mostly sustained three-way engagement: Jamie and Rufus repeatedly answer each other, challenge claims, and build on specifics instead of trading generic summaries. Segment 2 develops from Alex\u2019s question into a real debate about formalized intelligence-sharing, with Jamie defending the use case and Rufus probing incentives and oversight; Alex participates with direct challenges and follow-ups, though the conversation briefly softens into summary at lines 52-59. Segment 3 has a stronger responsive pattern early, but after the explanation of restrictions it thins into parallel concerns about cost and caution, with a long stretch of informative exposition from Rufus and Alex. Segment 4 is the most connected: Alex presses for definitions, Jamie explains features with hypotheticals, Rufus reacts and adds practical use cases, and they riff on slides, photos, and translation of features into ordinary work; the connection only slightly fades when Jamie and Rufus move into separate general cautions. Across the episode Alex is a participant, not just a moderator, because he repeatedly disputes, clarifies, and asks scenario questions. Story 2 notes: the challenge is whether handing classified material to private firms is justified; Jamie answers with the bank/police analogy at 23-25, Rufus replies that the analogy misses the mutual-interest problem at 26-31, and the exchange develops into oversight and transparency concerns at 34-39, 45-47, 55-57 before easing into recap. Story 3 notes: the challenge is what the restrictions actually mean; Jamie translates at 63-66, Rufus adds duration and audit framing at 67-71, Jamie pushes on cost and ordinary users at 72-76, and a brief global-desk turn at 80-90 develops into a sequence/pattern discussion rather than fizzling immediately. Story 4 notes: the challenge is whether Nano Banana 3 is useful beyond a feature list; Jamie answers with concrete functions at 108-122, Alex presses for proof at 123, Rufus and Jamie add workplace and safety angles at 125-136, and the banter stays lively through the end with only a small drift into standalone quips at 137-139.",
+          "verified_evidence": [
+            "JAMIE: And the word that matters there is \"formalizes.\" Apparently this kind of conversation already happened, informally. Now there's a dedicated unit.",
+            "RUFUS: Which is the actual news. Spies talking to executives isn't new. A standing, cross-company channel with its own staff is a different animal.",
+            "RUFUS: I don't know. The reporting I have doesn't say, and I'd rather admit that than invent a theory. Though I notice it's a rocket company on an AI guest list, and I'd like to have been in the room.",
+            "JAMIE: You'd have flown in specifically to ruin the mood.",
+            "RUFUS: Geopolitical context is a hobby, Jamie. I'm told hobbies need an outlet.",
+            "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
+            "JAMIE: It's a useful one! If a lab is being told about a real threat from a foreign competitor, the alternative is that the lab finds out the hard way. I don't want companies building the most powerful software on earth while guessing at what's coming at them.",
+            "RUFUS: It's a fair example, and I'll even grant the logic. But your bank and the police don't have a particular feature in common with this. The bank isn't also building something the police want.",
+            "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered.",
+            "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
+            "RUFUS: Fair catch. I'm saying it's the question, not the finding. If it turns out the traffic is entirely one-way, I'll happily retire the question.",
+            "JAMIE: See, I like that. Honestly. That's the version of skepticism that's useful.",
+            "JAMIE: And that bothers me less than it bothers you.",
+            "RUFUS: Does it? Why?",
+            "JAMIE: Because classified doesn't automatically mean sinister. It means nobody is going to read it out on a podcast. A fraud alert from the police isn't published either. What I'd want is to know who oversees it, and I don't see that in anything we've got.",
+            "RUFUS: No. Neither do I. That is the gap.",
+            "RUFUS: That's the editorial reading, and it's a reasonable one, but it's interpretation. What's confirmed is narrower: a unit exists, it briefs these companies, and the briefings are meant to guide their risk management and strategic development. \"Embedded\" is a big word for that.",
+            "JAMIE: I'd go further. The briefings are about risk. A company being briefed about a threat isn't the same as a company taking orders.",
+            "RUFUS: Agreed, and nothing supports the second. But I'd say there's a gradient between briefed and embedded, and a formal unit is a step along it. How far along, we can't tell.",
+            "JAMIE: If it came out that the briefings shape what the companies are allowed to ship, with no public rules about it. Guidance is fine. Quiet pressure isn't.",
+            "RUFUS: The reverse. A clear public description of oversight and of what the companies do with what they're told. A published list of participants, even. If the arrangement turns out to be transparent about its edges, I'd relax considerably.",
+            "JAMIE: You can't ask a classified briefing how it felt.",
+            "RUFUS: In theory. I'd put that on the watch list. Who confirms, who declines to comment.",
+            "JAMIE: And the analysis says regulatory and competitive landscapes may be shaped by this. May. That's a possibility, not a result.",
+            "RUFUS: Quite. A reason to pay attention, not to trade.",
+            "JAMIE: Mine's simpler. What's the first thing the briefings actually changed? Because if the answer is nothing, then it's a very expensive meeting.",
+            "ALEX: A very secret expensive meeting.",
+            "JAMIE: With excellent letterhead.",
+            "JAMIE: Automated cyberattacks. Translate for me.",
+            "JAMIE: And \"restricted access\" means what, exactly?",
+            "JAMIE: That's the part that gets me. Restrict it for a week, I get it. Restrict it with no end date and I start wondering who's waiting on what. People build things on these tools.",
+            "RUFUS: But look at who did the checking. Internal and external audits. It isn't the company grading its own homework, or at least not only that. That's rather unusual.",
+            "JAMIE: We haven't seen the audits, though.",
+            "RUFUS: No. Which is why I wouldn't call it vindication. I'd call it a company saying: we looked, other people looked, here's what we did.",
+            "JAMIE: Anyone who was counting on the new thing. Here's a hypothetical, and I'm inventing this: a small team whose customer-support tool sits on Anthropic's API and who'd planned to upgrade next month. The reporting doesn't say whether existing models are affected, only that access to the new ones is restricted.",
+            "JAMIE: So the plan just got a question mark.",
+            "JAMIE: It might well be fair. I just want the cost counted. The people paying it are ordinary users who didn't get a vote.",
+            "RUFUS: And to be clear, we don't know the real-world scale of the risk. The reporting describes a concern and audit findings. It doesn't describe an attack that happened.",
+            "JAMIE: Right, nobody's saying anything has been hacked.",
+            "RUFUS: Precisely. Precaution, not post-mortem.",
+            "JAMIE: So they're charging themselves?",
+            "JAMIE: Ooh, so the interesting question is whether anyone else does the same.",
+            "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
+            "RUFUS: It adds a pattern. First a pause on training frontier models, then restricted access a little over a week later. Two moves in the same direction. Whether they're one policy or two decisions, nobody's said.",
+            "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+            "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy.",
+            "RUFUS: Hear, hear. The analysis in the notes says slower, more vetted release cycles may be coming. May. But planning as if the new model is a maybe seems sensible.",
+            "JAMIE: Probably nothing visible today. The reporting is about new models and access, not about your current app suddenly going dark.",
+            "ALEX: I'll take that. So what do we watch? The duration, because there isn't one yet. And what Anthropic eventually says about how it lifts or eases the restriction.",
+            "RUFUS: The word \"undefined\" is carrying a lot of weight in this story.",
+            "JAMIE: Tell that to the person with the roadmap.",
+            "JAMIE: A short sponsor break for The Ledger. Rufus, can we agree that people need something more useful than another argument about AI?",
+            "RUFUS: Certainly. Although I object to the implication that our arguments aren't exquisite. The Ledger offers five focused briefings to help connect news with decisions.",
+            "JAMIE: The Ledger. Briefings there, exquisite disagreements here. Right, let's get back to it.",
+            "JAMIE: Finally, something you can actually do on a Wednesday.",
+            "JAMIE: Google lists four things. Layer-based editing, one-click object removal, reference images, and stronger instruction following. And the first one is the one I'm excited about.",
+            "RUFUS: Layers. That's the thing designers do?",
+            "JAMIE: Yes, and here's the idea. Imagine a stack of transparent sheets. Your background's on one, the text on another, the person on a third. You move one without wrecking the rest. Before, with AI-generated images, it was often one flat picture, and changing a detail meant starting again.",
+            "JAMIE: Say you're making a flyer for the school bake sale. The cupcakes are great, the headline's in the wrong place. With layers you nudge the headline. Without them you regenerate the whole thing and hope the cupcakes survive.",
+            "RUFUS: Cupcake continuity. A serious concern.",
+            "JAMIE: It's a serious concern, Rufus.",
+            "JAMIE: Google says it. Another hypothetical: a stranger's elbow in your holiday photo. You click, it goes.",
+            "JAMIE: You show it a picture and say, make it like this. Which I'd have thought was the more useful of the lot, honestly, because describing a look in words is miserable.",
+            "JAMIE: Good instinct. Google says it's rolling out globally in Search. And in Google Pics, it's English-language and for subscribers on specific plans: Google AI Pro, Ultra, and AI Pro for Education. Google also says you can use it from Docs, Slides, Drive and the Pics app.",
+            "RUFUS: So \"globally\" and \"English subscribers\" are both true, depending on the door you walk through.",
+            "JAMIE: Right, availability is plan-gated and language-limited in some places. And the post we've got doesn't show pricing or every regional exclusion, so I can't tell you what it costs or who's left out.",
+            "ALEX: Jamie, I'm going to be the sceptic for once. Isn't this a feature list? Google tells us it's good. Where's the proof?",
+            "JAMIE: Fair. There isn't any, not independent anyway. That's Google's account. But it's a consumer release, not a benchmark post. You can test it yourself, and that's the nice part.",
+            "RUFUS: I'll admit to a bit of delight. The workplace angle is rather appealing. Slides and Docs mean the slightly shoddy diagram in a quarterly presentation can be improved without leaving the document.",
+            "ALEX: Rufus is enthusiastic about slides.",
+            "RUFUS: I'm enthusiastic about not opening another application. There's a difference.",
+            "JAMIE: One thing, though. Object removal is easy to say and strange to think about. Taking a stranger's elbow out is one thing. Removing a person, or changing what a photo says happened, is another. The post lists the feature; it doesn't tell us how Google handles the second kind.",
+            "ALEX: Actual humans exist.",
+            "JAMIE: They do, and some of them are in your photos, and sometimes they'd prefer to stay there.",
+            "RUFUS: Quite. I'd be curious what labels, if any, come with the edited images. Though that's a question rather than something the post addresses.",
+            "JAMIE: Pick one chore you already do. A flyer, a slide, a photo you've been meaning to fix. Do it the old way, then try it with Nano Banana 3. See if it saves you real time.",
+            "JAMIE: Try it in Search, since Google says that's global. You won't get everything, but you'll get a sense.",
+            "RUFUS: If I may, a measured verdict. Useful, plausible, unproven. Test it on something you can afford to get wrong.",
+            "JAMIE: Your holiday card.",
+            "RUFUS: My holiday cards are impeccable.",
+            "ALEX: Until the elbow shows up."
+          ]
+        },
+        "cast_warmth": {
+          "pass": true,
+          "evidence_line_numbers": [
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            31,
+            32,
+            33,
+            36,
+            37,
+            38,
+            39,
+            42,
+            43,
+            45,
+            47,
+            49,
+            53,
+            54,
+            57,
+            58,
+            59,
+            68,
+            69,
+            71,
+            76,
+            79,
+            83,
+            85,
+            86,
+            89,
+            90,
+            98,
+            99,
+            100,
+            102,
+            106,
+            113,
+            114,
+            125,
+            126,
+            127,
+            136,
+            137,
+            138,
+            139,
+            150
+          ],
+          "reason": "The teasing stays affectionate rather than hostile. Jamie and Rufus repeatedly needle each other\u2014'You'd have flown in specifically to ruin the mood,' 'I\u2019m touched. I\u2019ll have it framed,' 'Cupcake continuity. A serious concern'\u2014and the jabs are answered in kind. Alex\u2019s tone stays curious and informal, especially when he pushes on why the CIA would do this or what the restriction means. Rufus remains dry and composed but self-aware, admitting when he doesn\u2019t know, framing his skepticism as speculation, and even laughing at himself or his interests. The episode shows disagreement without personal friction, and the sponsor break also keeps the group\u2019s shared banter intact.",
+          "verified_evidence": [
+            "JAMIE: You'd have flown in specifically to ruin the mood.",
+            "RUFUS: Geopolitical context is a hobby, Jamie. I'm told hobbies need an outlet.",
+            "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
+            "ALEX: That's a generous example.",
+            "JAMIE: It's a useful one! If a lab is being told about a real threat from a foreign competitor, the alternative is that the lab finds out the hard way. I don't want companies building the most powerful software on earth while guessing at what's coming at them.",
+            "RUFUS: It's a fair example, and I'll even grant the logic. But your bank and the police don't have a particular feature in common with this. The bank isn't also building something the police want.",
+            "RUFUS: Fair catch. I'm saying it's the question, not the finding. If it turns out the traffic is entirely one-way, I'll happily retire the question.",
+            "JAMIE: See, I like that. Honestly. That's the version of skepticism that's useful.",
+            "RUFUS: I'm touched. I'll have it framed.",
+            "JAMIE: And that bothers me less than it bothers you.",
+            "RUFUS: Does it? Why?",
+            "JAMIE: Because classified doesn't automatically mean sinister. It means nobody is going to read it out on a podcast. A fraud alert from the police isn't published either. What I'd want is to know who oversees it, and I don't see that in anything we've got.",
+            "RUFUS: No. Neither do I. That is the gap.",
+            "JAMIE: I'd go further. The briefings are about risk. A company being briefed about a threat isn't the same as a company taking orders.",
+            "RUFUS: Agreed, and nothing supports the second. But I'd say there's a gradient between briefed and embedded, and a formal unit is a step along it. How far along, we can't tell.",
+            "JAMIE: If it came out that the briefings shape what the companies are allowed to ship, with no public rules about it. Guidance is fine. Quiet pressure isn't.",
+            "RUFUS: The reverse. A clear public description of oversight and of what the companies do with what they're told. A published list of participants, even. If the arrangement turns out to be transparent about its edges, I'd relax considerably.",
+            "JAMIE: You can't ask a classified briefing how it felt.",
+            "JAMIE: And the analysis says regulatory and competitive landscapes may be shaped by this. May. That's a possibility, not a result.",
+            "RUFUS: Quite. A reason to pay attention, not to trade.",
+            "JAMIE: Mine's simpler. What's the first thing the briefings actually changed? Because if the answer is nothing, then it's a very expensive meeting.",
+            "ALEX: A very secret expensive meeting.",
+            "JAMIE: With excellent letterhead.",
+            "JAMIE: That's the part that gets me. Restrict it for a week, I get it. Restrict it with no end date and I start wondering who's waiting on what. People build things on these tools.",
+            "RUFUS: But look at who did the checking. Internal and external audits. It isn't the company grading its own homework, or at least not only that. That's rather unusual.",
+            "RUFUS: No. Which is why I wouldn't call it vindication. I'd call it a company saying: we looked, other people looked, here's what we did.",
+            "JAMIE: It might well be fair. I just want the cost counted. The people paying it are ordinary users who didn't get a vote.",
+            "RUFUS: Precisely. Precaution, not post-mortem.",
+            "JAMIE: So they're charging themselves?",
+            "JAMIE: Ooh, so the interesting question is whether anyone else does the same.",
+            "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
+            "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+            "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy.",
+            "JAMIE: Tell that to the person with the roadmap.",
+            "JAMIE: A short sponsor break for The Ledger. Rufus, can we agree that people need something more useful than another argument about AI?",
+            "RUFUS: Certainly. Although I object to the implication that our arguments aren't exquisite. The Ledger offers five focused briefings to help connect news with decisions.",
+            "JAMIE: The Ledger. Briefings there, exquisite disagreements here. Right, let's get back to it.",
+            "JAMIE: Finally, something you can actually do on a Wednesday.",
+            "RUFUS: Cupcake continuity. A serious concern.",
+            "JAMIE: It's a serious concern, Rufus.",
+            "RUFUS: I'll admit to a bit of delight. The workplace angle is rather appealing. Slides and Docs mean the slightly shoddy diagram in a quarterly presentation can be improved without leaving the document.",
+            "ALEX: Rufus is enthusiastic about slides.",
+            "RUFUS: I'm enthusiastic about not opening another application. There's a difference.",
+            "RUFUS: If I may, a measured verdict. Useful, plausible, unproven. Test it on something you can afford to get wrong.",
+            "JAMIE: Your holiday card.",
+            "RUFUS: My holiday cards are impeccable.",
+            "ALEX: Until the elbow shows up.",
+            "RUFUS: And I'm Rufus. Thank you for listening to The AI Edge."
+          ]
+        },
+        "useful_discovery": {
+          "pass": true,
+          "evidence_line_numbers": [
+            41,
+            45,
+            47,
+            53,
+            81,
+            82,
+            93,
+            120,
+            122,
+            124,
+            125,
+            133,
+            135,
+            136
+          ],
+          "reason": "The script gives multiple concrete, beneficial takeaways beyond fear or compliance. For Story 1, listeners learn to watch for oversight, company confirmations, and how formalized intelligence-sharing may affect regulatory and competitive landscapes. For Story 2, developers get a practical planning signal: slower, more vetted release cycles may be coming, and teams should avoid hinging launches on unreleased models. For Story 4, the episode offers an immediately usable test: pick a real chore\u2014flyer, slide, or photo\u2014and compare the old way against Nano Banana 3 to see if it saves time; it also identifies specific productivity uses in Docs, Slides, Drive, and photo cleanup.",
+          "verified_evidence": [
+            "RUFUS: That's the editorial reading, and it's a reasonable one, but it's interpretation. What's confirmed is narrower: a unit exists, it briefs these companies, and the briefings are meant to guide their risk management and strategic development. \"Embedded\" is a big word for that.",
+            "JAMIE: If it came out that the briefings shape what the companies are allowed to ship, with no public rules about it. Guidance is fine. Quiet pressure isn't.",
+            "RUFUS: The reverse. A clear public description of oversight and of what the companies do with what they're told. A published list of participants, even. If the arrangement turns out to be transparent about its edges, I'd relax considerably.",
+            "JAMIE: And the analysis says regulatory and competitive landscapes may be shaped by this. May. That's a possibility, not a result.",
+            "RUFUS: Thank you. And I should say plainly: there are no market prices or dated moves in this story, so I won't pretend otherwise. What I can talk about is the mechanism, and it's interesting.",
+            "RUFUS: A company that restricts its own newest models is choosing not to sell, or not to use, something it built. That's the cost the lab absorbs. And the reporting says the restrictions cover both the commercial API and the internal experimental models. So it's the product line and the research line at once.",
+            "RUFUS: Hear, hear. The analysis in the notes says slower, more vetted release cycles may be coming. May. But planning as if the new model is a maybe seems sensible.",
+            "JAMIE: Good instinct. Google says it's rolling out globally in Search. And in Google Pics, it's English-language and for subscribers on specific plans: Google AI Pro, Ultra, and AI Pro for Education. Google also says you can use it from Docs, Slides, Drive and the Pics app.",
+            "JAMIE: Right, availability is plan-gated and language-limited in some places. And the post we've got doesn't show pricing or every regional exclusion, so I can't tell you what it costs or who's left out.",
+            "JAMIE: Fair. There isn't any, not independent anyway. That's Google's account. But it's a consumer release, not a benchmark post. You can test it yourself, and that's the nice part.",
+            "RUFUS: I'll admit to a bit of delight. The workplace angle is rather appealing. Slides and Docs mean the slightly shoddy diagram in a quarterly presentation can be improved without leaving the document.",
+            "JAMIE: Pick one chore you already do. A flyer, a slide, a photo you've been meaning to fix. Do it the old way, then try it with Nano Banana 3. See if it saves you real time.",
+            "JAMIE: Try it in Search, since Google says that's global. You won't get everything, but you'll get a sense.",
+            "RUFUS: If I may, a measured verdict. Useful, plausible, unproven. Test it on something you can afford to get wrong."
+          ]
+        },
+        "rufus_scene": {
+          "pass": true,
+          "evidence_line_numbers": [
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            93,
+            94,
+            95,
+            96,
+            97
+          ],
+          "reason": "This scene has a substantive global-desk discussion with responsive exchange and a useful payoff. Alex hands off at 80, Rufus immediately frames the mechanism at 81-82, Jamie challenges the cost question at 83-85, and Rufus responds by distinguishing a company-level restriction from a broader norm at 86-90. The payoff is practical: Alex asks what developers should do, and Rufus gives a planning takeaway about slower, more vetted release cycles and watching for confirmation or duration details at 91-97. The scene begins and ends cleanly within the required boundary.",
+          "verified_evidence": [
+            "ALEX: Rufus, take us to the global desk.",
+            "RUFUS: Thank you. And I should say plainly: there are no market prices or dated moves in this story, so I won't pretend otherwise. What I can talk about is the mechanism, and it's interesting.",
+            "RUFUS: A company that restricts its own newest models is choosing not to sell, or not to use, something it built. That's the cost the lab absorbs. And the reporting says the restrictions cover both the commercial API and the internal experimental models. So it's the product line and the research line at once.",
+            "JAMIE: So they're charging themselves?",
+            "RUFUS: Forgoing, rather. Whether it actually costs them depends on whether competitors ship similar things in the meantime, and that I can't tell you. There's no evidence in what we have either way. It's just where I'd look.",
+            "JAMIE: Ooh, so the interesting question is whether anyone else does the same.",
+            "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
+            "ALEX: And the Dec 1 training pause?",
+            "RUFUS: It adds a pattern. First a pause on training frontier models, then restricted access a little over a week later. Two moves in the same direction. Whether they're one policy or two decisions, nobody's said.",
+            "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+            "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy.",
+            "ALEX: Back to the wider story. Practical question: what does a developer actually do with this?",
+            "RUFUS: Hear, hear. The analysis in the notes says slower, more vetted release cycles may be coming. May. But planning as if the new model is a maybe seems sensible.",
+            "ALEX: And for people who just use the chatbot?",
+            "JAMIE: Probably nothing visible today. The reporting is about new models and access, not about your current app suddenly going dark.",
+            "ALEX: I'll take that. So what do we watch? The duration, because there isn't one yet. And what Anthropic eventually says about how it lifts or eases the restriction.",
+            "RUFUS: The word \"undefined\" is carrying a lot of weight in this story."
           ]
         },
         "single_endings": {
           "pass": true,
-          "evidence": [],
-          "reason": "Each story has one wrap-up. Segment 2's recap is slightly long but is a single closing. The midroll is a single conversational placement, and the opening and closing sponsor credits are distinct. The show close is one block: question, sponsor credit, house tag and follow. No early thanks-for-listening, no repeated ad fragments and no restarted analysis appear.",
           "evidence_line_numbers": [
-            44,
-            48,
-            73,
-            77,
-            80,
-            106,
-            112,
-            114,
-            116
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
           ],
+          "reason": "Each story gets one main payoff, and the ending does not restart the analysis after a sign-off. The closing block combines the listener question, final note, sponsor credit, house tag, and follow CTA as one approved ending sequence. There is no extra repeated ad fragment or abandoned second ending; the early sponsor block and midroll are placed correctly, and the final close does not duplicate them.",
           "verified_evidence": [
-            "ALEX: So, the answer to our question: has Meta really launched Muse in the EU, and what does that mean for you? Yes, it launched Monday. It's available if you're 18 or over, on iOS, Android, or muse.ai. It's free, with paid plans for heavier use.",
-            "ALEX: And what we don't know is price, usage limits, and whether anyone independent has checked that ad claim.",
-            "ALEX: And if you do build things, the framework is open source. Nvidia's project is associated with NeMo User Sim, and the practical step is to look at the repository and see whether synthetic testing fits your pipeline. It's a research demonstration, not a ready-made consumer tool, and nobody has shown it replaces human testing.",
-            "ALEX: A short sponsor break for The Ledger. Jamie, what's the difference between following AI news and actually knowing what to do with it?",
-            "ALEX: Though we do appreciate the effort. Find The Ledger in our show notes. Back to today's stories.",
-            "RUFUS: My favourite kind.",
-            "ALEX: Here's one for you: you've got a free Muse tier and one real errand, a trip to book or a form to fill in. Would you hand it over before reading how Meta handles your data, or read first? Tell us which, and why.",
-            "JAMIE: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
+            "JAMIE: And two other things, quickly. Anthropic's restriction is a precaution with no end date, so if you're building on new models, plan for maybe. And Nano Banana 3 is worth ten minutes of your actual week.",
+            "RUFUS: A checkable prediction, then. I'd watch whether anyone confirms the participant list on the record, or whether Anthropic says how long its restriction lasts. Either would tell us a great deal.",
+            "JAMIE: Mine is smaller. By next week someone will have posted a before-and-after of a photo with a stranger's elbow removed.",
+            "ALEX: That's less a prediction than a weather forecast.",
+            "JAMIE: The best kind.",
+            "JAMIE: I'm Jamie.",
+            "RUFUS: And I'm Rufus. Thank you for listening to The AI Edge.",
+            "ALEX: Here's one for you: if your employer got a classified briefing on a foreign rival, would you want to know it existed, even if you could never see what was in it? Tell us why.",
+            "ALEX: Today\u2019s question for you: CIA is sharing secret economic intelligence with top AI companies, officials say: what actually changes, who benefits, and what remains uncertain?",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
+            "ALEX: What changed. Who wins. What you do next. That\u2019s The AI Edge.",
             "ALEX: Follow The AI Edge now. Join us next episode for what changes next."
           ]
         }
       },
-      "feature_word_band_advisory": false,
-      "script_sha256": "bc9d83a181dbd2833d8a48f7c6f5682db8a671441631d2c2601436d321673d19"
+      "feature_word_band_advisory": true,
+      "script_sha256": "cb791984781468cbee3dc22283914b155b5866fd78a51aab345588c5334a0f4d"
     }
   ],
-  "repair": null,
-  "repairs": [],
+  "repair": {
+    "basis": "model editorial review plus local safeguards; not listening",
+    "listened": false,
+    "requested_calls": 1,
+    "accepted_edits": 3,
+    "edits": [
+      {
+        "accepted": false,
+        "reason": "invalid_edit"
+      },
+      {
+        "accepted": true,
+        "reason": "Removes the bolted-on mid-story sponsor break and keeps the handoff.",
+        "segment": 3
+      },
+      {
+        "accepted": true,
+        "reason": "Deletes the duplicate handoff after the mid-story break was removed.",
+        "segment": 3
+      },
+      {
+        "accepted": false,
+        "reason": "new_editorial_warning_original_span_preserved"
+      },
+      {
+        "accepted": true,
+        "reason": "Removes the generic second listener question.",
+        "segment": 5
+      }
+    ],
+    "input_sha256": "d626a0e6b4020ad34a889c617606b6f41fce2b245ec8704647240afda39a425f",
+    "review_before_repairs": {
+      "scenes": [
+        {
+          "segment": 2,
+          "chemistry": "Jamie's bank-and-police example, Rufus's incentives challenge, Alex catching the return-flow leap and Rufus conceding it is a question, not a finding (lines 23-33). Natural friction with affection.",
+          "discovery": "Formalization of an ad hoc channel, plus the open gaps: SpaceX's inclusion, oversight, and whether anything flows back to the agency.",
+          "repetition": "Closing 'letterhead' callback is a light echo of line 3; acceptable. Rufus restates the oversight gap several times."
+        },
+        {
+          "segment": 3,
+          "chemistry": "Jamie's cost-to-users concern and Alex's fairness pushback are good. Jamie catching Rufus's pattern-versus-unconnected claim (lines 94-95) works. Midroll and sponsor repetition flatten the middle.",
+          "discovery": "Restriction covers both API and internal models, no duration given; Rufus's decision-versus-norm distinction is the best mechanism.",
+          "repetition": "Two sponsor breaks in one segment, lines 80-84 and 104-107. Remove the first."
+        },
+        {
+          "segment": 4,
+          "chemistry": "Cupcake continuity and the elbow callback land. Rufus's delight about Slides is earned. Alex's skepticism is answered.",
+          "discovery": "Layers as stacked transparent sheets, with plan, language and global availability limits stated at the claim.",
+          "repetition": "Elbow appears three times; the final one is a payoff, so it is fine."
+        }
+      ],
+      "rufus_feature": "A substantive desk exchange: Rufus admits there are no market prices, then explains the forgone-revenue mechanism and decision-versus-norm. Jamie and Alex respond before the return. Rufus then says he 'can't tell' much, and the desk needs the pattern challenge to carry it.",
+      "remaining_issues": [
+        "Opening has a duplicated welcome and a doubled sponsor setup.",
+        "Segment 3 has two sponsor breaks, and the first is mid-story.",
+        "Early thanks at line 155 is a false ending.",
+        "Two listener questions at lines 156-157; the generic one should go.",
+        "Story 2's cyber risk is unsupported by examples beyond the source."
+      ]
+    },
+    "remaining_production_language": [],
+    "producer_evidence": {
+      "basis": "model observations on input script; citations checked against output",
+      "blocking": false,
+      "listened": false,
+      "quality_score": null,
+      "input_sha256": "d626a0e6b4020ad34a889c617606b6f41fce2b245ec8704647240afda39a425f",
+      "output_sha256": "cb791984781468cbee3dc22283914b155b5866fd78a51aab345588c5334a0f4d",
+      "areas": {
+        "opening": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "ALEX: The CIA has set up a secretive unit to brief OpenAI, Anthropic, Google, Meta and SpaceX on classified intelligence, officials say. Before, it was ad hoc. Now it's formal.",
+            "JAMIE: So somebody, somewhere, ordered new letterhead.",
+            "RUFUS: The briefings reportedly concern foreign rivals, China especially. Rather a lot to unpack.",
+            "ALEX: I'm Alex, with Jamie and Rufus, and this is The AI Edge. Today: a spy agency, a brake pedal, and a very editable photo."
+          ],
+          "observation": "Opens on the real development with a Jamie quip, but the welcome is duplicated and the sponsor is set up twice.",
+          "next_edit": "Keep one welcome and one sponsor read, as edited."
+        },
+        "cast_identity": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
+            "RUFUS: It's a fair example, and I'll even grant the logic. But your bank and the police don't have a particular feature in common with this. The bank isn't also building something the police want.",
+            "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered.",
+            "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
+            "RUFUS: Fair catch. I'm saying it's the question, not the finding. If it turns out the traffic is entirely one-way, I'll happily retire the question.",
+            "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+            "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy."
+          ],
+          "observation": "Jamie champions the useful, Rufus follows incentives, and Alex catches an unsupported leap. Roles are not fixed.",
+          "next_edit": ""
+        },
+        "responsive_exchange": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered.",
+            "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
+            "RUFUS: Fair catch. I'm saying it's the question, not the finding. If it turns out the traffic is entirely one-way, I'll happily retire the question.",
+            "JAMIE: See, I like that. Honestly. That's the version of skepticism that's useful.",
+            "RUFUS: I'm touched. I'll have it framed."
+          ],
+          "observation": "Rufus's incentives point gets Alex's leap challenge, an honest concession and Jamie's warm reply.",
+          "next_edit": ""
+        },
+        "scene_variety": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "ALEX: Okay, let's start with the plain version. The Washington Post reports, citing officials, that the CIA has created a specialized unit whose job is to brief the big American AI companies on national security intelligence. Economic intelligence too. The stated aim is to help those companies understand the risks from foreign competitors, particularly China \u2014",
+            "ALEX: Our second story. Anthropic has restricted access to its new AI models, starting today, December 9. The BBC reports the reason is hacking fears: findings from internal and external security audits flagged the potential for these models to be used in automated cyberattacks.",
+            "ALEX: Our third story, and a change of mood. Google is rolling out Nano Banana 3, its image model, across Search and Google Pics. This is from Google's own blog feed, dated December 8, so it's Google's description, not an independent test."
+          ],
+          "observation": "Story 1 is a probing debate, Story 2 a cost and precaution discussion, and Story 3 a lighter hands-on walkthrough.",
+          "next_edit": "Story 2's tone stays level; more concrete stakes would help."
+        },
+        "comic_payoff": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "JAMIE: Mine's simpler. What's the first thing the briefings actually changed? Because if the answer is nothing, then it's a very expensive meeting.",
+            "ALEX: A very secret expensive meeting.",
+            "JAMIE: With excellent letterhead.",
+            "RUFUS: Cupcake continuity. A serious concern.",
+            "JAMIE: It's a serious concern, Rufus.",
+            "RUFUS: My holiday cards are impeccable.",
+            "ALEX: Until the elbow shows up."
+          ],
+          "observation": "The letterhead and cupcake bits build on what was said and get specific replies. The elbow closer works.",
+          "next_edit": ""
+        },
+        "discovery": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "RUFUS: A company that restricts its own newest models is choosing not to sell, or not to use, something it built. That's the cost the lab absorbs. And the reporting says the restrictions cover both the commercial API and the internal experimental models. So it's the product line and the research line at once.",
+            "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
+            "JAMIE: Yes, and here's the idea. Imagine a stack of transparent sheets. Your background's on one, the text on another, the person on a third. You move one without wrecking the rest. Before, with AI-generated images, it was often one flat picture, and changing a detail meant starting again.",
+            "JAMIE: Say you're making a flyer for the school bake sale. The cupcakes are great, the headline's in the wrong place. With layers you nudge the headline. Without them you regenerate the whole thing and hope the cupcakes survive."
+          ],
+          "observation": "Decision-versus-norm and the transparent-sheets layers explanation both advance understanding.",
+          "next_edit": ""
+        },
+        "rufus_feature": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "RUFUS: Thank you. And I should say plainly: there are no market prices or dated moves in this story, so I won't pretend otherwise. What I can talk about is the mechanism, and it's interesting.",
+            "RUFUS: A company that restricts its own newest models is choosing not to sell, or not to use, something it built. That's the cost the lab absorbs. And the reporting says the restrictions cover both the commercial API and the internal experimental models. So it's the product line and the research line at once.",
+            "JAMIE: So they're charging themselves?",
+            "RUFUS: Forgoing, rather. Whether it actually costs them depends on whether competitors ship similar things in the meantime, and that I can't tell you. There's no evidence in what we have either way. It's just where I'd look.",
+            "JAMIE: Ooh, so the interesting question is whether anyone else does the same.",
+            "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
+            "ALEX: And the Dec 1 training pause?",
+            "RUFUS: It adds a pattern. First a pause on training frontier models, then restricted access a little over a week later. Two moves in the same direction. Whether they're one policy or two decisions, nobody's said.",
+            "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+            "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy."
+          ],
+          "observation": "An honest desk exchange with no invented prices, a mechanism and studio pushback before the return.",
+          "next_edit": "Could add one sourced consequence beyond the mechanism, if available."
+        },
+        "listener_value": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "ALEX: So what do I do with this? Honestly, nothing dramatic. Watch who confirms the list and who explains the oversight.",
+            "JAMIE: Don't hang a launch date on a model you don't have yet.",
+            "RUFUS: Hear, hear. The analysis in the notes says slower, more vetted release cycles may be coming. May. But planning as if the new model is a maybe seems sensible.",
+            "JAMIE: Pick one chore you already do. A flyer, a slide, a photo you've been meaning to fix. Do it the old way, then try it with Nano Banana 3. See if it saves you real time."
+          ],
+          "observation": "Each story ends with something to watch or do: oversight, release planning, or a test chore.",
+          "next_edit": ""
+        },
+        "portable_exchanges": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
+            "ALEX: That's a generous example.",
+            "JAMIE: It's a useful one! If a lab is being told about a real threat from a foreign competitor, the alternative is that the lab finds out the hard way. I don't want companies building the most powerful software on earth while guessing at what's coming at them.",
+            "RUFUS: It's a fair example, and I'll even grant the logic. But your bank and the police don't have a particular feature in common with this. The bank isn't also building something the police want.",
+            "JAMIE: Meaning what?",
+            "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered."
+          ],
+          "observation": "The bank-versus-CIA analogy and the layers/bake-sale exchange (115-119) both stand alone with qualifications kept.",
+          "next_edit": ""
+        },
+        "closing_payoff": {
+          "status": "input_evidence_retained_needs_editorial_review",
+          "retained_lines": [
+            "ALEX: So, the question we started with. Why is the CIA sharing secrets with AI companies? What we know, according to officials in the Washington Post, is that the stated aim is to help these companies understand risks from foreign competitors, particularly China. What we don't know is what's actually in the briefings \u2014",
+            "ALEX: whether anything flows the other way, or why a rocket company is on the list.",
+            "RUFUS: And the list itself comes from officials, not a published roster. So the honest answer is: here's the purpose as stated, and the substance is classified.",
+            "ALEX: Here's one for you: if your employer got a classified briefing on a foreign rival, would you want to know it existed, even if you could never see what was in it? Tell us why.",
+            "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
+            "ALEX: What changed. Who wins. What you do next. That\u2019s The AI Edge.",
+            "ALEX: Follow The AI Edge now. Join us next episode for what changes next."
+          ],
+          "observation": "The close answers the opening question and gives a concrete listener question, one credit and one follow invitation after removing the false ending.",
+          "next_edit": "Keep the sponsor credit and follow invitation as the only closing material."
+        }
+      }
+    },
+    "output_sha256": "cb791984781468cbee3dc22283914b155b5866fd78a51aab345588c5334a0f4d",
+    "status": "repairs_applied_need_audio_review"
+  },
+  "repairs": [
+    {
+      "basis": "model editorial review plus local safeguards; not listening",
+      "listened": false,
+      "requested_calls": 1,
+      "accepted_edits": 3,
+      "edits": [
+        {
+          "accepted": false,
+          "reason": "invalid_edit"
+        },
+        {
+          "accepted": true,
+          "reason": "Removes the bolted-on mid-story sponsor break and keeps the handoff.",
+          "segment": 3
+        },
+        {
+          "accepted": true,
+          "reason": "Deletes the duplicate handoff after the mid-story break was removed.",
+          "segment": 3
+        },
+        {
+          "accepted": false,
+          "reason": "new_editorial_warning_original_span_preserved"
+        },
+        {
+          "accepted": true,
+          "reason": "Removes the generic second listener question.",
+          "segment": 5
+        }
+      ],
+      "input_sha256": "d626a0e6b4020ad34a889c617606b6f41fce2b245ec8704647240afda39a425f",
+      "review_before_repairs": {
+        "scenes": [
+          {
+            "segment": 2,
+            "chemistry": "Jamie's bank-and-police example, Rufus's incentives challenge, Alex catching the return-flow leap and Rufus conceding it is a question, not a finding (lines 23-33). Natural friction with affection.",
+            "discovery": "Formalization of an ad hoc channel, plus the open gaps: SpaceX's inclusion, oversight, and whether anything flows back to the agency.",
+            "repetition": "Closing 'letterhead' callback is a light echo of line 3; acceptable. Rufus restates the oversight gap several times."
+          },
+          {
+            "segment": 3,
+            "chemistry": "Jamie's cost-to-users concern and Alex's fairness pushback are good. Jamie catching Rufus's pattern-versus-unconnected claim (lines 94-95) works. Midroll and sponsor repetition flatten the middle.",
+            "discovery": "Restriction covers both API and internal models, no duration given; Rufus's decision-versus-norm distinction is the best mechanism.",
+            "repetition": "Two sponsor breaks in one segment, lines 80-84 and 104-107. Remove the first."
+          },
+          {
+            "segment": 4,
+            "chemistry": "Cupcake continuity and the elbow callback land. Rufus's delight about Slides is earned. Alex's skepticism is answered.",
+            "discovery": "Layers as stacked transparent sheets, with plan, language and global availability limits stated at the claim.",
+            "repetition": "Elbow appears three times; the final one is a payoff, so it is fine."
+          }
+        ],
+        "rufus_feature": "A substantive desk exchange: Rufus admits there are no market prices, then explains the forgone-revenue mechanism and decision-versus-norm. Jamie and Alex respond before the return. Rufus then says he 'can't tell' much, and the desk needs the pattern challenge to carry it.",
+        "remaining_issues": [
+          "Opening has a duplicated welcome and a doubled sponsor setup.",
+          "Segment 3 has two sponsor breaks, and the first is mid-story.",
+          "Early thanks at line 155 is a false ending.",
+          "Two listener questions at lines 156-157; the generic one should go.",
+          "Story 2's cyber risk is unsupported by examples beyond the source."
+        ]
+      },
+      "remaining_production_language": [],
+      "producer_evidence": {
+        "basis": "model observations on input script; citations checked against output",
+        "blocking": false,
+        "listened": false,
+        "quality_score": null,
+        "input_sha256": "d626a0e6b4020ad34a889c617606b6f41fce2b245ec8704647240afda39a425f",
+        "output_sha256": "cb791984781468cbee3dc22283914b155b5866fd78a51aab345588c5334a0f4d",
+        "areas": {
+          "opening": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: The CIA has set up a secretive unit to brief OpenAI, Anthropic, Google, Meta and SpaceX on classified intelligence, officials say. Before, it was ad hoc. Now it's formal.",
+              "JAMIE: So somebody, somewhere, ordered new letterhead.",
+              "RUFUS: The briefings reportedly concern foreign rivals, China especially. Rather a lot to unpack.",
+              "ALEX: I'm Alex, with Jamie and Rufus, and this is The AI Edge. Today: a spy agency, a brake pedal, and a very editable photo."
+            ],
+            "observation": "Opens on the real development with a Jamie quip, but the welcome is duplicated and the sponsor is set up twice.",
+            "next_edit": "Keep one welcome and one sponsor read, as edited."
+          },
+          "cast_identity": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
+              "RUFUS: It's a fair example, and I'll even grant the logic. But your bank and the police don't have a particular feature in common with this. The bank isn't also building something the police want.",
+              "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered.",
+              "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
+              "RUFUS: Fair catch. I'm saying it's the question, not the finding. If it turns out the traffic is entirely one-way, I'll happily retire the question.",
+              "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+              "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy."
+            ],
+            "observation": "Jamie champions the useful, Rufus follows incentives, and Alex catches an unsupported leap. Roles are not fixed.",
+            "next_edit": ""
+          },
+          "responsive_exchange": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered.",
+              "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
+              "RUFUS: Fair catch. I'm saying it's the question, not the finding. If it turns out the traffic is entirely one-way, I'll happily retire the question.",
+              "JAMIE: See, I like that. Honestly. That's the version of skepticism that's useful.",
+              "RUFUS: I'm touched. I'll have it framed."
+            ],
+            "observation": "Rufus's incentives point gets Alex's leap challenge, an honest concession and Jamie's warm reply.",
+            "next_edit": ""
+          },
+          "scene_variety": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: Okay, let's start with the plain version. The Washington Post reports, citing officials, that the CIA has created a specialized unit whose job is to brief the big American AI companies on national security intelligence. Economic intelligence too. The stated aim is to help those companies understand the risks from foreign competitors, particularly China \u2014",
+              "ALEX: Our second story. Anthropic has restricted access to its new AI models, starting today, December 9. The BBC reports the reason is hacking fears: findings from internal and external security audits flagged the potential for these models to be used in automated cyberattacks.",
+              "ALEX: Our third story, and a change of mood. Google is rolling out Nano Banana 3, its image model, across Search and Google Pics. This is from Google's own blog feed, dated December 8, so it's Google's description, not an independent test."
+            ],
+            "observation": "Story 1 is a probing debate, Story 2 a cost and precaution discussion, and Story 3 a lighter hands-on walkthrough.",
+            "next_edit": "Story 2's tone stays level; more concrete stakes would help."
+          },
+          "comic_payoff": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: Mine's simpler. What's the first thing the briefings actually changed? Because if the answer is nothing, then it's a very expensive meeting.",
+              "ALEX: A very secret expensive meeting.",
+              "JAMIE: With excellent letterhead.",
+              "RUFUS: Cupcake continuity. A serious concern.",
+              "JAMIE: It's a serious concern, Rufus.",
+              "RUFUS: My holiday cards are impeccable.",
+              "ALEX: Until the elbow shows up."
+            ],
+            "observation": "The letterhead and cupcake bits build on what was said and get specific replies. The elbow closer works.",
+            "next_edit": ""
+          },
+          "discovery": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "RUFUS: A company that restricts its own newest models is choosing not to sell, or not to use, something it built. That's the cost the lab absorbs. And the reporting says the restrictions cover both the commercial API and the internal experimental models. So it's the product line and the research line at once.",
+              "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
+              "JAMIE: Yes, and here's the idea. Imagine a stack of transparent sheets. Your background's on one, the text on another, the person on a third. You move one without wrecking the rest. Before, with AI-generated images, it was often one flat picture, and changing a detail meant starting again.",
+              "JAMIE: Say you're making a flyer for the school bake sale. The cupcakes are great, the headline's in the wrong place. With layers you nudge the headline. Without them you regenerate the whole thing and hope the cupcakes survive."
+            ],
+            "observation": "Decision-versus-norm and the transparent-sheets layers explanation both advance understanding.",
+            "next_edit": ""
+          },
+          "rufus_feature": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "RUFUS: Thank you. And I should say plainly: there are no market prices or dated moves in this story, so I won't pretend otherwise. What I can talk about is the mechanism, and it's interesting.",
+              "RUFUS: A company that restricts its own newest models is choosing not to sell, or not to use, something it built. That's the cost the lab absorbs. And the reporting says the restrictions cover both the commercial API and the internal experimental models. So it's the product line and the research line at once.",
+              "JAMIE: So they're charging themselves?",
+              "RUFUS: Forgoing, rather. Whether it actually costs them depends on whether competitors ship similar things in the meantime, and that I can't tell you. There's no evidence in what we have either way. It's just where I'd look.",
+              "JAMIE: Ooh, so the interesting question is whether anyone else does the same.",
+              "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
+              "ALEX: And the Dec 1 training pause?",
+              "RUFUS: It adds a pattern. First a pause on training frontier models, then restricted access a little over a week later. Two moves in the same direction. Whether they're one policy or two decisions, nobody's said.",
+              "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
+              "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy."
+            ],
+            "observation": "An honest desk exchange with no invented prices, a mechanism and studio pushback before the return.",
+            "next_edit": "Could add one sourced consequence beyond the mechanism, if available."
+          },
+          "listener_value": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: So what do I do with this? Honestly, nothing dramatic. Watch who confirms the list and who explains the oversight.",
+              "JAMIE: Don't hang a launch date on a model you don't have yet.",
+              "RUFUS: Hear, hear. The analysis in the notes says slower, more vetted release cycles may be coming. May. But planning as if the new model is a maybe seems sensible.",
+              "JAMIE: Pick one chore you already do. A flyer, a slide, a photo you've been meaning to fix. Do it the old way, then try it with Nano Banana 3. See if it saves you real time."
+            ],
+            "observation": "Each story ends with something to watch or do: oversight, release planning, or a test chore.",
+            "next_edit": ""
+          },
+          "portable_exchanges": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
+              "ALEX: That's a generous example.",
+              "JAMIE: It's a useful one! If a lab is being told about a real threat from a foreign competitor, the alternative is that the lab finds out the hard way. I don't want companies building the most powerful software on earth while guessing at what's coming at them.",
+              "RUFUS: It's a fair example, and I'll even grant the logic. But your bank and the police don't have a particular feature in common with this. The bank isn't also building something the police want.",
+              "JAMIE: Meaning what?",
+              "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered."
+            ],
+            "observation": "The bank-versus-CIA analogy and the layers/bake-sale exchange (115-119) both stand alone with qualifications kept.",
+            "next_edit": ""
+          },
+          "closing_payoff": {
+            "status": "input_evidence_retained_needs_editorial_review",
+            "retained_lines": [
+              "ALEX: So, the question we started with. Why is the CIA sharing secrets with AI companies? What we know, according to officials in the Washington Post, is that the stated aim is to help these companies understand risks from foreign competitors, particularly China. What we don't know is what's actually in the briefings \u2014",
+              "ALEX: whether anything flows the other way, or why a rocket company is on the list.",
+              "RUFUS: And the list itself comes from officials, not a published roster. So the honest answer is: here's the purpose as stated, and the substance is classified.",
+              "ALEX: Here's one for you: if your employer got a classified briefing on a foreign rival, would you want to know it existed, even if you could never see what was in it? Tell us why.",
+              "RUFUS: A quick final note: today\u2019s episode was brought to you by The Ledger\u2014decision-grade AI signal for people who cannot afford to be late.",
+              "ALEX: What changed. Who wins. What you do next. That\u2019s The AI Edge.",
+              "ALEX: Follow The AI Edge now. Join us next episode for what changes next."
+            ],
+            "observation": "The close answers the opening question and gives a concrete listener question, one credit and one follow invitation after removing the false ending.",
+            "next_edit": "Keep the sponsor credit and follow invitation as the only closing material."
+          }
+        }
+      },
+      "output_sha256": "cb791984781468cbee3dc22283914b155b5866fd78a51aab345588c5334a0f4d",
+      "status": "repairs_applied_need_audio_review"
+    }
+  ],
   "warnings": [],
   "pass": true,
   "status": "review_passed",
   "unresolved_flags": [],
-  "output_sha256": "bc9d83a181dbd2833d8a48f7c6f5682db8a671441631d2c2601436d321673d19"
+  "output_sha256": "cb791984781468cbee3dc22283914b155b5866fd78a51aab345588c5334a0f4d"
 }
