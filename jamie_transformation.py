@@ -88,8 +88,10 @@ def repeated_vendor(case, history):
                ('sap', 'joule'), ('n8n',), ('oracle',), ('adobe', 'enhance speech'),
                ('cornell', 'merlin', 'sound id'), ('be my eyes', 'be my ai'))
     previous = history[0]['dialogue'].casefold() if history else ''
-    return any(any(name in candidate for name in group) and
-               any(name in previous for name in group) for group in aliases)
+    def mentions(text, name):
+        return bool(re.search(r'(?<!\w)' + re.escape(name) + r'(?!\w)', text))
+    return any(any(mentions(candidate, name) for name in group) and
+               any(mentions(previous, name) for name in group) for group in aliases)
 
 
 def repeated_feature(case, history):
