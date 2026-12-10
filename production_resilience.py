@@ -38,3 +38,19 @@ def optional_feature(script, date, research, add):
         result = script, None
     Path('optional_feature_report.json').write_text(json.dumps(report, indent=2) + '\n')
     return result
+
+
+def feature_ready_for_render(script, date, report_path="optional_feature_report.json"):
+    """Require a complete feature or an explicit same-day approved omission."""
+    from jamie_transformation import status
+    if status(script)['pass']:
+        return True
+    try:
+        report = json.loads(Path(report_path).read_text())
+    except (OSError, ValueError):
+        report = {}
+    if (report.get('date') == date
+            and report.get('status') == 'omitted_core_preserved'
+            and report.get('blocking') is False):
+        return False
+    raise RuntimeError("Final render script is missing Jamie's complete transformation")
