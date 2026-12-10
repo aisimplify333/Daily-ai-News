@@ -233,7 +233,7 @@ class ProductionContractTests(unittest.TestCase):
         self.assertIn("context.eventName === 'schedule'", workflow)
         self.assertIn("r.id !== context.runId", workflow)
         self.assertIn("r.status === 'in_progress'", workflow)
-        self.assertIn("failures.length >= 2", workflow)
+        self.assertIn("failures.length >= 4", workflow)
         self.assertIn("cancel-in-progress: false", workflow)
         self.assertIn('FORCE_REBUILD: "false"', workflow)
         self.assertIn('ALLOW_DUPLICATE_DATE_REBUILD: "false"', workflow)
