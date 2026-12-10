@@ -5935,12 +5935,13 @@ def produce_episode() -> None:
         script_path.write_text(script, encoding="utf-8")
         _safe_print(f"    ✅ Saved script: {script_path.name}")
 
-    from jamie_transformation import status as jamie_status, prepare_cue
-    if not jamie_status(script)['pass']:
-        raise RuntimeError("Final render script is missing Jamie's complete transformation")
-    # Check approved sound before spending on any voices.
-    (BASE_DIR / "_tmp_audio").mkdir(exist_ok=True)
-    prepare_cue(BASE_DIR / "_tmp_audio" / "jamie_preflight.mp3")
+    from jamie_transformation import prepare_cue
+    from production_resilience import feature_ready_for_render
+    # Omission is allowed only with this date's explicit resilience report.
+    if feature_ready_for_render(script, today):
+        # Check approved sound before spending on any voices for this feature.
+        (BASE_DIR / "_tmp_audio").mkdir(exist_ok=True)
+        prepare_cue(BASE_DIR / "_tmp_audio" / "jamie_preflight.mp3")
     dialogue = iter_dialogue(script)
     render_items = _build_eleven_render_items(dialogue) if AUDIO_BACKEND == "eleven" else merge_dialogue_for_tts(dialogue, max_chars=TTS_MERGE_MAX_CHARS)
 
