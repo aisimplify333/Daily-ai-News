@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: ['Daily Podcast & Socials', 'Correct Friday December 11 audio from preserved master']
+    workflows: ['Correct Friday December 11 audio from preserved master']
     types: [completed]
 permissions:
   contents: write

@@ -44,6 +44,9 @@ def main():
     parser.add_argument('--date', default=dt.datetime.now(dt.timezone.utc).date().isoformat())
     args = parser.parse_args()
     path = Path(f'episode_audio/podcast_{args.date}.mp3')
+    corrected = Path('episode_audio/corrected') / path.name
+    if corrected.exists():
+        path = corrected
     clip = AudioSegment.from_file(path)
     client = genai.Client(api_key=os.environ['GEMINI_API_KEY'])
     model = os.getenv('AUDIO_REVIEW_MODEL', 'gemini-3.1-flash-lite')

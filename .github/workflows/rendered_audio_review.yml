@@ -1,7 +1,7 @@
 name: Rendered episode audio review
 on:
   workflow_run:
-    workflows: ['Daily Podcast & Socials']
+    workflows: ['Daily Podcast & Socials', 'Correct Friday December 11 audio from preserved master']
     types: [completed]
   workflow_dispatch:
   push:
@@ -22,8 +22,9 @@ jobs:
         id: checkout_date
         run: |
           python - <<'PYDATE'
-          import os, re, urllib.request, xml.etree.ElementTree as ET
-          feed = ET.fromstring(urllib.request.urlopen('https://aisimplify333.github.io/Daily-ai-News/feed.xml', timeout=30).read())
+          import os, re, json, base64, urllib.request, xml.etree.ElementTree as ET
+          payload = json.load(urllib.request.urlopen('https://api.github.com/repos/aisimplify333/Daily-ai-News/contents/feed.xml', timeout=30))
+          feed = ET.fromstring(base64.b64decode(payload['content']))
           dates = [m[1] for e in feed.findall('./channel/item/enclosure')
                    if (m := re.search(r'/podcast_(\d{4}-\d{2}-\d{2})\.mp3$', e.get('url', '')))]
           if not dates:
@@ -45,6 +46,7 @@ jobs:
             /episode_audio/clip_${{ steps.checkout_date.outputs.date }}.mp3
             /episode_audio/clip_${{ steps.checkout_date.outputs.date }}.mp4
             /episode_audio/show_trailer.mp3
+            /episode_audio/corrected/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -53,12 +55,13 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
           pip install google-genai pydub
-      - name: Verify public delivery before reviewing
-        run: python verify_publication.py --date ${{ steps.checkout_date.outputs.date }} --attempts 3 --interval 20
       - name: Review full encoded master in overlapping sections
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python review_rendered_episode.py --date ${{ steps.checkout_date.outputs.date }}
+      - name: Record observed audio review
+        if: always()
+        run: cat rendered_audio_review.json
       - name: Preserve audio observations
         if: always()
         uses: actions/upload-artifact@v4

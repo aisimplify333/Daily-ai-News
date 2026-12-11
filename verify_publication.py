@@ -2,6 +2,7 @@
 import argparse
 import datetime as dt
 import json
+import re
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -23,10 +24,16 @@ def check(date, getter=fetch):
     expected = f'podcast_{date}.mp3'
     matches = [item for item in root.findall('.//item')
                if (item.find('enclosure') is not None and
-                   urlparse(item.find('enclosure').get('url', '')).path.endswith('/' + expected))]
+                   re.fullmatch(r'(?:[a-f0-9]{16}-)?' + re.escape(expected), urlparse(item.find('enclosure').get('url', '')).path.rsplit('/', 1)[-1]))]
     if len(matches) != 1:
         raise ValueError('Expected exactly one dated episode in the public feed')
     item = matches[0]
+    if date >= '2026-12-11':
+        duration = next((child.text for child in item if child.tag.split('}')[-1] == 'duration'), '')
+        parts = (duration or '').split(':')
+        seconds = sum(float(value) * 60 ** i for i, value in enumerate(reversed(parts)))
+        from production_standards import require_duration
+        require_duration(seconds, date)
     enclosure = item.find('enclosure')
     url = enclosure.get('url', '')
     if urlparse(url).scheme != 'https':

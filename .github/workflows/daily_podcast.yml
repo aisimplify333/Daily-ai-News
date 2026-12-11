@@ -435,6 +435,12 @@ jobs:
           set -euo pipefail
           python run_broadcast.py
 
+      - name: Dispatch bounded archive publication before waiting for public delivery
+        if: success() && contains(fromJSON('["produce","skip"]'), steps.release_check.outputs.result)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish_media_site.yml --ref main --repo "$GITHUB_REPOSITORY"
+
       - name: Verify public feed, episode page and audio
         if: success() && contains(fromJSON('["produce","skip"]'), steps.release_check.outputs.result)
         env:
@@ -501,6 +507,8 @@ jobs:
             show_trailer_manifest.json \
             "script_${today}.txt" \
             "script_pre_tts_${today}.txt" \
+            "script_feature_blocked_${today}.txt" \
+            "script_length_checkpoint_${today}.txt" \
             "script_fact_candidate_${today}.txt" \
             "script_fact_repaired_${today}.txt" \
             "episode_audio/podcast_${today}.mp3" \

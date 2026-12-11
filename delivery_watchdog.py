@@ -1,4 +1,4 @@
-"""Retry only current failed Pages deployments. No content or audio generation."""
+"""Recover only current bounded archive deployments. No content or audio generation."""
 import json
 import os
 import urllib.request
@@ -7,7 +7,7 @@ from pathlib import Path
 
 def retry_candidate(runs, head):
     current = [r for r in runs if r.get('head_sha') == head
-               and r.get('name') == 'pages build and deployment']
+               and r.get('name') == 'Publish website with immutable media archive']
     if not current:
         return None
     run = max(current, key=lambda r: r['id'])
@@ -23,7 +23,7 @@ def recover(api):
     if not run:
         return {'action': 'none', 'reason': 'no_current_failed_deployment_with_retry_budget'}
     jobs = api(f"actions/runs/{run['id']}/jobs")['jobs']
-    if not any(j['name'] == 'deploy' and j.get('conclusion') == 'failure' for j in jobs):
+    if not any(j['name'] == 'publish' and j.get('conclusion') == 'failure' for j in jobs):
         return {'action': 'none', 'reason': 'failure_is_not_deployment_only'}
     # Recheck the branch after reading jobs: never revive an obsolete site.
     if api('branches/main')['commit']['sha'] != head:
