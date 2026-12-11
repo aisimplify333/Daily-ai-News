@@ -4,6 +4,25 @@ import re
 
 
 PERFORMANCE_DIRECTION = """
+RESPONSIVE COMIC TIMING — OWNER'S HISTORY SNACKS REFERENCE:
+The owner identifies Kenny Curtis and Jillian Hughes's History Snacks chemistry
+as the benchmark for vocal dynamism and playing off one another. This is an
+owner-supplied reference, not a completed listening or timing analysis.
+Apply these original staging choices: a specific setup, a genuinely responsive
+reaction, a playful correction, and a payoff that advances understanding.
+Sometimes let the reaction be the joke; do not append an explanation. Give the
+straight setup to any of the three hosts and rotate who punctures it. Make a
+comeback answer the friend's exact words rather than launch a separate monologue.
+Vary anticipation and release: a held beat before dry understatement, a quick
+reply for excited recognition, then a complete calmer thought. Faster throughout
+is not the target. Preserve warmth beneath mock exasperation and let delight,
+curiosity and surprise carry as much energy as disagreement. A sigh or small
+chuckle must have a specific trigger, never recur as a mechanical cue.
+Avoid stacking reactions from all three after every fact. Let two hosts develop
+the moment before the third changes its meaning. Preserve the existing voices,
+adult news audience and factual clarity. These are performance intentions; actual
+rendered timing and vocal expression require audio review, not a script score.
+
 PERFORMANCE AND DIALOGUE EDIT:
 THE AI EDGE CONVERSATIONAL IDENTITY:
 Follow the interesting answer, not a predetermined list of questions. When a host
