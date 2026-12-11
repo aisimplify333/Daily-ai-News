@@ -48,10 +48,23 @@ def main():
  for p in out.rglob('*'):
   if not p.is_file() or p.suffix not in ('.html','.xml','.json','.js','.txt'):continue
   s=p.read_text()
+  # RSS GUIDs are permanent identities, even when they look like media URLs.
+  # Protect their exact markup while relocating playable media addresses.
+  guids = []
+  if p.suffix == '.xml':
+   def protect_guid(match):
+    guids.append(match.group(0))
+    return f'__AI_EDGE_PERMANENT_GUID_{len(guids)-1}__'
+   s=re.sub(r'<guid\b[^>]*>.*?</guid>', protect_guid, s, flags=re.DOTALL)
   for old,new in sorted(mapping.items(),key=lambda x:-len(x[0])):
    for prefix in (BASE+'/', '/Daily-ai-News/', '../../','../','./','/',''):
     s=s.replace(prefix+old,new)
+  for index,guid in enumerate(guids):
+   s=s.replace(f'__AI_EDGE_PERMANENT_GUID_{index}__',guid)
   p.write_text(s)
+ source_guids=[(g.text,dict(g.attrib)) for g in ET.parse('feed.xml').findall('.//item/guid')]
+ published_guids=[(g.text,dict(g.attrib)) for g in ET.parse(out/'feed.xml').findall('.//item/guid')]
+ assert source_guids == published_guids, 'Publication changed permanent episode identities'
  # Browser bookmarks can follow an old media path through Pages' 404 handler.
  # Audio clients use the rewritten RSS enclosure; HTML is not an HTTP redirect.
  redirects={'/Daily-ai-News/'+old:new for old,new in mapping.items()}
