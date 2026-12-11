@@ -2,52 +2,52 @@
   "basis": "model editorial review plus local safeguards; not listening",
   "listened": false,
   "requested_calls": 1,
-  "accepted_edits": 3,
+  "accepted_edits": 2,
   "edits": [
     {
-      "accepted": true,
-      "reason": "Compresses the recaps into one practical takeaway and keeps the qualifier.",
-      "segment": 2
+      "accepted": false,
+      "reason": "feature_navigation_protected"
     },
     {
       "accepted": true,
-      "reason": "Removes the repeated sponsor break; the earlier sponsor segment already covers it.",
-      "segment": 3
+      "reason": "Avoids repeating the laptop example and ends on a practical test.",
+      "segment": 4
     },
     {
       "accepted": true,
-      "reason": "Replaces the generic headline question with a concrete, answerable choice.",
+      "reason": "Removes a weak callback that adds nothing to the conclusion.",
       "segment": 5
     }
   ],
-  "input_sha256": "e4d1a8d29b835747e954e19782a27e60a2e915c00a62c81fe8e53e24a2001f5c",
+  "input_sha256": "16866c3c56ea18f0381d9d0746fb990312fa4e83addc7f599594e85e4c220025",
   "review_before_repairs": {
     "scenes": [
       {
         "segment": 2,
-        "chemistry": "Strong: Rufus's incentive question, Alex catching the unsupported leap (30-31), and Jamie's bank analogy with Rufus's pushback (23-26). Later turns drift into list-like closing questions.",
-        "discovery": "Formalization is the news. The officials-sourced list and classified opacity are kept close to the claims. The oversight gap is the sharpest finding, but the segment does not push it much further.",
-        "repetition": "Verdict-style wrap-ups (52-58) restate the 'watch, don't trade' point; the letterhead joke is repeated."
+        "chemistry": "Strong: Jamie and Rufus argue lock versus key, Alex's clipboard question draws the leather-jacket tease, and Rufus concedes concretely.",
+        "discovery": "Sale ends leverage at the invoice; ownership gives Nvidia access and exposes it to the loss. Jamie labels this as her reading.",
+        "repetition": "Alex's concession-time joke and the closing 'where do we land' recap slightly restate earlier verdicts."
       },
       {
         "segment": 3,
-        "chemistry": "Good Jamie/Rufus friction on duration and cost (69-80). Alex's 'who loses' prompt gives Jamie a hypothetical, labelled as such.",
-        "discovery": "Rufus's choice-versus-norm distinction (92) and sequence-versus-strategy catch (95-96) are the best insights. The desk exchange has substance despite having no market data.",
-        "repetition": "Sponsor break 105-108 repeats the earlier ad (81-85) and restates the 'roadmap' point."
+        "chemistry": "Good: Jamie splits Alex's 'all three' claim, Rufus presses on financing, and the 'promise on a construction site' line draws a pedantic reply.",
+        "discovery": "Separates technology demand, financing and pricing; the circular tenant-rent logic explains the neocloud model. Rufus labels his analysis as his own.",
+        "repetition": "A 'Back to the wider story' line is stray navigation, and the sponsor break repeats the LEDGR spelling."
       },
       {
         "segment": 4,
-        "chemistry": "Warm and light: cupcake continuity, Rufus's enthusiasm about slides, and the elbow callback. Alex's skepticism (129) is brief.",
-        "discovery": "Layers, availability gating and the object-removal concern are concrete. The practical advice to test one chore is useful.",
-        "repetition": "Little. The holiday-card and elbow riffs echo, but they develop."
+        "chemistry": "Pleasant, but it relies on Jamie's hypothetical onboarding example, and Rufus's restraint joke is the only real friction. The exchange is mostly agreement.",
+        "discovery": "Agent governance as management of staff, plus the three-question test. The source is thin, and Rufus flags that.",
+        "repetition": "Jamie's closing laptop line echoes her opening onboarding example."
       }
     ],
-    "rufus_feature": "A real desk exchange: it states plainly that there are no market data, explains the forgone-product mechanism, and gets Jamie's and Alex's responses before the return. It reads as substance, not a label.",
+    "rufus_feature": "Mostly a substantive desk exchange: Rufus explains the debt-to-rent mechanism, Jamie asks who pays, and Rufus answers from the source. It has no imagined setting. Lines 80-81 are awkward navigation.",
     "remaining_issues": [
-      "Listener question at line 157 is generic and mechanical.",
-      "Segment 2 ends with stacked recaps.",
-      "Double sponsor reads in segment 3 are repetitive.",
-      "The Rufus feature has no Picture/Imagine framing; a desk discussion does not require one."
+      "Story 3 has no real tension or dissenting position; it is mostly agreement.",
+      "Stray 'Back to the wider story' line interrupts the desk exchange.",
+      "Segment 5 repeats verdicts and includes a leather-jacket callback that wasn't reinforced.",
+      "Story 3 is a thin source that is partly promotional; story variety is limited.",
+      "Closing has a redundant sponsor note before the credit."
     ]
   },
   "remaining_production_language": [],
@@ -56,132 +56,133 @@
     "blocking": false,
     "listened": false,
     "quality_score": null,
-    "input_sha256": "e4d1a8d29b835747e954e19782a27e60a2e915c00a62c81fe8e53e24a2001f5c",
-    "output_sha256": "d626a0e6b4020ad34a889c617606b6f41fce2b245ec8704647240afda39a425f",
+    "input_sha256": "16866c3c56ea18f0381d9d0746fb990312fa4e83addc7f599594e85e4c220025",
+    "output_sha256": "d8549c2cbb0e1c0649c958e6c38741a82badefeed1ed2bf3157fe9b5fa150526",
     "areas": {
       "opening": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "ALEX: The CIA has set up a secretive unit to brief OpenAI, Anthropic, Google, Meta and SpaceX on classified intelligence, officials say. Before, it was ad hoc. Now it's formal.",
-          "JAMIE: So somebody, somewhere, ordered new letterhead.",
-          "RUFUS: The briefings reportedly concern foreign rivals, China especially. Rather a lot to unpack.",
-          "ALEX: I'm Alex, with Jamie and Rufus, and this is The AI Edge. Today: a spy agency, a brake pedal, and a very editable photo."
+          "ALEX: Nvidia says it will stop selling some of its newest AI systems outright to certain foreign cloud providers. It will keep ownership of them instead, for their entire useful life.",
+          "JAMIE: So the customer is basically renting a data center's worth of hardware from the company that built it?",
+          "RUFUS: Which is either airtight control or a very elaborate lease. Let's find out which."
         ],
-        "observation": "The opening states the CIA unit and gives a playful hook, and the teaser promises a spy agency, a brake pedal and an editable photo. The sponsor read follows quickly.",
+        "observation": "The cold open states the ownership change, and Jamie's rental question and Rufus's lease line give a reason to stay.",
         "next_edit": ""
       },
       "cast_identity": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
-          "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered.",
-          "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
-          "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
-          "RUFUS: I'll admit to a bit of delight. The workplace angle is rather appealing. Slides and Docs mean the slightly shoddy diagram in a quarterly presentation can be improved without leaving the document."
+          "JAMIE: And I think that's a bigger deal than it sounds. Owning the hardware is a different kind of lever from a promise on a compliance form.",
+          "RUFUS: Sounds like it. Who verifies it?",
+          "RUFUS: A reason isn't a key. The operator in another country still has the power cord, the door and the staff. Nvidia is asking to be trusted from a long way away.",
+          "RUFUS: Because it's the part I find most interesting. Nvidia is moving from selling a product to supplying a controlled service. I'm calling that a hardware-as-a-service shift, though that's my gloss, not their term. Ownership for the whole useful life means a different relationship with every customer.",
+          "JAMIE: And a harder one for smaller providers, no? If you're a regional cloud company, you wanted chips you could own and schedule on your own terms."
         ],
-        "observation": "Jamie champions useful possibilities, Rufus follows incentives, and Alex catches leaps. Rufus is also allowed to be delighted by slides.",
-        "next_edit": ""
+        "observation": "Jamie champions the mechanism, Rufus asks who verifies and where incentives sit, and Alex asks for the concrete picture.",
+        "next_edit": "Give Alex more independent challenge in story 3."
       },
       "responsive_exchange": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered.",
-          "RUFUS: What does the CIA get out of it?",
-          "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
-          "RUFUS: Fair catch. I'm saying it's the question, not the finding. If it turns out the traffic is entirely one-way, I'll happily retire the question."
+          "RUFUS: A fair mechanism. But ownership of a box doesn't give you the building—",
+          "JAMIE: It gives you a reason to be let into the building.",
+          "RUFUS: A reason isn't a key. The operator in another country still has the power cord, the door and the staff. Nvidia is asking to be trusted from a long way away.",
+          "ALEX: Wait, I want to check my own picture. When you say ownership, are we imagining Jensen personally walking round with a clipboard?",
+          "JAMIE: Alex, he does have a very good leather jacket for it.",
+          "ALEX: I'm serious! What does \"granular visibility into location and usage\" actually look like? I've got nothing.",
+          "RUFUS: And that's the honest answer. Business Insider says the aim is visibility. It also says implementation is ongoing and that effectiveness depends on execution. What we don't have is a description of the inspection or disclosure process."
         ],
-        "observation": "Rufus's incentive question gets Alex's challenge about the leap, then a concession that it's a question and not a finding. The follow-up is specific.",
+        "observation": "Rufus's building objection gets Jamie's 'reason to be let in', then his 'a reason isn't a key'. Alex then asks what visibility looks like, and Rufus answers from the source.",
         "next_edit": ""
       },
       "scene_variety": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
-          "JAMIE: That's the part that gets me. Restrict it for a week, I get it. Restrict it with no end date and I start wondering who's waiting on what. People build things on these tools.",
-          "JAMIE: Yes, and here's the idea. Imagine a stack of transparent sheets. Your background's on one, the text on another, the person on a third. You move one without wrecking the rest. Before, with AI-generated images, it was often one flat picture, and changing a detail meant starting again."
+          "ALEX: Let's start with the testimony. Business Insider reports that Jensen Huang appeared yesterday, December 10, before the House Intelligence Committee. It was a classified hearing, about three hours long. The headline is a new model for certain regional cloud providers. Nvidia will no longer sell them chips directly. It supplies complete —",
+          "ALEX: Our second story is about who pays for the buildings. Reuters reports that Nscale, a neocloud company backed by Nvidia, has started a managed ramp-down of construction at its Monarch Compute Campus in West Virginia. It's planned at eight gigawatts. The campus is tied to a roughly $45 billion compute agreement with Anthropic.",
+          "ALEX: Our third story is quieter, but it's the one most people at a desk might actually run into. Microsoft published a batch of posts on December 10 about AI agents and research. There's an Inside Track entry about Agent 365, which covers governing and managing AI agents at Microsoft itself."
         ],
-        "observation": "Segment 2 is an oversight debate, segment 3 is a cost and precaution discussion, and segment 4 is a lighter practical walkthrough. Segments 2 and 3 end similarly on 'watch for X'.",
-        "next_edit": "Vary the endings of segments 2 and 3."
+        "observation": "Stories differ in subject: control, financing and governance. Stories 1 and 2 both end with a watch list, and story 3 has a lower emotional arc.",
+        "next_edit": "Give story 3 a real disagreement."
       },
       "comic_payoff": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "JAMIE: So somebody, somewhere, ordered new letterhead.",
-          "RUFUS: I don't know. The reporting I have doesn't say, and I'd rather admit that than invent a theory. Though I notice it's a rocket company on an AI guest list, and I'd like to have been in the room.",
-          "JAMIE: You'd have flown in specifically to ruin the mood.",
-          "RUFUS: Cupcake continuity. A serious concern.",
-          "JAMIE: It's a serious concern, Rufus.",
-          "ALEX: Actual humans exist.",
-          "JAMIE: They do, and some of them are in your photos, and sometimes they'd prefer to stay there."
+          "ALEX: Wait, I want to check my own picture. When you say ownership, are we imagining Jensen personally walking round with a clipboard?",
+          "JAMIE: Alex, he does have a very good leather jacket for it.",
+          "RUFUS: A cloud company that builds capacity, often with a great deal of borrowed money, before it's earning from it. Sorry, I'm told the proper term isn't \"burning cash with a nice logo.\"",
+          "JAMIE: Is it not?",
+          "RUFUS: I'm reliably informed it's a different spreadsheet.",
+          "JAMIE: So the $45 billion contract is a promise written on a construction site that just stopped work?",
+          "RUFUS: Paused, Jamie. Temporarily. I do admire the drama."
         ],
-        "observation": "The letterhead, cupcake continuity and elbow jokes arise from the claims and get specific replies without explanation.",
+        "observation": "The jacket quip and the neocloud mock-translation draw specific replies. Rufus's 'Paused, Jamie' lands without explanation.",
         "next_edit": ""
       },
       "discovery": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
-          "RUFUS: It adds a pattern. First a pause on training frontier models, then restricted access a little over a week later. Two moves in the same direction. Whether they're one policy or two decisions, nobody's said.",
-          "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy.",
-          "JAMIE: Yes, and here's the idea. Imagine a stack of transparent sheets. Your background's on one, the text on another, the person on a third. You move one without wrecking the rest. Before, with AI-generated images, it was often one flat picture, and changing a detail meant starting again."
+          "JAMIE: Here's the difference. Once you sell a chip, you're a stranger to it. You can't demand to see where it is, because it's not yours. If you keep ownership, access is part of the deal. A system that vanishes is also Nvidia's own missing asset. That's my reading, to be clear —",
+          "RUFUS: Right, I'll concede that one, and concretely. Selling individual chips is a loophole, and this closes a real part of it. Under a sale, Nvidia's leverage ended at the invoice. Under ownership, it has a contractual reason to ask questions and it bears the loss. That's a genuine structural improvement, if it's enforced.",
+          "RUFUS: Described as temporary, yes. Which is what everyone says right before it gets more complicated. And think of it like building a block of flats. The tenants pay rent when the building exists, not before. So a delay in building delays the revenue that justifies the borrowing that pays for the building.",
+          "RUFUS: Gladly. A neocloud borrows heavily to build, then collects rent once the capacity is switched on. The pitch to lenders, as I read it, is that a big contract makes the debt easier to justify. That's my analysis, not something Reuters states. But Reuters does say the contract depends on milestones. So if construction stalls —"
         ],
-        "observation": "The choice-versus-norm distinction, sequence-versus-strategy and the layers-as-transparent-sheets analogy advance understanding.",
+        "observation": "The explanations of why ownership changes leverage and how rent follows construction advance understanding, with labels on interpretation.",
         "next_edit": ""
       },
       "rufus_feature": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
           "ALEX: Rufus, take us to the global desk.",
-          "RUFUS: Thank you. And I should say plainly: there are no market prices or dated moves in this story, so I won't pretend otherwise. What I can talk about is the mechanism, and it's interesting.",
-          "RUFUS: A company that restricts its own newest models is choosing not to sell, or not to use, something it built. That's the cost the lab absorbs. And the reporting says the restrictions cover both the commercial API and the internal experimental models. So it's the product line and the research line at once.",
-          "JAMIE: So they're charging themselves?",
-          "RUFUS: Forgoing, rather. Whether it actually costs them depends on whether competitors ship similar things in the meantime, and that I can't tell you. There's no evidence in what we have either way. It's just where I'd look.",
-          "JAMIE: Ooh, so the interesting question is whether anyone else does the same.",
-          "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first."
+          "RUFUS: Gladly. A neocloud borrows heavily to build, then collects rent once the capacity is switched on. The pitch to lenders, as I read it, is that a big contract makes the debt easier to justify. That's my analysis, not something Reuters states. But Reuters does say the contract depends on milestones. So if construction stalls —",
+          "RUFUS: the thing that supports the borrowing is the thing under strain.",
+          "JAMIE: And who pays when that happens?",
+          "RUFUS: First, whoever is lending or investing. I can't tell you who from this reporting, and I won't pretend to. What the story does say is that Nvidia has faced internal financial reporting delays and is scrutinizing the viability of its neocloud partners. The backer is checking its own backed companies.",
+          "JAMIE: So for a normal person, why does that matter?",
+          "RUFUS: Because AI capacity isn't magic. It's concrete, power and debt, and somebody has to put up the cash before anyone gets the benefit."
         ],
-        "observation": "A desk exchange without market data, honest about that, with a mechanism and responses from Jamie and Alex before the return.",
-        "next_edit": ""
+        "observation": "A substantive desk exchange: handoff, debt mechanism, Jamie's who-pays question and Rufus's source-bound answer. It has no imagined scene.",
+        "next_edit": "Remove the stray line 80 navigation."
       },
       "listener_value": {
-        "status": "changed_by_repair_needs_review",
+        "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "JAMIE: Don't hang a launch date on a model you don't have yet.",
-          "RUFUS: Hear, hear. The analysis in the notes says slower, more vetted release cycles may be coming. May. But planning as if the new model is a maybe seems sensible.",
-          "JAMIE: Pick one chore you already do. A flyer, a slide, a photo you've been meaning to fix. Do it the old way, then try it with Nano Banana 3. See if it saves you real time."
+          "ALEX: Then that's the thing to watch. Do regional providers accept being operators of someone else's hardware, and does anyone outside Nvidia ever get to confirm where the systems are?",
+          "ALEX: Let me bring it home. What does a listener actually watch? Does Nscale resume in the first quarter of 2027, as it says? Does the funding actually close? And does the Anthropic contract stay on its milestones?",
+          "RUFUS: Add one more, if I may. Whether other neocloud projects report similar funding troubles. One crack isn't a pattern, but it's worth watching the rest of the wall.",
+          "JAMIE: Ask three things of any agent tool, hypothetically. What can it touch? Who owns it? How do you switch it off? If a post can't answer those, it's marketing."
         ],
-        "observation": "Each story ends with a practical takeaway: watch the oversight, plan for a maybe on new models, test one chore.",
+        "observation": "Each story ends with specific things to watch, and the three-question agent test is practical.",
         "next_edit": ""
       },
       "portable_exchanges": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered.",
-          "RUFUS: What does the CIA get out of it?",
-          "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
-          "RUFUS: Fair catch. I'm saying it's the question, not the finding. If it turns out the traffic is entirely one-way, I'll happily retire the question.",
-          "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
-          "ALEX: And the Dec 1 training pause?",
-          "RUFUS: It adds a pattern. First a pause on training frontier models, then restricted access a little over a week later. Two moves in the same direction. Whether they're one policy or two decisions, nobody's said.",
-          "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
-          "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy."
+          "JAMIE: Then let me land the strongest piece. The old gap was the loose GPU. Sell a chip to a regional provider and it can be resold, rerouted, relabelled. A whole integrated system that Nvidia still owns is harder to treat as a commodity. Not impossible —",
+          "JAMIE: but the incentive to quietly move it falls on the person who has to explain the loss.",
+          "RUFUS: Right, I'll concede that one, and concretely. Selling individual chips is a loophole, and this closes a real part of it. Under a sale, Nvidia's leverage ended at the invoice. Under ownership, it has a contractual reason to ask questions and it bears the loss. That's a genuine structural improvement, if it's enforced.",
+          "JAMIE: Ask three things of any agent tool, hypothetically. What can it touch? Who owns it? How do you switch it off? If a post can't answer those, it's marketing.",
+          "RUFUS: A decent test. And if Microsoft's governance patterns do appear in its products or deployment guidance, that would matter, because Microsoft shapes a lot of enterprise defaults. But that's something to watch, not something announced."
         ],
-        "observation": "The return-flow question exchange and the pattern-versus-sequence exchange both stand alone with their qualifiers intact.",
+        "observation": "Jamie's loose-GPU argument and Rufus's concession stand alone with qualifications. The agent-test exchange also works.",
         "next_edit": ""
       },
       "closing_payoff": {
         "status": "input_evidence_retained_needs_editorial_review",
         "retained_lines": [
-          "ALEX: So, the question we started with. Why is the CIA sharing secrets with AI companies? What we know, according to officials in the Washington Post, is that the stated aim is to help these companies understand risks from foreign competitors, particularly China. What we don't know is what's actually in the briefings —",
-          "ALEX: whether anything flows the other way, or why a rocket company is on the list.",
-          "RUFUS: And the list itself comes from officials, not a published roster. So the honest answer is: here's the purpose as stated, and the substance is classified.",
-          "ALEX: Today’s question for you: CIA is sharing secret economic intelligence with top AI companies, officials say: what actually changes, who benefits, and what remains uncertain?",
+          "ALEX: So, the question at the top. Why is Nvidia taking back control of its foreign AI hardware?",
+          "JAMIE: Because, according to Business Insider, it wants to stop chips being diverted to China, and it wants real visibility into where its systems are and how they're used. After reports of its technology surfacing in restricted markets, selling and hoping wasn't enough.",
+          "RUFUS: Whether it works is unproven. Ownership gives Nvidia a stronger claim and a stronger incentive. It doesn't, by itself, prove anyone is checking. And the hearing was classified.",
+          "ALEX: Today’s question for you: If an AI could automate your most repetitive browser task, would you trust it to do it without your constant supervision?",
+          "RUFUS: A quick final note: today’s episode was brought to you by The Ledger—decision-grade AI signal for people who cannot afford to be late.",
+          "ALEX: What changed. Who wins. What you do next. That’s The AI Edge.",
           "ALEX: Follow The AI Edge now. Join us next episode for what changes next."
         ],
-        "observation": "The ending answers the CIA question, but the listener question is generic. A single follow invitation is present.",
-        "next_edit": "Use the concrete listener question."
+        "observation": "The ending answers the opening question and gives one listener question and a follow invitation. The extra sponsor note repeats the credit.",
+        "next_edit": "Trim line 134 if the credit is already covered."
       }
     }
   },
-  "output_sha256": "d626a0e6b4020ad34a889c617606b6f41fce2b245ec8704647240afda39a425f",
+  "output_sha256": "d8549c2cbb0e1c0649c958e6c38741a82badefeed1ed2bf3157fe9b5fa150526",
   "status": "repairs_applied_need_audio_review"
 }

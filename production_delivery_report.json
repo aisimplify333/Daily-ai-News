@@ -4,25 +4,25 @@
   "cost": "zero-model-calls",
   "feed": "feed.xml",
   "newest_episode": {
-    "title": "CIA is sharing secret economic intelligence with top AI companies, officials say",
-    "description_chars": 1639,
-    "guid": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-09.mp3",
-    "pub_date": "Wed, 09 Dec 2026 12:00:00 -0000",
-    "enclosure_url": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-09.mp3"
+    "title": "Why Nvidia Is Taking Back Control of Its Foreign AI Hardware",
+    "description_chars": 1565,
+    "guid": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-11.mp3",
+    "pub_date": "Fri, 11 Dec 2026 12:00:00 -0000",
+    "enclosure_url": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-11.mp3"
   },
-  "audio_path": "episode_audio/podcast_2026-12-09.mp3",
-  "duration_minutes": 20.624,
+  "audio_path": "episode_audio/podcast_2026-12-11.mp3",
+  "duration_minutes": 16.805,
   "cost_metrics": {
-    "tts_characters_total": 19374,
+    "tts_characters_total": 15826,
     "tts_characters_by_speaker": {
-      "ALEX": 5406,
-      "JAMIE": 7753,
-      "RUFUS": 6215
+      "ALEX": 5013,
+      "JAMIE": 4799,
+      "RUFUS": 6014
     },
     "grok_estimated_cost_usd": 0.0,
     "grok_cache_hits": 0,
     "fallback_count": 0,
-    "provider_calls": 163
+    "provider_calls": 114
   },
   "checks": {
     "stop_scroll_title": "passed",
@@ -30,19 +30,17 @@
     "subscriber_cta": "passed",
     "show_follow_cta": "passed",
     "transcript_and_chapters": "passed",
-    "listener_poll_payload": "warning",
+    "listener_poll_payload": "passed",
     "rss_metadata": "passed",
     "duplicate_protection": "passed",
-    "audio_window": "passed"
+    "audio_window": "advisory"
   },
   "failures": [],
   "warnings": [
     {
-      "reason": "listener_poll_question_invalid",
-      "length": 146
-    },
-    {
-      "reason": "shareable_exchange_not_confirmed"
+      "reason": "duration_outside_publish_window",
+      "found": 16.805,
+      "expected": "19-33"
     }
   ],
   "recovery": "Completed audio is preserved. Repair packaging and rerun this gate; do not regenerate TTS."

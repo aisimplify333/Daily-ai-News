@@ -1,80 +1,141 @@
 {
   "scene_context": {
-    "date": "2026-12-09",
+    "date": "2026-12-11",
     "scenes": [
       {
-        "source_index": 1,
-        "source_url": "https://www.washingtonpost.com/technology/2026/12/09/cia-ai-companies-china-intel/",
-        "new_development": "CIA is sharing secret economic intelligence with top AI companies, officials say",
-        "receipt": [
-          "The CIA created a specialized unit to brief major AI companies on national security intelligence.",
-          "Participating companies include OpenAI, Anthropic, Google, Meta, and SpaceX."
+        "story_index": 1,
+        "source_url": "https://www.businessinsider.com/jensen-huang-congress-testimony-nvidia-chip-diversion-china-2026-12",
+        "new_development": "Nvidia will retain ownership of integrated AI systems supplied to foreign cloud providers for their entire useful life.",
+        "why_today": "Jensen Huang testified to the House Intelligence Committee on December 10 regarding this strategic shift.",
+        "question": "Can Nvidia effectively track and control hardware it no longer sells outright?",
+        "competing_readings": [
+          "A necessary step to prevent unauthorized technology diversion.",
+          "An overreach that could alienate regional cloud partners and stifle scalability."
         ],
-        "unknown": [
-          "The program involves classified information, meaning the full scope of shared intelligence remains opaque.",
-          "The list of participating companies is based on reports from officials, not an official government list."
-        ]
+        "receipt": "The policy applies to newer chip generations, including the Vera Rubin architecture.",
+        "unknown": "The operational effectiveness of physical inspections and customer disclosure requirements.",
+        "listener_payoff": "Investors and cloud customers should watch if this 'operator-only' model becomes a standard hurdle for international AI expansion.",
+        "exchange_premise": "Alex asks if this is a security masterstroke or a logistical nightmare; Rufus explains the financial leverage.",
+        "cast_direction": {
+          "alex": "Wants to know if this actually stops the chips or just creates more paperwork.",
+          "jamie": "Focuses on the friction this creates for smaller cloud providers.",
+          "rufus": "Interested in the shift from a product-sales business to a hardware-as-a-service control model."
+        },
+        "relationship_beat": "Jamie teases Alex for thinking 'ownership' means Jensen Huang is personally checking serial numbers.",
+        "scene_movement": "Starts with the news of the testimony, moves to the feasibility of tracking hardware, ends with the geopolitical implications.",
+        "follow_up": "Will regional cloud providers accept these terms, or will they seek alternatives?",
+        "position_test": "Evidence of widespread non-compliance by cloud partners would challenge the viability of this model.",
+        "discovery_basis": "Documented testimony from the House Intelligence Committee hearing.",
+        "scene_shape": "Unpack a surprising mechanism of control.",
+        "sustained_exchange": {
+          "trigger": "Nvidia retaining ownership for the 'entire useful life' of the hardware.",
+          "challenge": "How do you physically inspect thousands of chips in a foreign data center?",
+          "answer": "The model shifts from selling a product to supplying an integrated, monitored system.",
+          "complication": "If the cloud provider doesn't own the hardware, do they have the same incentive to maintain it?",
+          "landing": "It’s a massive shift in the power dynamic between chip supplier and cloud operator."
+        },
+        "turning_point": "The explicit mention of the Vera Rubin architecture as the target for this new policy.",
+        "pace_contrast": "Fast-paced banter about the logistics, followed by a quiet, serious reflection on the geopolitical stakes.",
+        "portable_exchange": "Alex: 'So Nvidia is basically becoming a landlord for its own chips?' Rufus: 'A landlord who keeps the spare key and the right to evict your entire data center if you misbehave.'",
+        "ending_answer": "It is a high-stakes attempt to regain control; watch for pushback from international cloud partners.",
+        "discovery": "The transition to a permanent-ownership model for high-end AI infrastructure."
       },
       {
-        "source_index": 2,
-        "source_url": "https://www.bbc.com/news/technology-67451234",
-        "new_development": "Anthropic restricts new AI models over hacking fears",
-        "receipt": [
-          "Anthropic restricted access to new AI models starting December 9, 2026.",
-          "The move is driven by findings from internal and external security audits."
+        "story_index": 2,
+        "source_url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+        "new_development": "Nscale has paused construction on its 8-gigawatt Monarch Compute Campus due to financing difficulties.",
+        "why_today": "This is the first major, concrete construction halt of a flagship AI data center project.",
+        "question": "Is the massive buildout of AI data centers hitting a financial ceiling?",
+        "competing_readings": [
+          "A temporary liquidity hiccup in a booming sector.",
+          "A warning sign that the 'neocloud' business model is fundamentally unsustainable."
         ],
-        "unknown": [
-          "The specific technical mechanisms used to restrict access were not disclosed.",
-          "The duration of these restrictions is not defined."
-        ]
+        "receipt": "Nscale reported a net loss of $1.02 billion for the first half of 2026.",
+        "unknown": "Whether other neocloud projects will face similar funding crunches.",
+        "listener_payoff": "Monitor other large-scale data center projects for similar liquidity warnings.",
+        "exchange_premise": "Rufus explains the 'neocloud' debt cycle; Jamie questions the impact on Anthropic's compute needs.",
+        "cast_direction": {
+          "alex": "Wants to know what happens to the $45 billion Anthropic contract.",
+          "jamie": "Skeptical of the 'build now, pay later' model.",
+          "rufus": "Excited by the market correction aspect."
+        },
+        "relationship_beat": "Rufus gently mocks the term 'neocloud' as a fancy word for 'burning cash'.",
+        "scene_movement": "Starts with the construction halt, moves to the financial model, ends with the impact on AI training schedules.",
+        "follow_up": "Will Nscale resume in Q1 2027 as promised?",
+        "position_test": "A successful IPO or new funding round would change the narrative.",
+        "discovery_basis": "Reported net loss and construction pause.",
+        "scene_shape": "Test a tempting claim about the sustainability of the AI buildout.",
+        "sustained_exchange": {
+          "trigger": "The $45 billion compute agreement with Anthropic.",
+          "challenge": "If the campus isn't built, does the compute capacity exist?",
+          "answer": "No, which creates a secondary delay for model training.",
+          "complication": "Is this a one-off or a systemic issue for neocloud providers?",
+          "landing": "It’s a reality check for the capital-intensive AI infrastructure boom."
+        },
+        "turning_point": "The report of a $1.02 billion net loss for the first half of 2026.",
+        "pace_contrast": "Sharp, analytical discussion of the financials, followed by a moment of concern for the project's timeline.",
+        "portable_exchange": "Jamie: 'So the $45 billion contract is basically a promise written on a construction site that just closed?' Rufus: 'Precisely, and the ink is looking a bit wet.'",
+        "ending_answer": "The buildout is hitting a financial wall; watch for liquidity issues across the sector.",
+        "discovery": "The first major crack in the neocloud financing model."
       },
       {
-        "source_index": 3,
-        "source_url": "https://blog.google/feed/",
-        "new_development": "Google rolls out Nano Banana 3 in Search and Pics",
-        "receipt": [
-          "Google’s feed shows the Nano Banana 3 rollout on December 8, 2026.",
-          "Google says Nano Banana 3 is rolling out globally in Google Search."
+        "story_index": 3,
+        "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+        "new_development": "Google added reference files, chat-based creation, and automatic task execution to Gemini in Chrome.",
+        "why_today": "It is a tangible product update that changes how users interact with browser-based AI.",
+        "question": "Can Gemini in Chrome now handle repetitive browser tasks more effectively?",
+        "competing_readings": [
+          "A major productivity boost for knowledge workers.",
+          "A potential security risk if automated skills are misused."
         ],
-        "unknown": [
-          "Availability is plan-gated and language-limited in some surfaces.",
-          "The source is a Google blog feed snippet, so exact pricing and all regional exclusions are not visible here."
-        ]
+        "receipt": "Skills are scanned by VirusTotal before being saved.",
+        "unknown": "The actual accuracy and reliability of the 'automatic task execution'.",
+        "listener_payoff": "Test if these skills actually save time on your daily web-based research.",
+        "exchange_premise": "Jamie is excited about the productivity potential; Alex is wary of the 'automatic' part.",
+        "cast_direction": {
+          "alex": "Wants to know what happens if the AI makes a mistake while 'automatically' executing a task.",
+          "jamie": "Delighted by the idea of automating boring browser tasks.",
+          "rufus": "Interested in the security aspect of 'skills' being shared or saved."
+        },
+        "relationship_beat": "Alex teases Jamie about her dream of having an AI do her entire job.",
+        "scene_movement": "Starts with the new features, moves to the practical application, ends with the security implications.",
+        "follow_up": "How do these skills perform in complex, multi-step workflows?",
+        "position_test": "User reports of Gemini making costly errors would change the tone.",
+        "discovery_basis": "Documented product update from Google.",
+        "scene_shape": "Work through an explicitly hypothetical decision about automating a task.",
+        "sustained_exchange": {
+          "trigger": "Gemini automatically applying a saved skill.",
+          "challenge": "What if it applies the wrong skill to the wrong page?",
+          "answer": "Google says sensitive actions still require confirmation.",
+          "complication": "Is 'confirmation' enough to prevent a user from blindly clicking 'yes'?",
+          "landing": "It’s a step toward agentic browsing, but with significant human-in-the-loop requirements."
+        },
+        "turning_point": "The inclusion of VirusTotal scanning for saved skills.",
+        "pace_contrast": "Enthusiastic exploration of the features, followed by a more grounded discussion on security.",
+        "portable_exchange": "Jamie: 'I can finally automate my product comparison research!' Alex: 'Just make sure you don't accidentally buy ten thousand units of something because the AI got over-enthusiastic.'",
+        "ending_answer": "The tools are here; test them on low-stakes tasks first.",
+        "discovery": "The shift toward browser-based AI agents that can execute tasks."
       }
     ],
     "rufus_global_markets_desk": {
-      "market_or_region": "the market most directly affected by today's sourced events",
-      "companies_or_assets": [],
-      "capital_policy_or_infrastructure_move": "the sourced financial, policy, chip, power, or data-center consequence",
-      "dated_market_receipts": []
+      "market_or_region": "Wall Street/New York",
+      "source_url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+      "why_this_location_today": "The financial viability of massive data center projects is a primary concern for the tech-heavy Nasdaq.",
+      "beat": "financing",
+      "companies_or_assets": [
+        "Nasdaq",
+        "Nvidia",
+        "Anthropic",
+        "Nscale"
+      ],
+      "capital_policy_or_infrastructure_move": "The pause in construction at the Monarch Compute Campus due to financing difficulties.",
+      "dated_market_receipts": [
+        "December 10, 2026",
+        "$45 billion contract",
+        "$1.02 billion net loss"
+      ]
     },
     "recent_patterns": [
-      {
-        "date": "2026-11-30",
-        "title": "AWS Adds Governed AI Agents to WorkSpaces: What IT Admins Should Watch",
-        "lead_actor": "Amazon",
-        "argument_family": "other",
-        "central_fight": "Whether the rapid integration of AI agents into critical infrastructure is a manageable evolution or a surrender of human control.",
-        "positions": {
-          "alex": "Believes we are in a 'growing pains' phase where we must build the tools to manage the agents we've already unleashed.",
-          "jamie": "Argues that until systems are legible to the people they affect, these 'agentic' launches are just new ways to hide risk.",
-          "rufus": "Observes that the market is currently paying for the 'infrastructure of control' because it's the only way to keep the AI boom going without a catastrophic failure."
-        },
-        "planned_rufus_dispatch": {
-          "market_or_region": "London",
-          "source_url": "https://www.ft.com/content/c1262888-d835-446a-a1f1-3947c4b7633d",
-          "why_this_location_today": "The NHS project is a major public-sector AI initiative in London.",
-          "beat": "infrastructure",
-          "companies_or_assets": [
-            "NHS",
-            "Reflection"
-          ],
-          "capital_policy_or_infrastructure_move": "The use of AI to optimize clinical trial recruitment, potentially lowering R&D costs for pharmaceutical firms.",
-          "dated_market_receipts": [
-            "November 29, 2026"
-          ]
-        }
-      },
       {
         "date": "2026-12-01",
         "title": "Anthropic delays training of its next frontier model by at least six weeks over safety concerns",
@@ -201,1537 +262,1114 @@
           "capital_policy_or_infrastructure_move": "the sourced financial, policy, chip, power, or data-center consequence",
           "dated_market_receipts": []
         }
+      },
+      {
+        "date": "2026-12-09",
+        "title": "CIA is sharing secret economic intelligence with top AI companies, officials say",
+        "lead_actor": "SEC",
+        "argument_family": "other",
+        "central_fight": "CIA is sharing secret economic intelligence with top AI companies, officials say: what actually changes, who benefits, and what remains uncertain?",
+        "positions": {
+          "alex": "Asks what changed and what the evidence means for the listener.",
+          "jamie": "Tests the strongest claim against concrete human benefits and costs.",
+          "rufus": "Examines incentives and uncertainty; never assumes the outcome is known."
+        },
+        "planned_rufus_dispatch": {
+          "market_or_region": "the market most directly affected by today's sourced events",
+          "companies_or_assets": [],
+          "capital_policy_or_infrastructure_move": "the sourced financial, policy, chip, power, or data-center consequence",
+          "dated_market_receipts": []
+        }
       }
     ]
   },
-  "script_sha256": "ec4e81b2faca0135393b7b64dcd6f69c20961ef2286acbf3bc850fe9ed18e612",
+  "script_sha256": "f9e72710565cffd4683a5192f85508861724e89668da8833542673c22e1a3733",
   "basis": "requested performance, not listening",
   "listened": false,
   "directions": [
     {
       "id": 0,
       "speaker": "ALEX",
-      "text": "The CIA has set up a secretive unit to brief OpenAI, Anthropic, Google, Meta and SpaceX on classified intelligence, officials say. Before, it was ad hoc. Now it's formal.",
+      "text": "Nvidia says it will stop selling some of its newest AI systems outright to certain foreign cloud providers. It will keep ownership of them instead, for their entire useful life.",
       "mood": "explainer",
-      "reason": "Cold-open headline stating the plain news with attribution.",
+      "reason": "Cold-open headline setup, clear and informative.",
       "reaction": "none",
       "previous": ""
     },
     {
       "id": 1,
       "speaker": "JAMIE",
-      "text": "So somebody, somewhere, ordered new letterhead.",
-      "mood": "dry_wit",
-      "reason": "Deadpan quip on bureaucracy answering Alex's headline.",
+      "text": "So the customer is basically renting a data center's worth of hardware from the company that built it?",
+      "mood": "curiosity",
+      "reason": "Jamie probes the rental implication of Alex's headline.",
       "reaction": "none",
-      "previous": "ALEX: The CIA has set up a secretive unit to brief OpenAI, Anthropic, Google, Meta and SpaceX on classified intelligence, officials say. Before, it was ad hoc. Now it's formal."
+      "previous": "ALEX: Nvidia says it will stop selling some of its newest AI systems outright to certain foreign cloud providers. It will keep ownership of them instead, for their entire useful life."
     },
     {
       "id": 2,
       "speaker": "RUFUS",
-      "text": "The briefings reportedly concern foreign rivals, China especially. Rather a lot to unpack.",
+      "text": "Which is either airtight control or a very elaborate lease. Let's find out which.",
       "mood": "dry_wit",
-      "reason": "Rufus's understated line on geopolitics after Jamie's joke.",
+      "reason": "Rufus's composed either-or quip answers Jamie's rental framing.",
       "reaction": "none",
-      "previous": "JAMIE: So somebody, somewhere, ordered new letterhead."
+      "previous": "JAMIE: So the customer is basically renting a data center's worth of hardware from the company that built it?"
     },
     {
       "id": 3,
       "speaker": "ALEX",
       "text": "Welcome to The AI Edge.",
       "mood": "neutral",
-      "reason": "Brief show welcome.",
+      "reason": "Established show greeting.",
       "reaction": "none",
-      "previous": "RUFUS: The briefings reportedly concern foreign rivals, China especially. Rather a lot to unpack."
+      "previous": "RUFUS: Which is either airtight control or a very elaborate lease. Let's find out which."
     },
     {
       "id": 4,
       "speaker": "ALEX",
-      "text": "I'm Alex, with Jamie and Rufus, and this is The AI Edge. Today: a spy agency, a brake pedal, and a very editable photo.",
-      "mood": "warmth",
-      "reason": "Friendly standard intro previewing the day's stories.",
+      "text": "I'm Alex, here with Jamie and Rufus, and this is The AI Edge. Today we're asking who owns the hardware, who pays to build the buildings, and who governs the software agents.",
+      "mood": "neutral",
+      "reason": "Standard show introduction and topic preview.",
       "reaction": "none",
       "previous": "ALEX: Welcome to The AI Edge."
     },
     {
       "id": 5,
-      "speaker": "ALEX",
-      "text": "Today’s episode is brought to you by The Ledger. What changed in AI, and what does it mean for your next decision?",
-      "mood": "neutral",
-      "reason": "Sponsor read, kept neutral.",
+      "speaker": "JAMIE",
+      "text": "Three stories, three different kinds of trust.",
+      "mood": "warmth",
+      "reason": "Jamie's brief friendly framing of the trio's stories.",
       "reaction": "none",
-      "previous": "ALEX: I'm Alex, with Jamie and Rufus, and this is The AI Edge. Today: a spy agency, a brake pedal, and a very editable photo."
+      "previous": "ALEX: I'm Alex, here with Jamie and Rufus, and this is The AI Edge. Today we're asking who owns the hardware, who pays to build the buildings, and who governs the software agents."
     },
     {
       "id": 6,
       "speaker": "ALEX",
-      "text": "The Ledger turns the noise into five focused briefings. Subscribe at T-H-E-L-E-D-G-R dot I-O. That’s LEDGR, with no E between G and R. Find the link in our show notes.",
+      "text": "Decision-grade AI signal for operators, builders, and buyers.",
       "mood": "neutral",
-      "reason": "Sponsor copy continues, clean and neutral.",
+      "reason": "Tagline delivery.",
       "reaction": "none",
-      "previous": "ALEX: Today’s episode is brought to you by The Ledger. What changed in AI, and what does it mean for your next decision?"
+      "previous": "JAMIE: Three stories, three different kinds of trust."
     },
     {
       "id": 7,
       "speaker": "ALEX",
-      "text": "Okay, let's start with the plain version. The Washington Post reports, citing officials, that the CIA has created a specialized unit whose job is to brief the big American AI companies on national security intelligence. Economic intelligence too. The stated aim is to help those companies understand the risks from foreign competitors, particularly China —",
-      "mood": "explainer",
-      "reason": "Alex lays out the sourced facts plainly.",
+      "text": "Today’s episode is brought to you by The Ledger. What changed in AI, and what does it mean for your next decision?",
+      "mood": "neutral",
+      "reason": "Sponsor read stays neutral.",
       "reaction": "none",
-      "previous": "ALEX: The Ledger turns the noise into five focused briefings. Subscribe at T-H-E-L-E-D-G-R dot I-O. That’s LEDGR, with no E between G and R. Find the link in our show notes."
+      "previous": "ALEX: Decision-grade AI signal for operators, builders, and buyers."
     },
     {
       "id": 8,
       "speaker": "ALEX",
-      "text": "in the race for advanced AI.",
-      "mood": "explainer",
-      "reason": "Completes the sentence from the previous turn.",
+      "text": "The Ledger turns the noise into five focused briefings. Subscribe at T-H-E-L-E-D-G-R dot I-O. That’s LEDGR, with no E between G and R. Find the link in our show notes.",
+      "mood": "neutral",
+      "reason": "Sponsor copy, neutral delivery.",
       "reaction": "none",
-      "previous": "ALEX: Okay, let's start with the plain version. The Washington Post reports, citing officials, that the CIA has created a specialized unit whose job is to brief the big American AI companies on national security intelligence. Economic intelligence too. The stated aim is to help those companies understand the risks from foreign competitors, particularly China —"
+      "previous": "ALEX: Today’s episode is brought to you by The Ledger. What changed in AI, and what does it mean for your next decision?"
     },
     {
       "id": 9,
-      "speaker": "JAMIE",
-      "text": "And the word that matters there is \"formalizes.\" Apparently this kind of conversation already happened, informally. Now there's a dedicated unit.",
-      "mood": "curiosity",
-      "reason": "Jamie spots the key word and its implication.",
+      "speaker": "ALEX",
+      "text": "Let's start with the testimony. Business Insider reports that Jensen Huang appeared yesterday, December 10, before the House Intelligence Committee. It was a classified hearing, about three hours long. The headline is a new model for certain regional cloud providers. Nvidia will no longer sell them chips directly. It supplies complete —",
+      "mood": "explainer",
+      "reason": "Alex lays out sourced testimony details before the cut-in.",
       "reaction": "none",
-      "previous": "ALEX: in the race for advanced AI."
+      "previous": "ALEX: The Ledger turns the noise into five focused briefings. Subscribe at T-H-E-L-E-D-G-R dot I-O. That’s LEDGR, with no E between G and R. Find the link in our show notes."
     },
     {
       "id": 10,
-      "speaker": "RUFUS",
-      "text": "Which is the actual news. Spies talking to executives isn't new. A standing, cross-company channel with its own staff is a different animal.",
+      "speaker": "ALEX",
+      "text": "integrated systems and retains ownership for the whole useful life. The stated aim is to stop advanced chips being diverted to China. And it applies to newer generations, including Vera Rubin.",
       "mood": "explainer",
-      "reason": "Rufus sharpens why the formal channel is the news.",
+      "reason": "Completes the sentence with the stated aim and scope.",
       "reaction": "none",
-      "previous": "JAMIE: And the word that matters there is \"formalizes.\" Apparently this kind of conversation already happened, informally. Now there's a dedicated unit."
+      "previous": "ALEX: Let's start with the testimony. Business Insider reports that Jensen Huang appeared yesterday, December 10, before the House Intelligence Committee. It was a classified hearing, about three hours long. The headline is a new model for certain regional cloud providers. Nvidia will no longer sell them chips directly. It supplies complete —"
     },
     {
       "id": 11,
-      "speaker": "ALEX",
-      "text": "Who's in it, though? I keep seeing SpaceX on that list, and I'm not sure why.",
-      "mood": "curiosity",
-      "reason": "Alex genuinely puzzled by SpaceX's presence.",
+      "speaker": "JAMIE",
+      "text": "And I think that's a bigger deal than it sounds. Owning the hardware is a different kind of lever from a promise on a compliance form.",
+      "mood": "pushback",
+      "reason": "Jamie asserts her opinion that ownership is a bigger lever.",
       "reaction": "none",
-      "previous": "RUFUS: Which is the actual news. Spies talking to executives isn't new. A standing, cross-company channel with its own staff is a different animal."
+      "previous": "ALEX: integrated systems and retains ownership for the whole useful life. The stated aim is to stop advanced chips being diverted to China. And it applies to newer generations, including Vera Rubin."
     },
     {
       "id": 12,
-      "speaker": "RUFUS",
-      "text": "It's on the list of participants the officials gave. OpenAI, Anthropic, Google, Meta and SpaceX. And I'd be careful. It's a list from officials as reported, not a published government roster.",
-      "mood": "explainer",
-      "reason": "Rufus carefully qualifies the list's sourcing.",
+      "speaker": "ALEX",
+      "text": "Owning the hardware sounds like control—",
+      "mood": "curiosity",
+      "reason": "Alex tentatively tests the control idea before Rufus enters.",
       "reaction": "none",
-      "previous": "ALEX: Who's in it, though? I keep seeing SpaceX on that list, and I'm not sure why."
+      "previous": "JAMIE: And I think that's a bigger deal than it sounds. Owning the hardware is a different kind of lever from a promise on a compliance form."
     },
     {
       "id": 13,
-      "speaker": "ALEX",
-      "text": "So why SpaceX?",
-      "mood": "curiosity",
-      "reason": "Alex presses the unanswered question briefly.",
+      "speaker": "RUFUS",
+      "text": "Sounds like it. Who verifies it?",
+      "mood": "interruption",
+      "reason": "Rufus cuts in with a concise verification challenge.",
       "reaction": "none",
-      "previous": "RUFUS: It's on the list of participants the officials gave. OpenAI, Anthropic, Google, Meta and SpaceX. And I'd be careful. It's a list from officials as reported, not a published government roster."
+      "previous": "ALEX: Owning the hardware sounds like control—"
     },
     {
       "id": 14,
-      "speaker": "RUFUS",
-      "text": "I don't know. The reporting I have doesn't say, and I'd rather admit that than invent a theory. Though I notice it's a rocket company on an AI guest list, and I'd like to have been in the room.",
-      "mood": "dry_wit",
-      "reason": "Honest 'I don't know' with a wry aside.",
+      "speaker": "JAMIE",
+      "text": "Hold on, Rufus, let me make my case first.",
+      "mood": "pushback",
+      "reason": "Jamie playfully protects her turn to make her case.",
       "reaction": "none",
-      "previous": "ALEX: So why SpaceX?"
+      "previous": "RUFUS: Sounds like it. Who verifies it?"
     },
     {
       "id": 15,
-      "speaker": "JAMIE",
-      "text": "You'd have flown in specifically to ruin the mood.",
-      "mood": "amused",
-      "reason": "Jamie teases Rufus's imagined travel to the room.",
+      "speaker": "RUFUS",
+      "text": "Please. I'm only asking who checks the checker.",
+      "mood": "dry_wit",
+      "reason": "Rufus's polite, mock-innocent reply to Jamie's objection.",
       "reaction": "none",
-      "previous": "RUFUS: I don't know. The reporting I have doesn't say, and I'd rather admit that than invent a theory. Though I notice it's a rocket company on an AI guest list, and I'd like to have been in the room."
+      "previous": "JAMIE: Hold on, Rufus, let me make my case first."
     },
     {
       "id": 16,
-      "speaker": "RUFUS",
-      "text": "Geopolitical context is a hobby, Jamie. I'm told hobbies need an outlet.",
-      "mood": "dry_wit",
-      "reason": "Rufus's composed comeback to Jamie's tease earns a small laugh.",
-      "reaction": "chuckle",
-      "previous": "JAMIE: You'd have flown in specifically to ruin the mood."
+      "speaker": "JAMIE",
+      "text": "Here's the difference. Once you sell a chip, you're a stranger to it. You can't demand to see where it is, because it's not yours. If you keep ownership, access is part of the deal. A system that vanishes is also Nvidia's own missing asset. That's my reading, to be clear —",
+      "mood": "pressure",
+      "reason": "Jamie argues with conviction and labels it her reading.",
+      "reaction": "none",
+      "previous": "RUFUS: Please. I'm only asking who checks the checker."
     },
     {
       "id": 17,
-      "speaker": "ALEX",
-      "text": "Right, so, my question, and it's the obvious one. Why would a spy agency hand classified material to private companies? Isn't secrecy the entire point of classified?",
-      "mood": "curiosity",
-      "reason": "Alex asks the obvious question about secrecy.",
+      "speaker": "JAMIE",
+      "text": "not something the testimony spelled out. But it changes whose problem a disappearance is.",
+      "mood": "explainer",
+      "reason": "Jamie completes the caveat and states the consequence.",
       "reaction": "none",
-      "previous": "RUFUS: Geopolitical context is a hobby, Jamie. I'm told hobbies need an outlet."
+      "previous": "JAMIE: Here's the difference. Once you sell a chip, you're a stranger to it. You can't demand to see where it is, because it's not yours. If you keep ownership, access is part of the deal. A system that vanishes is also Nvidia's own missing asset. That's my reading, to be clear —"
     },
     {
       "id": 18,
-      "speaker": "JAMIE",
-      "text": "Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind.",
-      "mood": "pushback",
-      "reason": "Jamie eagerly defends the program with a hypothetical.",
+      "speaker": "RUFUS",
+      "text": "A fair mechanism. But ownership of a box doesn't give you the building—",
+      "mood": "interruption",
+      "reason": "Rufus grants the point, then cuts in with a counter.",
       "reaction": "none",
-      "previous": "ALEX: Right, so, my question, and it's the obvious one. Why would a spy agency hand classified material to private companies? Isn't secrecy the entire point of classified?"
+      "previous": "JAMIE: not something the testimony spelled out. But it changes whose problem a disappearance is."
     },
     {
       "id": 19,
-      "speaker": "ALEX",
-      "text": "That's a generous example.",
-      "mood": "dry_wit",
-      "reason": "Alex's skeptical understatement about her example.",
+      "speaker": "JAMIE",
+      "text": "It gives you a reason to be let into the building.",
+      "mood": "pushback",
+      "reason": "Jamie's quick comeback answers his building objection.",
       "reaction": "none",
-      "previous": "JAMIE: Can I defend this? Because my first reaction is, good. Hypothetical, but picture your bank getting a call from the police: there's a fraud ring targeting accounts like yours, here's what to watch for. Nobody says the police have been captured by the bank. The bank just isn't flying blind."
+      "previous": "RUFUS: A fair mechanism. But ownership of a box doesn't give you the building—"
     },
     {
       "id": 20,
-      "speaker": "JAMIE",
-      "text": "It's a useful one! If a lab is being told about a real threat from a foreign competitor, the alternative is that the lab finds out the hard way. I don't want companies building the most powerful software on earth while guessing at what's coming at them.",
+      "speaker": "RUFUS",
+      "text": "A reason isn't a key. The operator in another country still has the power cord, the door and the staff. Nvidia is asking to be trusted from a long way away.",
       "mood": "pushback",
-      "reason": "Jamie passionately defends her example's usefulness.",
+      "reason": "Rufus presses the practical limits of remote ownership.",
       "reaction": "none",
-      "previous": "ALEX: That's a generous example."
+      "previous": "JAMIE: It gives you a reason to be let into the building."
     },
     {
       "id": 21,
-      "speaker": "RUFUS",
-      "text": "It's a fair example, and I'll even grant the logic. But your bank and the police don't have a particular feature in common with this. The bank isn't also building something the police want.",
-      "mood": "pressure",
-      "reason": "Rufus grants the logic, then challenges the analogy.",
+      "speaker": "ALEX",
+      "text": "Wait, I want to check my own picture. When you say ownership, are we imagining Jensen personally walking round with a clipboard?",
+      "mood": "curiosity",
+      "reason": "Alex checks his mental picture with a naive question.",
       "reaction": "none",
-      "previous": "JAMIE: It's a useful one! If a lab is being told about a real threat from a foreign competitor, the alternative is that the lab finds out the hard way. I don't want companies building the most powerful software on earth while guessing at what's coming at them."
+      "previous": "RUFUS: A reason isn't a key. The operator in another country still has the power cord, the door and the staff. Nvidia is asking to be trusted from a long way away."
     },
     {
       "id": 22,
       "speaker": "JAMIE",
-      "text": "Meaning what?",
-      "mood": "curiosity",
-      "reason": "Jamie's short demand for what he means.",
-      "reaction": "none",
-      "previous": "RUFUS: It's a fair example, and I'll even grant the logic. But your bank and the police don't have a particular feature in common with this. The bank isn't also building something the police want."
+      "text": "Alex, he does have a very good leather jacket for it.",
+      "mood": "amused",
+      "reason": "Jamie teases Alex's clipboard image with the leather jacket.",
+      "reaction": "chuckle",
+      "previous": "ALEX: Wait, I want to check my own picture. When you say ownership, are we imagining Jensen personally walking round with a clipboard?"
     },
     {
       "id": 23,
-      "speaker": "RUFUS",
-      "text": "Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered.",
-      "mood": "concern",
-      "reason": "Rufus labels speculation and flags an unanswered incentive question.",
+      "speaker": "ALEX",
+      "text": "I'm serious! What does \"granular visibility into location and usage\" actually look like? I've got nothing.",
+      "mood": "pushback",
+      "reason": "Alex insists he's serious and asks for concrete detail.",
       "reaction": "none",
-      "previous": "JAMIE: Meaning what?"
+      "previous": "JAMIE: Alex, he does have a very good leather jacket for it."
     },
     {
       "id": 24,
       "speaker": "RUFUS",
-      "text": "What does the CIA get out of it?",
-      "mood": "pressure",
-      "reason": "Rufus poses the incentive question after flagging speculation.",
+      "text": "And that's the honest answer. Business Insider says the aim is visibility. It also says implementation is ongoing and that effectiveness depends on execution. What we don't have is a description of the inspection or disclosure process.",
+      "mood": "explainer",
+      "reason": "Rufus candidly states what the reporting does and doesn't say.",
       "reaction": "none",
-      "previous": "RUFUS: Meaning I follow the incentives. A channel like this is rarely one-way in practice. Now, here I'm speculating, so mark it as such. Nothing in the reporting says anything flows back from the companies to the agency. We just don't know. And that's the first thing I'd want answered."
+      "previous": "ALEX: I'm serious! What does \"granular visibility into location and usage\" actually look like? I've got nothing."
     },
     {
       "id": 25,
-      "speaker": "ALEX",
-      "text": "Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out.",
-      "mood": "pushback",
-      "reason": "Alex catches an unsupported leap, as the brief invites.",
+      "speaker": "JAMIE",
+      "text": "A copier lease is the everyday version, and this is only an analogy. The company that owns the copier can read the meter and send a technician. You don't get to open it up and sell the parts.",
+      "mood": "curiosity",
+      "reason": "Jamie offers an everyday analogy to make the mechanism concrete.",
       "reaction": "none",
-      "previous": "RUFUS: What does the CIA get out of it?"
+      "previous": "RUFUS: And that's the honest answer. Business Insider says the aim is visibility. It also says implementation is ongoing and that effectiveness depends on execution. What we don't have is a description of the inspection or disclosure process."
     },
     {
       "id": 26,
       "speaker": "RUFUS",
-      "text": "Fair catch. I'm saying it's the question, not the finding. If it turns out the traffic is entirely one-way, I'll happily retire the question.",
-      "mood": "concession",
-      "reason": "Rufus accepts the catch and reframes it as a question.",
+      "text": "Lovely analogy. The copier, however, has never been the subject of a congressional hearing.",
+      "mood": "dry_wit",
+      "reason": "Rufus's understated tease about the copier and the hearing.",
       "reaction": "none",
-      "previous": "ALEX: Wait, that's a leap, isn't it? You're saying there might be a return flow when the reporting only describes briefings going out."
+      "previous": "JAMIE: A copier lease is the everyday version, and this is only an analogy. The company that owns the copier can read the meter and send a technician. You don't get to open it up and sell the parts."
     },
     {
       "id": 27,
       "speaker": "JAMIE",
-      "text": "See, I like that. Honestly. That's the version of skepticism that's useful.",
-      "mood": "warmth",
-      "reason": "Jamie sincerely praises Rufus's useful skepticism.",
+      "text": "No, the stakes are higher. But the leasing principle is the same. The seller stays in the loop.",
+      "mood": "pushback",
+      "reason": "Jamie defends her analogy, conceding stakes but keeping the principle.",
       "reaction": "none",
-      "previous": "RUFUS: Fair catch. I'm saying it's the question, not the finding. If it turns out the traffic is entirely one-way, I'll happily retire the question."
+      "previous": "RUFUS: Lovely analogy. The copier, however, has never been the subject of a congressional hearing."
     },
     {
       "id": 28,
-      "speaker": "RUFUS",
-      "text": "I'm touched. I'll have it framed.",
-      "mood": "dry_wit",
-      "reason": "Rufus deflects the praise with composed mock formality.",
+      "speaker": "ALEX",
+      "text": "Okay. Let me push both of you. Jamie, what evidence would make you say this model failed? Rufus, what would make you say it works?",
+      "mood": "pressure",
+      "reason": "Alex pushes both friends to name evidence that would change their minds.",
       "reaction": "none",
-      "previous": "JAMIE: See, I like that. Honestly. That's the version of skepticism that's useful."
+      "previous": "JAMIE: No, the stakes are higher. But the leasing principle is the same. The seller stays in the loop."
     },
     {
       "id": 29,
-      "speaker": "ALEX",
-      "text": "But there's a second thing under that, isn't there? The material is classified. So even if we say nothing flows back, we can't see what flows out.",
-      "mood": "curiosity",
-      "reason": "Alex probes a deeper problem: opacity of classified flow.",
+      "speaker": "JAMIE",
+      "text": "Easy for me. If a system under Nvidia's ownership turns up in a restricted market and the consequence is a shrug, I'd drop my argument. Control that never costs anyone anything isn't control.",
+      "mood": "pushback",
+      "reason": "Jamie answers confidently with a clear failure condition.",
       "reaction": "none",
-      "previous": "RUFUS: I'm touched. I'll have it framed."
+      "previous": "ALEX: Okay. Let me push both of you. Jamie, what evidence would make you say this model failed? Rufus, what would make you say it works?"
     },
     {
       "id": 30,
       "speaker": "RUFUS",
-      "text": "Exactly. The full scope is opaque by design. We know the topic: economic and national security threats around foreign AI development. We don't know the content, the frequency, or who in each company sees it.",
+      "text": "Mine is independent verification. Not Nvidia saying it checked, and not a cloud provider certifying itself. Some outside party, with a method we can read, saying here's what we counted and where. And I'll admit it's hard, because the hearing was classified. The public gets the prepared statement and the reporting.",
       "mood": "explainer",
-      "reason": "Rufus lays out what is known and unknown.",
+      "reason": "Rufus sets a verification standard, admitting classified limits.",
       "reaction": "none",
-      "previous": "ALEX: But there's a second thing under that, isn't there? The material is classified. So even if we say nothing flows back, we can't see what flows out."
+      "previous": "JAMIE: Easy for me. If a system under Nvidia's ownership turns up in a restricted market and the consequence is a shrug, I'd drop my argument. Control that never costs anyone anything isn't control."
     },
     {
       "id": 31,
-      "speaker": "JAMIE",
-      "text": "And that bothers me less than it bothers you.",
-      "mood": "pushback",
-      "reason": "Jamie gently disagrees about how much opacity matters.",
+      "speaker": "RUFUS",
+      "text": "It doesn't get the room.",
+      "mood": "concern",
+      "reason": "Quiet beat: the public doesn't get the room.",
       "reaction": "none",
-      "previous": "RUFUS: Exactly. The full scope is opaque by design. We know the topic: economic and national security threats around foreign AI development. We don't know the content, the frequency, or who in each company sees it."
+      "previous": "RUFUS: Mine is independent verification. Not Nvidia saying it checked, and not a cloud provider certifying itself. Some outside party, with a method we can read, saying here's what we counted and where. And I'll admit it's hard, because the hearing was classified. The public gets the prepared statement and the reporting."
     },
     {
       "id": 32,
-      "speaker": "RUFUS",
-      "text": "Does it? Why?",
-      "mood": "curiosity",
-      "reason": "Rufus sincerely asks her reasoning.",
+      "speaker": "ALEX",
+      "text": "Though that's not the same as nothing happened in the room.",
+      "mood": "pushback",
+      "reason": "Alex gently challenges treating missing visibility as nothing happening.",
       "reaction": "none",
-      "previous": "JAMIE: And that bothers me less than it bothers you."
+      "previous": "RUFUS: It doesn't get the room."
     },
     {
       "id": 33,
-      "speaker": "JAMIE",
-      "text": "Because classified doesn't automatically mean sinister. It means nobody is going to read it out on a podcast. A fraud alert from the police isn't published either. What I'd want is to know who oversees it, and I don't see that in anything we've got.",
-      "mood": "pushback",
-      "reason": "Jamie defends her view with a police fraud-alert analogy.",
+      "speaker": "RUFUS",
+      "text": "Quite. Missing from public view isn't the same as missing. But I can't grade homework I can't see.",
+      "mood": "dry_wit",
+      "reason": "Rufus agrees, then lands a dry homework line.",
       "reaction": "none",
-      "previous": "RUFUS: Does it? Why?"
+      "previous": "ALEX: Though that's not the same as nothing happened in the room."
     },
     {
       "id": 34,
-      "speaker": "RUFUS",
-      "text": "No. Neither do I. That is the gap.",
-      "mood": "concession",
-      "reason": "Rufus agrees the missing oversight is the shared gap.",
+      "speaker": "JAMIE",
+      "text": "Then let me land the strongest piece. The old gap was the loose GPU. Sell a chip to a regional provider and it can be resold, rerouted, relabelled. A whole integrated system that Nvidia still owns is harder to treat as a commodity. Not impossible —",
+      "mood": "interruption",
+      "reason": "Jamie pivots to her strongest point, trailing off on a dash.",
       "reaction": "none",
-      "previous": "JAMIE: Because classified doesn't automatically mean sinister. It means nobody is going to read it out on a podcast. A fraud alert from the police isn't published either. What I'd want is to know who oversees it, and I don't see that in anything we've got."
+      "previous": "RUFUS: Quite. Missing from public view isn't the same as missing. But I can't grade homework I can't see."
     },
     {
       "id": 35,
-      "speaker": "ALEX",
-      "text": "Let me push on something I've been hearing. The line going around is that AI labs are becoming embedded in the national security apparatus. Is that what this story says?",
-      "mood": "curiosity",
-      "reason": "Alex tests a circulating claim against the story.",
+      "speaker": "JAMIE",
+      "text": "but the incentive to quietly move it falls on the person who has to explain the loss.",
+      "mood": "delight",
+      "reason": "Jamie finishes the thought, pleased with the incentive insight.",
       "reaction": "none",
-      "previous": "RUFUS: No. Neither do I. That is the gap."
+      "previous": "JAMIE: Then let me land the strongest piece. The old gap was the loose GPU. Sell a chip to a regional provider and it can be resold, rerouted, relabelled. A whole integrated system that Nvidia still owns is harder to treat as a commodity. Not impossible —"
     },
     {
       "id": 36,
       "speaker": "RUFUS",
-      "text": "That's the editorial reading, and it's a reasonable one, but it's interpretation. What's confirmed is narrower: a unit exists, it briefs these companies, and the briefings are meant to guide their risk management and strategic development. \"Embedded\" is a big word for that.",
-      "mood": "explainer",
-      "reason": "Rufus separates confirmed facts from editorial interpretation.",
+      "text": "Right, I'll concede that one, and concretely. Selling individual chips is a loophole, and this closes a real part of it. Under a sale, Nvidia's leverage ended at the invoice. Under ownership, it has a contractual reason to ask questions and it bears the loss. That's a genuine structural improvement, if it's enforced.",
+      "mood": "concession",
+      "reason": "Rufus concedes concretely, with enforcement caveat attached.",
       "reaction": "none",
-      "previous": "ALEX: Let me push on something I've been hearing. The line going around is that AI labs are becoming embedded in the national security apparatus. Is that what this story says?"
+      "previous": "JAMIE: but the incentive to quietly move it falls on the person who has to explain the loss."
     },
     {
       "id": 37,
-      "speaker": "JAMIE",
-      "text": "I'd go further. The briefings are about risk. A company being briefed about a threat isn't the same as a company taking orders.",
-      "mood": "pushback",
-      "reason": "Jamie sharpens the distinction between briefing and orders.",
+      "speaker": "ALEX",
+      "text": "Okay, but now the other side of the deal. Rufus, you've been quiet on the business model.",
+      "mood": "curiosity",
+      "reason": "Alex turns to the business model and draws Rufus out.",
       "reaction": "none",
-      "previous": "RUFUS: That's the editorial reading, and it's a reasonable one, but it's interpretation. What's confirmed is narrower: a unit exists, it briefs these companies, and the briefings are meant to guide their risk management and strategic development. \"Embedded\" is a big word for that."
+      "previous": "RUFUS: Right, I'll concede that one, and concretely. Selling individual chips is a loophole, and this closes a real part of it. Under a sale, Nvidia's leverage ended at the invoice. Under ownership, it has a contractual reason to ask questions and it bears the loss. That's a genuine structural improvement, if it's enforced."
     },
     {
       "id": 38,
       "speaker": "RUFUS",
-      "text": "Agreed, and nothing supports the second. But I'd say there's a gradient between briefed and embedded, and a formal unit is a step along it. How far along, we can't tell.",
-      "mood": "neutral",
-      "reason": "Rufus agrees but adds a measured gradient caveat.",
+      "text": "Because it's the part I find most interesting. Nvidia is moving from selling a product to supplying a controlled service. I'm calling that a hardware-as-a-service shift, though that's my gloss, not their term. Ownership for the whole useful life means a different relationship with every customer.",
+      "mood": "delight",
+      "reason": "Rufus brightens on the part he finds most interesting.",
       "reaction": "none",
-      "previous": "JAMIE: I'd go further. The briefings are about risk. A company being briefed about a threat isn't the same as a company taking orders."
+      "previous": "ALEX: Okay, but now the other side of the deal. Rufus, you've been quiet on the business model."
     },
     {
       "id": 39,
-      "speaker": "ALEX",
-      "text": "So what would change your mind, each of you? Jamie, what would make you uneasy?",
-      "mood": "curiosity",
-      "reason": "Alex asks what evidence would change Jamie's mind.",
+      "speaker": "JAMIE",
+      "text": "And a harder one for smaller providers, no? If you're a regional cloud company, you wanted chips you could own and schedule on your own terms.",
+      "mood": "pushback",
+      "reason": "Jamie raises friction for smaller providers wanting ownership and control.",
       "reaction": "none",
-      "previous": "RUFUS: Agreed, and nothing supports the second. But I'd say there's a gradient between briefed and embedded, and a formal unit is a step along it. How far along, we can't tell."
+      "previous": "RUFUS: Because it's the part I find most interesting. Nvidia is moving from selling a product to supplying a controlled service. I'm calling that a hardware-as-a-service shift, though that's my gloss, not their term. Ownership for the whole useful life means a different relationship with every customer."
     },
     {
       "id": 40,
-      "speaker": "JAMIE",
-      "text": "If it came out that the briefings shape what the companies are allowed to ship, with no public rules about it. Guidance is fine. Quiet pressure isn't.",
-      "mood": "concern",
-      "reason": "Jamie names quiet pressure as her real worry.",
+      "speaker": "RUFUS",
+      "text": "The sourced limit is that this targets regional cloud providers outside the U.S. and Europe. Whether they'll accept it is the open question. Some may take the terms for the access. Others may look for alternatives. We don't know.",
+      "mood": "explainer",
+      "reason": "Rufus states the sourced limit and open question plainly.",
       "reaction": "none",
-      "previous": "ALEX: So what would change your mind, each of you? Jamie, what would make you uneasy?"
+      "previous": "JAMIE: And a harder one for smaller providers, no? If you're a regional cloud company, you wanted chips you could own and schedule on your own terms."
     },
     {
       "id": 41,
       "speaker": "ALEX",
-      "text": "Rufus?",
+      "text": "There's also a quieter line in the reporting. Huang acknowledged he should have been more careful with his personal security and devices while in China. According to Business Insider, that was in his prepared statement.",
       "mood": "curiosity",
-      "reason": "Alex briefly turns the question to Rufus.",
+      "reason": "Alex raises a quieter detail from the prepared statement.",
       "reaction": "none",
-      "previous": "JAMIE: If it came out that the briefings shape what the companies are allowed to ship, with no public rules about it. Guidance is fine. Quiet pressure isn't."
+      "previous": "RUFUS: The sourced limit is that this targets regional cloud providers outside the U.S. and Europe. Whether they'll accept it is the open question. Some may take the terms for the access. Others may look for alternatives. We don't know."
     },
     {
       "id": 42,
       "speaker": "RUFUS",
-      "text": "The reverse. A clear public description of oversight and of what the companies do with what they're told. A published list of participants, even. If the arrangement turns out to be transparent about its edges, I'd relax considerably.",
-      "mood": "explainer",
-      "reason": "Rufus states transparency would ease his concerns.",
+      "text": "A rather human admission in a very geopolitical hearing.",
+      "mood": "dry_wit",
+      "reason": "Rufus's understated observation about a human admission.",
       "reaction": "none",
-      "previous": "ALEX: Rufus?"
+      "previous": "ALEX: There's also a quieter line in the reporting. Huang acknowledged he should have been more careful with his personal security and devices while in China. According to Business Insider, that was in his prepared statement."
     },
     {
       "id": 43,
-      "speaker": "ALEX",
-      "text": "And mine would be hearing what the companies themselves say. We've got officials on the record, but the reporting doesn't give us a company's own account.",
-      "mood": "curiosity",
-      "reason": "Alex wants the companies' own account.",
+      "speaker": "JAMIE",
+      "text": "It's a small thing, but it matters. A company asking Congress to trust its controls is also saying its own people haven't always been careful.",
+      "mood": "warmth",
+      "reason": "Jamie sincerely finds meaning in the small admission.",
       "reaction": "none",
-      "previous": "RUFUS: The reverse. A clear public description of oversight and of what the companies do with what they're told. A published list of participants, even. If the arrangement turns out to be transparent about its edges, I'd relax considerably."
+      "previous": "RUFUS: A rather human admission in a very geopolitical hearing."
     },
     {
       "id": 44,
-      "speaker": "JAMIE",
-      "text": "You can't ask a classified briefing how it felt.",
-      "mood": "amused",
-      "reason": "Jamie's quip about asking a briefing how it felt.",
-      "reaction": "chuckle",
-      "previous": "ALEX: And mine would be hearing what the companies themselves say. We've got officials on the record, but the reporting doesn't give us a company's own account."
+      "speaker": "ALEX",
+      "text": "So where do we land? Is this a security masterstroke or a logistical nightmare?",
+      "mood": "curiosity",
+      "reason": "Alex asks for a verdict between masterstroke and nightmare.",
+      "reaction": "none",
+      "previous": "JAMIE: It's a small thing, but it matters. A company asking Congress to trust its controls is also saying its own people haven't always been careful."
     },
     {
       "id": 45,
-      "speaker": "ALEX",
-      "text": "I can ask the companies, in theory.",
-      "mood": "dry_wit",
-      "reason": "Alex answers her quip with a deadpan practical retort.",
+      "speaker": "JAMIE",
+      "text": "Meaningful change, I'd say, if the controls are enforceable. It's a proposal moving into implementation, not a proven result.",
+      "mood": "explainer",
+      "reason": "Jamie gives a measured, qualified landing.",
       "reaction": "none",
-      "previous": "JAMIE: You can't ask a classified briefing how it felt."
+      "previous": "ALEX: So where do we land? Is this a security masterstroke or a logistical nightmare?"
     },
     {
       "id": 46,
       "speaker": "RUFUS",
-      "text": "In theory. I'd put that on the watch list. Who confirms, who declines to comment.",
-      "mood": "dry_wit",
-      "reason": "Rufus echoes 'in theory' and adds a watch item.",
+      "text": "A better lever than before, still unchecked. And I'd watch the cloud customers more than the hearing.",
+      "mood": "neutral",
+      "reason": "Rufus gives a concise verdict and a watch point.",
       "reaction": "none",
-      "previous": "ALEX: I can ask the companies, in theory."
+      "previous": "JAMIE: Meaningful change, I'd say, if the controls are enforceable. It's a proposal moving into implementation, not a proven result."
     },
     {
       "id": 47,
       "speaker": "ALEX",
-      "text": "So what do I do with this? Honestly, nothing dramatic. Watch who confirms the list and who explains the oversight.",
-      "mood": "warmth",
-      "reason": "Alex lands a grounded, sincere practical takeaway.",
+      "text": "Then that's the thing to watch. Do regional providers accept being operators of someone else's hardware, and does anyone outside Nvidia ever get to confirm where the systems are?",
+      "mood": "explainer",
+      "reason": "Alex summarizes the two things to watch.",
       "reaction": "none",
-      "previous": "RUFUS: In theory. I'd put that on the watch list. Who confirms, who declines to comment."
+      "previous": "RUFUS: A better lever than before, still unchecked. And I'd watch the cloud customers more than the hearing."
     },
     {
       "id": 48,
-      "speaker": "JAMIE",
-      "text": "And the analysis says regulatory and competitive landscapes may be shaped by this. May. That's a possibility, not a result.",
-      "mood": "pushback",
-      "reason": "Jamie flags hedged language, insisting possibility isn't result.",
+      "speaker": "ALEX",
+      "text": "Our second story is about who pays for the buildings. Reuters reports that Nscale, a neocloud company backed by Nvidia, has started a managed ramp-down of construction at its Monarch Compute Campus in West Virginia. It's planned at eight gigawatts. The campus is tied to a roughly $45 billion compute agreement with Anthropic.",
+      "mood": "explainer",
+      "reason": "Alex sets up the second story with clear facts.",
       "reaction": "none",
-      "previous": "ALEX: So what do I do with this? Honestly, nothing dramatic. Watch who confirms the list and who explains the oversight."
+      "previous": "ALEX: Then that's the thing to watch. Do regional providers accept being operators of someone else's hardware, and does anyone outside Nvidia ever get to confirm where the systems are?"
     },
     {
       "id": 49,
-      "speaker": "RUFUS",
-      "text": "Quite. A reason to pay attention, not to trade.",
-      "mood": "dry_wit",
-      "reason": "Rufus's concise, composed agreement with a pointed market quip.",
+      "speaker": "ALEX",
+      "text": "Nscale says it expects to resume in the first quarter of 2027, once funding is finalized.",
+      "mood": "neutral",
+      "reason": "Plain factual qualification about the resumption timeline.",
       "reaction": "none",
-      "previous": "JAMIE: And the analysis says regulatory and competitive landscapes may be shaped by this. May. That's a possibility, not a result."
+      "previous": "ALEX: Our second story is about who pays for the buildings. Reuters reports that Nscale, a neocloud company backed by Nvidia, has started a managed ramp-down of construction at its Monarch Compute Campus in West Virginia. It's planned at eight gigawatts. The campus is tied to a roughly $45 billion compute agreement with Anthropic."
     },
     {
       "id": 50,
-      "speaker": "ALEX",
-      "text": "Rufus, you said the first thing you'd want is who gets what in return. If you could ask one question tomorrow?",
+      "speaker": "JAMIE",
+      "text": "And \"neocloud\" needs a quick translation.",
       "mood": "curiosity",
-      "reason": "Alex invites Rufus's single sharpest question.",
+      "reason": "Jamie asks for a quick, practical definition.",
       "reaction": "none",
-      "previous": "RUFUS: Quite. A reason to pay attention, not to trade."
+      "previous": "ALEX: Nscale says it expects to resume in the first quarter of 2027, once funding is finalized."
     },
     {
       "id": 51,
       "speaker": "RUFUS",
-      "text": "Who oversees it? Everything else follows from that.",
-      "mood": "explainer",
-      "reason": "Rufus gives a crisp, confident answer about oversight.",
+      "text": "A cloud company that builds capacity, often with a great deal of borrowed money, before it's earning from it. Sorry, I'm told the proper term isn't \"burning cash with a nice logo.\"",
+      "mood": "dry_wit",
+      "reason": "Rufus gives a straight-faced definition with a deadpan jab.",
       "reaction": "none",
-      "previous": "ALEX: Rufus, you said the first thing you'd want is who gets what in return. If you could ask one question tomorrow?"
+      "previous": "JAMIE: And \"neocloud\" needs a quick translation."
     },
     {
       "id": 52,
       "speaker": "JAMIE",
-      "text": "Mine's simpler. What's the first thing the briefings actually changed? Because if the answer is nothing, then it's a very expensive meeting.",
-      "mood": "pressure",
-      "reason": "Jamie presses on tangible change, with a sardonic edge.",
+      "text": "Is it not?",
+      "mood": "amused",
+      "reason": "Jamie plays along, teasing his correction.",
       "reaction": "none",
-      "previous": "RUFUS: Who oversees it? Everything else follows from that."
+      "previous": "RUFUS: A cloud company that builds capacity, often with a great deal of borrowed money, before it's earning from it. Sorry, I'm told the proper term isn't \"burning cash with a nice logo.\""
     },
     {
       "id": 53,
-      "speaker": "ALEX",
-      "text": "A very secret expensive meeting.",
-      "mood": "amused",
-      "reason": "Alex joins Jamie's joke by escalating it playfully.",
-      "reaction": "chuckle",
-      "previous": "JAMIE: Mine's simpler. What's the first thing the briefings actually changed? Because if the answer is nothing, then it's a very expensive meeting."
+      "speaker": "RUFUS",
+      "text": "I'm reliably informed it's a different spreadsheet.",
+      "mood": "dry_wit",
+      "reason": "Understated payoff, delivered deadpan after Jamie's prompt.",
+      "reaction": "none",
+      "previous": "JAMIE: Is it not?"
     },
     {
       "id": 54,
-      "speaker": "JAMIE",
-      "text": "With excellent letterhead.",
-      "mood": "amused",
-      "reason": "Jamie tops the bit with a quick, deadpan-ish capper.",
+      "speaker": "ALEX",
+      "text": "Okay, here's where I start. Construction stops on a flagship project, the market gets nervous, and the whole AI story looks like it's—",
+      "mood": "interruption",
+      "reason": "Alex's sweeping claim is cut off by Jamie.",
       "reaction": "none",
-      "previous": "ALEX: A very secret expensive meeting."
+      "previous": "RUFUS: I'm reliably informed it's a different spreadsheet."
     },
     {
       "id": 55,
-      "speaker": "ALEX",
-      "text": "Our second story. Anthropic has restricted access to its new AI models, starting today, December 9. The BBC reports the reason is hacking fears: findings from internal and external security audits flagged the potential for these models to be used in automated cyberattacks.",
-      "mood": "neutral",
-      "reason": "Alex transitions and reports the new story's facts plainly.",
+      "speaker": "JAMIE",
+      "text": "Which part? The technology, the financing, or the price?",
+      "mood": "pushback",
+      "reason": "Jamie cuts in to split his claim into parts.",
       "reaction": "none",
-      "previous": "JAMIE: With excellent letterhead."
+      "previous": "ALEX: Okay, here's where I start. Construction stops on a flagship project, the market gets nervous, and the whole AI story looks like it's—"
     },
     {
       "id": 56,
       "speaker": "ALEX",
-      "text": "And this follows a pause in training frontier models that Anthropic announced on December 1.",
-      "mood": "explainer",
-      "reason": "Alex adds context linking to the earlier December 1 pause.",
+      "text": "Er. All three, I assumed.",
+      "mood": "concession",
+      "reason": "Alex sheepishly admits he lumped it all together.",
       "reaction": "none",
-      "previous": "ALEX: Our second story. Anthropic has restricted access to its new AI models, starting today, December 9. The BBC reports the reason is hacking fears: findings from internal and external security audits flagged the potential for these models to be used in automated cyberattacks."
+      "previous": "JAMIE: Which part? The technology, the financing, or the price?"
     },
     {
       "id": 57,
       "speaker": "JAMIE",
-      "text": "Automated cyberattacks. Translate for me.",
-      "mood": "curiosity",
-      "reason": "Jamie asks for plain-language translation of jargon.",
+      "text": "That's three different claims. Take the technology first. Anthropic signed to rent roughly $45 billion of compute from this project. That isn't a company saying AI stopped being useful. It's a very large customer wanting more capacity than currently exists.",
+      "mood": "explainer",
+      "reason": "Jamie carefully argues demand is separate from financing trouble.",
       "reaction": "none",
-      "previous": "ALEX: And this follows a pause in training frontier models that Anthropic announced on December 1."
+      "previous": "ALEX: Er. All three, I assumed."
     },
     {
       "id": 58,
       "speaker": "ALEX",
-      "text": "Hacking done by software, at a speed and scale a person typing couldn't manage. The worry is a model that could help do that.",
-      "mood": "explainer",
-      "reason": "Alex gives a clear, simple definition for listeners.",
+      "text": "But a signed contract isn't usage. People sign big things.",
+      "mood": "pushback",
+      "reason": "Alex challenges whether a contract proves real usage.",
       "reaction": "none",
-      "previous": "JAMIE: Automated cyberattacks. Translate for me."
+      "previous": "JAMIE: That's three different claims. Take the technology first. Anthropic signed to rent roughly $45 billion of compute from this project. That isn't a company saying AI stopped being useful. It's a very large customer wanting more capacity than currently exists."
     },
     {
       "id": 59,
       "speaker": "JAMIE",
-      "text": "And \"restricted access\" means what, exactly?",
-      "mood": "curiosity",
-      "reason": "Jamie probes the vague phrase restricted access.",
+      "text": "True, and here's the limit: the contract's stability depends on Nscale meeting construction milestones. So what the pause shows is a financing problem. It doesn't show nobody wants the compute.",
+      "mood": "concession",
+      "reason": "Jamie grants the limit and refines her point.",
       "reaction": "none",
-      "previous": "ALEX: Hacking done by software, at a speed and scale a person typing couldn't manage. The worry is a model that could help do that."
+      "previous": "ALEX: But a signed contract isn't usage. People sign big things."
     },
     {
       "id": 60,
-      "speaker": "ALEX",
-      "text": "That's where it gets fuzzy. The restrictions apply to API access, which is how other companies' software plugs into the model, and to Anthropic's own experimental internal models. The BBC reports the audits identified risks in how models handle sensitive system-level commands. But the specific technical mechanisms weren't disclosed.",
-      "mood": "explainer",
-      "reason": "Alex lays out specifics while admitting what's undisclosed.",
+      "speaker": "RUFUS",
+      "text": "It's the financing I'd like to press you on, Jamie. Nscale reported a net loss of $1.02 billion for the first half of 2026. It has reportedly delayed a $35 billion initial public offering. So money at the front of the project is hard to find.",
+      "mood": "pressure",
+      "reason": "Rufus presses Jamie with the loss and delayed IPO.",
       "reaction": "none",
-      "previous": "JAMIE: And \"restricted access\" means what, exactly?"
+      "previous": "JAMIE: True, and here's the limit: the contract's stability depends on Nscale meeting construction milestones. So what the pause shows is a financing problem. It doesn't show nobody wants the compute."
     },
     {
       "id": 61,
-      "speaker": "RUFUS",
-      "text": "And there's no stated duration.",
-      "mood": "dry_wit",
-      "reason": "Rufus drops a terse, pointed missing-detail observation.",
+      "speaker": "JAMIE",
+      "text": "Hard to find at the moment. Reuters describes the pause as temporary.",
+      "mood": "pushback",
+      "reason": "Jamie holds her ground on the temporary description.",
       "reaction": "none",
-      "previous": "ALEX: That's where it gets fuzzy. The restrictions apply to API access, which is how other companies' software plugs into the model, and to Anthropic's own experimental internal models. The BBC reports the audits identified risks in how models handle sensitive system-level commands. But the specific technical mechanisms weren't disclosed."
+      "previous": "RUFUS: It's the financing I'd like to press you on, Jamie. Nscale reported a net loss of $1.02 billion for the first half of 2026. It has reportedly delayed a $35 billion initial public offering. So money at the front of the project is hard to find."
     },
     {
       "id": 62,
-      "speaker": "JAMIE",
-      "text": "That's the part that gets me. Restrict it for a week, I get it. Restrict it with no end date and I start wondering who's waiting on what. People build things on these tools.",
-      "mood": "concern",
-      "reason": "Jamie worries about open-ended restriction hurting builders.",
+      "speaker": "RUFUS",
+      "text": "Described as temporary, yes. Which is what everyone says right before it gets more complicated. And think of it like building a block of flats. The tenants pay rent when the building exists, not before. So a delay in building delays the revenue that justifies the borrowing that pays for the building.",
+      "mood": "explainer",
+      "reason": "Rufus explains the circular financing with the flats analogy.",
       "reaction": "none",
-      "previous": "RUFUS: And there's no stated duration."
+      "previous": "JAMIE: Hard to find at the moment. Reuters describes the pause as temporary."
     },
     {
       "id": 63,
-      "speaker": "RUFUS",
-      "text": "But look at who did the checking. Internal and external audits. It isn't the company grading its own homework, or at least not only that. That's rather unusual.",
-      "mood": "pushback",
-      "reason": "Rufus counters with audit independence as unusual and notable.",
+      "speaker": "ALEX",
+      "text": "That sounds circular.",
+      "mood": "curiosity",
+      "reason": "Alex tests whether the logic is circular.",
       "reaction": "none",
-      "previous": "JAMIE: That's the part that gets me. Restrict it for a week, I get it. Restrict it with no end date and I start wondering who's waiting on what. People build things on these tools."
+      "previous": "RUFUS: Described as temporary, yes. Which is what everyone says right before it gets more complicated. And think of it like building a block of flats. The tenants pay rent when the building exists, not before. So a delay in building delays the revenue that justifies the borrowing that pays for the building."
     },
     {
       "id": 64,
-      "speaker": "JAMIE",
-      "text": "We haven't seen the audits, though.",
-      "mood": "pushback",
-      "reason": "Jamie briefly notes the audits remain unseen.",
+      "speaker": "RUFUS",
+      "text": "It is, rather. That's the fragility of the model.",
+      "mood": "concern",
+      "reason": "Rufus confirms the model's fragility plainly.",
       "reaction": "none",
-      "previous": "RUFUS: But look at who did the checking. Internal and external audits. It isn't the company grading its own homework, or at least not only that. That's rather unusual."
+      "previous": "ALEX: That sounds circular."
     },
     {
       "id": 65,
-      "speaker": "RUFUS",
-      "text": "No. Which is why I wouldn't call it vindication. I'd call it a company saying: we looked, other people looked, here's what we did.",
-      "mood": "concession",
-      "reason": "Rufus concedes the point yet reframes it measuredly.",
-      "reaction": "none",
-      "previous": "JAMIE: We haven't seen the audits, though."
-    },
-    {
-      "id": 66,
-      "speaker": "ALEX",
-      "text": "Jamie, take me through the cost. Who loses today?",
-      "mood": "curiosity",
-      "reason": "Alex turns to Jamie to ask who bears cost.",
-      "reaction": "none",
-      "previous": "RUFUS: No. Which is why I wouldn't call it vindication. I'd call it a company saying: we looked, other people looked, here's what we did."
-    },
-    {
-      "id": 67,
-      "speaker": "JAMIE",
-      "text": "Anyone who was counting on the new thing. Here's a hypothetical, and I'm inventing this: a small team whose customer-support tool sits on Anthropic's API and who'd planned to upgrade next month. The reporting doesn't say whether existing models are affected, only that access to the new ones is restricted.",
-      "mood": "explainer",
-      "reason": "Jamie offers a labeled hypothetical with a careful caveat.",
-      "reaction": "none",
-      "previous": "ALEX: Jamie, take me through the cost. Who loses today?"
-    },
-    {
-      "id": 68,
-      "speaker": "JAMIE",
-      "text": "So the plan just got a question mark.",
-      "mood": "concern",
-      "reason": "Jamie quietly lands the human consequence of uncertainty.",
-      "reaction": "none",
-      "previous": "JAMIE: Anyone who was counting on the new thing. Here's a hypothetical, and I'm inventing this: a small team whose customer-support tool sits on Anthropic's API and who'd planned to upgrade next month. The reporting doesn't say whether existing models are affected, only that access to the new ones is restricted."
-    },
-    {
-      "id": 69,
-      "speaker": "ALEX",
-      "text": "But isn't that fair? If the alternative is shipping something that helps with attacks.",
-      "mood": "pushback",
-      "reason": "Alex challenges whether the restriction is simply fair.",
-      "reaction": "none",
-      "previous": "JAMIE: So the plan just got a question mark."
-    },
-    {
-      "id": 70,
-      "speaker": "JAMIE",
-      "text": "It might well be fair. I just want the cost counted. The people paying it are ordinary users who didn't get a vote.",
-      "mood": "warmth",
-      "reason": "Jamie grants fairness while sincerely defending ordinary users.",
-      "reaction": "none",
-      "previous": "ALEX: But isn't that fair? If the alternative is shipping something that helps with attacks."
-    },
-    {
-      "id": 71,
-      "speaker": "RUFUS",
-      "text": "And to be clear, we don't know the real-world scale of the risk. The reporting describes a concern and audit findings. It doesn't describe an attack that happened.",
-      "mood": "explainer",
-      "reason": "Rufus clearly restates the limit: concern, not an attack.",
-      "reaction": "none",
-      "previous": "JAMIE: It might well be fair. I just want the cost counted. The people paying it are ordinary users who didn't get a vote."
-    },
-    {
-      "id": 72,
-      "speaker": "JAMIE",
-      "text": "Right, nobody's saying anything has been hacked.",
-      "mood": "concession",
-      "reason": "Jamie agrees, settling the caveat Rufus just raised.",
-      "reaction": "none",
-      "previous": "RUFUS: And to be clear, we don't know the real-world scale of the risk. The reporting describes a concern and audit findings. It doesn't describe an attack that happened."
-    },
-    {
-      "id": 73,
-      "speaker": "RUFUS",
-      "text": "Precisely. Precaution, not post-mortem.",
-      "mood": "dry_wit",
-      "reason": "Rufus lands a crisp, straight-faced phrase.",
-      "reaction": "none",
-      "previous": "JAMIE: Right, nobody's saying anything has been hacked."
-    },
-    {
-      "id": 74,
       "speaker": "ALEX",
       "text": "Rufus, take us to the global desk.",
       "mood": "neutral",
-      "reason": "Alex makes a brief handoff to the desk.",
+      "reason": "Alex hands off to the global desk.",
       "reaction": "none",
-      "previous": "RUFUS: Precisely. Precaution, not post-mortem."
+      "previous": "RUFUS: It is, rather. That's the fragility of the model."
     },
     {
-      "id": 75,
+      "id": 66,
       "speaker": "RUFUS",
-      "text": "Thank you. And I should say plainly: there are no market prices or dated moves in this story, so I won't pretend otherwise. What I can talk about is the mechanism, and it's interesting.",
+      "text": "Gladly. A neocloud borrows heavily to build, then collects rent once the capacity is switched on. The pitch to lenders, as I read it, is that a big contract makes the debt easier to justify. That's my analysis, not something Reuters states. But Reuters does say the contract depends on milestones. So if construction stalls —",
       "mood": "explainer",
-      "reason": "Rufus plainly states the limit, then sets up the mechanism.",
+      "reason": "Rufus separates his own analysis from the reporting.",
       "reaction": "none",
       "previous": "ALEX: Rufus, take us to the global desk."
     },
     {
-      "id": 76,
+      "id": 67,
       "speaker": "RUFUS",
-      "text": "A company that restricts its own newest models is choosing not to sell, or not to use, something it built. That's the cost the lab absorbs. And the reporting says the restrictions cover both the commercial API and the internal experimental models. So it's the product line and the research line at once.",
-      "mood": "explainer",
-      "reason": "Rufus lays out the cost mechanism and what the restrictions cover.",
+      "text": "the thing that supports the borrowing is the thing under strain.",
+      "mood": "concern",
+      "reason": "Completes the interrupted thought with quiet weight.",
       "reaction": "none",
-      "previous": "RUFUS: Thank you. And I should say plainly: there are no market prices or dated moves in this story, so I won't pretend otherwise. What I can talk about is the mechanism, and it's interesting."
+      "previous": "RUFUS: Gladly. A neocloud borrows heavily to build, then collects rent once the capacity is switched on. The pitch to lenders, as I read it, is that a big contract makes the debt easier to justify. That's my analysis, not something Reuters states. But Reuters does say the contract depends on milestones. So if construction stalls —"
+    },
+    {
+      "id": 68,
+      "speaker": "JAMIE",
+      "text": "And who pays when that happens?",
+      "mood": "curiosity",
+      "reason": "Jamie asks who bears the cost.",
+      "reaction": "none",
+      "previous": "RUFUS: the thing that supports the borrowing is the thing under strain."
+    },
+    {
+      "id": 69,
+      "speaker": "RUFUS",
+      "text": "First, whoever is lending or investing. I can't tell you who from this reporting, and I won't pretend to. What the story does say is that Nvidia has faced internal financial reporting delays and is scrutinizing the viability of its neocloud partners. The backer is checking its own backed companies.",
+      "mood": "explainer",
+      "reason": "Rufus is candid about what the reporting doesn't say.",
+      "reaction": "none",
+      "previous": "JAMIE: And who pays when that happens?"
+    },
+    {
+      "id": 70,
+      "speaker": "JAMIE",
+      "text": "So for a normal person, why does that matter?",
+      "mood": "curiosity",
+      "reason": "Jamie asks for the everyday stakes.",
+      "reaction": "none",
+      "previous": "RUFUS: First, whoever is lending or investing. I can't tell you who from this reporting, and I won't pretend to. What the story does say is that Nvidia has faced internal financial reporting delays and is scrutinizing the viability of its neocloud partners. The backer is checking its own backed companies."
+    },
+    {
+      "id": 71,
+      "speaker": "RUFUS",
+      "text": "Because AI capacity isn't magic. It's concrete, power and debt, and somebody has to put up the cash before anyone gets the benefit.",
+      "mood": "warmth",
+      "reason": "A sincere, grounded landing on the story's meaning.",
+      "reaction": "none",
+      "previous": "JAMIE: So for a normal person, why does that matter?"
+    },
+    {
+      "id": 72,
+      "speaker": "ALEX",
+      "text": "Back to the wider story.",
+      "mood": "neutral",
+      "reason": "Brief navigation line returning to the wider story.",
+      "reaction": "none",
+      "previous": "RUFUS: Because AI capacity isn't magic. It's concrete, power and debt, and somebody has to put up the cash before anyone gets the benefit."
+    },
+    {
+      "id": 73,
+      "speaker": "ALEX",
+      "text": "Rufus, you sound almost cheerful about this.",
+      "mood": "curiosity",
+      "reason": "Alex notices Rufus's unexpected cheer and probes it.",
+      "reaction": "none",
+      "previous": "ALEX: Back to the wider story."
+    },
+    {
+      "id": 74,
+      "speaker": "RUFUS",
+      "text": "I confess a market having to check its sums isn't, to me, a tragedy. Nobody's lost a job here. A project is waiting for money.",
+      "mood": "dry_wit",
+      "reason": "Rufus defends his composure with understated, straight-faced reassurance.",
+      "reaction": "none",
+      "previous": "ALEX: Rufus, you sound almost cheerful about this."
+    },
+    {
+      "id": 75,
+      "speaker": "JAMIE",
+      "text": "That's the line I'd stand behind. Separate the three things. The technology has a very large named customer. The financing is clearly strained. And what investors are paying for the whole category is uncertain, and I don't have dated price data, so I'm not going to speculate.",
+      "mood": "explainer",
+      "reason": "Jamie carefully separates the claims and admits missing price data.",
+      "reaction": "none",
+      "previous": "RUFUS: I confess a market having to check its sums isn't, to me, a tragedy. Nobody's lost a job here. A project is waiting for money."
+    },
+    {
+      "id": 76,
+      "speaker": "ALEX",
+      "text": "Fine, I'll retreat. A nervous market doesn't prove the thesis broke. But I'd still say the financing model just got its first concrete test.",
+      "mood": "concession",
+      "reason": "Alex retreats on the broken thesis but holds his point.",
+      "reaction": "none",
+      "previous": "JAMIE: That's the line I'd stand behind. Separate the three things. The technology has a very large named customer. The financing is clearly strained. And what investors are paying for the whole category is uncertain, and I don't have dated price data, so I'm not going to speculate."
     },
     {
       "id": 77,
-      "speaker": "JAMIE",
-      "text": "So they're charging themselves?",
-      "mood": "curiosity",
-      "reason": "Jamie asks a quick, playful clarifying question.",
+      "speaker": "RUFUS",
+      "text": "Careful, Alex. It's one flagship project's pause, not a sector verdict. The reporting raises the concern about the model's sustainability. It doesn't confirm other projects are in trouble.",
+      "mood": "pushback",
+      "reason": "Rufus cautions Alex against overreading one project's pause.",
       "reaction": "none",
-      "previous": "RUFUS: A company that restricts its own newest models is choosing not to sell, or not to use, something it built. That's the cost the lab absorbs. And the reporting says the restrictions cover both the commercial API and the internal experimental models. So it's the product line and the research line at once."
+      "previous": "ALEX: Fine, I'll retreat. A nervous market doesn't prove the thesis broke. But I'd still say the financing model just got its first concrete test."
     },
     {
       "id": 78,
-      "speaker": "RUFUS",
-      "text": "Forgoing, rather. Whether it actually costs them depends on whether competitors ship similar things in the meantime, and that I can't tell you. There's no evidence in what we have either way. It's just where I'd look.",
-      "mood": "explainer",
-      "reason": "Rufus corrects the wording and flags honest uncertainty.",
-      "reaction": "none",
-      "previous": "JAMIE: So they're charging themselves?"
+      "speaker": "JAMIE",
+      "text": "So the man who asked if everything was broken is now asking if it's one case?",
+      "mood": "amused",
+      "reason": "Jamie enjoys Alex's swing from broken to one case.",
+      "reaction": "chuckle",
+      "previous": "RUFUS: Careful, Alex. It's one flagship project's pause, not a sector verdict. The reporting raises the concern about the model's sustainability. It doesn't confirm other projects are in trouble."
     },
     {
       "id": 79,
-      "speaker": "JAMIE",
-      "text": "Ooh, so the interesting question is whether anyone else does the same.",
-      "mood": "delight",
-      "reason": "Jamie is pleased to spot the interesting question.",
+      "speaker": "ALEX",
+      "text": "I'm allowed to be disciplined by lunchtime.",
+      "mood": "dry_wit",
+      "reason": "Alex's deadpan comeback to Jamie's tease about his shift.",
       "reaction": "none",
-      "previous": "RUFUS: Forgoing, rather. Whether it actually costs them depends on whether competitors ship similar things in the meantime, and that I can't tell you. There's no evidence in what we have either way. It's just where I'd look."
+      "previous": "JAMIE: So the man who asked if everything was broken is now asking if it's one case?"
     },
     {
       "id": 80,
-      "speaker": "RUFUS",
-      "text": "The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first.",
-      "mood": "pushback",
-      "reason": "Rufus sharpens Jamie's question into a decision versus norm distinction.",
+      "speaker": "JAMIE",
+      "text": "So the $45 billion contract is a promise written on a construction site that just stopped work?",
+      "mood": "amused",
+      "reason": "Jamie playfully dramatizes the contract image.",
       "reaction": "none",
-      "previous": "JAMIE: Ooh, so the interesting question is whether anyone else does the same."
+      "previous": "ALEX: I'm allowed to be disciplined by lunchtime."
     },
     {
       "id": 81,
-      "speaker": "ALEX",
-      "text": "And the Dec 1 training pause?",
-      "mood": "curiosity",
-      "reason": "Alex asks a short follow-up linking the earlier pause.",
+      "speaker": "RUFUS",
+      "text": "Paused, Jamie. Temporarily. I do admire the drama.",
+      "mood": "pushback",
+      "reason": "Rufus corrects 'stopped' to 'paused' with mock formality.",
       "reaction": "none",
-      "previous": "RUFUS: The interesting question is whether anyone else is held to it. A restriction one lab chooses is a decision. A restriction everyone follows is a norm. The reporting only gives us the first."
+      "previous": "JAMIE: So the $45 billion contract is a promise written on a construction site that just stopped work?"
     },
     {
       "id": 82,
-      "speaker": "RUFUS",
-      "text": "It adds a pattern. First a pause on training frontier models, then restricted access a little over a week later. Two moves in the same direction. Whether they're one policy or two decisions, nobody's said.",
-      "mood": "explainer",
-      "reason": "Rufus describes the sequence while keeping its link uncertain.",
+      "speaker": "JAMIE",
+      "text": "I'm only repeating what the site did.",
+      "mood": "warmth",
+      "reason": "Jamie's mild, affectionate defense of her drama.",
       "reaction": "none",
-      "previous": "ALEX: And the Dec 1 training pause?"
+      "previous": "RUFUS: Paused, Jamie. Temporarily. I do admire the drama."
     },
     {
       "id": 83,
-      "speaker": "JAMIE",
-      "text": "Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected.",
-      "mood": "pushback",
-      "reason": "Jamie catches an apparent contradiction in Rufus's framing.",
+      "speaker": "ALEX",
+      "text": "Let me bring it home. What does a listener actually watch? Does Nscale resume in the first quarter of 2027, as it says? Does the funding actually close? And does the Anthropic contract stay on its milestones?",
+      "mood": "explainer",
+      "reason": "Alex lists concrete things listeners should watch.",
       "reaction": "none",
-      "previous": "RUFUS: It adds a pattern. First a pause on training frontier models, then restricted access a little over a week later. Two moves in the same direction. Whether they're one policy or two decisions, nobody's said."
+      "previous": "JAMIE: I'm only repeating what the site did."
     },
     {
       "id": 84,
       "speaker": "RUFUS",
-      "text": "Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy.",
-      "mood": "concession",
-      "reason": "Rufus concedes gracefully and refines his claim with humor.",
-      "reaction": "chuckle",
-      "previous": "JAMIE: Hang on. You're saying it's a pattern, but you just told me nobody's said it's connected."
+      "text": "Add one more, if I may. Whether other neocloud projects report similar funding troubles. One crack isn't a pattern, but it's worth watching the rest of the wall.",
+      "mood": "curiosity",
+      "reason": "Rufus adds a thoughtful further indicator, politely.",
+      "reaction": "none",
+      "previous": "ALEX: Let me bring it home. What does a listener actually watch? Does Nscale resume in the first quarter of 2027, as it says? Does the funding actually close? And does the Anthropic contract stay on its milestones?"
     },
     {
       "id": 85,
-      "speaker": "ALEX",
-      "text": "Back to the wider story. Practical question: what does a developer actually do with this?",
-      "mood": "curiosity",
-      "reason": "Alex steers toward a practical question for developers.",
+      "speaker": "JAMIE",
+      "text": "Quick break for our sponsor.",
+      "mood": "neutral",
+      "reason": "Sponsor handoff stays neutral.",
       "reaction": "none",
-      "previous": "RUFUS: Nicely caught. The BBC describes the access restriction as following the pause. Whether that's one plan, I don't know. I'd call it sequence, not strategy."
+      "previous": "RUFUS: Add one more, if I may. Whether other neocloud projects report similar funding troubles. One crack isn't a pattern, but it's worth watching the rest of the wall."
     },
     {
       "id": 86,
-      "speaker": "JAMIE",
-      "text": "Don't hang a launch date on a model you don't have yet.",
-      "mood": "explainer",
-      "reason": "Jamie gives crisp, practical advice.",
+      "speaker": "RUFUS",
+      "text": "A short sponsor break for The Ledger. Jamie, collecting AI headlines is becoming a full-time occupation. I rather suspect nobody budgeted for that department.",
+      "mood": "neutral",
+      "reason": "Sponsor copy is read neutrally.",
       "reaction": "none",
-      "previous": "ALEX: Back to the wider story. Practical question: what does a developer actually do with this?"
+      "previous": "JAMIE: Quick break for our sponsor."
     },
     {
       "id": 87,
-      "speaker": "RUFUS",
-      "text": "Hear, hear. The analysis in the notes says slower, more vetted release cycles may be coming. May. But planning as if the new model is a maybe seems sensible.",
-      "mood": "warmth",
-      "reason": "Rufus agrees warmly while keeping the 'may' caveat.",
+      "speaker": "JAMIE",
+      "text": "Which is where The Ledger comes in. Five focused briefings help you sort the news and consider what it means for your next decision.",
+      "mood": "neutral",
+      "reason": "Sponsor copy is read neutrally.",
       "reaction": "none",
-      "previous": "JAMIE: Don't hang a launch date on a model you don't have yet."
+      "previous": "RUFUS: A short sponsor break for The Ledger. Jamie, collecting AI headlines is becoming a full-time occupation. I rather suspect nobody budgeted for that department."
     },
     {
       "id": 88,
-      "speaker": "ALEX",
-      "text": "And for people who just use the chatbot?",
-      "mood": "curiosity",
-      "reason": "Alex asks about ordinary chatbot users.",
+      "speaker": "RUFUS",
+      "text": "The Ledger, then. Less collecting headlines, more asking what actually matters before the next meeting?",
+      "mood": "neutral",
+      "reason": "Sponsor copy is read neutrally.",
       "reaction": "none",
-      "previous": "RUFUS: Hear, hear. The analysis in the notes says slower, more vetted release cycles may be coming. May. But planning as if the new model is a maybe seems sensible."
+      "previous": "JAMIE: Which is where The Ledger comes in. Five focused briefings help you sort the news and consider what it means for your next decision."
     },
     {
       "id": 89,
       "speaker": "JAMIE",
-      "text": "Probably nothing visible today. The reporting is about new models and access, not about your current app suddenly going dark.",
-      "mood": "explainer",
-      "reason": "Practical reassurance; distinguishes current app impact from model access.",
+      "text": "Exactly the idea. The Ledger link is in our show notes. Let's get back to the discussion.",
+      "mood": "neutral",
+      "reason": "Sponsor close and return are neutral.",
       "reaction": "none",
-      "previous": "ALEX: And for people who just use the chatbot?"
+      "previous": "RUFUS: The Ledger, then. Less collecting headlines, more asking what actually matters before the next meeting?"
     },
     {
       "id": 90,
       "speaker": "ALEX",
-      "text": "I'll take that. So what do we watch? The duration, because there isn't one yet. And what Anthropic eventually says about how it lifts or eases the restriction.",
-      "mood": "neutral",
-      "reason": "Alex wraps up what to watch.",
+      "text": "Our third story is quieter, but it's the one most people at a desk might actually run into. Microsoft published a batch of posts on December 10 about AI agents and research. There's an Inside Track entry about Agent 365, which covers governing and managing AI agents at Microsoft itself.",
+      "mood": "explainer",
+      "reason": "Alex introduces the third story plainly with sourced details.",
       "reaction": "none",
-      "previous": "JAMIE: Probably nothing visible today. The reporting is about new models and access, not about your current app suddenly going dark."
+      "previous": "JAMIE: Exactly the idea. The Ledger link is in our show notes. Let's get back to the discussion."
     },
     {
       "id": 91,
-      "speaker": "RUFUS",
-      "text": "The word \"undefined\" is carrying a lot of weight in this story.",
-      "mood": "dry_wit",
-      "reason": "Rufus makes a deadpan remark about 'undefined'.",
+      "speaker": "ALEX",
+      "text": "There's a Microsoft Research roundup for NeurIPS 2026. And there are technical posts on AI-assisted e-commerce, device onboarding and manufacturing IT.",
+      "mood": "explainer",
+      "reason": "Continues listing the Microsoft posts clearly.",
       "reaction": "none",
-      "previous": "ALEX: I'll take that. So what do we watch? The duration, because there isn't one yet. And what Anthropic eventually says about how it lifts or eases the restriction."
+      "previous": "ALEX: Our third story is quieter, but it's the one most people at a desk might actually run into. Microsoft published a batch of posts on December 10 about AI agents and research. There's an Inside Track entry about Agent 365, which covers governing and managing AI agents at Microsoft itself."
     },
     {
       "id": 92,
       "speaker": "JAMIE",
-      "text": "Tell that to the person with the roadmap.",
-      "mood": "amused",
-      "reason": "Jamie answers Rufus with a specific, teasing comeback.",
+      "text": "I love device onboarding. I know that's an odd sentence.",
+      "mood": "delight",
+      "reason": "Jamie cheerfully admits an odd enthusiasm for onboarding.",
       "reaction": "none",
-      "previous": "RUFUS: The word \"undefined\" is carrying a lot of weight in this story."
+      "previous": "ALEX: There's a Microsoft Research roundup for NeurIPS 2026. And there are technical posts on AI-assisted e-commerce, device onboarding and manufacturing IT."
     },
     {
       "id": 93,
-      "speaker": "JAMIE",
-      "text": "A short sponsor break for The Ledger. Rufus, can we agree that people need something more useful than another argument about AI?",
-      "mood": "neutral",
-      "reason": "Sponsor read is delivered neutrally.",
+      "speaker": "RUFUS",
+      "text": "It's a rather brave opening for a Friday.",
+      "mood": "dry_wit",
+      "reason": "Rufus's understated tease of Jamie's opening.",
       "reaction": "none",
-      "previous": "JAMIE: Tell that to the person with the roadmap."
+      "previous": "JAMIE: I love device onboarding. I know that's an odd sentence."
     },
     {
       "id": 94,
-      "speaker": "RUFUS",
-      "text": "Certainly. Although I object to the implication that our arguments aren't exquisite. The Ledger offers five focused briefings to help connect news with decisions.",
-      "mood": "neutral",
-      "reason": "Sponsor copy stays neutral and clean.",
+      "speaker": "JAMIE",
+      "text": "No, think about it. Hypothetically, a new employee starts Monday. Somebody has to get the laptop set up, the accounts made, the right software on it. If an AI agent could take some of that grind, that's real time back for an IT team, and it's the least glamorous job in the building. Nobody's ever—",
+      "mood": "delight",
+      "reason": "Jamie eagerly defends her hypothetical, getting carried away.",
       "reaction": "none",
-      "previous": "JAMIE: A short sponsor break for The Ledger. Rufus, can we agree that people need something more useful than another argument about AI?"
+      "previous": "RUFUS: It's a rather brave opening for a Friday."
     },
     {
       "id": 95,
       "speaker": "ALEX",
-      "text": "That's the point of The Ledger: think about what matters for your work and your team, beyond the headline. The link is in our show notes.",
-      "mood": "neutral",
-      "reason": "Sponsor read is delivered neutrally.",
+      "text": "Though I'm guessing the Microsoft post doesn't say it does all that. We should be careful.",
+      "mood": "pushback",
+      "reason": "Alex catches the unsupported leap and asks for care.",
       "reaction": "none",
-      "previous": "RUFUS: Certainly. Although I object to the implication that our arguments aren't exquisite. The Ledger offers five focused briefings to help connect news with decisions."
+      "previous": "JAMIE: No, think about it. Hypothetically, a new employee starts Monday. Somebody has to get the laptop set up, the accounts made, the right software on it. If an AI agent could take some of that grind, that's real time back for an IT team, and it's the least glamorous job in the building. Nobody's ever—"
     },
     {
       "id": 96,
       "speaker": "JAMIE",
-      "text": "The Ledger. Briefings there, exquisite disagreements here. Right, let's get back to it.",
-      "mood": "neutral",
-      "reason": "Jamie's wry sign-off after the sponsor break, then back to work",
+      "text": "Right, and I am. The summary only says Microsoft posted on device onboarding. I'm using it as an example of the kind of task, not describing a product result.",
+      "mood": "explainer",
+      "reason": "Jamie clarifies her hypothetical after Alex's caution; calm and precise.",
       "reaction": "none",
-      "previous": "ALEX: That's the point of The Ledger: think about what matters for your work and your team, beyond the headline. The link is in our show notes."
+      "previous": "ALEX: Though I'm guessing the Microsoft post doesn't say it does all that. We should be careful."
     },
     {
       "id": 97,
       "speaker": "ALEX",
-      "text": "Our third story, and a change of mood. Google is rolling out Nano Banana 3, its image model, across Search and Google Pics. This is from Google's own blog feed, dated December 8, so it's Google's description, not an independent test.",
+      "text": "And a quick definition for the commuters. An agent is software that takes steps on your behalf, not just answers a question. Governance is the rulebook for what it's allowed to touch, who approved it and how you stop it.",
       "mood": "explainer",
-      "reason": "Alex frames the new story and attributes the claim to Google",
+      "reason": "Alex gives listeners plain definitions.",
       "reaction": "none",
-      "previous": "JAMIE: The Ledger. Briefings there, exquisite disagreements here. Right, let's get back to it."
+      "previous": "JAMIE: Right, and I am. The summary only says Microsoft posted on device onboarding. I'm using it as an example of the kind of task, not describing a product result."
     },
     {
       "id": 98,
-      "speaker": "JAMIE",
-      "text": "Finally, something you can actually do on a Wednesday.",
-      "mood": "delight",
-      "reason": "Jamie is relieved and keen after heavier stories",
+      "speaker": "RUFUS",
+      "text": "Which is why Agent 365 caught my attention. A company writing about how it governs agents inside its own operations is saying something. It's treating agents as things that need managing, like staff, rather than a feature you simply switch on.",
+      "mood": "curiosity",
+      "reason": "Rufus is intrigued by agents managed like staff.",
       "reaction": "none",
-      "previous": "ALEX: Our third story, and a change of mood. Google is rolling out Nano Banana 3, its image model, across Search and Google Pics. This is from Google's own blog feed, dated December 8, so it's Google's description, not an independent test."
+      "previous": "ALEX: And a quick definition for the commuters. An agent is software that takes steps on your behalf, not just answers a question. Governance is the rulebook for what it's allowed to touch, who approved it and how you stop it."
     },
     {
       "id": 99,
-      "speaker": "ALEX",
-      "text": "What does it do?",
-      "mood": "curiosity",
-      "reason": "Alex asks the obvious question to start the explanation",
+      "speaker": "JAMIE",
+      "text": "That's the surprise for me. The interesting news isn't a flashy new model. It's the paperwork around it.",
+      "mood": "delight",
+      "reason": "Jamie enjoys the surprise that paperwork is the news.",
       "reaction": "none",
-      "previous": "JAMIE: Finally, something you can actually do on a Wednesday."
+      "previous": "RUFUS: Which is why Agent 365 caught my attention. A company writing about how it governs agents inside its own operations is saying something. It's treating agents as things that need managing, like staff, rather than a feature you simply switch on."
     },
     {
       "id": 100,
-      "speaker": "JAMIE",
-      "text": "Google lists four things. Layer-based editing, one-click object removal, reference images, and stronger instruction following. And the first one is the one I'm excited about.",
-      "mood": "delight",
-      "reason": "Jamie lists the features and shows eagerness about layers",
+      "speaker": "RUFUS",
+      "text": "Paperwork, Jamie, is where the power lives. But I'd note the source's own limits. This is a collection of company posts, partly promotional, not a single product launch, and each linked item needs separate verification. A vendor describing its own approach is a vendor claim, not independent proof it works.",
+      "mood": "pushback",
+      "reason": "Rufus defends paperwork, then qualifies the vendor claims.",
       "reaction": "none",
-      "previous": "ALEX: What does it do?"
+      "previous": "JAMIE: That's the surprise for me. The interesting news isn't a flashy new model. It's the paperwork around it."
     },
     {
       "id": 101,
-      "speaker": "RUFUS",
-      "text": "Layers. That's the thing designers do?",
+      "speaker": "ALEX",
+      "text": "So what's the useful bit for someone who isn't a Microsoft engineer?",
       "mood": "curiosity",
-      "reason": "Rufus checks his understanding of layers",
+      "reason": "Alex asks for the practical takeaway.",
       "reaction": "none",
-      "previous": "JAMIE: Google lists four things. Layer-based editing, one-click object removal, reference images, and stronger instruction following. And the first one is the one I'm excited about."
+      "previous": "RUFUS: Paperwork, Jamie, is where the power lives. But I'd note the source's own limits. This is a collection of company posts, partly promotional, not a single product launch, and each linked item needs separate verification. A vendor describing its own approach is a vendor claim, not independent proof it works."
     },
     {
       "id": 102,
       "speaker": "JAMIE",
-      "text": "Yes, and here's the idea. Imagine a stack of transparent sheets. Your background's on one, the text on another, the person on a third. You move one without wrecking the rest. Before, with AI-generated images, it was often one flat picture, and changing a detail meant starting again.",
+      "text": "Ask three things of any agent tool, hypothetically. What can it touch? Who owns it? How do you switch it off? If a post can't answer those, it's marketing.",
       "mood": "explainer",
-      "reason": "Jamie gives a clear transparent-sheets analogy and contrast",
+      "reason": "Jamie offers a clear three-question test.",
       "reaction": "none",
-      "previous": "RUFUS: Layers. That's the thing designers do?"
+      "previous": "ALEX: So what's the useful bit for someone who isn't a Microsoft engineer?"
     },
     {
       "id": 103,
-      "speaker": "ALEX",
-      "text": "Give me a hypothetical.",
-      "mood": "curiosity",
-      "reason": "Alex asks for a concrete example",
+      "speaker": "RUFUS",
+      "text": "A decent test. And if Microsoft's governance patterns do appear in its products or deployment guidance, that would matter, because Microsoft shapes a lot of enterprise defaults. But that's something to watch, not something announced.",
+      "mood": "concession",
+      "reason": "Rufus credits her test, then labels the watch item.",
       "reaction": "none",
-      "previous": "JAMIE: Yes, and here's the idea. Imagine a stack of transparent sheets. Your background's on one, the text on another, the person on a third. You move one without wrecking the rest. Before, with AI-generated images, it was often one flat picture, and changing a detail meant starting again."
+      "previous": "JAMIE: Ask three things of any agent tool, hypothetically. What can it touch? Who owns it? How do you switch it off? If a post can't answer those, it's marketing."
     },
     {
       "id": 104,
-      "speaker": "JAMIE",
-      "text": "Say you're making a flyer for the school bake sale. The cupcakes are great, the headline's in the wrong place. With layers you nudge the headline. Without them you regenerate the whole thing and hope the cupcakes survive.",
-      "mood": "warmth",
-      "reason": "Jamie's bake-sale example is friendly and relatable",
+      "speaker": "ALEX",
+      "text": "What about the research side? NeurIPS 2026 is mentioned. Anything we can say?",
+      "mood": "curiosity",
+      "reason": "Alex probes the NeurIPS mention.",
       "reaction": "none",
-      "previous": "ALEX: Give me a hypothetical."
+      "previous": "RUFUS: A decent test. And if Microsoft's governance patterns do appear in its products or deployment guidance, that would matter, because Microsoft shapes a lot of enterprise defaults. But that's something to watch, not something announced."
     },
     {
       "id": 105,
       "speaker": "RUFUS",
-      "text": "Cupcake continuity. A serious concern.",
+      "text": "Only that Microsoft Research highlighted AI work around the conference. I'm not going to invent a finding from a headline.",
       "mood": "dry_wit",
-      "reason": "Rufus deadpans about cupcake continuity",
+      "reason": "Rufus refuses to invent a finding, straight-faced.",
       "reaction": "none",
-      "previous": "JAMIE: Say you're making a flyer for the school bake sale. The cupcakes are great, the headline's in the wrong place. With layers you nudge the headline. Without them you regenerate the whole thing and hope the cupcakes survive."
+      "previous": "ALEX: What about the research side? NeurIPS 2026 is mentioned. Anything we can say?"
     },
     {
       "id": 106,
       "speaker": "JAMIE",
-      "text": "It's a serious concern, Rufus.",
+      "text": "Very restrained of you.",
       "mood": "amused",
-      "reason": "Jamie plays along with mock seriousness, earning a light chuckle",
+      "reason": "Jamie teases his restraint after his firm refusal.",
       "reaction": "chuckle",
-      "previous": "RUFUS: Cupcake continuity. A serious concern."
+      "previous": "RUFUS: Only that Microsoft Research highlighted AI work around the conference. I'm not going to invent a finding from a headline."
     },
     {
       "id": 107,
-      "speaker": "ALEX",
-      "text": "And one-click object removal?",
-      "mood": "curiosity",
-      "reason": "Alex moves to the next feature",
+      "speaker": "RUFUS",
+      "text": "I contain multitudes, Jamie. Mostly restrained ones.",
+      "mood": "dry_wit",
+      "reason": "Rufus answers the tease with mock grandeur.",
       "reaction": "none",
-      "previous": "JAMIE: It's a serious concern, Rufus."
+      "previous": "JAMIE: Very restrained of you."
     },
     {
       "id": 108,
-      "speaker": "JAMIE",
-      "text": "Google says it. Another hypothetical: a stranger's elbow in your holiday photo. You click, it goes.",
-      "mood": "explainer",
-      "reason": "Jamie gives a quick attributed hypothetical for object removal",
+      "speaker": "ALEX",
+      "text": "So for story three, the thing to watch is whether Microsoft's governance tooling can answer who, what and how to stop it.",
+      "mood": "neutral",
+      "reason": "Alex wraps story three's watch item.",
       "reaction": "none",
-      "previous": "ALEX: And one-click object removal?"
+      "previous": "RUFUS: I contain multitudes, Jamie. Mostly restrained ones."
     },
     {
       "id": 109,
-      "speaker": "RUFUS",
-      "text": "And the reference-image business?",
-      "mood": "curiosity",
-      "reason": "Rufus asks about the remaining feature with light formality",
+      "speaker": "JAMIE",
+      "text": "And whether those answers show up in actual products rather than blog posts. That's the difference between paperwork and protection.",
+      "mood": "warmth",
+      "reason": "Jamie sharpens Alex's point with paperwork versus protection.",
       "reaction": "none",
-      "previous": "JAMIE: Google says it. Another hypothetical: a stranger's elbow in your holiday photo. You click, it goes."
+      "previous": "ALEX: So for story three, the thing to watch is whether Microsoft's governance tooling can answer who, what and how to stop it."
     },
     {
       "id": 110,
-      "speaker": "JAMIE",
-      "text": "You show it a picture and say, make it like this. Which I'd have thought was the more useful of the lot, honestly, because describing a look in words is miserable.",
-      "mood": "warmth",
-      "reason": "Jamie gives an opinion on why references help",
+      "speaker": "ALEX",
+      "text": "So, the question at the top. Why is Nvidia taking back control of its foreign AI hardware?",
+      "mood": "curiosity",
+      "reason": "Alex returns to the opening question.",
       "reaction": "none",
-      "previous": "RUFUS: And the reference-image business?"
+      "previous": "JAMIE: And whether those answers show up in actual products rather than blog posts. That's the difference between paperwork and protection."
     },
     {
       "id": 111,
-      "speaker": "ALEX",
-      "text": "Where can you get it? Because I've learned not to assume.",
-      "mood": "curiosity",
-      "reason": "Alex asks about availability, wary of assumptions",
+      "speaker": "JAMIE",
+      "text": "Because, according to Business Insider, it wants to stop chips being diverted to China, and it wants real visibility into where its systems are and how they're used. After reports of its technology surfacing in restricted markets, selling and hoping wasn't enough.",
+      "mood": "explainer",
+      "reason": "Jamie answers with attributed reasons from Business Insider.",
       "reaction": "none",
-      "previous": "JAMIE: You show it a picture and say, make it like this. Which I'd have thought was the more useful of the lot, honestly, because describing a look in words is miserable."
+      "previous": "ALEX: So, the question at the top. Why is Nvidia taking back control of its foreign AI hardware?"
     },
     {
       "id": 112,
-      "speaker": "JAMIE",
-      "text": "Good instinct. Google says it's rolling out globally in Search. And in Google Pics, it's English-language and for subscribers on specific plans: Google AI Pro, Ultra, and AI Pro for Education. Google also says you can use it from Docs, Slides, Drive and the Pics app.",
-      "mood": "neutral",
-      "reason": "Jamie details Google's availability claims and plans",
+      "speaker": "RUFUS",
+      "text": "Whether it works is unproven. Ownership gives Nvidia a stronger claim and a stronger incentive. It doesn't, by itself, prove anyone is checking. And the hearing was classified.",
+      "mood": "pushback",
+      "reason": "Rufus cautions that ownership doesn't prove checking happens.",
       "reaction": "none",
-      "previous": "ALEX: Where can you get it? Because I've learned not to assume."
+      "previous": "JAMIE: Because, according to Business Insider, it wants to stop chips being diverted to China, and it wants real visibility into where its systems are and how they're used. After reports of its technology surfacing in restricted markets, selling and hoping wasn't enough."
     },
     {
       "id": 113,
-      "speaker": "RUFUS",
-      "text": "So \"globally\" and \"English subscribers\" are both true, depending on the door you walk through.",
-      "mood": "neutral",
-      "reason": "Rufus's dry observation on the two availability doors",
+      "speaker": "ALEX",
+      "text": "And the other two stories rhyme a little. The people who own, build and govern this stuff are asking us to trust them while the proof is still being built. Different kinds of trust, though.",
+      "mood": "warmth",
+      "reason": "Alex connects the three stories thoughtfully.",
       "reaction": "none",
-      "previous": "JAMIE: Good instinct. Google says it's rolling out globally in Search. And in Google Pics, it's English-language and for subscribers on specific plans: Google AI Pro, Ultra, and AI Pro for Education. Google also says you can use it from Docs, Slides, Drive and the Pics app."
+      "previous": "RUFUS: Whether it works is unproven. Ownership gives Nvidia a stronger claim and a stronger incentive. It doesn't, by itself, prove anyone is checking. And the hearing was classified."
     },
     {
       "id": 114,
       "speaker": "JAMIE",
-      "text": "Right, availability is plan-gated and language-limited in some places. And the post we've got doesn't show pricing or every regional exclusion, so I can't tell you what it costs or who's left out.",
+      "text": "One checkable thing. Nscale says it expects to resume Monarch construction in the first quarter of 2027. By the end of March, we should know whether that happened.",
       "mood": "explainer",
-      "reason": "Jamie states the plan, language and pricing limits clearly",
+      "reason": "Jamie gives a concrete checkable date.",
       "reaction": "none",
-      "previous": "RUFUS: So \"globally\" and \"English subscribers\" are both true, depending on the door you walk through."
+      "previous": "ALEX: And the other two stories rhyme a little. The people who own, build and govern this stuff are asking us to trust them while the proof is still being built. Different kinds of trust, though."
     },
     {
       "id": 115,
-      "speaker": "ALEX",
-      "text": "Jamie, I'm going to be the sceptic for once. Isn't this a feature list? Google tells us it's good. Where's the proof?",
-      "mood": "pushback",
-      "reason": "Alex challenges the lack of proof",
+      "speaker": "RUFUS",
+      "text": "I'd add the Nvidia cloud customers. If any say publicly that they accept or reject the new terms, that's your first real data.",
+      "mood": "curiosity",
+      "reason": "Rufus adds a specific data point to watch.",
       "reaction": "none",
-      "previous": "JAMIE: Right, availability is plan-gated and language-limited in some places. And the post we've got doesn't show pricing or every regional exclusion, so I can't tell you what it costs or who's left out."
+      "previous": "JAMIE: One checkable thing. Nscale says it expects to resume Monarch construction in the first quarter of 2027. By the end of March, we should know whether that happened."
     },
     {
       "id": 116,
-      "speaker": "JAMIE",
-      "text": "Fair. There isn't any, not independent anyway. That's Google's account. But it's a consumer release, not a benchmark post. You can test it yourself, and that's the nice part.",
-      "mood": "concession",
-      "reason": "Jamie admits no independent proof, then defends testability",
+      "speaker": "ALEX",
+      "text": "Today’s question for you: if a tool offered to automate your most repetitive work task, what's the one thing you'd need to see before you let it run without you watching?",
+      "mood": "curiosity",
+      "reason": "Alex invites the listener to answer a concrete question.",
       "reaction": "none",
-      "previous": "ALEX: Jamie, I'm going to be the sceptic for once. Isn't this a feature list? Google tells us it's good. Where's the proof?"
+      "previous": "RUFUS: I'd add the Nvidia cloud customers. If any say publicly that they accept or reject the new terms, that's your first real data."
     },
     {
       "id": 117,
-      "speaker": "RUFUS",
-      "text": "I'll admit to a bit of delight. The workplace angle is rather appealing. Slides and Docs mean the slightly shoddy diagram in a quarterly presentation can be improved without leaving the document.",
-      "mood": "delight",
-      "reason": "Rufus admits real enthusiasm for the workplace angle",
-      "reaction": "none",
-      "previous": "JAMIE: Fair. There isn't any, not independent anyway. That's Google's account. But it's a consumer release, not a benchmark post. You can test it yourself, and that's the nice part."
-    },
-    {
-      "id": 118,
-      "speaker": "ALEX",
-      "text": "Rufus is enthusiastic about slides.",
-      "mood": "amused",
-      "reason": "Alex teases Rufus about his enthusiasm for slides",
-      "reaction": "chuckle",
-      "previous": "RUFUS: I'll admit to a bit of delight. The workplace angle is rather appealing. Slides and Docs mean the slightly shoddy diagram in a quarterly presentation can be improved without leaving the document."
-    },
-    {
-      "id": 119,
-      "speaker": "RUFUS",
-      "text": "I'm enthusiastic about not opening another application. There's a difference.",
-      "mood": "dry_wit",
-      "reason": "Rufus gives a composed, precise comeback to the tease",
-      "reaction": "none",
-      "previous": "ALEX: Rufus is enthusiastic about slides."
-    },
-    {
-      "id": 120,
-      "speaker": "JAMIE",
-      "text": "One thing, though. Object removal is easy to say and strange to think about. Taking a stranger's elbow out is one thing. Removing a person, or changing what a photo says happened, is another. The post lists the feature; it doesn't tell us how Google handles the second kind.",
-      "mood": "concern",
-      "reason": "Jamie raises a serious caveat about editing people out of photos.",
-      "reaction": "none",
-      "previous": "RUFUS: I'm enthusiastic about not opening another application. There's a difference."
-    },
-    {
-      "id": 121,
-      "speaker": "ALEX",
-      "text": "Actual humans exist.",
-      "mood": "dry_wit",
-      "reason": "Alex's terse, deadpan reminder that real people exist.",
-      "reaction": "none",
-      "previous": "JAMIE: One thing, though. Object removal is easy to say and strange to think about. Taking a stranger's elbow out is one thing. Removing a person, or changing what a photo says happened, is another. The post lists the feature; it doesn't tell us how Google handles the second kind."
-    },
-    {
-      "id": 122,
-      "speaker": "JAMIE",
-      "text": "They do, and some of them are in your photos, and sometimes they'd prefer to stay there.",
-      "mood": "warmth",
-      "reason": "Jamie answers gently, adding the human stakes of being edited out.",
-      "reaction": "none",
-      "previous": "ALEX: Actual humans exist."
-    },
-    {
-      "id": 123,
-      "speaker": "RUFUS",
-      "text": "Quite. I'd be curious what labels, if any, come with the edited images. Though that's a question rather than something the post addresses.",
-      "mood": "curiosity",
-      "reason": "Rufus asks about labels and carefully marks it as unaddressed.",
-      "reaction": "none",
-      "previous": "JAMIE: They do, and some of them are in your photos, and sometimes they'd prefer to stay there."
-    },
-    {
-      "id": 124,
-      "speaker": "ALEX",
-      "text": "So what should someone actually do?",
-      "mood": "curiosity",
-      "reason": "Alex turns the discussion toward a practical next step.",
-      "reaction": "none",
-      "previous": "RUFUS: Quite. I'd be curious what labels, if any, come with the edited images. Though that's a question rather than something the post addresses."
-    },
-    {
-      "id": 125,
-      "speaker": "JAMIE",
-      "text": "Pick one chore you already do. A flyer, a slide, a photo you've been meaning to fix. Do it the old way, then try it with Nano Banana 3. See if it saves you real time.",
-      "mood": "explainer",
-      "reason": "Jamie gives a clear, practical test plan.",
-      "reaction": "none",
-      "previous": "ALEX: So what should someone actually do?"
-    },
-    {
-      "id": 126,
-      "speaker": "ALEX",
-      "text": "And if you're on a plan that doesn't have it?",
-      "mood": "curiosity",
-      "reason": "Alex asks a sensible follow-up about plan limits.",
-      "reaction": "none",
-      "previous": "JAMIE: Pick one chore you already do. A flyer, a slide, a photo you've been meaning to fix. Do it the old way, then try it with Nano Banana 3. See if it saves you real time."
-    },
-    {
-      "id": 127,
-      "speaker": "JAMIE",
-      "text": "Try it in Search, since Google says that's global. You won't get everything, but you'll get a sense.",
-      "mood": "explainer",
-      "reason": "Jamie offers a sourced workaround with honest limits.",
-      "reaction": "none",
-      "previous": "ALEX: And if you're on a plan that doesn't have it?"
-    },
-    {
-      "id": 128,
-      "speaker": "RUFUS",
-      "text": "If I may, a measured verdict. Useful, plausible, unproven. Test it on something you can afford to get wrong.",
-      "mood": "dry_wit",
-      "reason": "Rufus gives a composed, formal verdict in miniature.",
-      "reaction": "none",
-      "previous": "JAMIE: Try it in Search, since Google says that's global. You won't get everything, but you'll get a sense."
-    },
-    {
-      "id": 129,
-      "speaker": "JAMIE",
-      "text": "Your holiday card.",
-      "mood": "amused",
-      "reason": "Jamie teases him by picking his holiday card as the test.",
-      "reaction": "none",
-      "previous": "RUFUS: If I may, a measured verdict. Useful, plausible, unproven. Test it on something you can afford to get wrong."
-    },
-    {
-      "id": 130,
-      "speaker": "RUFUS",
-      "text": "My holiday cards are impeccable.",
-      "mood": "dry_wit",
-      "reason": "Rufus defends his dignity with straight-faced composure.",
-      "reaction": "none",
-      "previous": "JAMIE: Your holiday card."
-    },
-    {
-      "id": 131,
-      "speaker": "ALEX",
-      "text": "Until the elbow shows up.",
-      "mood": "amused",
-      "reason": "Alex's elbow callback earns a small amused reaction.",
-      "reaction": "chuckle",
-      "previous": "RUFUS: My holiday cards are impeccable."
-    },
-    {
-      "id": 132,
-      "speaker": "ALEX",
-      "text": "Jamie, show us the AI transformation.",
-      "mood": "warmth",
-      "reason": "Alex hands the feature to Jamie with friendly encouragement.",
-      "reaction": "none",
-      "previous": "ALEX: Until the elbow shows up."
-    },
-    {
-      "id": 133,
-      "speaker": "JAMIE",
-      "text": "The odd detail is that the warning arrives before you've decided anything. According to Meta's announcement, WhatsApp Scam Alert is an optional feature that warns you when a message from an unknown sender might be a scam. So the pause comes from the app, not from your own good judgment at the worst possible moment.",
-      "mood": "delight",
-      "reason": "Jamie eagerly opens with the surprising detail about the pause.",
-      "reaction": "none",
-      "previous": "ALEX: Jamie, show us the AI transformation."
-    },
-    {
-      "id": 134,
-      "speaker": "RUFUS",
-      "text": "A pause button for the thumb. I rather like that.",
-      "mood": "warmth",
-      "reason": "Rufus sincerely likes her framing, with light wit.",
-      "reaction": "none",
-      "previous": "JAMIE: The odd detail is that the warning arrives before you've decided anything. According to Meta's announcement, WhatsApp Scam Alert is an optional feature that warns you when a message from an unknown sender might be a scam. So the pause comes from the app, not from your own good judgment at the worst possible moment."
-    },
-    {
-      "id": 135,
-      "speaker": "JAMIE",
-      "text": "Here's the situation. This scenario is hypothetical, a proposed workflow and not a hands-on test. The capability is documented, and it's Meta's own announcement, so it's one source describing its own feature. Rollout began December 7th, after an August technical preview.",
-      "mood": "explainer",
-      "reason": "Jamie clearly labels the hypothetical and the single-source sourcing.",
-      "reaction": "none",
-      "previous": "RUFUS: A pause button for the thumb. I rather like that."
-    },
-    {
-      "id": 136,
-      "speaker": "ALEX",
-      "text": "So Meta vouching for Meta.",
-      "mood": "pushback",
-      "reason": "Alex skeptically notes Meta is vouching for itself.",
-      "reaction": "none",
-      "previous": "JAMIE: Here's the situation. This scenario is hypothetical, a proposed workflow and not a hands-on test. The capability is documented, and it's Meta's own announcement, so it's one source describing its own feature. Rollout began December 7th, after an August technical preview."
-    },
-    {
-      "id": 137,
-      "speaker": "RUFUS",
-      "text": "Brochure rules, Alex.",
-      "mood": "dry_wit",
-      "reason": "Rufus adds a concise, deadpan jab on brochure claims.",
-      "reaction": "none",
-      "previous": "ALEX: So Meta vouching for Meta."
-    },
-    {
-      "id": 138,
-      "speaker": "JAMIE",
-      "text": "Fine. But it tells us what the feature is meant to do. Now the before. You're in a queue, a message arrives from a number you don't know, saying your parcel is held and a small fee is due. You're expecting a parcel. You're tired.",
-      "mood": "curiosity",
-      "reason": "Jamie concedes briefly, then sets the relatable scene.",
-      "reaction": "none",
-      "previous": "RUFUS: Brochure rules, Alex."
-    },
-    {
-      "id": 139,
-      "speaker": "ALEX",
-      "text": "I'm always expecting a parcel. It's a lifestyle.",
-      "mood": "amused",
-      "reason": "Alex's self-mocking parcel line invites a light laugh.",
-      "reaction": "chuckle",
-      "previous": "JAMIE: Fine. But it tells us what the feature is meant to do. Now the before. You're in a queue, a message arrives from a number you don't know, saying your parcel is held and a small fee is due. You're expecting a parcel. You're tired."
-    },
-    {
-      "id": 140,
-      "speaker": "RUFUS",
-      "text": "The scammers have clearly studied you.",
-      "mood": "dry_wit",
-      "reason": "Rufus's quiet tease answers Alex's parcel lifestyle.",
-      "reaction": "none",
-      "previous": "ALEX: I'm always expecting a parcel. It's a lifestyle."
-    },
-    {
-      "id": 141,
-      "speaker": "JAMIE",
-      "text": "They've studied everyone, which is the point. The proposed workflow: where it's available, open Settings, then Account, then Scam Alert, and switch it on. Meta's engineering overview from August describes on-device machine learning. If a warning appears on an unknown sender, treat it as a reason to stop.",
-      "mood": "explainer",
-      "reason": "Jamie lays out the practical steps and the source.",
-      "reaction": "none",
-      "previous": "RUFUS: The scammers have clearly studied you."
-    },
-    {
-      "id": 142,
-      "speaker": "ALEX",
-      "text": "And then what? The app tells me it's a scam, done?",
-      "mood": "curiosity",
-      "reason": "Alex presses on what happens after the warning appears.",
-      "reaction": "none",
-      "previous": "JAMIE: They've studied everyone, which is the point. The proposed workflow: where it's available, open Settings, then Account, then Scam Alert, and switch it on. Meta's engineering overview from August describes on-device machine learning. If a warning appears on an unknown sender, treat it as a reason to stop."
-    },
-    {
-      "id": 143,
-      "speaker": "JAMIE",
-      "text": "No, and that's the human part. Warnings can be mistaken, and they can be absent. Meta describes it as optional, and you decide whether to block, report or carry on. So no warning doesn't mean safe.",
-      "mood": "concern",
-      "reason": "Jamie stresses warnings can be wrong or missing.",
-      "reaction": "none",
-      "previous": "ALEX: And then what? The app tells me it's a scam, done?"
-    },
-    {
-      "id": 144,
-      "speaker": "RUFUS",
-      "text": "Quite important, that. A missing alarm isn't a clean bill of health.",
-      "mood": "warmth",
-      "reason": "Rufus sincerely backs Jamie's caution about missing warnings.",
-      "reaction": "none",
-      "previous": "JAMIE: No, and that's the human part. Warnings can be mistaken, and they can be absent. Meta describes it as optional, and you decide whether to block, report or carry on. So no warning doesn't mean safe."
-    },
-    {
-      "id": 145,
-      "speaker": "JAMIE",
-      "text": "Exactly. So you never use the message's link. You check the delivery in the carrier's known app or website, typed in yourself.",
-      "mood": "explainer",
-      "reason": "Jamie gives the practical safe step clearly.",
-      "reaction": "none",
-      "previous": "RUFUS: Quite important, that. A missing alarm isn't a clean bill of health."
-    },
-    {
-      "id": 146,
-      "speaker": "ALEX",
-      "text": "Hang on, if I'm checking independently anyway, why do I need the warning?",
-      "mood": "pushback",
-      "reason": "Alex challenges whether the warning is redundant.",
-      "reaction": "none",
-      "previous": "JAMIE: Exactly. So you never use the message's link. You check the delivery in the carrier's known app or website, typed in yourself."
-    },
-    {
-      "id": 147,
-      "speaker": "JAMIE",
-      "text": "Because the warning is what makes you remember to check. At that moment, tired in the queue, the pause is the hard bit.",
-      "mood": "explainer",
-      "reason": "Jamie answers with the human moment of hesitation.",
-      "reaction": "none",
-      "previous": "ALEX: Hang on, if I'm checking independently anyway, why do I need the warning?"
-    },
-    {
-      "id": 148,
-      "speaker": "RUFUS",
-      "text": "Oh, that's fair. The machine supplies the hesitation and you supply the sense.",
-      "mood": "warmth",
-      "reason": "Rufus concedes and admires the neat division of labor.",
-      "reaction": "none",
-      "previous": "JAMIE: Because the warning is what makes you remember to check. At that moment, tired in the queue, the pause is the hard bit."
-    },
-    {
-      "id": 149,
-      "speaker": "JAMIE",
-      "text": "Here's my own take, not Meta's. I don't care much about the technology. I care that a rushed person gets one beat to think. Rollout starts in countries where English is widely spoken, so it isn't everywhere yet.",
-      "mood": "warmth",
-      "reason": "Jamie states her personal priority, then a rollout caveat.",
-      "reaction": "none",
-      "previous": "RUFUS: Oh, that's fair. The machine supplies the hesitation and you supply the sense."
-    },
-    {
-      "id": 150,
-      "speaker": "ALEX",
-      "text": "So my first step is to look for the setting.",
-      "mood": "curiosity",
-      "reason": "Alex tests his practical first step.",
-      "reaction": "none",
-      "previous": "JAMIE: Here's my own take, not Meta's. I don't care much about the technology. I care that a rushed person gets one beat to think. Rollout starts in countries where English is widely spoken, so it isn't everywhere yet."
-    },
-    {
-      "id": 151,
-      "speaker": "JAMIE",
-      "text": "Look for it, switch it on if it's there, and make one rule: no payment link from a stranger, ever. Check the parcel yourself.",
-      "mood": "explainer",
-      "reason": "Jamie gives concrete actionable rule.",
-      "reaction": "none",
-      "previous": "ALEX: So my first step is to look for the setting."
-    },
-    {
-      "id": 152,
-      "speaker": "RUFUS",
-      "text": "A rule that fits on a postcard. Rather elegant.",
-      "mood": "dry_wit",
-      "reason": "Rufus's understated admiration of the postcard rule.",
-      "reaction": "none",
-      "previous": "JAMIE: Look for it, switch it on if it's there, and make one rule: no payment link from a stranger, ever. Check the parcel yourself."
-    },
-    {
-      "id": 153,
-      "speaker": "ALEX",
-      "text": "That's Jamie's AI transformation.",
-      "mood": "amused",
-      "reason": "Alex lightly closes the feature with a playful label.",
-      "reaction": "none",
-      "previous": "RUFUS: A rule that fits on a postcard. Rather elegant."
-    },
-    {
-      "id": 154,
-      "speaker": "ALEX",
-      "text": "So, the question we started with. Why is the CIA sharing secrets with AI companies? What we know, according to officials in the Washington Post, is that the stated aim is to help these companies understand risks from foreign competitors, particularly China. What we don't know is what's actually in the briefings —",
-      "mood": "neutral",
-      "reason": "Alex returns to the main story and states known facts.",
-      "reaction": "none",
-      "previous": "ALEX: That's Jamie's AI transformation."
-    },
-    {
-      "id": 155,
-      "speaker": "ALEX",
-      "text": "whether anything flows the other way, or why a rocket company is on the list.",
-      "mood": "curiosity",
-      "reason": "Alex continues listing open questions about the briefings.",
-      "reaction": "none",
-      "previous": "ALEX: So, the question we started with. Why is the CIA sharing secrets with AI companies? What we know, according to officials in the Washington Post, is that the stated aim is to help these companies understand risks from foreign competitors, particularly China. What we don't know is what's actually in the briefings —"
-    },
-    {
-      "id": 156,
-      "speaker": "RUFUS",
-      "text": "And the list itself comes from officials, not a published roster. So the honest answer is: here's the purpose as stated, and the substance is classified.",
-      "mood": "explainer",
-      "reason": "Rufus carefully frames sourcing limits and classified substance.",
-      "reaction": "none",
-      "previous": "ALEX: whether anything flows the other way, or why a rocket company is on the list."
-    },
-    {
-      "id": 157,
-      "speaker": "JAMIE",
-      "text": "And two other things, quickly. Anthropic's restriction is a precaution with no end date, so if you're building on new models, plan for maybe. And Nano Banana 3 is worth ten minutes of your actual week.",
-      "mood": "explainer",
-      "reason": "Jamie quickly wraps the two other stories practically.",
-      "reaction": "none",
-      "previous": "RUFUS: And the list itself comes from officials, not a published roster. So the honest answer is: here's the purpose as stated, and the substance is classified."
-    },
-    {
-      "id": 158,
-      "speaker": "RUFUS",
-      "text": "A checkable prediction, then. I'd watch whether anyone confirms the participant list on the record, or whether Anthropic says how long its restriction lasts. Either would tell us a great deal.",
-      "mood": "curiosity",
-      "reason": "Rufus proposes what evidence would be telling.",
-      "reaction": "none",
-      "previous": "JAMIE: And two other things, quickly. Anthropic's restriction is a precaution with no end date, so if you're building on new models, plan for maybe. And Nano Banana 3 is worth ten minutes of your actual week."
-    },
-    {
-      "id": 159,
-      "speaker": "JAMIE",
-      "text": "Mine is smaller. By next week someone will have posted a before-and-after of a photo with a stranger's elbow removed.",
-      "mood": "amused",
-      "reason": "Jamie offers a playful small prediction after Rufus's serious one.",
-      "reaction": "none",
-      "previous": "RUFUS: A checkable prediction, then. I'd watch whether anyone confirms the participant list on the record, or whether Anthropic says how long its restriction lasts. Either would tell us a great deal."
-    },
-    {
-      "id": 160,
-      "speaker": "ALEX",
-      "text": "That's less a prediction than a weather forecast.",
-      "mood": "dry_wit",
-      "reason": "Alex teases the obviousness of Jamie's prediction.",
-      "reaction": "chuckle",
-      "previous": "JAMIE: Mine is smaller. By next week someone will have posted a before-and-after of a photo with a stranger's elbow removed."
-    },
-    {
-      "id": 161,
-      "speaker": "JAMIE",
-      "text": "The best kind.",
-      "mood": "delight",
-      "reason": "Jamie happily owns the tease with a short comeback.",
-      "reaction": "none",
-      "previous": "ALEX: That's less a prediction than a weather forecast."
-    },
-    {
-      "id": 162,
-      "speaker": "JAMIE",
-      "text": "I'm Jamie.",
-      "mood": "warmth",
-      "reason": "Jamie gives a simple sign-off.",
-      "reaction": "none",
-      "previous": "JAMIE: The best kind."
-    },
-    {
-      "id": 163,
-      "speaker": "RUFUS",
-      "text": "And I'm Rufus. Thank you for listening to The AI Edge.",
-      "mood": "warmth",
-      "reason": "Rufus gives a sincere thank-you closing.",
-      "reaction": "none",
-      "previous": "JAMIE: I'm Jamie."
-    },
-    {
-      "id": 164,
-      "speaker": "ALEX",
-      "text": "Here's one for you: if your employer got a classified briefing on a foreign rival, would you want to know it existed, even if you could never see what was in it? Tell us why.",
-      "mood": "curiosity",
-      "reason": "Alex invites a concrete listener answer.",
-      "reaction": "none",
-      "previous": "RUFUS: And I'm Rufus. Thank you for listening to The AI Edge."
-    },
-    {
-      "id": 165,
-      "speaker": "ALEX",
-      "text": "Today’s question for you: CIA is sharing secret economic intelligence with top AI companies, officials say: what actually changes, who benefits, and what remains uncertain?",
-      "mood": "neutral",
-      "reason": "Alex reads the standard daily question.",
-      "reaction": "none",
-      "previous": "ALEX: Here's one for you: if your employer got a classified briefing on a foreign rival, would you want to know it existed, even if you could never see what was in it? Tell us why."
-    },
-    {
-      "id": 166,
       "speaker": "RUFUS",
       "text": "A quick final note: today’s episode was brought to you by The Ledger—decision-grade AI signal for people who cannot afford to be late.",
       "mood": "neutral",
       "reason": "Sponsor read stays neutral.",
       "reaction": "none",
-      "previous": "ALEX: Today’s question for you: CIA is sharing secret economic intelligence with top AI companies, officials say: what actually changes, who benefits, and what remains uncertain?"
+      "previous": "ALEX: Today’s question for you: if a tool offered to automate your most repetitive work task, what's the one thing you'd need to see before you let it run without you watching?"
     },
     {
-      "id": 167,
+      "id": 118,
       "speaker": "ALEX",
       "text": "What changed. Who wins. What you do next. That’s The AI Edge.",
-      "mood": "warmth",
-      "reason": "Alex delivers the show's closing line warmly.",
+      "mood": "neutral",
+      "reason": "Established closing line.",
       "reaction": "none",
       "previous": "RUFUS: A quick final note: today’s episode was brought to you by The Ledger—decision-grade AI signal for people who cannot afford to be late."
     },
     {
-      "id": 168,
+      "id": 119,
       "speaker": "ALEX",
       "text": "Follow The AI Edge now. Join us next episode for what changes next.",
       "mood": "warmth",
-      "reason": "Sincere closing follow invitation after the sponsor note; friendly, not comic.",
+      "reason": "Follow invitation delivered warmly.",
       "reaction": "none",
       "previous": "ALEX: What changed. Who wins. What you do next. That’s The AI Edge."
     }
   ],
   "issues": [],
-  "requested_calls": 9,
+  "requested_calls": 5,
   "attempts": [
     {
       "start": 0,
@@ -1755,36 +1393,10 @@
       "start": 72,
       "attempt": 1,
       "provider": "primary",
-      "missing_ids": [
-        89
-      ]
-    },
-    {
-      "start": 72,
-      "attempt": 2,
-      "provider": "fallback",
       "missing_ids": []
     },
     {
       "start": 96,
-      "attempt": 1,
-      "provider": "primary",
-      "missing_ids": []
-    },
-    {
-      "start": 120,
-      "attempt": 1,
-      "provider": "primary",
-      "missing_ids": []
-    },
-    {
-      "start": 144,
-      "attempt": 1,
-      "provider": "primary",
-      "missing_ids": []
-    },
-    {
-      "start": 168,
       "attempt": 1,
       "provider": "primary",
       "missing_ids": []

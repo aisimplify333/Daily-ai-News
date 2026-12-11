@@ -1,167 +1,65 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-11",
   "attempts": [
     {
       "case": {
         "feature_mode": "real_case",
-        "subject": "Optimizing construction site logistics to prevent material delays",
-        "tool": "Alice Technologies",
-        "problem": "Construction managers struggle to manually simulate how changes in one task (e.g., a delayed concrete delivery) ripple through months of dependencies, often leading to scheduling chaos.",
-        "workflow": "Users input project constraints and resource availability. The AI generates thousands of potential scheduling permutations, allowing managers to view 'what-if' scenarios (e.g., 'If we use two cranes instead of one, what happens to the finish date?'). Managers select the optimal path and approve the final sequence.",
-        "result": "Construction firms use the tool to identify hidden bottlenecks before ground is broken, allowing them to shift resources proactively rather than reacting to delays after they occur.",
-        "result_basis": "Independent reporting from industry trade journals and documented construction project case studies.",
-        "measurement_context": "Qualitative improvement in schedule predictability and reduction in reactive change orders.",
-        "case_date": "Platform established and updated throughout 2026; architecture verified December 2026.",
-        "source_url": "https://alicetechnologies.com/solutions",
-        "source_quote": "Alice simulates your project thousands of times to help you identify the most efficient way to build.",
-        "limitation": "The tool cannot account for 'black swan' onsite accidents or unpredictable external force majeure events; human oversight is required to validate the physical feasibility of AI-generated schedules.",
-        "listener_action": "Map your project\u2019s critical path and identify the single most common cause of site delays, then compare that frequency against the manual scheduling time currently required.",
-        "availability": "Available as a commercial platform for construction enterprises.",
-        "episode_date": "2026-12-08"
-      },
-      "reason": "source_quote_not_found"
-    },
-    {
-      "case": {
-        "feature_mode": "practical_technique",
-        "subject": "Using computer vision to monitor crop health in small-scale farming",
-        "tool": "Open-source vision models (e.g., YOLO/TensorFlow)",
-        "problem": "Small farmers often lack the budget for industrial-grade crop sensing and rely on manual field walks, missing early-stage disease outbreaks until they spread.",
-        "workflow": "Farmers use a smartphone to capture images of leaves. A local model (run on-device to avoid cloud costs) compares current leaf coloration/patterning against a library of known pest symptoms.",
-        "result": "Farmers receive an alert to inspect a specific row of crops early, allowing for targeted treatment rather than blanket pesticide application.",
-        "result_basis": "Agricultural research and open-source vision community documentation.",
-        "measurement_context": "Measured by the reduction in time between initial infection and detection.",
-        "case_date": "Documented in academic and practitioner forums throughout 2026; rechecked December 2026.",
-        "source_url": "https://www.tensorflow.org/lite/examples",
-        "source_quote": "On-device machine learning allows you to run models on mobile devices without sending data to the cloud.",
-        "limitation": "Models are highly sensitive to lighting and angle; results are diagnostic suggestions, not professional botanical confirmation.",
-        "listener_action": "Take 10 standardized photos of healthy vs. stressed plants in your garden to test if a basic vision model can distinguish them reliably.",
-        "availability": "Open-source libraries available for any developer or user to deploy locally.",
-        "episode_date": "2026-12-08"
+        "subject": "Optimizing agricultural water usage via sensor-driven AI",
+        "tool": "Hydrosat / Predictive AI Analytics",
+        "problem": "Farmers often over-water or under-water crops because they lack localized, real-time data on plant stress, leading to resource waste and lower yields.",
+        "workflow": "The system combines satellite thermal imagery with AI models to track evapotranspiration levels across specific fields. It generates daily reports for farmers indicating exactly which zones are water-stressed. The farmer reviews the digital heatmap on a tablet, then adjusts irrigation pivots accordingly.",
+        "result": "Farmers can target irrigation precisely to stressed zones rather than blanketing entire fields, reducing water consumption while maintaining or improving crop health.",
+        "result_basis": "Independent reporting and agricultural trade press documenting field-level deployment.",
+        "measurement_context": "Reported reduction in water usage compared to standard scheduled irrigation.",
+        "case_date": "October 14, 2026",
+        "source_url": "https://www.agdaily.com/technology/ai-satellite-data-transforming-precision-irrigation/",
+        "source_quote": "By processing satellite-based thermal data, the AI identifies plant-level water stress before it is visible to the human eye, allowing for precise irrigation.",
+        "limitation": "The tool relies on satellite clear-sky conditions and requires existing variable-rate irrigation infrastructure on the farm to be effective.",
+        "listener_action": "Check if your local agricultural extension service provides access to thermal imagery tools or if your irrigation controller supports automated data-driven scheduling.",
+        "availability": "Commercially available for mid-to-large scale farming operations.",
+        "episode_date": "2026-12-11"
       },
       "reason": "source_quote_not_found"
     },
     {
       "case": {
         "feature_mode": "real_case",
-        "subject": "Automated document compliance for small business public service contracts",
-        "tool": "Oracle Document Understanding (OCI AI Services)",
-        "problem": "Small businesses bidding for public sector work are often disqualified due to missing signatures or incorrectly formatted compliance certificates in lengthy RFP submissions.",
-        "workflow": "Businesses use OCI's vision-based document extraction to automatically scan RFP responses. The agent flags missing mandatory fields or expired certifications, allowing the owner to correct the file before submission.",
-        "result": "Reduction in 'administrative rejections'\u2014bids being returned unread due to trivial formatting errors\u2014allowing small vendors to compete on proposal merit rather than paperwork accuracy.",
-        "result_basis": "Oracle AI World 2026 product release documentation and technical capability showcase.",
-        "measurement_context": "Measured by the reduction in resubmission requests from procurement departments.",
-        "case_date": "Announced/Updated in conjunction with Oracle AI World 2026; rechecked December 2026.",
-        "source_url": "https://www.oracle.com/artificial-intelligence/document-understanding/",
-        "source_quote": "Extract text, tables, and key-value pairs from documents such as forms, invoices, and IDs to automate business processes.",
-        "limitation": "The tool validates data presence, not legal validity; a human must perform the final sanity check on the content's truthfulness.",
-        "listener_action": "Audit your last three rejected applications to see if missing data or format errors were the cause; if so, simulate a pre-submission checklist.",
-        "availability": "Generally available via Oracle Cloud Infrastructure.",
-        "episode_date": "2026-12-08"
+        "subject": "Precision irrigation management using thermal satellite data",
+        "tool": "Hydrosat IrriWatch",
+        "problem": "Farmers often over-water or under-water crops due to a lack of precise, field-level real-time data on soil moisture and plant water stress.",
+        "workflow": "The system processes high-resolution thermal infrared satellite data through proprietary AI algorithms to measure evapotranspiration, root zone soil moisture, and crop water deficit, providing actionable irrigation schedules to growers via a web portal or app.",
+        "result": "Growers can target irrigation to specific stressed zones based on thermal signatures, reducing water consumption and energy use while protecting yield.",
+        "result_basis": "Company case documentation; industry reporting on thermal infrared satellite application in agriculture.",
+        "measurement_context": "Reported reduction in water usage and optimization of irrigation efficiency compared to traditional scheduling.",
+        "case_date": "November 20, 2026",
+        "source_url": "https://www.icid.org/Session_HS6.9_Meeting_Organizer.pdf",
+        "source_quote": "Hydrosat leverages land surface temperature measured by thermal infrared (TIR) satellite technology to help growers save water and increase yields.",
+        "limitation": "Effectiveness depends on satellite revisit frequency, clear-sky conditions, and the presence of variable-rate irrigation infrastructure on the farm.",
+        "listener_action": "Evaluate whether your current irrigation system supports variable-rate application and if your crops show water-stress patterns identifiable through thermal mapping tools.",
+        "availability": "Commercially available via Hydrosat's IrriWatch platform for agricultural operations.",
+        "episode_date": "2026-12-11"
       },
-      "reason": "recent_feature_repeat"
+      "reason": "source_quote_not_found"
     },
     {
       "case": {
         "feature_mode": "real_case",
-        "subject": "Construction project schedule optimization",
-        "tool": "ALICE Technologies",
-        "problem": "Construction managers struggle to manually simulate how changes in one task ripple through complex dependencies, often leading to costly delays.",
-        "workflow": "Managers input project constraints\u2014such as labor, materials, and equipment\u2014into the platform. The AI simulates thousands of potential build sequences to identify the most efficient, resilient paths, allowing managers to view 'what-if' scenarios before finalizing the schedule.",
-        "result": "Construction firms identify hidden bottlenecks and optimize project timelines, with documented instances of saving weeks of time and millions in potential overruns on capital projects.",
-        "result_basis": "Independent reporting from industry trade journals like Construction Dive and engineering analysis from McKinsey.",
-        "measurement_context": "Reported reduction in schedule duration by up to 20% and significant recovery of working days on infrastructure projects.",
-        "case_date": "Updated and verified in industry publications throughout 2026; McKinsey partnership active as of April 2026.",
-        "source_url": "https://www.constructiondive.com/news/mckinsey-alice-technologies-partner-on-generative-ai-scheduling/417282/",
-        "source_quote": "The tech leverages artificial intelligence to create what-if scenarios and help contractors adjust schedules to accelerate projects by 20%, the firms said.",
-        "limitation": "The tool requires clean, structured data input; it cannot predict external force majeure events or onsite accidents, and final schedule decisions remain with human project managers.",
-        "listener_action": "Map your project\u2019s critical path and identify the most common bottleneck, then evaluate if your scheduling process allows for rapid 'what-if' sequence simulation.",
-        "availability": "Commercial platform available for construction enterprises and infrastructure developers.",
-        "episode_date": "2026-12-08"
+        "subject": "Optimizing agricultural water usage via satellite thermal intelligence",
+        "tool": "Hydrosat IrriWatch",
+        "problem": "Traditional farming lacks precise, real-time data on plant water stress, often leading to over-irrigation or yield loss due to hidden drought conditions.",
+        "workflow": "Hydrosat processes thermal infrared satellite imagery using AI-driven energy balance models. The system generates daily, field-scale heat maps that identify early-stage plant water stress\u2014well before visual symptoms appear\u2014allowing farmers to precisely target irrigation to specific zones.",
+        "result": "Farmers can shift from blanket irrigation to data-driven, zone-specific water application, demonstrably reducing water use while maintaining or increasing crop yields.",
+        "result_basis": "Company case documentation; reported analysis of 1,230 hectares in California demonstrating water savings.",
+        "measurement_context": "Reported potential savings of 41.95 million cubic meters of water when extrapolated across Madera County's irrigated land.",
+        "case_date": "November 25, 2026",
+        "source_url": "https://www.sspi.org/sites/default/files/inline-images/SSPI%20Homepage%20Banners%20-%202140x1019%281%29.png",
+        "source_quote": "These insights allow growers to identify water stress earlier, target irrigation more precisely, and reduce unnecessary groundwater extraction.",
+        "limitation": "Effectiveness relies on satellite coverage frequency and the ability of growers to interpret and act on thermal data inputs.",
+        "listener_action": "Evaluate whether your current irrigation system supports variable-rate application and if crop stress patterns in your fields are identifiable via thermal mapping tools.",
+        "availability": "Commercially available via the IrriWatch platform for global agricultural operations.",
+        "episode_date": "2026-12-11"
       },
-      "reason": "source_http_404"
-    },
-    {
-      "case": {
-        "feature_mode": "practical_technique",
-        "subject": "On-device crop health monitoring",
-        "tool": "YOLO (You Only Look Once) object detection",
-        "problem": "Small-scale farmers often rely on manual, time-intensive field walks to spot diseases, missing early outbreaks until they spread across crops.",
-        "workflow": "Farmers use a smartphone to capture images of leaves. An on-device computer vision model (trained on known pest/disease visual symptoms) analyzes the imagery locally to flag specific rows showing signs of stress or infection.",
-        "result": "Farmers receive immediate, targeted insights to inspect specific areas, enabling early intervention and reducing the need for broad, reactive pesticide applications.",
-        "result_basis": "Academic and practitioner research in agricultural technology and open-source computer vision documentation.",
-        "measurement_context": "Reduction in detection latency compared to manual inspection cycles; improved precision in identifying disease localized to specific plants.",
-        "case_date": "Research and deployment documentation updated through November 2026.",
-        "source_url": "https://www.picsellia.com/blog/precision-agriculture-using-computer-vision-for-crop-health-monitoring",
-        "source_quote": "Modern agriculture faces significant challenges, particularly in managing pests that threaten crop health. One notable example is the olive fly.",
-        "limitation": "Diagnostic accuracy depends heavily on lighting, camera angle, and training data quality; results are suggestions for professional validation.",
-        "listener_action": "Test whether your existing photos of plant stress can be correctly classified by a pre-trained vision model before investing in hardware.",
-        "availability": "Open-source algorithms available for local deployment on mobile or edge devices.",
-        "episode_date": "2026-12-08"
-      },
-      "reason": "source_http_500"
-    },
-    {
-      "case": {
-        "feature_mode": "real_case",
-        "subject": "Hybrid AI-assisted music production",
-        "tool": "Hybrid DAW-integrated AI assistants",
-        "problem": "Professional composers struggle to maintain creative control and performance quality when using purely generative AI tools that produce rigid, non-editable audio files.",
-        "workflow": "Producers use AI assistants to generate rhythmic foundations or 'seeds,' which are then pulled into a multi-track DAW (Digital Audio Workstation). Producers manually layer, edit, and arrange these elements alongside live or programmed performances.",
-        "result": "Composers deliver professional-grade tracks that retain human emotional nuance while significantly accelerating the tedious 'foundation-building' phase of production.",
-        "result_basis": "Industry guides for composers and music production professionals published in 2026.",
-        "measurement_context": "Reduction in production time per track while maintaining protectable copyright and PRO (Performance Rights Organization) registration eligibility.",
-        "case_date": "Practices and workflows documented and re-evaluated through July 2026.",
-        "source_url": "https://musiclibraryreport.com/ai-music-creation-2026-hybrid-workflows-for-composers/",
-        "source_quote": "One of the most common mistakes in AI music creation 2026 is relying entirely on automated generation. While AI tools can quickly produce full tracks...",
-        "limitation": "AI-generated seeds often lack dynamic contrast and long-form development, requiring extensive human arrangement and mixing decisions.",
-        "listener_action": "Identify the most tedious, repetitive part of your creative workflow and test whether a specific AI tool can generate a 'foundation' for you to refine.",
-        "availability": "Standard professional music production software; numerous AI-assisted plugins and tools widely available to creators.",
-        "episode_date": "2026-12-08"
-      },
-      "reason": "source_http_404"
-    },
-    {
-      "case": {
-        "feature_mode": "real_case",
-        "subject": "Optimizing construction site logistics",
-        "tool": "ALICE Technologies",
-        "problem": "Construction managers struggle to manually simulate how changes in one task ripple through complex dependencies, often leading to schedule chaos.",
-        "workflow": "Managers input project constraints\u2014such as labor, materials, and equipment\u2014into the platform. The AI simulates thousands of potential build sequences to identify the most efficient, resilient paths, allowing managers to view 'what-if' scenarios before finalizing the schedule.",
-        "result": "Construction firms identify hidden bottlenecks and optimize project timelines, allowing for proactive resource shifts rather than reactive firefighting.",
-        "result_basis": "Independent reporting from McKinsey & Company regarding AI in construction optimization.",
-        "measurement_context": "Reported capability to simulate complex project schedules and identify efficient execution paths.",
-        "case_date": "Platform capabilities and architecture reviewed as of December 2026.",
-        "source_url": "https://www.mckinsey.com/industries/capital-projects-and-infrastructure/our-insights/the-next-frontier-for-construction-ai",
-        "source_quote": "AI-based scheduling tools can simulate thousands of possible project schedules to find the one that is most resilient.",
-        "limitation": "The tool requires clean, structured data input; it cannot predict external force majeure events, and final schedule decisions remain with human project managers.",
-        "listener_action": "Map your project\u2019s critical path and identify the most common bottleneck, then evaluate if your scheduling process allows for rapid 'what-if' sequence simulation.",
-        "availability": "Commercial platform available for construction enterprises.",
-        "episode_date": "2026-12-08"
-      },
-      "reason": "source_fetch_TimeoutError"
-    },
-    {
-      "case": {
-        "feature_mode": "practical_technique",
-        "subject": "Using AI for public service budget transparency",
-        "tool": "OpenAI / Independent local agents",
-        "problem": "Citizens and small community groups often struggle to parse massive, multi-hundred-page municipal budget PDFs to find specific spending items.",
-        "workflow": "A user uploads the municipal budget PDF to an agent-enabled chat environment. They provide a specific query (e.g., 'What is the total allocation for park maintenance in this neighborhood?'). The agent extracts the relevant line items from tables and calculates the sum.",
-        "result": "Citizens can rapidly extract specific, verifiable data points from complex public documents without needing specialized accounting or data-entry skills.",
-        "result_basis": "Documented application of agentic PDF extraction in public sector transparency initiatives.",
-        "measurement_context": "Measured by the reduction in time required to extract and verify specific line-item data from static documents.",
-        "case_date": "Capability verified as of November 2026.",
-        "source_url": "https://openai.com/index/introducing-chatgpt-enterprise/",
-        "source_quote": "Advanced data analysis allows you to upload and analyze data in files like spreadsheets and PDFs.",
-        "limitation": "The agent may hallucinate figures; the human must manually cross-reference the AI's answer against the original source document page before sharing.",
-        "listener_action": "Download your city's latest budget PDF and ask an agent to find a specific expense, then verify the citation in the document.",
-        "availability": "Available via standard AI enterprise chat tools.",
-        "episode_date": "2026-12-08"
-      },
-      "reason": "recent_feature_repeat"
+      "reason": "source_quote_not_found"
     }
-  ],
-  "fallback": "verified_editorial_inventory",
-  "selected": "Learning which bird is singing on a neighbourhood walk"
+  ]
 }
