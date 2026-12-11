@@ -1371,7 +1371,10 @@ def _scene_plan(board, segment, story):
 
 def _writer_prompt(stories: List[Dict[str, Any]], sponsors: List[Dict[str, Any]],
                    date_str: str, board: Dict[str, Any], fuel: Dict[str, Any]) -> str:
+    from episode_editorial import writer_direction
     return f"""Write The AI Edge for {date_str}. Return the full spoken script only.
+
+{writer_direction(date_str)}
 
 LENGTH: Around 3800 words for the core show is a suggestion, with room for the expanded Jamie feature. No word count or runtime is a hard stop. Build the length through
 source-backed follow-up questions, differing interpretations and practical examples,

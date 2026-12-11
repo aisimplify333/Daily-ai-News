@@ -125,6 +125,11 @@ jobs:
           script: |
             const fs = require('fs');
             const today = process.env.RECOVERY_RUN_DATE || new Intl.DateTimeFormat('en-CA', {timeZone: 'America/New_York', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());
+            const calendar = JSON.parse(fs.readFileSync('production_calendar.json', 'utf8'));
+            if (calendar.skipped_dates?.[today]) {
+              core.notice('Owner intentionally skipped ' + today + ': ' + calendar.skipped_dates[today]);
+              return 'excluded';
+            }
             const audio = 'episode_audio/podcast_' + today + '.mp3';
             const feed = fs.readFileSync('feed.xml', 'utf8');
             if (feed.includes('podcast_' + today + '.mp3') && fs.existsSync(audio) && fs.statSync(audio).size > 1000) {
@@ -431,13 +436,13 @@ jobs:
           python run_broadcast.py
 
       - name: Verify public feed, episode page and audio
-        if: success() && steps.release_check.outputs.result != 'blocked'
+        if: success() && contains(fromJSON('["produce","skip"]'), steps.release_check.outputs.result)
         env:
           GH_TOKEN: ${{ github.token }}
         run: python verify_publication.py --date "$RECOVERY_RUN_DATE" --attempts 240 --interval 20 --recover-deployment
 
       - name: Review recent conversation patterns
-        if: success() && steps.release_check.outputs.result != 'blocked'
+        if: success() && contains(fromJSON('["produce","skip"]'), steps.release_check.outputs.result)
         continue-on-error: true
         run: python scripts/conversation_window.py
 

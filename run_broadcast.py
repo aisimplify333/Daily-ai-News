@@ -120,6 +120,8 @@ def push_completed_episode(branch: str = BRANCH) -> None:
 
 
 def main() -> None:
+    from production_calendar import assert_production_allowed
+    assert_production_allowed(production_date())
     print("===================================================", flush=True)
     print("   THE AI EDGE — v3.1 COST-SAFE BROADCAST", flush=True)
     print("===================================================", flush=True)

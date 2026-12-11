@@ -5845,6 +5845,8 @@ def _append_teaching_arc_fallback_if_needed(script: str, stories: List[Dict[str,
 
 
 def produce_episode() -> None:
+    from production_calendar import assert_production_allowed
+    assert_production_allowed(production_date())
     if not _has_ffmpeg():
         raise RuntimeError("ffmpeg is required for stitching and mastering. Install it on runner/host.")
     ensure_audio_brandkit()

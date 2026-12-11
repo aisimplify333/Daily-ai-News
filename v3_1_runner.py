@@ -191,6 +191,9 @@ def _reusable_episode_audio(g: Dict[str, Any]) -> Path | None:
 
 
 def main() -> None:
+    from production_calendar import assert_production_allowed
+    from episode_recovery import production_date
+    assert_production_allowed(production_date())
     _safe_print(">> STARTING: The AI Edge v3.3.5 clean stable runner")
     _safe_print(">> Preserving existing main.py production spine")
 
