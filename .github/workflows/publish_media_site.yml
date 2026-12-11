@@ -52,3 +52,12 @@ jobs:
       - uses: actions/deploy-pages@v4
         with:
           timeout: 1200000
+      - name: Verify listener-visible feed and playable enclosure
+        run: |
+          latest=$(python -c "import re,xml.etree.ElementTree as E; print(max(re.search(r'podcast_(20[0-9-]+)\.mp3', e.get('url'))[1] for e in E.parse('feed.xml').findall('.//enclosure') if re.search(r'podcast_(20[0-9-]+)\.mp3', e.get('url',''))))")
+          python verify_publication.py --date "$latest" --attempts 6 --interval 20
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-delivery-verification
+          path: public_delivery_report.json

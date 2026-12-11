@@ -13,7 +13,7 @@ def main():
   if tag not in releases:
    try: data=json.loads(gh('release','view',tag,'--repo',REPO,'--json','assets'))
    except subprocess.CalledProcessError:
-    gh('release','create',tag,'--repo',REPO,'--target',os.environ['GITHUB_SHA'],'--title',tag,'--notes','Immutable AI Edge media archive.','--latest=false')
+    gh('release','create',tag,'--repo',REPO,'--target','main','--title',tag,'--notes','Immutable AI Edge media archive.','--latest=false')
     data={'assets':[]}
    releases[tag]={x['name']:x for x in data['assets']}
   if name not in releases[tag]:
