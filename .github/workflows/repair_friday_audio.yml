@@ -1,0 +1,88 @@
+name: Correct Friday December 11 audio from preserved master
+on:
+  push:
+    branches: [main]
+    paths: ['FRIDAY_AUDIO_REPAIR_RUN_ONCE']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: daily-podcast-socials
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GEMINI_TTS_MODEL: gemini-3.8-flash-tts
+      ALEX_TTS_PROVIDER: gemini
+      JAMIE_TTS_PROVIDER: gemini
+      RUFUS_TTS_PROVIDER: gemini
+      GEMINI_TTS_VOICE_ALEX: Charon
+      GEMINI_TTS_VOICE_JAMIE: Sulafat
+      GEMINI_TTS_VOICE_RUFUS: Iapetus
+      GEMINI_TTS_MAX_RETRIES: '2'
+      GROK_TTS_VOICE_JAMIE: ursa
+      GROK_TTS_VOICE_JAMIE_FALLBACK: ursa
+      GROK_TTS_MAX_RETRIES: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*.py
+            /feed.xml
+            /episode_audio/*.txt
+            /episode_audio/*.json
+            /episode_audio/podcast_2026-12-11.mp3
+            /episode_audio/corrected/
+            /episodes/
+            /producer_desk/
+            /specialty_audio/library/manifest.json
+            /specialty_audio/library/conference_v2.mp3
+      - name: Guard against duplicate correction
+        id: guard
+        run: |
+          if test -f episode_audio/corrected/podcast_2026-12-11.mp3; then
+            echo 'needed=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'needed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.guard.outputs.needed == 'true'
+        with:
+          python-version: '3.11'
+      - name: Install audio tools
+        if: steps.guard.outputs.needed == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          pip install pydub google-genai requests openai
+      - name: Repair only approved lines and existing audio
+        if: steps.guard.outputs.needed == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          XAI_API_KEY: ${{ secrets.GROK_XAI_API_KEY }}
+        run: python repair_friday_audio.py
+      - name: Publish corrected enclosure with original GUID
+        if: steps.guard.outputs.needed == 'true'
+        run: |
+          git config user.name 'AI Edge production'
+          git config user.email 'production@users.noreply.github.com'
+          git add feed.xml episode_audio/corrected episode_audio/podcast_2026-12-11.txt episode_audio/podcast_2026-12-11.json episodes sitemap.xml producer_desk/2026-12-11-audio-repair-result.json
+          git commit -m 'Correct Friday December 11 spoken edition; preserve original paid master and RSS identity'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: friday-correction-preserved-takes
+          path: |
+            _friday_repair_takes/
+            .tts_cache/
+            episode_audio/corrected/
+            producer_desk/2026-12-11-audio-repair-result.json
+            hybrid_tts_report.json
