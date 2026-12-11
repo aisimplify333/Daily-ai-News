@@ -4,6 +4,30 @@ import re
 
 
 PERFORMANCE_DIRECTION = """
+DECEMBER 14 OWNER STANDARD — 9/10 FINISHED EPISODE:
+Target 24–27 minutes with substance, strictly above 22 after assembly. Keep the
+five segments, three distinct major stories, original branding, sponsors, Rufus
+feature, Jamie practical feature and actionable close. Jamie's feature should be
+3–4 minutes, with time returned to stronger reporting and developed disagreement.
+Each main story must have a concrete new development, primary evidence, a supported
+human consequence and a distinct listener payoff. A thin roundup or list of company
+posts cannot fill a main story. Never stretch a weak story to meet runtime.
+Write 3–5 earned short rhetorical cut-ins, spread across the episode. Each setup
+ends in an em dash, 3–18 words, answered by another host in 2–18 words. Keep these
+free of factual numbers, names requiring explanation, negations and serious harm;
+never overlap sponsors, attribution or evidence caveats. Reclaim and resolve the
+interrupted thought afterwards. Do not use cut-ins to obscure a fact.
+Aim for 6–12-second responsive turns in contentious exchanges, interleaved with
+complete 15–22-second explanations. Avoid chains of lecture paragraphs. Do not
+split a monologue under the same speaker and call it dialogue. Preserve necessary
+facts; remove repetition and explanations of punchlines before cutting substance.
+Jamie must audibly move from bright discovery through decisive pushback to sincere
+reflection. Rufus moves from clipped incredulity to quiet dry payoff, genuine
+enthusiasm and warmth. Let the words earn the shifts. Brief contextual breaths,
+huffs or chuckles belong in the direction metadata, never spoken stage labels.
+One welcome/show-name introduction, no duplicated "this is The AI Edge" clause.
+A model score or written emotion label is not evidence of audible improvement.
+
 RESPONSIVE COMIC TIMING — OWNER'S HISTORY SNACKS REFERENCE:
 The owner identifies Kenny Curtis and Jillian Hughes's History Snacks chemistry
 as the benchmark for vocal dynamism and playing off one another. This is an
@@ -44,7 +68,7 @@ AUDIBLE CUT-INS — DECEMBER 9 PRODUCER DIRECTION:
 When a defensible opinion creates real tension, let another host enter before the
 first has finished the rhetorical setup. End that setup with an em dash and have
 the next speaker answer its specific claim immediately. The assembler makes this
-a zero-gap handoff. Do not cut names, numbers, negations, attribution or caveats.
+a measured 120–220 millisecond two-voice overlap for eligible short rhetorical turns. Do not cut names, numbers, negations, attribution or caveats.
 Let the interrupted friend reclaim the point, answer back or change their mind;
 resolve the interrupted thought within the exchange. Use a few well-earned moments,
 not a cut-in on every turn, and never interrupt the sponsor or serious testimony.

@@ -16,6 +16,10 @@ def clean(script):
                 prefix = re.sub(r'\s*Sponsor break\.\s*$', '', prefix, flags=re.I)
                 lines[i-1] = prefix if prefix != 'ALEX:' else ''
     result = '\n'.join(lines)
+    # Remove the known duplicated show-name clause, never arbitrary branding.
+    result = re.sub(r"(Welcome to The AI Edge\. I'm Alex, here with Jamie and Rufus), and this is The AI Edge\.",
+                    r"\1.", result)
+
     # Known legacy extra feature: only excise with BOTH exact boundaries, in
     # segment 5, and only when the approved standalone feature already exists.
     if 'Jamie, show us the AI transformation.' in result and "That's Jamie's AI transformation." in result:

@@ -6264,6 +6264,10 @@ def produce_episode() -> None:
         assembly_markers.append({"kind": "outro", "start_index": len(concat_files), "end_index": len(concat_files) + 1})
         concat_files.append(p)
 
+    from conversation_overlap import prepare_overlaps
+    concat_files, assembly_markers, overlap_report = prepare_overlaps(
+        concat_files, assembly_markers, run_tmp, today)
+
     _safe_print(f" >> 🎚️ STITCHING ({STITCH_METHOD})...")
     stitch_audio(concat_files, final_mp3)
 

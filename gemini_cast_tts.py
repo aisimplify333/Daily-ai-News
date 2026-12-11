@@ -44,6 +44,10 @@ def cast_range(speaker, mood):
     choices = {
         'JAMIE': {
             'delight': 'Let the useful discovery spark a bright, quick onset and a wider pitch arc; then settle into a confident explanation. Smile through the payoff.',
+            'interruption': 'A quick decisive entrance, as if catching the weak premise before it runs away. Keep every word clear, then ease into the reply.',
+            'pressure': 'A firm lower-register question with one pointed emphasis; avoid a cheerful upward lilt on every sentence.',
+            'warmth': 'A relaxed, lower-energy smile and generous conversational phrasing; distinct from excited discovery.',
+            'explainer': 'Unhurried conversational clarity. Give the key action one stress, pause naturally between steps, and avoid a uniform tutorial cadence.',
             'pushback': 'Drop the smile for a crisp, lower, decisive objection. Stress the disputed assumption, then open into an engaged answer rather than staying combative.',
             'disbelief': 'A brief caught breath and incredulous lift, followed by a pointed, grounded question. Sound personally surprised, not theatrical throughout.',
             'amused': 'Let amusement briefly break your composure, then recover into the comeback with a smile. Keep the joke conversational, not a performed punchline.',
@@ -53,6 +57,10 @@ def cast_range(speaker, mood):
         },
         'RUFUS': {
             'delight': 'Let reserved composure briefly crack into real enthusiasm: brighter resonance and a quicker phrase, followed by precise explanation. You can be impressed.',
+            'interruption': 'A brisk, clipped British entrance with alert energy; do not drawl. Make the challenge precise, then relax.',
+            'pressure': 'Sharpen a single question with an incredulous lift, then settle; retain the English accent and restrained volume.',
+            'warmth': 'Let the formal edge soften into candid warmth. A generous lower-energy response, without the usual ironic sting.',
+            'explainer': 'Use precise but engaged British phrasing with varied stress. Open out the useful insight rather than reciting it dryly.',
             'pushback': 'A crisp, brisk British objection with sharper consonants and one decisive stress. Then ease back into the argument; do not remain in a flat dry register.',
             'disbelief': 'Allow an earned exasperated exhale and a clipped incredulous question, then recover your composure. Comic indignation, not anger or a caricature.',
             'amused': 'Let a restrained chuckle or smile briefly escape when cued. Land the comeback quietly, with affectionate mischief.',

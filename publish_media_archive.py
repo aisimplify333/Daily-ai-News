@@ -5,6 +5,15 @@ REPO=os.environ['GITHUB_REPOSITORY'];BASE='https://aisimplify333.github.io/Daily
 def gh(*args): return subprocess.check_output(['gh',*args],text=True)
 def main():
  out=Path('_site');shutil.rmtree(out,ignore_errors=True);out.mkdir();mapping={};releases={}
+ # Every publishing/recovery route must retain the dated master's review contract.
+ import xml.etree.ElementTree as ET
+ from upgrade_acceptance import require_saved_review
+ for item in ET.parse('feed.xml').findall('.//item'):
+  enclosure=item.find('enclosure')
+  if enclosure is None:continue
+  rel=enclosure.get('url','').removeprefix(BASE+'/')
+  match=re.search(r'podcast_(20\d\d-\d\d-\d\d)\.mp3$',rel)
+  if match:require_saved_review(Path(rel),match.group(1))
  files=[p for p in Path('episode_audio').rglob('*') if p.suffix in ('.mp3','.mp4')]
  files += [p for p in Path('episode_art').rglob('*') if p.is_file() and p.suffix.lower() in ('.png','.jpg','.jpeg','.webp','.gif')]
  for p in files:

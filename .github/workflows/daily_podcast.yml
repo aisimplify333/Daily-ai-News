@@ -469,6 +469,8 @@ jobs:
             optional_feature_report.json \
             audio_qa_report.json \
             audio_engineering_report.json \
+            rendered_audio_review.json \
+            conversation_overlap_report.json \
             sound_design_report.json \
             dialogue_editor_report.json \
             crew_review_report.json \
@@ -515,6 +517,7 @@ jobs:
             "episode_audio/podcast_${today}.json" \
             "episode_audio/podcast_${today}.txt" \
             "episode_audio/podcast_${today}.timeline.json" \
+            "episode_audio/podcast_${today}.upgrade-review.json" \
             "episode_audio/clip_${today}.mp3" \
             "episode_audio/clip_${today}.mp4" \
             "episode_audio/clip_${today}.vtt" \

@@ -425,6 +425,16 @@ def _normalize_story(raw: Dict[str, Any], now: dt.datetime) -> Optional[Dict[str
         return None
     if raw.get("original_publication_verified") is not True:
         return None
+    if now.date().isoformat() >= '2026-12-14':
+        # A story slot needs a reporting packet, not a freshly dated index page.
+        case = raw.get('editorial_case') or {}
+        if len(set(facts)) < 4 or not isinstance(case, dict):
+            return None
+        if any(not str(case.get(key) or '').strip() for key in
+               ('new_development', 'affected_listener', 'distinct_question', 'practical_payoff')):
+            return None
+        if re.search(r'\broundup\b|batch of posts|collection of (?:posts|announcements)|weekly digest', headline, re.I):
+            return None
     return {
         "event_key": str(raw.get("event_key") or "").strip().lower()[:160],
         "headline": headline,

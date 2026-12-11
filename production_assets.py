@@ -36,8 +36,8 @@ def build_timeline(
     rows = []
     for marker in markers:
         row = {key: value for key, value in marker.items() if not key.endswith("_index")}
-        row["start"] = timestamp(int(marker["start_index"]))
-        row["end"] = timestamp(int(marker.get("end_index", marker["start_index"])))
+        row["start"] = round(timestamp(int(marker["start_index"])) + marker.get("start_offset_seconds", 0) * scale, 3)
+        row["end"] = round(timestamp(int(marker.get("end_index", marker["start_index"]))) + marker.get("end_offset_seconds", 0) * scale, 3)
         rows.append(row)
     return {"version": 1, "method": "measured-assembly-scaled-to-master", "duration_seconds": final_seconds, "rows": rows}
 

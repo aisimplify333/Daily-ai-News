@@ -164,6 +164,21 @@ def main() -> None:
         allow_fail=False,
     )
 
+    # Review the exact encoded master before committing a new public feed.
+    # Keep the failed master/review/takes for the producer desk's targeted repairs.
+    from upgrade_acceptance import EFFECTIVE_DATE, require_saved_review
+    date = production_date()
+    if date >= EFFECTIVE_DATE:
+        audio = get_latest_mp3()
+        import hashlib, json
+        receipt = audio.with_suffix('.upgrade-review.json')
+        prior = json.loads(receipt.read_text()) if receipt.exists() else {}
+        if prior.get('audio_sha256') != hashlib.sha256(audio.read_bytes()).hexdigest():
+            run_command(f"python review_rendered_episode.py --date {date}",
+                        "9/10 rendered upgrade assessment", allow_fail=False)
+        # Never repeatedly rescore the same failed master until a model says nine.
+        require_saved_review(audio, date)
+
     run_command("python distribution_package.py", "Measured chapters and distribution package", allow_fail=True)
     run_command("python episode_pages.py", "Searchable episode pages and sitemap", allow_fail=False)
     print("\n>> UPLOADING TO GITHUB...", flush=True)
