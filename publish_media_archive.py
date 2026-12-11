@@ -16,9 +16,15 @@ def main():
     gh('release','create',tag,'--repo',REPO,'--target','main','--title',tag,'--notes','Immutable AI Edge media archive.','--latest=false')
     data={'assets':[]}
    releases[tag]={x['name']:x for x in data['assets']}
+  existing=releases[tag].get(name)
+  if existing and (existing.get('state')!='uploaded' or existing.get('size')!=p.stat().st_size):
+   # A superseded run can leave an incomplete upload. The original remains in git.
+   gh('release','delete-asset',tag,name,'--repo',REPO,'--yes')
+   del releases[tag][name]
   if name not in releases[tag]:
    tmp=Path('_media_upload')/name;tmp.parent.mkdir(exist_ok=True);shutil.copyfile(p,tmp)
    gh('release','upload',tag,str(tmp),'--repo',REPO);tmp.unlink()
+   releases[tag][name]={'name':name,'size':p.stat().st_size,'state':'uploaded'}
   url=f'https://github.com/{REPO}/releases/download/{tag}/{name}'
   mapping[p.as_posix()]=url
  # Verify all feed enclosures' migrated objects before any deployment.

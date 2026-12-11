@@ -13,7 +13,7 @@ permissions:
   id-token: write
 concurrency:
   group: immutable-media-publication
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   publish:
     runs-on: ubuntu-latest
