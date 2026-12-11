@@ -46,6 +46,18 @@ def main():
    for prefix in (BASE+'/', '/Daily-ai-News/', '../../','../','./','/',''):
     s=s.replace(prefix+old,new)
   p.write_text(s)
+ # Browser bookmarks can follow an old media path through Pages' 404 handler.
+ # Audio clients use the rewritten RSS enclosure; HTML is not an HTTP redirect.
+ redirects={'/Daily-ai-News/'+old:new for old,new in mapping.items()}
+ redirect_json=json.dumps(redirects).replace('<', '\\u003c')
+ (out/'404.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8">'
+  '<meta name="viewport" content="width=device-width, initial-scale=1">'
+  '<title>The AI Edge archive</title><main><h1>The AI Edge archive</h1>'
+  '<p id="message">This page has moved or is unavailable.</p>'
+  '<a id="destination" href="/Daily-ai-News/episodes/">Browse episodes</a></main>'
+  '<script>const media='+redirect_json+';let path;try{path=decodeURIComponent(location.pathname)}catch{}'
+  'if(media[path]){document.getElementById("message").textContent="Opening the archived media…";'
+  'document.getElementById("destination").href=media[path];location.replace(media[path]);}</script></html>')
  size=sum(p.stat().st_size for p in out.rglob('*') if p.is_file());assert size<900_000_000, f'Website exceeds budget: {size}'
  Path('media_migration_report.json').write_text(json.dumps({'media_count':len(mapping),'site_bytes':size,'mapping':mapping,'original_git_media_preserved':True},indent=2))
  print(json.dumps({'media_count':len(mapping),'site_bytes':size}))

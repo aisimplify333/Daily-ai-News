@@ -53,3 +53,7 @@ def test_archive_build_preserves_sources_and_rewrites_feed_and_pages(tmp_path, m
     assert audio.read_bytes().startswith(b'ID3') and art.read_bytes() == b'picture'
     assert not (Path('_site') / audio).exists()
     assert (Path('_site') / audio.with_suffix('.txt')).read_text() == 'Preserved transcript'
+
+    redirect = Path('_site/404.html').read_text()
+    assert '/Daily-ai-News/' + str(audio) in redirect
+    assert new_url in redirect
