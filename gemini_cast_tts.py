@@ -38,6 +38,32 @@ class GeminiTTSHTTPError(RuntimeError):
             'http_status': self.status_code, 'quota_ids': self.quota_ids,
             'retry_after_seconds': self.retry_after, 'daily_exhausted': self.daily_exhausted}))
 
+
+def cast_range(speaker, mood):
+    """Playable contrast for the selected mood; retain each host's identity."""
+    choices = {
+        'JAMIE': {
+            'delight': 'Let the useful discovery spark a bright, quick onset and a wider pitch arc; then settle into a confident explanation. Smile through the payoff.',
+            'pushback': 'Drop the smile for a crisp, lower, decisive objection. Stress the disputed assumption, then open into an engaged answer rather than staying combative.',
+            'disbelief': 'A brief caught breath and incredulous lift, followed by a pointed, grounded question. Sound personally surprised, not theatrical throughout.',
+            'amused': 'Let amusement briefly break your composure, then recover into the comeback with a smile. Keep the joke conversational, not a performed punchline.',
+            'concern': 'Let brightness fall away. Use a warmer lower register, slower phrasing and a sincere ending; no smile on the serious consequence.',
+            'concession': 'Release the competitive edge with a small natural breath. Sound genuinely won over, warm and thoughtful rather than defeated.',
+            'curiosity': 'Lean forward vocally: a light, quick question with genuine uncertainty, then leave room for the answer.',
+        },
+        'RUFUS': {
+            'delight': 'Let reserved composure briefly crack into real enthusiasm: brighter resonance and a quicker phrase, followed by precise explanation. You can be impressed.',
+            'pushback': 'A crisp, brisk British objection with sharper consonants and one decisive stress. Then ease back into the argument; do not remain in a flat dry register.',
+            'disbelief': 'Allow an earned exasperated exhale and a clipped incredulous question, then recover your composure. Comic indignation, not anger or a caricature.',
+            'amused': 'Let a restrained chuckle or smile briefly escape when cued. Land the comeback quietly, with affectionate mischief.',
+            'dry_wit': 'Hold a tiny anticipatory beat before the decisive comic phrase, land it understated, and leave the joke alone. Precise rather than sleepy.',
+            'concern': 'Set the irony aside completely. Warm the resonance, slow the conclusion and sound sincerely affected by the human stakes.',
+            'concession': 'Soften the clipped formality into a candid, generous admission. Let the listener hear that your view just changed.',
+            'curiosity': 'Lift out of the dry register into alert interest. Ask because the answer might surprise you, not to deliver a rhetorical put-down.',
+        },
+    }
+    return choices.get(speaker, {}).get(mood, '')
+
 def payload(text, speaker, mood, voice, note):
     persona = {
         'JAMIE': 'Adult American female co-host, warm, quick-witted and opinionated. You respect Alex and Rufus and enjoy teasing them as equals. React to their thought rather than reading a speech. Let a discovery lift your pitch and tempo briefly, let skepticism sharpen one phrase, then soften into a sincere human payoff. Underplay sarcasm with a smile; never constant excitement, breathless delivery or a promotional voice. Keep the American accent even when delivering dry wit.',
@@ -55,7 +81,7 @@ def payload(text, speaker, mood, voice, note):
                 'Keep the established vocal identity; avoid constant intensity or a sales cadence.')
     if speaker == 'JAMIE':
         note = note.replace('British wit', 'American conversational wit')
-    style = persona + ' ' + ( 'Sincere, clear sponsor read; no laughter.' if sponsor else note)
+    style = persona + ' ' + ( 'Sincere, clear sponsor read; no laughter.' if sponsor else note + ' ' + cast_range(speaker, mood))
     return {'contents': [{'role': 'user', 'parts': [{'text': spoken, 'speech_metadata': {'style': style}}]}],
             'generationConfig': {'responseModalities': ['AUDIO'],
                                  'speechConfig': {'voiceConfig': {'voice': voice}}}}
