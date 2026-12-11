@@ -1376,7 +1376,7 @@ def _writer_prompt(stories: List[Dict[str, Any]], sponsors: List[Dict[str, Any]]
 
 {writer_direction(date_str)}
 
-LENGTH: Around 3800 words for the core show is a suggestion, with room for the expanded Jamie feature. No word count or runtime is a hard stop. Build the length through
+LENGTH: Write about 3900 substantive spoken words for the core show, plus Jamie's complete feature. The finished episode must exceed 22 minutes at natural speed. Build the length through
 source-backed follow-up questions, differing interpretations and practical examples,
 not longer monologues. Give each story a sustained exchange before its payoff.
 Keep turns responsive; allow a complete thought to breathe before a substantive reply. Do not invent facts to fill time.
@@ -3225,6 +3225,21 @@ def install_v3_1(g: Dict[str, Any]) -> None:
         stories = [dict(story) for story in stories]
         if case:
             stories[0]['jamie_transformation_case'] = case
+
+        # Repair the actual shortfall with source-supported scene development,
+        # preserving existing stories, sponsors and the complete Jamie feature.
+        from production_standards import MIN_SPOKEN_WORDS, spoken_words, require_script
+        for _ in range(3):
+            deficit = MIN_SPOKEN_WORDS - spoken_words(script)
+            if deficit <= 0:
+                break
+            candidate = _expand_segment_four(g, script, stories, date_str, board,
+                                              add_words=min(650, deficit + 100))
+            if spoken_words(candidate) <= spoken_words(script):
+                break
+            script = candidate
+        Path(f"script_length_checkpoint_{date_str}.txt").write_text(script)
+        require_script(script, date_str)
 
         # Source verification is performed during research. Do not re-audit host dialogue.
         Path("grounded_fact_check.json").write_text(

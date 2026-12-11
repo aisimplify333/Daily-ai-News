@@ -72,6 +72,8 @@ def recover_completed_render(
         raise RuntimeError(f"No completed paid render found at {output}")
 
     before = _duration_seconds(output)
+    from production_standards import require_duration
+    require_duration(before, date_str)
     report: Dict[str, Any] = {
         "version": "v1-paid-render-salvage",
         "date": date_str,

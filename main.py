@@ -5937,6 +5937,8 @@ def produce_episode() -> None:
         script_path.write_text(script, encoding="utf-8")
         _safe_print(f"    ✅ Saved script: {script_path.name}")
 
+    from production_standards import require_script
+    require_script(script, today)
     from jamie_transformation import prepare_cue
     from production_resilience import feature_ready_for_render
     # Omission is allowed only with this date's explicit resilience report.
@@ -6273,6 +6275,8 @@ def produce_episode() -> None:
     final_audio = AudioSegment.from_mp3(final_mp3)
     duration_seconds = int(len(final_audio) / 1000)
     minutes = duration_seconds / 60.0
+    from production_standards import require_duration
+    require_duration(len(final_audio) / 1000.0, today)
     _safe_print(f" ✅ EPISODE COMPLETE: {final_mp3.name} ({minutes:.2f} minutes)")
 
     SHORTFALL_TOLERANCE_SECONDS = 30

@@ -37,6 +37,9 @@ def optional_feature(script, date, research, add):
         report.update(status='omitted_core_preserved', error_type=type(exc).__name__)
         result = script, None
     Path('optional_feature_report.json').write_text(json.dumps(report, indent=2) + '\n')
+    if date >= '2026-12-11' and result[1] is None:
+        Path(f'script_feature_blocked_{date}.txt').write_text(script)
+        raise RuntimeError("Jamie feature is mandatory; core preserved for targeted recovery")
     return result
 
 
@@ -45,6 +48,8 @@ def feature_ready_for_render(script, date, report_path="optional_feature_report.
     from jamie_transformation import status
     if status(script)['pass']:
         return True
+    if date >= '2026-12-11':
+        raise RuntimeError("Jamie feature is mandatory; omission is no longer permitted")
     try:
         report = json.loads(Path(report_path).read_text())
     except (OSError, ValueError):

@@ -15,6 +15,10 @@ def restore(source, date, expected_sha256, root=Path('.')):
     audio = source / f'podcast_{date}.mp3'
     if hashlib.sha256(audio.read_bytes()).hexdigest() != expected_sha256:
         raise ValueError('Completed master does not match approved recovery hash')
+    if date >= '2026-12-11':
+        from post_render_recovery import _duration_seconds
+        from production_standards import require_duration
+        require_duration(_duration_seconds(audio), date)
     # Editorial evidence is advisory, including for historical failed reviews.
     # The rendered master must still match its hash and pass actual delivery QA.
     for filename, field in [('production_delivery_report.json','passed')]:

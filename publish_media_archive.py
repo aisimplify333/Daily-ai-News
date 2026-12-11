@@ -6,6 +6,7 @@ def gh(*args): return subprocess.check_output(['gh',*args],text=True)
 def main():
  out=Path('_site');shutil.rmtree(out,ignore_errors=True);out.mkdir();mapping={};releases={}
  files=[p for p in Path('episode_audio').rglob('*') if p.suffix in ('.mp3','.mp4')]
+ files += [p for p in Path('episode_art').rglob('*') if p.is_file() and p.suffix.lower() in ('.png','.jpg','.jpeg','.webp','.gif')]
  for p in files:
   digest=hashlib.sha256(p.read_bytes()).hexdigest();name=digest[:16]+'-'+p.name
   match=re.search(r'20\d\d-\d\d',p.name);tag='media-'+(match.group() if match else 'evergreen')
@@ -29,7 +30,7 @@ def main():
    with urllib.request.urlopen(request,timeout=60) as response:
     sample=response.read(1024)
     assert sample[:3]==b'ID3' or (sample and sample[0]==255), 'Unplayable migrated enclosure'
- dirs=('episodes','listen','episode_art','assets','growth')
+ dirs=('episodes','listen','assets','growth')
  for d in dirs:
   if Path(d).exists():shutil.copytree(d,out/d,dirs_exist_ok=True)
  for p in Path('.').iterdir():

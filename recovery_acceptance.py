@@ -129,6 +129,8 @@ def main() -> int:
         duration_minutes = 0.0
     else:
         duration_minutes = len(AudioSegment.from_file(audio_path)) / 60000.0
+        if today >= '2026-12-11' and duration_minutes <= 22:
+            failures.append('Episode must exceed 22 minutes; master retained for content repair')
         if not 19.0 <= duration_minutes <= 30.0:
             warnings.append(f"runtime advisory: {duration_minutes:.2f} outside target 19-30 minutes")
 

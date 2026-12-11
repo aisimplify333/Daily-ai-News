@@ -3,13 +3,13 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['publish_media_archive.py', '.github/workflows/publish_media_site.yml', 'feed.xml']
   workflow_run:
     workflows: ['Daily Podcast & Socials', 'Correct Friday December 11 audio from preserved master']
     types: [completed]
 permissions:
   contents: write
   pages: write
+  actions: write
   id-token: write
 concurrency:
   group: immutable-media-publication
@@ -29,10 +29,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Select Actions publication instead of the oversized legacy branch build
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api --method PUT "repos/$GITHUB_REPOSITORY/pages" -f build_type=workflow
       - name: Upload immutable media and validate enclosures
         env:
           GH_TOKEN: ${{ github.token }}
@@ -41,6 +37,14 @@ jobs:
         with:
           name: media-migration-report
           path: media_migration_report.json
+      - name: Stop competing legacy full-archive builds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs?per_page=30" --jq '.workflow_runs[] | select(.name == "pages build and deployment" and .head_branch == "main" and (.status == "queued" or .status == "in_progress")) | .id' > legacy-runs.txt
+          while read -r run; do
+            gh run cancel "$run" --repo "$GITHUB_REPOSITORY" || true
+          done < legacy-runs.txt
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
