@@ -1,0 +1,50 @@
+name: Publish website with immutable media archive
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['publish_media_archive.py', '.github/workflows/publish_media_site.yml', 'feed.xml']
+  workflow_run:
+    workflows: ['Daily Podcast & Socials', 'Correct Friday December 11 audio from preserved master']
+    types: [completed]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: immutable-media-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: https://aisimplify333.github.io/Daily-ai-News/
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Select Actions publication instead of the oversized legacy branch build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PUT "repos/$GITHUB_REPOSITORY/pages" -f build_type=workflow
+      - name: Upload immutable media and validate enclosures
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python publish_media_archive.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: media-migration-report
+          path: media_migration_report.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        with:
+          timeout: 1200000
