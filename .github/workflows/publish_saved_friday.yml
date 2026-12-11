@@ -1,0 +1,62 @@
+name: Publish saved corrected Friday master
+on:
+  push:
+    branches: [main]
+    paths: [FRIDAY_SAVED_AUDIO_PUBLISH]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: daily-podcast-socials
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*.py
+            /feed.xml
+            /sitemap.xml
+            /episode_audio/*.txt
+            /episode_audio/*.json
+            /episode_audio/corrected/
+            /episodes/
+            /producer_desk/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Retrieve completed master without rendering voices
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 48836232844 --repo "$GITHUB_REPOSITORY" --name friday-correction-preserved-takes --dir _saved_friday
+          mkdir -p episode_audio/corrected producer_desk
+          cp _saved_friday/episode_audio/corrected/podcast_2026-12-11.* episode_audio/corrected/
+          cp _saved_friday/producer_desk/2026-12-11-audio-repair-result.json producer_desk/
+          python -c "import json; r=json.load(open('_saved_friday/hybrid_tts_report.json')); print(json.dumps({k:r.get(k) for k in ['gemini_successes','fallbacks','mood_distribution','characters_by_speaker']}))"
+      - name: Validate full saved audio and rebuild publication metadata
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python publish_saved_friday.py
+      - name: Commit exact preserved corrected master
+        run: |
+          git config user.name 'AI Edge production'
+          git config user.email 'production@users.noreply.github.com'
+          git add --sparse feed.xml episode_audio/corrected/podcast_2026-12-11.* episode_audio/podcast_2026-12-11.txt episode_audio/podcast_2026-12-11.json episodes sitemap.xml producer_desk/2026-12-11-audio-repair-result.json
+          git diff --cached --quiet || git commit -m 'Publish preserved corrected Friday master with restored Jamie feature'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
+      - name: Dispatch archive publication and complete audio review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run publish_media_site.yml --ref main --repo "$GITHUB_REPOSITORY"
+          gh workflow run rendered_audio_review.yml --ref main --repo "$GITHUB_REPOSITORY"
