@@ -1,6 +1,6 @@
 # Monday December 14 — early production and editorial handoff
 
-Updated 11:15 UTC / 03:15 Pacific, before the 11:30 UTC / 06:30 Eastern target.
+Updated 11:17 UTC / 03:17 Pacific, before the 11:30 UTC / 06:30 Eastern target.
 
 ## Actions and duplicate protection
 Read the current Monday standard, calendar, daily workflow, acceptance code, writer integration, October31 growth scorecard and latest show memory. December10 remains skipped. Friday's corrected master must not be regenerated.
@@ -112,7 +112,7 @@ No third audio repair or unchanged-master rescore was started. The read-only [in
 A date-specific hold records the exhausted two-cycle limit. Production entry points and the public acceptance gate now enforce it. This is a quality hold, not a new owner calendar skip. December10 remains the explicit skip, December11 remains untouched, and December15 and later are not blocked by this dated record. A future check must inspect this hold instead of launching another December14 production.
 
 ### Delivery and Marketing readiness
-Monday was not committed to RSS or dispatched for publication: those steps were skipped after review failure. Public RSS and Spotify were most recently rechecked at10:54UTC and still showed FridayDecember11 as latest; the final check should record its actual time separately. The11:30UTC/06:30Eastern target has not been verified for Monday. Five consecutive on-time weekdays is still a target, not an achieved streak.
+Monday was not committed to RSS or dispatched for publication: those steps were skipped after review failure. Public RSS and Spotify were rechecked at11:15UTC and still showed FridayDecember11 as latest. RSS returnedHTTP200 with zero Monday items; Monday's episode page returned404. Friday's permanent GUID and35,145,603-byte enclosure remain unchanged; Spotify returnedFriday asPLAYABLE at1464334ms. The11:30UTC/06:30Eastern target has not been verified for Monday; this check precedes the deadline and is not a claim that a future deadline has already been missed. Five consecutive on-time weekdays is still a target, not an achieved streak.
 
 Marketing readiness for Monday remains HOLD. No native clip, poll, promotion, reply or private audience reporting was performed. Editorial-only excerpt candidate:1008.760–1034.580seconds (25.82seconds), SKT's dated South Korean launch setup followed by Jamie's distinction between app-free questions and app-based actions. It has factual context and a useful payoff but starts “Our third story”; any hook trim and actual listening review belong to Marketing after episode acceptance. It is not a rendered/approved clip. Tuesday's three title candidates and a different hypothetical visual-edit experiment remain in the December15 brief, requiring fresh sources before production.
 
