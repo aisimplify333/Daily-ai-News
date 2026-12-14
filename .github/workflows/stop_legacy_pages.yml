@@ -1,0 +1,27 @@
+name: Stop obsolete full-archive Pages builds
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: retire-legacy-pages
+  cancel-in-progress: true
+jobs:
+  stop-obsolete-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            for (let attempt=0; attempt<3; attempt++) {
+              const {data}=await github.rest.actions.listWorkflowRunsForRepo({...context.repo, per_page:30});
+              const obsolete=data.workflow_runs.filter(r=>r.name==='pages build and deployment' && r.head_branch==='main' && ['queued','in_progress','pending','waiting'].includes(r.status));
+              for (const run of obsolete) {
+                await github.rest.actions.cancelWorkflowRun({...context.repo,run_id:run.id}).catch(e=>core.info(`Already finished or cancelled: ${run.id}`));
+                core.info(`Stopped obsolete full-archive build ${run.id}; immutable-media publisher remains independent.`);
+              }
+              if (attempt<2) await new Promise(resolve=>setTimeout(resolve,5000));
+            }
