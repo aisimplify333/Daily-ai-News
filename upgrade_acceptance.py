@@ -36,12 +36,17 @@ def validate_upgrade_clip(payload, duration):
         evidence = row.get('evidence', [])
         if len(evidence) < 2:
             raise ValueError('Need two concrete audible examples: ' + category)
-        for item in evidence:
-            if (not isinstance(item, dict) or type(item.get('seconds')) not in (int, float)
-                or not 0 <= item['seconds'] <= duration
-                or not 3 <= len(str(item.get('spoken_anchor', '')).split()) <= 20
-                or len(str(item.get('audible_observation', '')).split()) < 8):
-                raise ValueError('Invalid timestamp, spoken anchor or audible observation: ' + category)
+        for index, item in enumerate(evidence):
+            label = category + '.evidence[' + str(index) + ']'
+            if not isinstance(item, dict):
+                raise ValueError(label + ' must be an object')
+            if type(item.get('seconds')) not in (int, float) or not 0 <= item['seconds'] <= duration:
+                raise ValueError(label + '.seconds must be clip-relative, between 0 and ' + str(duration))
+            words = len(str(item.get('spoken_anchor', '')).split())
+            if not 3 <= words <= 20:
+                raise ValueError(label + '.spoken_anchor needs 3-20 words; received ' + str(words))
+            if len(str(item.get('audible_observation', '')).split()) < 8:
+                raise ValueError(label + '.audible_observation needs at least 8 words of audible evidence')
     return payload
 
 

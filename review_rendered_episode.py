@@ -9,6 +9,26 @@ from pathlib import Path
 from pydub import AudioSegment
 
 
+def audio_response_schema(duration):
+    """Constrain format, never the score needed for acceptance."""
+    def obj(properties):
+        return dict(type='object', properties=properties, required=list(properties))
+    timestamp = dict(type='number', minimum=0, maximum=duration)
+    observation = obj(dict(seconds=timestamp, description=dict(type='string')))
+    evidence = obj(dict(seconds=timestamp,
+        spoken_anchor=dict(type='string', description='Five to twelve exact consecutive words heard in this clip.'),
+        audible_observation=dict(type='string', description='At least twelve words describing specific audible timing, emphasis, pitch or response.')))
+    rating = obj(dict(score=dict(type='number', minimum=0, maximum=10),
+        evidence=dict(type='array', minItems=2, maxItems=3, items=evidence)))
+    return obj(dict(audio_evaluated=dict(type='boolean'),
+        scores=obj({key:dict(type='integer',minimum=1,maximum=5) for key in
+                    ('intelligibility','natural_delivery','cast_connection','pacing')}),
+        observations=dict(type='array',items=observation),
+        defects=dict(type='array',items=observation),
+        upgrade_ratings=obj({key:({'anyOf':[rating, {'type':'null'}]} if key in ('jamie_range','rufus_range') else rating)
+                             for key in ('clarity','cast_connection','jamie_range','rufus_range','pacing')})))
+
+
 def windows(milliseconds, size=240000, overlap=10000):
     if milliseconds <= 0 or not 0 <= overlap < size:
         raise ValueError('Invalid audio coverage')
@@ -115,17 +135,22 @@ Assess each clip independently; do not award missing effects or assume later rep
         result = None
         correction = ''
         for attempt in range(2):
+            candidate = None
             try:
                 response = client.models.generate_content(model=model,
                     contents=[types.Part.from_text(text=prompt + correction), types.Part.from_bytes(data=buf.getvalue(), mime_type='audio/mpeg')],
-                    config=types.GenerateContentConfig(response_mime_type='application/json', temperature=0.2, max_output_tokens=6000))
-                result = validate(json.loads(response.text), (end-start)/1000)
+                    config=types.GenerateContentConfig(response_mime_type='application/json', temperature=0.2, max_output_tokens=6000,
+                        response_json_schema=audio_response_schema((end-start)/1000) if strict else None))
+                candidate = json.loads(response.text)
+                result = validate(candidate, (end-start)/1000)
                 if strict:
                     validate_upgrade_clip(result, (end-start)/1000)
                 break
             except Exception as exc:
                 if isinstance(exc, ValueError):
-                    correction = '\nPrevious response failed local validation: ' + str(exc)[:200] + '. Re-evaluate and return the complete valid JSON object.'
+                    correction = '\nPrevious response failed FORMAT validation: ' + str(exc)[:300] + '. Use 5-12 exact spoken words per anchor and at least 12 words per audible observation. Do not raise scores to satisfy format. Return the complete valid JSON object.'
+                    report.setdefault('format_failures', []).append(dict(start_seconds=start/1000,
+                        attempt=attempt+1, error=str(exc)[:300], candidate=candidate))
                 if attempt == 1:
                     report['error_type'] = type(exc).__name__
                     if isinstance(exc, ValueError):

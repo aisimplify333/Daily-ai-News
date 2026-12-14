@@ -1,0 +1,105 @@
+name: Targeted dated audio repair
+on:
+  push:
+    branches: [main]
+    paths: ['TARGETED_AUDIO_REPAIR_RUN_ONCE']
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: daily-podcast-socials
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    env:
+      GEMINI_TTS_MODEL: gemini-3.8-flash-tts
+      GEMINI_TTS_MIN_INTERVAL: '20'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episode_audio/*.mp3
+            !/episode_audio/*.mp4
+            !/episode_audio/corrected/*.mp3
+            !/.tts_cache/
+      - name: Guard date, accepted master, active production and bounded cycle
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const p = JSON.parse(fs.readFileSync('producer_desk/recovery_edits/2026-12-14-repair-1.json'));
+            if (p.date !== new Date().toISOString().slice(0,10) || p.cycle !== 1) throw Error('Wrong dated bounded repair');
+            const cal = JSON.parse(fs.readFileSync('production_calendar.json'));
+            if (cal.skipped_dates?.[p.date]) throw Error('Owner skipped date');
+            if (fs.readFileSync('feed.xml','utf8').includes('podcast_'+p.date+'.mp3')) throw Error('Dated release already committed; inspect rather than overwrite');
+            const {data}=await github.rest.actions.listWorkflowRunsForRepo({...context.repo,per_page:100});
+            const other=data.workflow_runs.find(r=>r.id!==context.runId && ['queued','in_progress','waiting','pending'].includes(r.status) && /daily_podcast|targeted_episode_repair|repair.*audio/i.test(r.path));
+            if (other) throw Error('Another production/recovery is active: '+other.id);
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install dependencies
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          pip install -r requirements.txt pytest
+      - name: Verify repair and acceptance guards
+        run: python -m pytest -q
+      - name: Restore exact completed master and preserved voice cache
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 49247778388 --name the-ai-edge-v3-1-hybrid-tts-artifacts --dir _repair_source
+          gh run download 49247778388 --name voice-recovery-49247778388 --dir .tts_cache
+          python recover_completed_episode.py --source _repair_source --date 2026-12-14 --sha256 beb2d1c3e8dc141ab244fdb157636c56b01cd9979b02e68cd50f7e80008170eb
+      - name: Repair only source-verified selected speech; preserve all other intervals
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python targeted_episode_repair.py --plan producer_desk/recovery_edits/2026-12-14-repair-1.json --source _repair_source
+      - name: Validate exact package and finished duration
+        run: python production_delivery_gate.py --min-minutes 22.01 --max-minutes 30
+      - name: Review changed master with timestamped evidence and separate editorial scores
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python review_rendered_episode.py --date 2026-12-14
+      - name: Commit only accepted dated release and public editorial evidence
+        run: |
+          python -c "from pathlib import Path; from upgrade_acceptance import require_saved_review; print(require_saved_review(Path('episode_audio/podcast_2026-12-14.mp3'),'2026-12-14'))"
+          python distribution_package.py
+          python episode_pages.py
+          cp targeted_repair_report.json producer_desk/2026-12-14-repair-1-result.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add feed.xml episode_metadata.json episode_audio/podcast_2026-12-14.* producer_desk/2026-12-14-repair-1-result.json producer_desk/2026-12-14-verified-repair-sources.json
+          git add episodes sitemap.xml distribution || true
+          git commit -m 'Publish accepted December 14 targeted repair with permanent episode identity'
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
+      - name: Publish accepted master through immutable archive workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish_media_site.yml --ref main
+      - name: Preserve source, every new take, exact reports and changed master
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: targeted-repair-2026-12-14-cycle-1
+          retention-days: 14
+          include-hidden-files: true
+          path: |
+            _repair_source/
+            _targeted_takes/
+            .tts_cache/
+            episode_audio/podcast_2026-12-14.*
+            episode_metadata.json
+            targeted_repair_report.json
+            rendered_audio_review.json
+            audio_engineering_report.json
+            production_delivery_report.json
+            feed.xml
