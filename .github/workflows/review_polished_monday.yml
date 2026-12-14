@@ -1,0 +1,55 @@
+name: Verify polished Monday master
+on:
+  workflow_run:
+    workflows: ['Produce owner-requested polished Monday edition']
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: polished-monday-final-review
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episode_audio/
+            !/.tts_cache/
+            /producer_desk/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          pip install requests pydub
+      - name: Restore exact polished output
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_RUN: ${{ github.event.workflow_run.id }}
+        run: |
+          gh run download "$SOURCE_RUN" --repo "$GITHUB_REPOSITORY" --name monday-polished-master --dir _polished
+          mkdir -p episode_audio
+          cp _polished/episode_audio/podcast_2026-12-14.* episode_audio/
+          cp _polished/episode_metadata.json _polished/targeted_repair_report.json .
+      - name: Assess all five complete programme segments and editorial quality
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python review_polished_episode.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: polished-monday-final-assessment
+          retention-days: 30
+          path: |
+            polished_audio_review.json
+            polished_review_*_response.txt
+            episode_audio/podcast_2026-12-14.upgrade-review.json

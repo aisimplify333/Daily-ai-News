@@ -197,7 +197,9 @@ def main():
     if digest(original)!=plan['source_sha256']: raise ValueError('Wrong source master')
     timeline=json.loads(original.with_suffix('.timeline.json').read_text());validate_plan(plan,timeline)
     from production_standards import require_script,require_duration
-    require_script(transcript(preview_rows(plan,timeline),plan['title'],date),date)
+    # Existing audio has measured timing; word-count estimates must not force padding.
+    # The assembled and encoded master still must strictly exceed 22 minutes.
+    require_script(transcript(preview_rows(plan,timeline),plan['title'],date),date,enforce_word_floor=False)
     cache=Path('_targeted_takes');cache.mkdir(exist_ok=True)
     audio=AudioSegment.from_file(original).set_frame_rate(48000).set_channels(2)
     count=[0]

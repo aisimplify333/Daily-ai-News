@@ -15,13 +15,13 @@ def require_duration(seconds, date):
         raise RuntimeError('Episode must exceed 22 minutes. Preserve the master and add substantive content; no padding or time stretching.')
 
 
-def require_script(script, date):
+def require_script(script, date, *, enforce_word_floor=True):
     if date < EFFECTIVE_DATE:
         return
     from jamie_transformation import status
     if not status(script)['pass']:
         raise RuntimeError("Jamie feature is required; preserve core for targeted recovery.")
-    if spoken_words(script) < MIN_SPOKEN_WORDS:
+    if enforce_word_floor and spoken_words(script) < MIN_SPOKEN_WORDS:
         raise RuntimeError('Insufficient substantive dialogue for the greater-than-22-minute edition; preserve script before TTS.')
 
     if date >= '2026-12-14':
