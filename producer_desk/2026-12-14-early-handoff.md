@@ -1,6 +1,6 @@
 # Monday December 14 — early production and editorial handoff
 
-Updated 10:18 UTC / 02:18 Pacific, before the 11:30 UTC / 06:30 Eastern target.
+Updated 10:51 UTC / 02:51 Pacific, before the 11:30 UTC / 06:30 Eastern target.
 
 ## Actions and duplicate protection
 Read the current Monday standard, calendar, daily workflow, acceptance code, writer integration, October31 growth scorecard and latest show memory. December10 remains skipped. Friday's corrected master must not be regenerated.
@@ -62,7 +62,7 @@ Independently downloaded Friday's current immutable enclosure again: 35,145,603 
 Found main.py assigned every episode a noon-UTC pubDate. For a current Eastern-date edition this can leave an otherwise ready feed item future-dated beyond the 06:30 Eastern target. The formatter now uses actual assembly time for that current edition; historical fallback timestamps and GUID construction are unchanged. Tests cover winter, summer, Eastern-date/UTC-date boundaries and archive GUID preservation; full suite 334 passes. Monday's already-active process loaded the old formatter, so inspect its accepted feed before final delivery verification and correct only a future-dated Monday pubDate if necessary. Do not regenerate audio for metadata. This timestamp is never proof of first public availability.
 
 
-## Targeted repair cycle 1 — active, not accepted
+## Targeted repair cycle 1 — completed, not accepted
 [Repair run 49263256729](https://github.com/aisimplify333/Daily-ai-News/actions/runs/49263256729) was launched at 10:16:59 UTC after a fresh check found no active production/recovery. Code/plan commit: c85948a1bafda9fbf6d55f79bdcb8aee5d566480. 337 offline tests and two subtests pass. The exact preserved master and expected original dialogue bind the repair plan. It replaces 59 turns in 40 selected blocks, copies all other intervals from the original audio, retains all three measured overlap pairs, and preserves every source and replacement take. It does not restart research or full TTS. New spoken transcript: 3922 words; finished duration must still be measured and exceed 22 minutes. Scores remain unestablished.
 
 Fact corrections, distinct from creative preferences:
@@ -77,3 +77,19 @@ Presentation repairs: tighter competing interpretations of the dated Amodei evid
 The review now requests structured evidence and records precise malformed-field failures. It still permits scores from zero, retains the same nine threshold, and cannot reuse a complete failed review for the same hash. It reviews the changed encoded master, not a script label. Publication is gated on exact-master acceptance and then dispatched through publish_media_site.yml. Permanent GUIDs are preserved; current Monday pubDate is set to actual assembly time rather than the old noon-UTC default.
 
 Marketing HOLD remains in force for Monday until acceptance and public verification. Original failed-review audio and old companion clips are preserved for recovery, not declared ready. No native marketing actions or audience analytics were performed. No human listening claim; no verified provider invoice or audience-growth claim. This is targeted repair cycle 1 of at most 2, not permission to repeatedly rescore unchanged failed audio.
+
+
+## Cycle 1 result and final targeted cycle — 10:51 UTC
+Cycle 1 completed at 10:40:46 UTC without publication. Its 1474.157-second master (24:34) has SHA-256 8440f18239f6b0c9d6addd6118b5fadaaa1b5450fab07225f7dd35108942dedf. The measured Jamie feature spans 1185.239–1371.534 seconds (3:06); all three measured overlaps remain. Required welcome music and imagined-office atmosphere were rendered. This is engineering evidence, not proof of perceived ducking, chemistry or vocal range.
+
+Preserved artifact 16739034930, targeted-repair-2026-12-14-cycle-1, contains the changed master, exact timeline, all 59 replacement takes and 180 original cached takes. Audio scores fell to eight for chemistry/range/pacing in intervals 690–930, 1150–1390 and 1380–1474 seconds. Some ostensibly passing evidence was generic, assigned Alex's introduction to Jamie or had inaccurate timestamps. Those scores do not establish acceptance. The final editorial response was a non-object JSON value; the job stopped with Missing separate editorial assessment. These are distinct audio-evidence and review-format problems, not a reason to erase paid audio.
+
+A fresh 100-run check found no active production/recovery before commit 83e195132a41815cba298fab683567cb4143db07 launched [cycle 2, run 49268823695](https://github.com/aisimplify333/Daily-ai-News/actions/runs/49268823695). This is the second and final targeted audio repair. Its hash-bound plan changes 48 turns across four blocks: the imagined-office disagreement, redundant outage explanation, Jamie's concrete correction exercise and the final exchange. It copies all other master intervals and preserves all measured overlap pairs. The 4032-word planned transcript is not a duration or quality result.
+
+The review now uses shorter audio windows, the audio-capable Gemini 3.8 Flash review model, exact measured speaker/timestamp anchors, and an object schema for the separate editorial assessment. Review model choice does not change any cast TTS model or voice. Format correction locks original scores; it cannot raise them. Each observation must identify words actually anchored to the measured voice/timeline. These checks supplement model audio analysis, not human listening or independent transcription. All 342 offline tests and two subtests pass. A failure after this cycle must be reported candidly, with no third audio repair, lowered threshold or unchanged-master score fishing.
+
+Fresh source checks at approximately 10:50 UTC: CBS full original again returned HTTP200 with the same Wednesday/interview/later-report chronology. SKT's current primary newsroom still lists December15 launch announced December14; direct article access now returned403, so the previously retrieved full original remains the evidence for exact access qualifiers. Reuters direct refresh returned401; current corroborating reporting retains recovery, timed report counts and unconfirmed cause. No new cause or universal restoration claim is asserted. The earlier source retrievals and these current access limits are deliberately distinguished.
+
+RSS companion summaries now synchronize with corrected show notes, avoiding the rejected IBM case surviving in itunes:summary. Historical entries and permanent GUIDs remain unchanged. Show memory no longer labels a generated poll proposal as a published listener poll; Friday's unsupported prediction date and invented audience-response implication were corrected in durable continuity records.
+
+Tuesday's distinct source-backed packaging and practical candidate are in [2026-12-15-editorial-candidates.md](2026-12-15-editorial-candidates.md). Refresh those sources before writing; none is a scheduled or approved episode. Marketing HOLD remains for Monday until exact-master acceptance and public RSS/audio verification. No native marketing action, private analytics, provider invoice total or human listening is claimed.
