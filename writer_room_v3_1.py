@@ -804,7 +804,8 @@ def _continuity_fuel(
                 result_line += f" of {votes} votes"
             poll_callbacks.append(result_line + ".")
         elif poll_question:
-            poll_callbacks.append(f'On {date}, listeners were asked: "{poll_question}"')
+            poll_callbacks.append(f'Proposed question in {date} show memory: "{poll_question}". '
+                                  'No verified native poll publication, responses or results; do not claim listeners were asked or answered.')
 
         for p in ep.get("predictions", []) or []:
             host = str(p.get("host", "")).title()
