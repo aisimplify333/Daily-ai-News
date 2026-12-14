@@ -1,0 +1,50 @@
+name: Independent Monday audio assessment
+on:
+  push:
+    branches: [main]
+    paths: ['INDEPENDENT_MONDAY_REVIEW']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: independent-monday-review
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episode_audio/
+            !/.tts_cache/
+            /producer_desk/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests pydub
+      - name: Restore exact preserved master without TTS
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 49272668074 --repo "$GITHUB_REPOSITORY" --name monday-final-master-inspection --dir inspection
+          mkdir -p episode_audio
+          cp inspection/podcast_2026-12-14.* episode_audio/
+          cp inspection/episode_metadata.json .
+      - name: Independent full-audio assessment
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python independent_audio_review.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: independent-monday-assessment
+          path: |
+            independent_audio_review.json
+            independent_review_last_response.txt
+            episode_audio/podcast_2026-12-14.upgrade-review.json
+          retention-days: 14
