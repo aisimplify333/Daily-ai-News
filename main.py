@@ -4904,7 +4904,14 @@ def update_feed_xml(meta: Dict) -> None:
     def rfc2822_from_date(datestr: str) -> str:
         try:
             dtx = datetime.datetime.strptime(datestr, "%Y-%m-%d")
-            dtx = dtx.replace(hour=12, minute=0, second=0, tzinfo=datetime.timezone.utc)
+            # A ready current edition must not be future-dated to noon UTC.
+            # Historical archive fallback dates remain unchanged.
+            from zoneinfo import ZoneInfo
+            now = datetime.datetime.now(datetime.timezone.utc)
+            if dtx.date() == now.astimezone(ZoneInfo("America/New_York")).date():
+                dtx = now
+            else:
+                dtx = dtx.replace(hour=12, minute=0, second=0, tzinfo=datetime.timezone.utc)
         except Exception:
             dtx = datetime.datetime.now(datetime.timezone.utc)
         return dtx.strftime("%a, %d %b %Y %H:%M:%S -0000")
