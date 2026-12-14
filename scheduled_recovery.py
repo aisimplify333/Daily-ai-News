@@ -22,6 +22,15 @@ def checkpoint(folder, date):
     return None
 
 
+def require_not_superseded(master_sha, date, root=Path('.')):
+    """A documented factual repair cannot be bypassed by a scheduled restore."""
+    for path in (Path(root)/'producer_desk'/'recovery_edits').glob(date+'-repair-*.json'):
+        plan = json.loads(path.read_text())
+        if plan.get('date') == date and plan.get('source_sha256') == master_sha:
+            raise RuntimeError('Completed master has an authorized targeted repair plan: '+str(path)+
+                               '. Preserve it; do not rescore or publish the superseded master.')
+
+
 def main():
     date = os.environ['RECOVERY_RUN_DATE']
     repo = os.environ['GITHUB_REPOSITORY']
@@ -44,6 +53,7 @@ def main():
             from recover_completed_episode import restore
             master = dest / f'podcast_{date}.mp3'
             digest = hashlib.sha256(master.read_bytes()).hexdigest()
+            require_not_superseded(digest, date)
             restore(dest, date, digest)
             print(json.dumps({'recovery_run': run['id'], 'recovery': 'completed_master',
                               'sha256': digest, 'new_tts_calls': 0}))

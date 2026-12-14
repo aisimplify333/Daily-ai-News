@@ -34,3 +34,13 @@ def test_format_schema_allows_failing_scores():
     schema=audio_response_schema(240)
     score=schema['properties']['upgrade_ratings']['properties']['clarity']['properties']['score']
     assert score['minimum']==0 and score['maximum']==10
+
+def test_scheduled_restore_cannot_publish_superseded_factual_master(tmp_path):
+    import json
+    from scheduled_recovery import require_not_superseded
+    plans=tmp_path/'producer_desk'/'recovery_edits';plans.mkdir(parents=True)
+    (plans/'2026-12-14-repair-1.json').write_text(json.dumps({'date':'2026-12-14','source_sha256':'old'}))
+    with pytest.raises(RuntimeError,match='targeted repair plan'):
+        require_not_superseded('old','2026-12-14',tmp_path)
+    require_not_superseded('new','2026-12-14',tmp_path)
+    require_not_superseded('old','2026-12-15',tmp_path)
