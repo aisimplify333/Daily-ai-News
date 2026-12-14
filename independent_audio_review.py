@@ -31,12 +31,19 @@ def align_evidence(result, timeline, start, end):
         speaker={'jamie_range':'JAMIE','rufus_range':'RUFUS'}.get(category)
         for evidence in rating['evidence']:
             anchor=' '.join(words(evidence['spoken_anchor']))
-            matching=[r for r in timeline['rows'] if r.get('kind')=='speech'
-                      and r['end']>start and r['start']<end
-                      and (not speaker or r['speaker']==speaker)
-                      and anchor in ' '.join(words(r['text']))]
+            rows=[r for r in timeline['rows'] if r.get('kind')=='speech'
+                  and r['end']>start and r['start']<end]
+            matching=[]
+            for i,row in enumerate(rows):
+                if speaker and row['speaker']!=speaker:continue
+                for count in range(1,2 if speaker else 4):
+                    candidates=rows[i:i+count]
+                    combined=' '.join(words(' '.join(r['text'] for r in candidates)))
+                    if anchor in combined and combined.index(anchor)<len(' '.join(words(row['text']))):
+                        matching.append(row);break
+            # A quote may span a handoff, so retain its actual first matching turn.
             if not anchor or len(matching)!=1:
-                raise ValueError('Audio-quoted anchor must uniquely match a measured turn: '+category)
+                raise ValueError('Audio-quoted anchor must uniquely match measured speech: '+category)
             row=matching[0]
             evidence['seconds']=max(0,row['start']-start)
             evidence['timestamp_basis']='Measured containing-turn start, not an estimated word timestamp'
@@ -55,12 +62,14 @@ def main():
     output=path.with_suffix('.upgrade-review.json')
     # A separate diagnostic receipt; do not overwrite evidence from prior evaluators.
     diagnostic=Path('independent_audio_review.json')
-    if diagnostic.exists():raise RuntimeError('Do not repeatedly rescore the same master')
+    prior=json.loads(diagnostic.read_text()) if diagnostic.exists() else None
+    if prior and prior['audio_sha256']!=sha:raise RuntimeError('Cannot resume a different master')
     timeline=json.loads(path.with_suffix('.timeline.json').read_text())
     audio=AudioSegment.from_file(path)
     report=dict(date=DATE,audio_sha256=sha,duration_seconds=len(audio)/1000,model=MODEL,
         basis='Independent audio-capable assessment after malformed primary review; no human listening',
         human_listened=False,evidence_contract='measured-speaker-anchors-v1',complete=False,clips=[])
+    prior_windows={r['start_seconds']:r['response'] for r in (prior or {}).get('raw_windows',[])}
     diagnostic.write_text(json.dumps(report,indent=2))
     start=0
     while start<len(audio):
@@ -87,13 +96,19 @@ Do not require jokes during serious facts or exaggerated acting throughout. If d
 include {"spoken_anchor":"exact words","description":"specific audible defect"} in defects.
 A clip boundary is not an episode ending or a cut-off defect. No transcript is supplied.
 '''+f' This excerpt spans episode seconds {start/1000} to {end/1000}; total duration {len(audio)/1000}.'
-        result=request([{'type':'text','text':prompt},{'type':'input_audio','input_audio':{
-            'data':base64.b64encode(buf.getvalue()).decode(),'format':'mp3'}}])
+        result=prior_windows.get(start/1000)
+        if result is None:
+            result=request([{'type':'text','text':prompt},{'type':'input_audio','input_audio':{
+                'data':base64.b64encode(buf.getvalue()).decode(),'format':'mp3'}}])
         report.setdefault('raw_windows',[]).append(dict(start_seconds=start/1000,end_seconds=end/1000,response=result))
         diagnostic.write_text(json.dumps(report,indent=2))
         if result.get('audio_evaluated') is not True:raise ValueError('Audio not evaluated')
-        result=align_evidence(result,timeline,start/1000,end/1000)
-        report['clips'].append(result);diagnostic.write_text(json.dumps(report,indent=2))
+        try:
+            result=align_evidence(result,timeline,start/1000,end/1000)
+            report['clips'].append(result)
+        except ValueError as exc:
+            report.setdefault('evidence_errors',[]).append({'start_seconds':start/1000,'reason':str(exc)})
+        diagnostic.write_text(json.dumps(report,indent=2))
         print(json.dumps({'window':[start/1000,end/1000],'scores':{k:v['score'] if v else None for k,v in result['upgrade_ratings'].items()}}),flush=True)
         if end==len(audio):break
         start=end-10000

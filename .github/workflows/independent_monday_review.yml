@@ -33,6 +33,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh run download 49272668074 --repo "$GITHUB_REPOSITORY" --name monday-final-master-inspection --dir inspection
+          gh run download 49314848692 --repo "$GITHUB_REPOSITORY" --name independent-monday-assessment --dir _prior_review
+          cp _prior_review/independent_audio_review.json .
           mkdir -p episode_audio
           cp inspection/podcast_2026-12-14.* episode_audio/
           cp inspection/episode_metadata.json .
