@@ -68,6 +68,9 @@ def require_review(report, sha, timeline):
             raise RuntimeError('Audio review has a coverage gap')
         covered = max(covered, end)
         validate_upgrade_clip(clip, end-start)
+        if report.get('evidence_contract') == 'measured-speaker-anchors-v1':
+            from review_evidence import validate_timeline_evidence
+            validate_timeline_evidence(clip,timeline)
         if clip.get('defects'):
             raise RuntimeError('Audible defects require targeted inspection/repair')
         for category in CATEGORIES:

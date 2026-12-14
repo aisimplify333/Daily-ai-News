@@ -29,6 +29,16 @@ def audio_response_schema(duration):
                              for key in ('clarity','cast_connection','jamie_range','rufus_range','pacing')})))
 
 
+def editorial_response_schema():
+    evidence=dict(type='object',properties=dict(script_anchor=dict(type='string'),
+        observation=dict(type='string',description='At least twelve words tied to the quoted script, identifying a concrete strength or weakness.')),
+        required=['script_anchor','observation'])
+    rating=dict(type='object',properties=dict(score=dict(type='number',minimum=0,maximum=10),
+        evidence=dict(type='array',minItems=2,items=evidence)),required=['score','evidence'])
+    return dict(type='object',properties={k:rating for k in ('story_strength','structure','practical_value')},
+                required=['story_strength','structure','practical_value'])
+
+
 def windows(milliseconds, size=240000, overlap=10000):
     if milliseconds <= 0 or not 0 <= overlap < size:
         raise ValueError('Invalid audio coverage')
@@ -79,13 +89,15 @@ def main():
             return
     clip = AudioSegment.from_file(path)
     client = genai.Client(api_key=os.environ['GEMINI_API_KEY'])
-    model = os.getenv('AUDIO_REVIEW_MODEL', 'gemini-3.1-flash-lite')
+    model = os.getenv('AUDIO_REVIEW_MODEL', 'gemini-3.8-flash')
     report = {'date': args.date, 'basis': 'automated model review of the encoded master',
               'human_listened': False, 'model': model, 'audio_sha256': hashlib.sha256(path.read_bytes()).hexdigest(),
               'duration_seconds': len(clip)/1000, 'complete': False, 'clips': []}
+    report['evidence_contract']='measured-speaker-anchors-v1'
+    timeline=json.loads(path.with_suffix('.timeline.json').read_text())
     output = Path('rendered_audio_review.json')
     output.write_text(json.dumps(report, indent=2))
-    for start, end in windows(len(clip)):
+    for start, end in windows(len(clip),size=120000):
         buf = io.BytesIO()
         clip[start:end].export(buf, format='mp3', bitrate='96k')
         prompt = '''Evaluate the AUDIO itself for this three-person conversational news podcast.
@@ -134,6 +146,8 @@ Assess each clip independently; do not award missing effects or assume later rep
 """
         result = None
         correction = ''
+        locked_scores = None
+        prompt += '''\nVoice identity matters: Alex is the American male lower voice; Jamie is the American female voice; Rufus is the southern English male voice. Never attribute a host's introduction naming Jamie to Jamie herself. Each audible_observation must quote a distinctive word from its spoken_anchor and describe specific audible stress, pitch, pause, timing or a change relative to the neighboring turn. Generic professional/smooth/natural praise is not evidence. If a score is below nine, identify the concrete audible limitation. Anchor timestamps must be accurate within this clip. Do not invent a second example when a voice is not sufficiently assessable; use null for that voice's range. Do not infer performance from a transcript: only the encoded audio is supplied here.\n'''
         for attempt in range(2):
             candidate = None
             try:
@@ -145,10 +159,17 @@ Assess each clip independently; do not award missing effects or assume later rep
                 result = validate(candidate, (end-start)/1000)
                 if strict:
                     validate_upgrade_clip(result, (end-start)/1000)
+                    from review_evidence import validate_timeline_evidence
+                    validate_timeline_evidence(dict(result,start_seconds=start/1000,end_seconds=end/1000),timeline)
+                if locked_scores is not None and {k:v and v['score'] for k,v in result['upgrade_ratings'].items()} != locked_scores:
+                    raise ValueError('Evidence correction must retain the original scores')
                 break
             except Exception as exc:
                 if isinstance(exc, ValueError):
+                    if locked_scores is None and isinstance(candidate,dict) and isinstance(candidate.get('upgrade_ratings'),dict):
+                        locked_scores={k:v and v.get('score') for k,v in candidate['upgrade_ratings'].items()}
                     correction = '\nPrevious response failed FORMAT validation: ' + str(exc)[:300] + '. Use 5-12 exact spoken words per anchor and at least 12 words per audible observation. Do not raise scores to satisfy format. Return the complete valid JSON object.'
+                    correction += '\nRetain these original scores exactly while fixing evidence: '+json.dumps(locked_scores)
                     report.setdefault('format_failures', []).append(dict(start_seconds=start/1000,
                         attempt=attempt+1, error=str(exc)[:300], candidate=candidate))
                 if attempt == 1:
@@ -189,8 +210,11 @@ This is editorial assessment of supplied evidence, not listening or external fac
         response = client.models.generate_content(model=model,
             contents=editorial_prompt + '\nSOURCE PACKETS:\n' + json.dumps(metadata.get('stories', [])[:3])
                 + '\nTRANSCRIPT:\n' + script,
-            config=types.GenerateContentConfig(response_mime_type='application/json', temperature=0.2, max_output_tokens=4000))
-        report['editorial_assessment'] = validate_editorial(json.loads(response.text))
+            config=types.GenerateContentConfig(response_mime_type='application/json',response_json_schema=editorial_response_schema(),temperature=0.2,max_output_tokens=6000))
+        candidate=json.loads(response.text)
+        report['editorial_response']=candidate
+        output.write_text(json.dumps(report,indent=2))
+        report['editorial_assessment'] = validate_editorial(candidate)
     report['complete'] = True
     report['defects_for_inspection'] = [dict(row, episode_seconds=round(c['start_seconds']+row['seconds'], 2))
                                       for c in report['clips'] for row in c['defects']]

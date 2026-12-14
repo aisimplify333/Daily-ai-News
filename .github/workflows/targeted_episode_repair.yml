@@ -33,8 +33,8 @@ jobs:
         with:
           script: |
             const fs = require('fs');
-            const p = JSON.parse(fs.readFileSync('producer_desk/recovery_edits/2026-12-14-repair-1.json'));
-            if (p.date !== new Date().toISOString().slice(0,10) || p.cycle !== 1) throw Error('Wrong dated bounded repair');
+            const p = JSON.parse(fs.readFileSync('producer_desk/recovery_edits/2026-12-14-repair-2.json'));
+            if (p.date !== new Date().toISOString().slice(0,10) || p.cycle !== 2) throw Error('Wrong dated bounded repair');
             const cal = JSON.parse(fs.readFileSync('production_calendar.json'));
             if (cal.skipped_dates?.[p.date]) throw Error('Owner skipped date');
             if (fs.readFileSync('feed.xml','utf8').includes('podcast_'+p.date+'.mp3')) throw Error('Dated release already committed; inspect rather than overwrite');
@@ -55,13 +55,25 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh run download 49247778388 --name the-ai-edge-v3-1-hybrid-tts-artifacts --dir _repair_source
-          gh run download 49247778388 --name voice-recovery-49247778388 --dir .tts_cache
-          python recover_completed_episode.py --source _repair_source --date 2026-12-14 --sha256 beb2d1c3e8dc141ab244fdb157636c56b01cd9979b02e68cd50f7e80008170eb
+          gh run download 49263256729 --name targeted-repair-2026-12-14-cycle-1 --dir _repair_checkpoint
+          python - <<'PYCODE'
+          import hashlib,json,shutil
+          from pathlib import Path
+          root=Path('_repair_checkpoint')
+          master=root/'episode_audio/podcast_2026-12-14.mp3'
+          assert hashlib.sha256(master.read_bytes()).hexdigest()=='8440f18239f6b0c9d6addd6118b5fadaaa1b5450fab07225f7dd35108942dedf'
+          assert json.loads((root/'targeted_repair_report.json').read_text())['cycle']==1
+          shutil.copytree(root/'episode_audio','episode_audio',dirs_exist_ok=True)
+          shutil.copytree(root/'_targeted_takes','_targeted_takes',dirs_exist_ok=True)
+          shutil.copytree(root/'.tts_cache','.tts_cache',dirs_exist_ok=True)
+          for p in (root/'_repair_source').glob('*.json'): shutil.copy2(p,p.name)
+          for name in ('feed.xml','episode_metadata.json','rendered_audio_review.json','production_delivery_report.json'):
+              shutil.copy2(root/name,name)
+          PYCODE
       - name: Repair only source-verified selected speech; preserve all other intervals
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python targeted_episode_repair.py --plan producer_desk/recovery_edits/2026-12-14-repair-1.json --source _repair_source
+        run: python targeted_episode_repair.py --plan producer_desk/recovery_edits/2026-12-14-repair-2.json --source _repair_checkpoint/episode_audio
       - name: Validate exact package and finished duration
         run: python production_delivery_gate.py --min-minutes 22.01 --max-minutes 30
       - name: Review changed master with timestamped evidence and separate editorial scores
@@ -73,10 +85,10 @@ jobs:
           python -c "from pathlib import Path; from upgrade_acceptance import require_saved_review; print(require_saved_review(Path('episode_audio/podcast_2026-12-14.mp3'),'2026-12-14'))"
           python distribution_package.py
           python episode_pages.py
-          cp targeted_repair_report.json producer_desk/2026-12-14-repair-1-result.json
+          cp targeted_repair_report.json producer_desk/2026-12-14-repair-2-result.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add feed.xml episode_metadata.json episode_audio/podcast_2026-12-14.* producer_desk/2026-12-14-repair-1-result.json producer_desk/2026-12-14-verified-repair-sources.json
+          git add feed.xml episode_metadata.json episode_audio/podcast_2026-12-14.* producer_desk/2026-12-14-repair-2-result.json producer_desk/2026-12-14-verified-repair-sources.json
           git add episodes sitemap.xml distribution || true
           git commit -m 'Publish accepted December 14 targeted repair with permanent episode identity'
           git pull --rebase --autostash origin main
@@ -89,11 +101,11 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: targeted-repair-2026-12-14-cycle-1
+          name: targeted-repair-2026-12-14-cycle-2
           retention-days: 14
           include-hidden-files: true
           path: |
-            _repair_source/
+            _repair_checkpoint/
             _targeted_takes/
             .tts_cache/
             episode_audio/podcast_2026-12-14.*

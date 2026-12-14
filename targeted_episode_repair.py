@@ -68,6 +68,7 @@ def render_turn(turn, previous, reference, cache):
     note=('Respond to this preceding thought, which is context and never spoken: '+json.dumps(previous)+
           '. Preserve the exact transcript. A quick meaningful challenge may be crisp; a concession should soften. '+
           'Do not read stage directions, shout, or force a laugh.')
+    note += ' ' + turn.get('direction','')
     key=hashlib.sha256(json.dumps([turn,previous,model,voices[turn['speaker']]],sort_keys=True).encode()).hexdigest()
     wav=cache/(key+'.wav')
     if not wav.exists():
@@ -118,7 +119,10 @@ def assemble(source, timeline, plan, render):
                 start=round(begin,3),end=round(len(output)/1000,3),performance_mood=turn.get('mood','curiosity'),
                 speed=1.0,tempo_factor=1.0,sound_design=design,targeted_repair_cycle=plan['cycle'],source_take_sha256=take_hash))
             previous=turn['speaker']+': '+turn['text']
-            if n+1<len(block['turns']): output+=AudioSegment.silent(duration=85,frame_rate=48000).set_channels(2)
+            if n+1<len(block['turns']):
+                pause=int(turn.get('pause_after_ms',85))
+                if not 40<=pause<=280: raise ValueError('Conversation pause out of bounds')
+                output+=AudioSegment.silent(duration=pause,frame_rate=48000).set_channels(2)
         changes.append(dict(first_row=a,last_row=b,old_start=start/1000,old_end=end/1000,new_start=new_start,new_end=len(output)/1000))
         cursor_ms=end;cursor_row=b+1
     shift=(len(output)-cursor_ms)/1000
