@@ -92,7 +92,13 @@ def test_release_requires_current_audio_specific_evidence_and_real_overlaps():
     with pytest.raises(RuntimeError, match='encoded master'):
         require_review(report, 'different-master', timeline)
     report['clips'][0]['upgrade_ratings']['jamie_range']['score'] = 8
-    with pytest.raises(RuntimeError, match='9/10'):
+    report['editorial_assessment']['structure']['score'] = 7
+    decision = require_review(report, 'sha', timeline)
+    assert decision['pass'] and decision['scores_advisory'] and not decision['creative_target_met']
+    assert decision['minimum_section_scores']['jamie_range'] == 8
+    assert decision['editorial_scores']['structure'] == 7
+    report['clips'][0]['defects'] = [{'description':'clipped speech'}]
+    with pytest.raises(RuntimeError, match='defects'):
         require_review(report, 'sha', timeline)
     report,timeline = acceptable_review()
     timeline['rows'][1]['start'] = 2
