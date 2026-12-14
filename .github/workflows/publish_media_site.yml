@@ -3,6 +3,17 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths:
+      - feed.xml
+      - episode_audio/**
+      - episodes/**
+      - assets/**
+      - listen/**
+      - index.html
+      - sitemap.xml
+      - publish_media_archive.py
+      - verify_publication.py
+      - .github/workflows/publish_media_site.yml
   workflow_run:
     workflows: ['Correct Friday December 11 audio from preserved master']
     types: [completed]
