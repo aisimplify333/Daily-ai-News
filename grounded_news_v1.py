@@ -37,6 +37,8 @@ TIER3_DOMAINS = {
     "meta.com", "meta.ai", "apple.com", "amazon.com", "github.com", "cursor.com",
     "mit.edu", "stanford.edu", "nasa.gov", "nih.gov", "nsf.gov",
     "gov.uk", "moonshot.cn",
+    # Verified official product newsrooms and original broadcast reporting.
+    "news.sktelecom.com", "salesforce.com", "cbsnews.com",
 }
 
 
@@ -261,7 +263,7 @@ Return STRICT JSON only:
       "published_at": "ISO-8601 timestamp from the source page",
       "source_url": "direct canonical article URL, never a search-results URL",
       "summary": "3-5 sentences of confirmed facts only",
-      "facts": ["source-backed fact", "source-backed fact"],
+      "facts": ["first supported fact", "second supported fact", "third supported fact", "fourth supported fact"],
       "data_points": ["exact number/date/benchmark only when the source gives it"],
       "limitations_or_qualifiers": ["privacy, availability, geography, access, or safety qualifier"],
       "why_it_matters": "one clearly labeled analytical sentence",
@@ -334,7 +336,8 @@ Rules:
   TechCrunch, The Verge, Wired and Ars Technica; use the original report rather than
   a syndicated Yahoo copy when the original is available.
 - At least five candidates must use a primary source or major newsroom. Publisher homepages are invalid evidence: supply the specific article, announcement or filing URL.
-- Build usable reporting packets, not two-fact headlines. When evidence permits,
+- Every candidate needs at least FOUR distinct supported facts; replace thin candidates
+  rather than invent detail. Build usable reporting packets. When evidence permits,
   supply 6-8 distinct facts: what changed, previous state, a concrete documented use,
   who benefits, actual access/cost/timing, a measurable result and its strongest limit.
   Attribute vendor claims. Fewer verified facts are better than invented detail.

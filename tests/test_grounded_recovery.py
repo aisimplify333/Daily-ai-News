@@ -26,6 +26,15 @@ def story(index, **changes):
 
 
 class RecoveryTests(unittest.TestCase):
+    def test_verified_newsrooms_need_real_domains_and_complete_packets(self):
+        now = dt.datetime(2026, 12, 14, tzinfo=dt.timezone.utc)
+        for host in ("news.sktelecom.com", "salesforce.com", "cbsnews.com"):
+            row = story(1, publisher="Original source", source_url=f"https://{host}/specific-release", published_at=now.isoformat())
+            self.assertEqual(news._normalize_story(row, now)["source_tier"], 3)
+            self.assertEqual(news._source_tier("Original source", f"https://{host}.example.org/specific-release"), 1)
+            self.assertIsNone(news._normalize_story(dict(row, facts=row["facts"][:2]), now))
+            self.assertIsNone(news._normalize_story(dict(row, original_publication_verified=False), now))
+
     def test_opinion_objection_is_not_actionable_fact_error(self):
         self.assertFalse(news._has_factual_evidence({
             "claim_type": "opinion", "reason": "Host calls the deal a land grab",
