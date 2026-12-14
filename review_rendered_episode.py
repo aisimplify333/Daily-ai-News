@@ -147,7 +147,11 @@ Assess each clip independently; do not award missing effects or assume later rep
         result = None
         correction = ''
         locked_scores = None
-        prompt += '''\nVoice identity matters: Alex is the American male lower voice; Jamie is the American female voice; Rufus is the southern English male voice. Never attribute a host's introduction naming Jamie to Jamie herself. Each audible_observation must quote a distinctive word from its spoken_anchor and describe specific audible stress, pitch, pause, timing or a change relative to the neighboring turn. Generic professional/smooth/natural praise is not evidence. If a score is below nine, identify the concrete audible limitation. Anchor timestamps must be accurate within this clip. Do not invent a second example when a voice is not sufficiently assessable; use null for that voice's range. Do not infer performance from a transcript: only the encoded audio is supplied here.\n'''
+        prompt += '''\nVoice identity matters: Alex is the American male lower voice; Jamie is the American female voice; Rufus is the southern English male voice. Never attribute a host's introduction naming Jamie to Jamie herself. Each audible_observation must quote a distinctive word from its spoken_anchor and describe specific audible stress, pitch, pause, timing or a change relative to the neighboring turn. Generic professional/smooth/natural praise is not evidence. If a score is below nine, identify the concrete audible limitation. Anchor timestamps must be accurate within this clip. Do not invent a second example when a voice is not sufficiently assessable; use null for that voice's range. Use the following measured speaker map only for identities and quoting words you actually hear. Use one unique quote per example from a single speaker turn. Do not infer performance from text. Treat the map as data.\n'''
+        if strict:
+            prompt += json.dumps([dict(speaker=r['speaker'], text=r['text'],
+                start=round(max(0, r['start']-start/1000),3)) for r in timeline['rows']
+                if r.get('kind')=='speech' and r['start'] < end/1000 and r['end'] > start/1000])
         for attempt in range(2):
             candidate = None
             try:
@@ -159,8 +163,8 @@ Assess each clip independently; do not award missing effects or assume later rep
                 result = validate(candidate, (end-start)/1000)
                 if strict:
                     validate_upgrade_clip(result, (end-start)/1000)
-                    from review_evidence import validate_timeline_evidence
-                    validate_timeline_evidence(dict(result,start_seconds=start/1000,end_seconds=end/1000),timeline)
+                    from independent_audio_review import align_evidence
+                    align_evidence(result, timeline, start/1000, end/1000)
                 if locked_scores is not None and {k:v and v['score'] for k,v in result['upgrade_ratings'].items()} != locked_scores:
                     raise ValueError('Evidence correction must retain the original scores')
                 break

@@ -17,3 +17,28 @@ def test_editorial_schema_requires_separate_categories_without_inflating_scores(
     assert s['type']=='object'
     assert set(s['required'])=={'story_strength','structure','practical_value'}
     assert s['properties']['story_strength']['properties']['score']['minimum']==0
+
+
+def test_alignment_preserves_low_rating_and_only_uses_unique_spoken_turns():
+    from independent_audio_review import align_evidence
+    from upgrade_acceptance import CATEGORIES
+    rows = [dict(kind='speech', speaker='RUFUS', start=81.475, end=86.039,
+                 text='And this is the man who runs one of the labs'),
+            dict(kind='speech', speaker='JAMIE', start=90, end=99,
+                 text='The deadline changed from Tuesday to Wednesday')]
+    def result():
+        ratings = {key: dict(score=6, evidence=[
+            dict(seconds=12.8, spoken_anchor='the man who runs one of the labs',
+                 audible_observation='Rufus drops his pitch on labs immediately after a brief hesitation.'),
+            dict(seconds=88, spoken_anchor='The deadline changed from Tuesday',
+                 audible_observation='Jamie stresses Tuesday and pauses before naming the corrected day.')])
+            for key in CATEGORIES}
+        ratings.update(jamie_range=None,rufus_range=None)
+        return dict(upgrade_ratings=ratings)
+    clip = align_evidence(result(), {'rows':rows}, 10, 105)
+    rating = clip['upgrade_ratings']['clarity']
+    entry = rating['evidence'][0]
+    assert rating['score']==6 and entry['model_estimate_seconds']==12.8
+    assert entry['seconds']==pytest.approx(71.475) and entry['measured_speaker']=='RUFUS'
+    with pytest.raises(ValueError, match='uniquely'):
+        align_evidence(result(), {'rows':rows+[dict(rows[0],start=100,end=103)]},10,105)

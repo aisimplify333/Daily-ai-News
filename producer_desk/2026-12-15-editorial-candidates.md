@@ -1,6 +1,6 @@
 # Tuesday December 15 — provisional editorial options
 
-Prepared December14 at 10:21 UTC. These are candidates, not a locked slate, a produced episode, or release approval. Refresh every time-sensitive claim before writing. Monday's factual repair is active; don't launch Tuesday production or duplicate Monday.
+Prepared December14 at 10:21 UTC. These are candidates, not a locked slate, a produced episode, or release approval. Refresh every time-sensitive claim before writing. Monday’s final episode covers SK Telecom. Require new evidence before returning to it.
 
 ## Three searchable title candidates
 1. **SK Telecom's A.ll: What Can a Phone-Call AI Agent Actually Do?** Recheck the December15 South Korean launch and observed access. Separate carrier-neutral inbound questions from app-based delegated actions, approvals, identity checks and outbound-call eligibility. A repeat of Monday's announcement alone is insufficient; require a material launch observation from an attributable source.

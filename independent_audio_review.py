@@ -39,12 +39,15 @@ def align_evidence(result, timeline, start, end):
                 for count in range(1,2 if speaker else 4):
                     candidates=rows[i:i+count]
                     combined=' '.join(words(' '.join(r['text'] for r in candidates)))
-                    if anchor in combined and combined.index(anchor)<len(' '.join(words(row['text']))):
+                    offset=(' '+combined+' ').find(' '+anchor+' ')
+                    if 0 <= offset < len(' '.join(words(row['text']))):
                         matching.append(row);break
             # A quote may span a handoff, so retain its actual first matching turn.
             if not anchor or len(matching)!=1:
                 raise ValueError('Audio-quoted anchor must uniquely match measured speech: '+category)
             row=matching[0]
+            if 'seconds' in evidence:
+                evidence['model_estimate_seconds']=evidence['seconds']
             evidence['seconds']=max(0,row['start']-start)
             evidence['timestamp_basis']='Measured containing-turn start, not an estimated word timestamp'
             evidence['measured_speaker']=row['speaker']

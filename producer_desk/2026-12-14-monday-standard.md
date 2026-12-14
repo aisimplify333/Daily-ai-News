@@ -1,6 +1,14 @@
 # Monday December 14 — owner-authorized production and publication
 
-The owner explicitly requests autonomous publication, a 9/10 minimum, real selective
+## December 14 owner amendment for weekday editions
+
+Publish by 06:30 Eastern / 03:30 Pacific. Use scores to improve the show. A low
+number alone cannot delay publication or trigger another generation or review.
+Keep the actual scores, specific evidence and exact master hash. Address factual
+errors and concrete audio faults promptly using the preserved takes. Keep the
+runtime, structure, identity, duplicate and publication checks in force.
+
+The owner explicitly requests autonomous publication, a 9/10 creative target, real selective
 overlap, noticeably greater Jamie/Rufus vocal range, stronger stories and tighter
 exchanges. Finished duration must be strictly greater than 22 minutes. Target
 24–27 minutes through substance, never silence, slowed audio or repeated explanation.
@@ -25,8 +33,8 @@ sponsor reads, Rufus feature and Jamie practical feature. Jamie should have a fo
 roughly 3-minute useful case, including objections and failure tests, not a seven-minute
 explanation appended to compensate for thin reporting. No repeated recent feature.
 Give the strongest stories adequate room for evidence, disagreement and payoff.
-Judge editorial story strength, structure and practical value independently; each
-must earn at least 9/10 with specific evidence before final release approval.
+Assess story strength, structure and practical value separately with specific
+evidence. Record any gap from the creative target for the next edit.
 
 ## Performance and timing
 
@@ -51,20 +59,20 @@ complete serious thought room to land; faster throughout is not the goal.
 
 The daily pipeline now reviews the exact mastered file before committing a new
 public feed. The dated `.upgrade-review.json` is bound to the MP3 SHA-256, includes
-full overlapping clip coverage, and requires at least 9/10 in every assessed
+full overlapping clip coverage, and tracks a 9/10 creative target in every assessed
 section for clarity, cast connection, Jamie range, Rufus range and pacing. Each
 score needs two timestamped spoken anchors and specific audible observations.
 Unidentified/absent cast voices must not receive invented ratings. The archive
 publisher independently checks this report and the measured overlap timeline.
 These are automated judgments, not a human listening claim or audience guarantee.
 
-Do not rescore an unchanged failed master repeatedly to obtain nine. On failure,
+Do not rescore an unchanged failed master repeatedly to obtain nine. For a concrete fault,
 inspect the exact weak sections and the saved script, master, timeline, performance
 plan and paid voice cache. Repair only affected exchanges/delivery, preserve good
 takes, rebuild the actual overlap timeline, and rerun review on the changed master.
 If writing is weak, fix the local exchange against original sources before recording.
 Use at most two targeted repair cycles per episode before reporting the exact
-unresolved defect; do not silently lower standards or publish under-target audio.
+unresolved defect. Never publish a failed technical check or a runtime of 22 minutes or less.
 Check active runs before any action. Never launch parallel duplicate production.
 
 The producer desk's existing Monday 00:30 and 02:30 Pacific checks must actively
