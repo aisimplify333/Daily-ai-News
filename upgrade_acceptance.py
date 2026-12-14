@@ -93,6 +93,8 @@ def require_review(report, sha, timeline):
 def require_saved_review(audio_path, date):
     if date < EFFECTIVE_DATE:
         return
+    from production_calendar import assert_production_allowed
+    assert_production_allowed(date)
     path = Path(audio_path)
     report = json.loads(path.with_suffix('.upgrade-review.json').read_text())
     timeline = json.loads(path.with_suffix('.timeline.json').read_text())

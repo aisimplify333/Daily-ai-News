@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-14",
+  "basis": "automated model review of the encoded master",
+  "human_listened": false,
+  "model": "gemini-3.8-flash",
+  "audio_sha256": "06d8a2790a86d4f9dfbc773a21c0e3c01d7257f4ee49a5e564dded54238aec8c",
+  "duration_seconds": 1536.765,
+  "complete": false,
+  "clips": [],
+  "evidence_contract": "measured-speaker-anchors-v1",
+  "format_failures": [
+    {
+      "start_seconds": 0.0,
+      "attempt": 1,
+      "error": "cast_connection: spoken anchor/timestamp does not match the measured speaker timeline",
+      "candidate": {
+        "audio_evaluated": true,
+        "scores": {
+          "intelligibility": 4,
+          "natural_delivery": 3,
+          "cast_connection": 3,
+          "pacing": 3
+        },
+        "observations": [
+          {
+            "seconds": 0.5,
+            "description": "Cold open lead-in begins crisply."
+          },
+          {
+            "seconds": 17.0,
+            "description": "Music transition separates cold tease and intro."
+          },
+          {
+            "seconds": 36.5,
+            "description": "Mid-roll sponsor segment shifts cadence."
+          }
+        ],
+        "defects": [],
+        "upgrade_ratings": {
+          "clarity": {
+            "score": 7,
+            "evidence": [
+              {
+                "seconds": 0.8,
+                "spoken_anchor": "The chief executive of Anthropic told 60 Minutes",
+                "audible_observation": "The word Anthropic is articulated with crisp diction and balanced studio volume without distortion."
+              },
+              {
+                "seconds": 21.5,
+                "spoken_anchor": "Welcome to the AI Edge. I'm Alex, and with me",
+                "audible_observation": "Alex stresses Edge clearly with steady cadence and sharp vocal projection across the introductory turn."
+              }
+            ]
+          },
+          "cast_connection": {
+            "score": 6,
+            "evidence": [
+              {
+                "seconds": 13.2,
+                "spoken_anchor": "Reassuring and alarming in one sentence. Quite an achievement.",
+                "audible_observation": "Rufus delivers alarming with dry deadpan pitch immediately answering Jamie's opening cold tease."
+              },
+              {
+                "seconds": 12.8,
+                "spoken_anchor": "And this is the man who runs one of the labs",
+                "audible_observation": "Rufus emphasizes labs with wry downward inflection directly reinforcing Jamie's preceding botanical comparison."
+              }
+            ]
+          },
+          "jamie_range": {
+            "score": 6,
+            "evidence": [
+              {
+                "seconds": 10.2,
+                "spoken_anchor": "are much lower than 10 percent",
+                "audible_observation": "She lifts pitch on lower adding playful skepticism during the opening cold tease."
+              },
+              {
+                "seconds": 110.1,
+                "spoken_anchor": "The metaphor. He said building these systems is more like",
+                "audible_observation": "Her voice brightens warmly on metaphor with rising cadence before grounding the conceptual explanation."
+              }
+            ]
+          },
+          "rufus_range": {
+            "score": 6,
+            "evidence": [
+              {
+                "seconds": 13.2,
+                "spoken_anchor": "Reassuring and alarming in one sentence. Quite an achievement.",
+                "audible_observation": "Rufus uses clipped timing on achievement highlighting his dry ironic commentary after the teaser."
+              },
+              {
+                "seconds": 14.8,
+                "spoken_anchor": "Painted over? Or not connected to anything? Forgive me",
+                "audible_observation": "His skeptical questioning pitch on anything contrasts sharply against Jamie's earlier relaxed delivery."
+              }
+            ]
+          },
+          "pacing": {
+            "score": 6,
+            "evidence": [
+              {
+                "seconds": 36.8,
+                "spoken_anchor": "Today's episode is brought to you by The Ledger.",
+                "audible_observation": "The transition into Ledger shifts abruptly into a formal sponsor pace slowing conversational momentum."
+              },
+              {
+                "seconds": 15.2,
+                "spoken_anchor": "That's my question exactly. If you don't fully understand",
+                "audible_observation": "Alex picks up pace rapidly on exactly, driving the discussion briskly into a tighter exchange."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "start_seconds": 0.0,
+      "attempt": 2,
+      "error": "clarity: observation must identify a word in its spoken anchor, not generic praise",
+      "candidate": {
+        "audio_evaluated": true,
+        "scores": {
+          "intelligibility": 4,
+          "natural_delivery": 3,
+          "cast_connection": 3,
+          "pacing": 3
+        },
+        "observations": [
+          {
+            "seconds": 13.2,
+            "description": "Rufus introduces dry commentary following the cold open."
+          },
+          {
+            "seconds": 36.0,
+            "description": "Alex delivers the sponsored segment smoothly with steady cadence."
+          },
+          {
+            "seconds": 110.0,
+            "description": "Jamie introduces the plant versus bridge metaphor with engaging vocal contrast."
+          }
+        ],
+        "defects": [],
+        "upgrade_ratings": {
+          "clarity": {
+            "score": 7,
+            "evidence": [
+              {
+                "seconds": 0.5,
+                "spoken_anchor": "told 60 Minutes that the people building these models",
+                "audible_observation": "Jamie delivers clear enunciation on building with crisp diction and well separated syllables throughout."
+              },
+              {
+                "seconds": 48.0,
+                "spoken_anchor": "Subscribe at t h e l e d g r",
+                "audible_observation": "Alex spells each letter with deliberate spacing and clear articulation without any audio clipping."
+              }
+            ]
+          },
+          "cast_connection": {
+            "score": 6,
+            "evidence": [
+              {
+                "seconds": 13.2,
+                "spoken_anchor": "Reassuring and alarming in one sentence Quite an achievement",
+                "audible_observation": "Rufus enters promptly after Jamie's opening remark with a dry tonal shift that acknowledges her statement."
+              },
+              {
+                "seconds": 12.18,
+                "spoken_anchor": "And this is the man who runs one of the labs",
+                "audible_observation": "Rufus responds immediately to Jamie's plant metaphor, matching her conversational energy with skeptical emphasis on labs."
+              }
+            ]
+          },
+          "jamie_range": {
+            "score": 6,
+            "evidence": [
+              {
+                "seconds": 10.0,
+                "spoken_anchor": "humanity are much lower than 10 percent",
+                "audible_observation": "Jamie uses an upward lilt and ironic inflection on much lower to emphasize skepticism."
+              },
+              {
+                "seconds": 110.5,
+                "spoken_anchor": "The metaphor He said building these systems is more like",
+                "audible_observation": "Jamie shifts into an animated and enthusiastic pitch contour when introducing the contrasting imagery of plant growth."
+              }
+            ]
+          },
+          "rufus_range": {
+            "score": 6,
+            "evidence": [
+              {
+                "seconds": 13.5,
+                "spoken_anchor": "Reassuring and alarming in one sentence Quite an achievement",
+                "audible_observation": "Rufus employs a wry, restrained British cadence with understated pitch modulation on the word achievement."
+              },
+              {
+                "seconds": 14.7,
+                "spoken_anchor": "we don't fully understand it is rather an odd thing",
+                "audible_observation": "Rufus drops his pitch slightly on fully understand before rising in dry bemusement on odd thing."
+              }
+            ]
+          },
+          "pacing": {
+            "score": 6,
+            "evidence": [
+              {
+                "seconds": 36.5,
+                "spoken_anchor": "Today's episode is brought to you by The Ledger",
+                "audible_observation": "Alex transitions cleanly into the midroll read, maintaining steady tempo and deliberate phrasing throughout the pitch."
+              },
+              {
+                "seconds": 108.5,
+                "spoken_anchor": "Jamie what struck you The metaphor",
+                "audible_observation": "The handoff from Alex to Jamie occurs with minimal pause, creating brisk momentum into the discussion."
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "error_type": "ValueError",
+  "validation_error": "clarity: observation must identify a word in its spoken anchor, not generic praise"
+}

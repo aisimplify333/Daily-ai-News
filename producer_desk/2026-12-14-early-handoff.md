@@ -1,6 +1,6 @@
 # Monday December 14 — early production and editorial handoff
 
-Updated 10:51 UTC / 02:51 Pacific, before the 11:30 UTC / 06:30 Eastern target.
+Updated 11:15 UTC / 03:15 Pacific, before the 11:30 UTC / 06:30 Eastern target.
 
 ## Actions and duplicate protection
 Read the current Monday standard, calendar, daily workflow, acceptance code, writer integration, October31 growth scorecard and latest show memory. December10 remains skipped. Friday's corrected master must not be regenerated.
@@ -93,3 +93,28 @@ Fresh source checks at approximately 10:50 UTC: CBS full original again returned
 RSS companion summaries now synchronize with corrected show notes, avoiding the rejected IBM case surviving in itunes:summary. Historical entries and permanent GUIDs remain unchanged. Show memory no longer labels a generated poll proposal as a published listener poll; Friday's unsupported prediction date and invented audience-response implication were corrected in durable continuity records.
 
 Tuesday's distinct source-backed packaging and practical candidate are in [2026-12-15-editorial-candidates.md](2026-12-15-editorial-candidates.md). Refresh those sources before writing; none is a scheduled or approved episode. Marketing HOLD remains for Monday until exact-master acceptance and public RSS/audio verification. No native marketing action, private analytics, provider invoice total or human listening is claimed.
+
+
+## Final status — Monday held after two targeted audio repairs
+The second and final repair completed its master at 11:07:46 UTC. Exact master SHA-256: 06d8a2790a86d4f9dfbc773a21c0e3c01d7257f4ee49a5e564dded54238aec8c. It is 36,883,629 bytes and 1536.765 seconds (25:36). Independently downloaded the inspection copy and completed a full FFmpeg decode with exit0 and no decoder errors. The final master is an existing asset, not an accepted or publicly published episode.
+
+Measured structure: five segments start at 0.000, 56.935, 598.658, 1006.280 and 1412.847 seconds. Three genuine two-voice mix overlaps remain, each160ms, beginning at 487.026, 701.373 and 1107.770 seconds. Jamie's hypothetical transcription feature spans 1223.508–1412.747 seconds (3:09 including handoff). Cast configuration remains Charon/Sulafat/Iapetus. No slowed audio or padding was used to meet runtime.
+
+Measured sound: integrated -16.25LUFS, true peak -1.32dBTP, LRA3.4LU; no long quiet spans reported. The MP3 true peak is0.18dB above the -1.5dBTP normalizer target, although the engineering report did not mark it blocking. Retained welcome bed:7.2seconds at -40.71dBFS; imagined-office atmosphere:10seconds at -36.14dBFS. Four varied transition edits remain. These short beds use fixed attenuation and fades; dynamic speech-triggered ducking and perceived blend are not established. Do not call all sound improvements complete.
+
+### Exact acceptance blocker
+[Final repair run 49268823695](https://github.com/aisimplify333/Daily-ai-News/actions/runs/49268823695) passed the duration/package gate but stopped at the first120-second audio-review window. The review returned clarity7 and chemistry/Jamie range/Rufus range/pacing6. Its initial evidence failed measured anchor/timestamp validation; the single format retry retained those same scores and also failed the specific-observation check. There are zero validated review windows, no complete separate editorial assessment and no accepted dated upgrade-review. These raw numbers are NOT a valid full-episode quality rating.
+
+Concrete evidence failures: the review placed Rufus's “And this is the man who runs one of the labs” at12.8seconds (retry12.18), while the measured turn is81.475–86.039seconds. Jamie's plant-metaphor turn was placed at110.1seconds, but the measured turn is70.091–81.365seconds. Rufus's “Painted over…” was placed at14.8seconds, but the turn is102.773–113.185seconds. Some observations remained generic or contradicted their low scores rather than identifying a concrete audible weakness. Full raw failed evidence is preserved in [2026-12-14-final-review-failure.json](2026-12-14-final-review-failure.json). No whole-show nine, audible improvement or human listening claim is warranted.
+
+No third audio repair or unchanged-master rescore was started. The read-only [inspection run49272668074](https://github.com/aisimplify333/Daily-ai-News/actions/runs/49272668074) only extracted saved files and checked the master hash; it made no provider calls and changed no audio. Full source/cache/take preservation: [artifact16744085394](https://github.com/aisimplify333/Daily-ai-News/actions/runs/49268823695/artifacts/16744085394),620,054,648bytes, expiresDecember28 under existing retention. Compact master/report inspection: [artifact16742763230](https://github.com/aisimplify333/Daily-ai-News/actions/runs/49272668074/artifacts/16742763230),37,335,499bytes. Source masters and all original/first-cycle/second-cycle takes remain preserved.48turns were replaced in cycle2; no provider invoice or dollar total is verified.
+
+A date-specific hold records the exhausted two-cycle limit. Production entry points and the public acceptance gate now enforce it. This is a quality hold, not a new owner calendar skip. December10 remains the explicit skip, December11 remains untouched, and December15 and later are not blocked by this dated record. A future check must inspect this hold instead of launching another December14 production.
+
+### Delivery and Marketing readiness
+Monday was not committed to RSS or dispatched for publication: those steps were skipped after review failure. Public RSS and Spotify were most recently rechecked at10:54UTC and still showed FridayDecember11 as latest; the final check should record its actual time separately. The11:30UTC/06:30Eastern target has not been verified for Monday. Five consecutive on-time weekdays is still a target, not an achieved streak.
+
+Marketing readiness for Monday remains HOLD. No native clip, poll, promotion, reply or private audience reporting was performed. Editorial-only excerpt candidate:1008.760–1034.580seconds (25.82seconds), SKT's dated South Korean launch setup followed by Jamie's distinction between app-free questions and app-based actions. It has factual context and a useful payoff but starts “Our third story”; any hook trim and actual listening review belong to Marketing after episode acceptance. It is not a rendered/approved clip. Tuesday's three title candidates and a different hypothetical visual-edit experiment remain in the December15 brief, requiring fresh sources before production.
+
+### Reliability repairs verified today
+In addition to factual/source corrections, retained-take recovery, exact-master evidence checks, permanent-GUID protection, summary synchronization and date-scoped show-memory corrections, fixed a separate offline-CI setup failure. That job unnecessarily refreshed apt and hit an unrelated Microsoft repository403 before tests. Commit81e129c9323df5121796c276008474bfe1b7495c uses installedFFmpeg when present; [CI49271974709](https://github.com/aisimplify333/Daily-ai-News/actions/runs/49271974709) passed. The final dated-hold regression suite has344 local passes and two subtests. These checks are not proof of daily on-time delivery or subjective audio quality.
