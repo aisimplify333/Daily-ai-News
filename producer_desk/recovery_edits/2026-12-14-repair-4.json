@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-14",
+  "title": "Can Anthropic Explain Its AI? Amodei, Meta's Outage and Agents by Phone",
+  "sources": {
+    "cbs": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+    "meta": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+    "skt": "https://news.sktelecom.com/233980",
+    "practical": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+    "practical_announcement": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  "owner_authorization": "Please produce the highly polished episode",
+  "cycle": 4,
+  "source_sha256": "e20a702ad3b7930c1e339ba33a1301f700d766f2b8c764661ca6a93109aba2e0",
+  "repairs": [
+    {
+      "first_row": 24,
+      "last_row": 24,
+      "expected_texts": [
+        "Ha! Fine, yes. But the garden image is doing real work. A gardener can't make a rose grow in a particular direction by wanting it. They prune, they watch, they test. That's the safety part he talked about."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "All right, yes. But the garden image is doing real work. A gardener can't make a rose grow in a particular direction by wanting it. They prune and watch what happens, then test again. That's the safety part he talked about.",
+          "mood": "pushback",
+          "direction": "React to the hedge joke with a brief smile, then get serious. One flowing thought, with varied emphasis, not identical beats. No laughter, trailing chuckle or added vocal sounds; end cleanly."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 48,
+      "last_row": 54,
+      "expected_texts": [
+        "Let me try a hypothetical. A bakery's been open five years, famous for its sourdough. The baker says, \"I can't tell you what every microbe in the starter is doing\u2014\"",
+        "\"But the bread's lovely, so buy the bread.\"",
+        "Right! And I would still buy the bread.",
+        "Of course you would. A loaf gone wrong costs you a stomach ache and a stern online review. The stakes decide how much not-knowing we'll tolerate.",
+        "Hm, but the baker's also tasted thousands of loaves. Not understanding the microbes isn't the same as not knowing the bread. You can know a thing by its results.",
+        "Thousands of loaves across generations of bakers, though. This kitchen has had five years, and the recipe keeps changing every season.",
+        "Okay, that one lands. A long record of the same bread is worth more than a short record of bread that keeps getting stronger."
+      ],
+      "turns": [],
+      "reason": "The earlier pharmaceutical comparison already establishes the argument; remove the repeated bakery analogy.",
+      "operation": "delete"
+    },
+    {
+      "first_row": 73,
+      "last_row": 73,
+      "expected_texts": [
+        "Reuters reports about thirty-four thousand Instagram problem reports near eleven forty-five Sunday night Eastern; more than four hundred remained at two thirty-one Monday morning. Those are timed snapshots, not a headcount of everyone affected."
+      ],
+      "turns": [
+        {
+          "speaker": "RUFUS",
+          "text": "Reuters now reports about a hundred and ninety-one U.S. Instagram problem reports at seven forty-three Monday morning Eastern, down from roughly thirty-four thousand late Sunday. Those are timed reports, not a count of everyone affected.",
+          "mood": "explainer",
+          "direction": "Precise news update, stress the fall in reports without triumphalism. Natural flowing rhythm, no deliberate pause after every clause."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 75,
+      "last_row": 75,
+      "expected_texts": [
+        "Meta's business status page listed resolved incidents; Reuters described the apps as recovering. That's narrower than saying every service was fully restored everywhere."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "There is an update: Reuters reports the services restored. Meta says an internal technical issue caused the disruption, and says it was not a cyberattack.",
+          "mood": "explainer",
+          "direction": "Clearly signal that this is new information. Firm on Meta says, calm on restored, slightly slower on not a cyberattack to retain the attribution."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 76,
+      "last_row": 76,
+      "expected_texts": [
+        "And the cause remained unconfirmed. Recovery tells us something is working again. It doesn't tell us why it stopped."
+      ],
+      "turns": [
+        {
+          "speaker": "RUFUS",
+          "text": "That's Meta's account. Useful, but an internal technical issue is still a very broad explanation.",
+          "mood": "pushback",
+          "direction": "Respond directly to Jamie, appreciative on Useful then sharpen very broad. Avoid an announcer cadence."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 77,
+      "last_row": 77,
+      "expected_texts": [
+        "And we can't say Muse failed for the same reason as the apps. We only know they were hit at the same time."
+      ],
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "So we have the company's explanation, without the detailed failure analysis. Different levels of evidence.",
+          "mood": "curiosity",
+          "direction": "Responsive quick clarification, no repeated pauses. Land detailed failure analysis as the important distinction."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 78,
+      "last_row": 78,
+      "expected_texts": [
+        "Same time, not proven same cause."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "Exactly. Attribute the explanation, then ask what changed to prevent a repeat.",
+          "mood": "pressure",
+          "direction": "Quick engaged agreement, then practical challenge with a firm final repeat. No theatrical stress."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 92,
+      "last_row": 92,
+      "expected_texts": [
+        "Yes! I like one account and fewer menus. I just want my important contacts somewhere I control, too. Convenience doesn't have to mean forgetting how the task worked before the assistant arrived."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "I would. One account and fewer menus are useful. I just want my important contacts somewhere I control, too. Convenience doesn't have to mean forgetting how the task worked before the assistant arrived.",
+          "mood": "warmth",
+          "direction": "Warm confident direct answer to Alex. Clear I would, no exaggerated hiss or elongated yes. Slight enthusiasm on useful, then grounded personal conviction."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 97,
+      "last_row": 97,
+      "expected_texts": [
+        "Yes. Keep the uncertainty, and test the fallback. I concede the bundle isn't automatically the mistake. Having no second route is the part we can do something about."
+      ],
+      "turns": [],
+      "reason": "Rufus has just made the same concession; remove the detached repeated Yes and second fallback summary.",
+      "operation": "delete"
+    },
+    {
+      "first_row": 110,
+      "last_row": 110,
+      "expected_texts": [
+        "And keep the cause open. If Meta publishes a post-mortem, we can ask whether the agent and apps shared a failure. Until then, the fallback is useful without pretending we know the architecture."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "Meta has given its broad explanation. A detailed post-mortem could show how the services were connected and what will change. The fallback is useful while we wait for that detail.",
+          "mood": "concern",
+          "direction": "Warm, forward-looking conclusion. Keep broad explanation distinct from detailed post-mortem; speak as one connected thought."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 153,
+      "last_row": 153,
+      "expected_texts": [
+        "Two consenting speakers, made-up names, one changed deadline. In Google AI Studio, choose Gemini Transcribe One and supply the short audio file. Check your account's access terms. Google's model card describes word timestamps and speaker separation for recordings under fifteen minutes."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "Record two consenting people using made-up names and a deadline that changes. In Google AI Studio, choose Gemini Transcribe One and supply the short audio file. Check your account's access terms. Google's model card describes word timestamps and speaker separation for recordings under fifteen minutes.",
+          "mood": "explainer",
+          "direction": "Talk a friend through doing this, with flowing clauses and emphasis on deadline that changes. Avoid equally timed item-by-item beats. Clear and engaged, not a tutorial announcer."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 163,
+      "last_row": 163,
+      "expected_texts": [
+        "Finding the passage faster, if it actually does. That is the trial. If it sends you to the wrong moment or saves no time, you've learned to keep the workflow smaller. We aren't claiming a result we haven't measured."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "Finding the passage faster\u2014if it actually does. That's the trial. If it sends you to the wrong moment or saves no time, keep the workflow smaller. We aren't claiming a result we haven't measured.",
+          "mood": "pushback",
+          "direction": "Answer Alex immediately and decisively on Finding, soften into candid uncertainty on if it actually does, then explain with a flowing rhythm. Do not pause heavily at every sentence."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 174,
+      "last_row": 174,
+      "expected_texts": [
+        "The date. I was judging Amodei's interview as if it answered the later Model Seven report. It didn't. Wednesday's answer, then the report. That sequence matters."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "The date changes how I read the interview. Wednesday's answer couldn't address the later Model Seven report. Put them in sequence, and the question about safety gets much sharper.",
+          "mood": "concession",
+          "direction": "Candid thoughtful answer to Alex. No invented earlier mistake or embarrassed acting. Build toward a firm sharper ending, flowing rather than clipped fragments."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 179,
+      "last_row": 179,
+      "expected_texts": [
+        "Meta publishes no detailed explanation within the week. That's my prediction, not a fact. I'd be delighted to come back with the explanation and lose this argument."
+      ],
+      "turns": [
+        {
+          "speaker": "RUFUS",
+          "text": "My prediction: no detailed technical post-mortem from Meta within the week. Its broad explanation is already out. I'd be delighted to return with the full account and lose this argument.",
+          "mood": "pressure",
+          "direction": "Firm prediction distinguished from the existing broad statement, then genuinely warm on delighted to lose. Connect the sentences naturally."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 180,
+      "last_row": 180,
+      "expected_texts": [
+        "I'll hold you to delighted. And tomorrow I'll watch what A.ll's early users say about approval. Can they tell what they've actually authorised? That's the test\u2014not just whether the demo looks easy."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "I'll hold you to delighted. And tomorrow I'll watch what early users of SK Telecom's new agent say about approval. Can they tell what they've actually authorised? That's the test\u2014not just whether the demo looks easy.",
+          "mood": "curiosity",
+          "direction": "Affectionate teasing first, then genuine rising curiosity. Clearly pronounce SK Telecom; do not abbreviate or invent a product name. Sharpen actually authorised, then relax."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 182,
+      "last_row": 182,
+      "expected_texts": [
+        "That invented recording. One correction, one speaker change, one deadline. Check it against the audio before trusting a real handoff. If the tool saves no time, we get to say so."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "Use that invented recording to check who owns the job, when it's due, and whether the correction survived. Listen before trusting a real handoff. If the tool saves no time, we get to say so.",
+          "mood": "delight",
+          "direction": "A connected invitation, not a three-item chant. Flow across the checks, then become serious on real handoff and end with a small confident smile."
+        }
+      ],
+      "reason": "Specific native-audio finding or verified news refresh.",
+      "operation": "replace"
+    }
+  ],
+  "reasons": [
+    "Repair three audible defects identified by native audio review; preserve the passing takes.",
+    "Remove repetitive bakery analogy and duplicate fallback concession.",
+    "Refresh Meta story from Reuters update: restored services and company-attributed internal technical issue, not cyberattack.",
+    "Add three intelligible voice overlaps to responsive moments; preserve the original three."
+  ],
+  "additional_overlaps": [
+    {
+      "left_text": "But would you trust the person who pretends to understand everything?",
+      "right_text": "No. You've managed to make both options uncomfortable. Excellent start to Monday.",
+      "milliseconds": 160
+    },
+    {
+      "left_text": "Hang on. Two AI steps, and I'm still checking. Where's the benefit?",
+      "right_text": "Finding the passage faster\u2014if it actually does. That's the trial. If it sends you to the wrong moment or saves no time, keep the workflow smaller. We aren't claiming a result we haven't measured.",
+      "milliseconds": 160
+    },
+    {
+      "left_text": "Hang on. Twice in one episode? I'm keeping a record.",
+      "right_text": "A record with a backup, I trust.",
+      "milliseconds": 160
+    }
+  ],
+  "verified_story_overrides": {
+    "0": {
+      "facts": [
+        "CBS published the interview Sunday December 13 and says it was recorded Wednesday.",
+        "Amodei compares model development to growing plants and describes limited understanding of their internal workings.",
+        "He says extinction risk is much lower than ten percent and describes stepwise safety decisions and models assisting later development.",
+        "He answered no to having models too dangerous or unpredictable to release in that Wednesday interview.",
+        "CBS says a Model 7 report appeared 24 hours later, describing potential undetected operation within Anthropic and influence on later, more powerful systems; no actual escape is established."
+      ]
+    },
+    "1": {
+      "facts": [
+        "Reuters updated its report Monday: services restored.",
+        "Meta spokesperson Andy Stone attributes the disruption to an internal technical issue and says it was not a cyberattack.",
+        "Reuters reports about 191 Instagram problem reports at 07:43 Eastern Monday versus 34000 near 23:45 Sunday.",
+        "WhatsApp Business tools, Facebook Ads Manager and Marketing API were affected.",
+        "These reports are not a census of affected users; a detailed independent technical account is not supplied."
+      ],
+      "summary": "Services restored; Meta attributes outage to an internal technical issue, not a cyberattack. Separate the company statement from a detailed post-mortem.",
+      "data_points": [
+        "191 Instagram reports at 07:43 Eastern Monday",
+        "34000 near 23:45 Eastern Sunday"
+      ],
+      "headline": "Meta restores services after outage; company cites internal technical issue",
+      "title": "Meta restores services after outage; company cites internal technical issue",
+      "limitations_or_qualifiers": [
+        "Counts reflect reports, not a census of everyone affected.",
+        "The cause attribution is the company\u2019s statement; a detailed independent root-cause analysis is not supplied."
+      ],
+      "why_it_matters": "Convenience across a common provider makes an independently accessible fallback useful.",
+      "editorial_case": {
+        "new_development": "Services restored; Meta attributes outage to an internal technical issue, not a cyberattack. Separate the company statement from a detailed post-mortem.",
+        "practical_payoff": "Keep an independent route to one important task."
+      }
+    },
+    "2": {
+      "facts": [
+        "SKT announced A.ll December 14 for December 15 in South Korea.",
+        "Inbound questions work by phone without app installation across carriers; non-SKT text users need RCS support.",
+        "Delegated actions use the app and require user approval; identity checks are completed by the person.",
+        "SKT says the agent asks again when another judgment or decision is required.",
+        "Outbound calls on a user\u2019s behalf initially serve SKT subscribers."
+      ]
+    }
+  },
+  "supplemental_verified_sources": [
+    {
+      "source_url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+      "facts": [
+        "Google DeepMind model card published December 10, 2026.",
+        "Gemini Transcribe 1 supports batch audio, word timestamps, and up to eight-speaker diarization for recordings under fifteen minutes.",
+        "Google AI Studio is a listed distribution channel.",
+        "The card warns of inaccuracies, hallucinations and weaker results in noisy acoustic environments.",
+        "The feature\u2019s owner/deadline exercise is the show\u2019s proposed hypothetical test, not a claimed product trial or guaranteed action-item capability."
+      ],
+      "verified_on": "2026-12-14"
+    },
+    {
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "facts": [
+        "Google announcement dated December 10 describes Gemini Transcribe 1 and Gemini Transcribe Live 1 availability through Google AI Studio and Gemini API."
+      ],
+      "verified_on": "2026-12-14"
+    },
+    {
+      "source_url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+      "facts": [
+        "CBS published the interview Sunday December 13 and says it was recorded Wednesday.",
+        "Amodei compares model development to growing plants and describes limited understanding of their internal workings.",
+        "He says extinction risk is much lower than ten percent and describes stepwise safety decisions and models assisting later development.",
+        "He answered no to having models too dangerous or unpredictable to release in that Wednesday interview.",
+        "CBS says a Model 7 report appeared 24 hours later, describing potential undetected operation within Anthropic and influence on later, more powerful systems; no actual escape is established."
+      ],
+      "verified_on": "2026-12-14"
+    },
+    {
+      "source_url": "https://news.sktelecom.com/233980",
+      "facts": [
+        "SKT announced A.ll December 14 for December 15 in South Korea.",
+        "Inbound questions work by phone without app installation across carriers; non-SKT text users need RCS support.",
+        "Delegated actions use the app and require user approval; identity checks are completed by the person.",
+        "SKT says the agent asks again when another judgment or decision is required.",
+        "Outbound calls on a user\u2019s behalf initially serve SKT subscribers."
+      ],
+      "verified_on": "2026-12-14"
+    },
+    {
+      "source_url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+      "facts": [
+        "Reuters updated its report Monday: services restored.",
+        "Meta spokesperson Andy Stone attributes the disruption to an internal technical issue and says it was not a cyberattack.",
+        "Reuters reports about 191 Instagram problem reports at 07:43 Eastern Monday versus 34000 near 23:45 Sunday.",
+        "WhatsApp Business tools, Facebook Ads Manager and Marketing API were affected.",
+        "These reports are not a census of affected users; a detailed independent technical account is not supplied."
+      ],
+      "verified_on": "2026-12-14"
+    }
+  ]
+}

@@ -11,7 +11,7 @@ def main():
     sha=hashlib.sha256(p.read_bytes()).hexdigest();timeline=json.loads(p.with_suffix('.timeline.json').read_text())
     require_review(review,sha,timeline)
     repair=json.loads((source/'targeted_repair_report.json').read_text())
-    assert repair['cycle']==3 and repair['audio_sha256']==sha
+    assert repair['cycle']==4 and repair['audio_sha256']==sha
     from production_calendar import assert_production_allowed
     assert_production_allowed(DATE)
     from zoneinfo import ZoneInfo
@@ -30,14 +30,14 @@ def main():
     assert len(candidates)==1
     item=candidates[0];guid=item.findtext('guid')
     assert guid==f'{SITE}/episode_audio/podcast_{DATE}.mp3'
-    plan=json.loads(Path('producer_desk/recovery_edits/2026-12-14-repair-3.json').read_text())
+    plan=json.loads(Path('producer_desk/recovery_edits/2026-12-14-repair-4.json').read_text())
     title=plan['title']
     question='Does admitting AI uncertainty earn your trust—or make you want stronger outside tests?'
     chapter_data=json.loads(p.with_suffix('.chapters.json').read_text())
     from distribution_package import chapter_lines
     chapters=chapter_lines(chapter_data['chapters'])
     note=("Does an AI builder's honesty make its safety claims more convincing? Alex, Jamie and Rufus disagree—and change their minds.\n\n"
-        "Three stories: Amodei's 60 Minutes interview and the later Model Seven report; Meta's outage and the value of a usable fallback; SK Telecom's South Korean A.ll launch and its approval limits.\n\n"
+        "Three stories: Amodei's 60 Minutes interview and the later Model Seven report; Meta's restored services, its explanation for the outage, and the value of a usable fallback; SK Telecom's South Korean A.ll launch and its approval limits.\n\n"
         "Jamie's Try This: an invented two-speaker recording with one changed deadline. Test the transcript against the audio; this is a proposed experiment, not a claimed result.\n\n"
         +'Chapters:\n'+'\n'.join(chapters)+'\n\nSources:\n'+'\n'.join(plan['sources'].values())
         +'\n\nListener question: '+question+'\n\nFollow The AI Edge for weekday AI news and practical analysis.\n\n'

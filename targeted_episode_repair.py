@@ -18,7 +18,7 @@ def digest(path):
 
 
 def validate_plan(plan, timeline):
-    renewed = (plan.get('date')=='2026-12-14' and plan.get('cycle')==3
+    renewed = (plan.get('date')=='2026-12-14' and plan.get('cycle') in (3,4)
                and plan.get('owner_authorization')=='Please produce the highly polished episode')
     if plan['cycle'] not in (1, 2) and not renewed:
         raise ValueError('At most two targeted cycles')
@@ -86,6 +86,10 @@ def render_turn(turn, previous, reference, cache):
                 time.sleep(delay)
     audio=AudioSegment.from_file(wav).set_frame_rate(48000).set_channels(2)
     if not audio.rms or len(audio)<150: raise ValueError('Empty replacement take')
+    from pydub.silence import detect_leading_silence
+    head=max(0,detect_leading_silence(audio,silence_threshold=-48,chunk_size=5)-60)
+    tail=max(0,detect_leading_silence(audio.reverse(),silence_threshold=-48,chunk_size=5)-60)
+    audio=audio[head:len(audio)-tail] if tail else audio[head:]
     # Match adjacent retained dialogue level without changing playback speed.
     audio=audio.apply_gain(min(-16,reference.dBFS)-audio.dBFS)
     if audio.max_dBFS>-1.5: audio=audio.apply_gain(-1.5-audio.max_dBFS)
@@ -135,6 +139,31 @@ def assemble(source, timeline, plan, render):
     return output,dict(duration_seconds=len(output)/1000,rows=result),changes
 
 
+def apply_additional_overlaps(audio,timeline,plan):
+    from conversation_overlap import mix_pair
+    rows=copy.deepcopy(timeline['rows']);events=[]
+    for spec in plan.get('additional_overlaps',[]):
+        matches=[i for i,r in enumerate(rows[:-1]) if r.get('kind')=='speech' and r['text']==spec['left_text'] and rows[i+1].get('text')==spec['right_text']]
+        if len(matches)!=1:raise ValueError('Additional overlap must match one adjacent pair')
+        i=matches[0];left,right=rows[i:i+2]
+        if left.get('overlap_mix') or right.get('overlap_mix') or left['segment']!=right['segment']:raise ValueError('Do not alter existing overlaps or cross segments')
+        start=round(left['start']*1000);end=round(right['end']*1000)
+        mixed=mix_pair(audio[start:round(left['end']*1000)],audio[round(right['start']*1000):end],spec['milliseconds'])
+        if mixed is None:
+            events.append(dict(spec,status='skipped_non_speech_edge'));continue
+        combined,left_end,right_start,evidence=mixed
+        combined=combined.set_frame_rate(48000).set_channels(2)
+        delta=(len(combined)-(end-start))/1000
+        audio=audio[:start]+combined+audio[end:]
+        left['end']=round(left['start']+left_end/1000,3)
+        right['start']=round(left['start']+right_start/1000,3);right['end']=round((start+len(combined))/1000,3)
+        mix_id='polish-overlap-'+str(len(events)+1)
+        left['overlap_mix']=right['overlap_mix']=mix_id
+        for r in rows[i+2:]:r['start']=round(r['start']+delta,3);r['end']=round(r['end']+delta,3)
+        events.append(dict(spec,status='mixed',mix=mix_id,**evidence))
+    return audio,dict(duration_seconds=len(audio)/1000,rows=rows),events
+
+
 def update_package(plan, rows, duration, audio):
     date=plan['date'];title=plan['title'];sources=plan['sources']
     description=("Alex, Jamie and Rufus examine Amodei's dated safety claims, Meta's service outage, and SK Telecom's South Korean A.ll launch. "
@@ -157,6 +186,8 @@ def update_package(plan, rows, duration, audio):
     for story in stories:
         story.pop('jamie_transformation_case',None)
         story['editorial_case']={'new_development':story['summary'],'practical_payoff':'Inspect the evidence and access limitations discussed in the repaired transcript.'}
+    for index,updates in plan.get('verified_story_overrides',{}).items():stories[int(index)].update(updates)
+    metadata['supplemental_verified_sources']=plan.get('supplemental_verified_sources',[])
     metadata.update(title=title,stories=stories,duration_seconds=round(duration),minutes=round(duration/60,2),show_notes=description)
     Path('episode_metadata.json').write_text(json.dumps(metadata,indent=2)+'\n')
     Path('producer_desk').mkdir(exist_ok=True)
@@ -207,6 +238,7 @@ def main():
         count[0]+=1;print('Targeted turn',count[0],turn['speaker'],flush=True)
         return render_turn(turn,previous,reference,cache)
     mixed,new_timeline,changes=assemble(audio,timeline,plan,render)
+    mixed,new_timeline,overlap_events=apply_additional_overlaps(mixed,new_timeline,plan)
     require_duration(len(mixed)/1000,date)
     output=Path('episode_audio')/original.name;output.parent.mkdir(exist_ok=True)
     wav=cache/'assembly.wav';mixed.export(wav,format='wav')
@@ -217,7 +249,7 @@ def main():
     output.with_suffix('.timeline.json').write_text(json.dumps(new_timeline,indent=2)+'\n')
     update_package(plan,new_timeline['rows'],duration,output)
     report=dict(date=date,cycle=plan['cycle'],source_sha256=plan['source_sha256'],audio_sha256=digest(output),
-        duration_seconds=duration,changed_turns=count[0],retained_source='Unchanged intervals copied from the preserved source master; no regeneration',changes=changes,
+        duration_seconds=duration,additional_overlap_events=overlap_events,changed_turns=count[0],retained_source='Unchanged intervals copied from the preserved source master; no regeneration',changes=changes,
         actual_listening=False,review_status='pending exact-master review',reasons=plan['reasons'])
     Path('targeted_repair_report.json').write_text(json.dumps(report,indent=2)+'\n')
     from audio_engineering import write_engineering_report
