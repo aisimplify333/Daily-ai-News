@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-14",
+  "cycle": 3,
+  "owner_authorization": "Please produce the highly polished episode",
+  "source_sha256": "06d8a2790a86d4f9dfbc773a21c0e3c01d7257f4ee49a5e564dded54238aec8c",
+  "title": "Can Anthropic Explain Its AI? Amodei, Meta's Outage and Agents by Phone",
+  "sources": {
+    "cbs": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+    "meta": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+    "skt": "https://news.sktelecom.com/233980",
+    "practical": "https://deepmind.google/models/model-cards/gemini-transcribe-1/"
+  },
+  "repairs": [
+    {
+      "first_row": 1,
+      "last_row": 2,
+      "expected_texts": [
+        "The chief executive of Anthropic told 60 Minutes that the people building these models don't fully understand how they work. Then he said the odds of AI wiping out humanity are \"much lower\" than ten percent.",
+        "Reassuring and alarming in one sentence. Quite an achievement."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "The head of Anthropic told 60 Minutes that the people building these models don't fully understand how they work. Rufus, does admitting that make you trust him more?",
+          "mood": "curiosity",
+          "direction": "Start with urgent, low concern on do not fully understand. Turn toward Rufus: the last question is quick and genuinely unresolved, not a headline read.",
+          "pause_after_ms": 85
+        },
+        {
+          "speaker": "RUFUS",
+          "text": "More honest? Perhaps. More comfortable? Absolutely not. Those are two very different things.",
+          "mood": "disbelief",
+          "direction": "Make the first two questions contrasting: interested upward flick on honest, sharper incredulity on comfortable. Drop absolutely not decisively. Ease the final sentence toward Jamie; this is an answer to her.",
+          "pause_after_ms": 85
+        },
+        {
+          "speaker": "JAMIE",
+          "text": "But would you trust the person who pretends to understand everything?",
+          "mood": "pushback",
+          "direction": "Pick up his absolutely not immediately, with a brighter, pointed challenge. Stress pretends, then leave the question open. No smile until the challenge lands.",
+          "pause_after_ms": 60
+        },
+        {
+          "speaker": "RUFUS",
+          "text": "No. You've managed to make both options uncomfortable. Excellent start to Monday.",
+          "mood": "amused",
+          "direction": "A quick sincere no, then a warm smile at being caught by Jamie. Land Monday quietly, affectionate rather than sarcastically contemptuous.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Build an actual responsive cold-open disagreement instead of a headline and isolated punchline.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 10,
+      "last_row": 10,
+      "expected_texts": [
+        "The metaphor. He said building these systems is more like growing a plant than designing a bridge. With a bridge, you know where every beam goes. With a plant, you set the conditions and see what comes up."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "The metaphor. He said building these systems is more like growing a plant than designing a bridge. With a bridge, you know where every beam goes. With a plant, you set the conditions and see what comes up.",
+          "mood": "delight",
+          "direction": "Start The metaphor as a quick discovery, brightly. Change into a more grounded voice on With a bridge, then lift curiosity on see what comes up. Give the two comparisons different rhythms.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Targeted vocal contrast from matched audio examples; exact sourced wording retained.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 11,
+      "last_row": 11,
+      "expected_texts": [
+        "And this is the man who runs one of the labs. Not a critic shouting from the pavement."
+      ],
+      "turns": [
+        {
+          "speaker": "RUFUS",
+          "text": "And this is the man who runs one of the labs. Not a critic shouting from the pavement.",
+          "mood": "disbelief",
+          "direction": "React specifically to Jamie: stress the man who RUNS one of the labs with incredulity, then turn Not a critic into a clipped corrective aside. Let the last word fall.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Targeted vocal contrast from matched audio examples; exact sourced wording retained.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 22,
+      "last_row": 22,
+      "expected_texts": [
+        "Ha! Fine, yes. But the garden image is doing real work. A gardener can't make a rose grow in a particular direction by wanting it. They prune, they watch, they test. That's the safety part he talked about."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "Ha! Fine, yes. But the garden image is doing real work. A gardener can't make a rose grow in a particular direction by wanting it. They prune, they watch, they test. That's the safety part he talked about.",
+          "mood": "amused",
+          "direction": "Brief natural amusement at the hedge, then recover quickly at But. Make prune watch test three crisp differing beats, then ground safety with serious conviction.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Targeted vocal contrast from matched audio examples; exact sourced wording retained.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 24,
+      "last_row": 24,
+      "expected_texts": [
+        "He described models helping build subsequent models, so progress feeds on itself. He also said the industry has decisions to make at each step. That's more specific than hoping a clever system stays polite."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "He described models helping build subsequent models, so progress feeds on itself. He also said the industry has decisions to make at each step. That's more specific than hoping a clever system stays polite.",
+          "mood": "concern",
+          "direction": "Start the self-improving process with alert concern, quicken feeds on itself, then slow decisions at each step to make that consequence land. No sing-song explanatory cadence.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Targeted vocal contrast from matched audio examples; exact sourced wording retained.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 32,
+      "last_row": 32,
+      "expected_texts": [
+        "Here I'd urge caution. \"Much lower than ten percent\" is a ceiling, not an estimate. It rules out nothing below ten, and a figure like that can't be checked against anything."
+      ],
+      "turns": [
+        {
+          "speaker": "RUFUS",
+          "text": "Here I'd urge caution. \"Much lower than ten percent\" is a ceiling, not an estimate. It rules out nothing below ten, and a figure like that can't be checked against anything.",
+          "mood": "pressure",
+          "direction": "Interrupt the comfortable number mentally: stress ceiling and NOT an estimate. Ask the audience to notice the missing precision, then let the final checkability concern land lower and quieter.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Targeted vocal contrast from matched audio examples; exact sourced wording retained.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 37,
+      "last_row": 37,
+      "expected_texts": [
+        "That's rather good, actually. The embarrassing admission is more credible than the soothing figure. I'll concede it. Though the incentive is still worth noticing: if you want to keep building, you also want to be seen as the sensible adult."
+      ],
+      "turns": [
+        {
+          "speaker": "RUFUS",
+          "text": "That's rather good, actually. The embarrassing admission is more credible than the soothing figure. I'll concede it. Though the incentive is still worth noticing: if you want to keep building, you also want to be seen as the sensible adult.",
+          "mood": "concession",
+          "direction": "Start genuinely surprised and warmly won over by Jamie: That is rather GOOD. Release the skeptical edge through I will concede it. Then a small thoughtful reset into the incentive concern, not the same tone all the way.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Targeted vocal contrast from matched audio examples; exact sourced wording retained.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 53,
+      "last_row": 54,
+      "expected_texts": [
+        "And that's the bit I can't shake. Short track record, and the thing keeps growing. So when he says none of the current models is too dangerous to release, what's that judgment actually standing on?",
+        "As far as the interview goes, his company's own assessment and his word. It's his perspective on camera, not the findings of an outside technical audit."
+      ],
+      "turns": [],
+      "reason": "Remove repeated explanation; earlier sourced caveats and later substantive disagreement remain.",
+      "operation": "delete"
+    },
+    {
+      "first_row": 61,
+      "last_row": 67,
+      "expected_texts": [
+        "Here's the part I find genuinely strange, though. He runs the lab, and he's the one saying it can't be fully traced.",
+        "Yeah. And this is my inference, not something he said: if the builders can't fully see inside, I'd guess outsiders are even further from it. The people who'd check are working with less light.",
+        "That's rather sobering, put that way. The usual arrangement is that the inspector knows less about the factory than the factory does. Here, even the factory admits it's squinting.",
+        "So maybe the open question isn't whether he's being honest. It's whether understanding can grow as fast as the models do.",
+        "A gardener reading the manual while the hedge outgrows the house.",
+        "The hedge again! That hedge has really grown on you.",
+        "It has. Rather like the models, unfortunately."
+      ],
+      "turns": [],
+      "reason": "Remove repeated explanation; earlier sourced caveats and later substantive disagreement remain.",
+      "operation": "delete"
+    },
+    {
+      "first_row": 71,
+      "last_row": 71,
+      "expected_texts": [
+        "Something concrete. You now have a primary-source baseline. The transcript is public on CBS. If someone tells you what Anthropic's chief executive claims, you can read his words yourself instead of a screenshot."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "Something concrete. You now have a primary-source baseline. The transcript is public on CBS. If someone tells you what Anthropic's chief executive claims, you can read his words yourself instead of a screenshot.",
+          "mood": "delight",
+          "direction": "Offer this as a useful discovery the listener can do now, with an energetic Something concrete. Slow briefly on primary-source baseline; finish screenshot with a small dry smile.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Targeted vocal contrast from matched audio examples; exact sourced wording retained.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 74,
+      "last_row": 74,
+      "expected_texts": [
+        "If rules never arrive and the company's own limits quietly soften. Talk is cheap. Behaviour over time isn't."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "If rules never arrive and the company's own limits quietly soften. Talk is cheap. Behaviour over time isn't.",
+          "mood": "concern",
+          "direction": "A serious answer to Alex, not a lecture. Lower the register on limits quietly soften, then sharply contrast cheap with behaviour over time.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Targeted vocal contrast from matched audio examples; exact sourced wording retained.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 104,
+      "last_row": 105,
+      "expected_texts": [
+        "And the Instagram counts don't tell us how many Muse users were affected. I want to keep that limitation attached. Otherwise a useful warning about dependence turns into a bigger incident than we can actually establish.",
+        "So no cause yet, no Muse headcount, and no claim that the timing was chosen. We can still make a practical decision without filling those gaps with a story."
+      ],
+      "turns": [],
+      "reason": "Remove repeated explanation; earlier sourced caveats and later substantive disagreement remain.",
+      "operation": "delete"
+    },
+    {
+      "first_row": 111,
+      "last_row": 111,
+      "expected_texts": [
+        "For a new user, silence from an agent is ambiguous. Did the service fail, did I ask badly, or is the product disappointing? That's a hypothetical user's dilemma, not evidence of why anyone stopped using Muse."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "For a new user, silence from an agent is ambiguous. Did the service fail, did I ask badly, or is the product disappointing? That's a hypothetical user's dilemma, not evidence of why anyone stopped using Muse.",
+          "mood": "curiosity",
+          "direction": "Play the imagined new user confusion as three distinct questions: worried service fail, self-doubting ask badly, skeptical product disappointing. Then settle the explicit hypothetical qualifier clearly.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Targeted vocal contrast from matched audio examples; exact sourced wording retained.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 119,
+      "last_row": 119,
+      "expected_texts": [
+        "And keep the cause open. If Meta publishes a post-mortem, we can ask whether the agent and apps shared a failure. Until then, the fallback is useful without pretending we know the architecture."
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "And keep the cause open. If Meta publishes a post-mortem, we can ask whether the agent and apps shared a failure. Until then, the fallback is useful without pretending we know the architecture.",
+          "mood": "concern",
+          "direction": "Speak to Alex with restrained urgency on keep the cause open. Lift curiosity on post-mortem. Finish the fallback point with warm confidence rather than another warning.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Targeted vocal contrast from matched audio examples; exact sourced wording retained.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 182,
+      "last_row": 188,
+      "expected_texts": [
+        "What changed my mind today? A date did. Amodei's Wednesday answer and the later Model Seven report aren't one statement. Reading them together gives us a better question about evidence than arguing over how reassuring the interview felt.",
+        "And I still defend making useful tools accessible. But I want the limits where the user can see them: what failed, what needs approval, and what I have to check myself. That's the difference between enthusiasm and a sales pitch.",
+        "I'll concede convenience can be a real benefit. The fallback is what I want beside it. Meta's cause remains unconfirmed; SK Telecom's South Korean launch is tomorrow. Neither uncertainty stops us asking a precise question today.",
+        "One checkable prediction, Rufus. Give us something we can come back to.",
+        "Mine: Meta publishes no detailed explanation within the week. A prediction, not a fact. I'd be delighted to bring the explanation back here and lose that argument.",
+        "I'll hold you to the delighted part. My hope is that A.ll's early reports show how approval actually works. And my action today is smaller: test the correction in that invented recording before trusting a real handoff.",
+        "Your turn: pick one AI claim that matters to your work and find the evidence behind it. A statement, a test and a result are different things. What would you need to see before you trusted the careful part?"
+      ],
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "One thing that changed your mind today. Jamie?",
+          "mood": "curiosity",
+          "direction": "Quick relaxed invitation; genuinely interested, not a formal round-robin announcement.",
+          "pause_after_ms": 60
+        },
+        {
+          "speaker": "JAMIE",
+          "text": "The date. I was judging Amodei's interview as if it answered the later Model Seven report. It didn't. Wednesday's answer, then the report. That sequence matters.",
+          "mood": "concession",
+          "direction": "Start candidly with The date; allow a small embarrassed admission, then become crisp on Wednesday and then. The final thought is firm, not apologetic.",
+          "pause_after_ms": 85
+        },
+        {
+          "speaker": "RUFUS",
+          "text": "And I came in ready to prosecute the convenient bundle. You've talked me out of that.",
+          "mood": "concession",
+          "direction": "Warm generous admission to Jamie. Light smile on prosecute, then remove irony entirely on talked me out of that.",
+          "pause_after_ms": 60
+        },
+        {
+          "speaker": "JAMIE",
+          "text": "Hang on. Twice in one episode? I'm keeping a record.",
+          "mood": "amused",
+          "direction": "Delighted surprise: quick Hang on, lively upward twice, then teasing smile. An affectionate response to Rufus, not a scripted joke.",
+          "pause_after_ms": 60
+        },
+        {
+          "speaker": "RUFUS",
+          "text": "A record with a backup, I trust.",
+          "mood": "dry_wit",
+          "direction": "Immediate gentle comeback, precise emphasis on backup. Short and warm; do not drawl.",
+          "pause_after_ms": 60
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Which is the useful bit. One task your assistant handles, one route you can still use if it stops. Rufus, give us a prediction we can check.",
+          "mood": "warmth",
+          "direction": "Smile at the callback, then turn it into a brisk practical challenge. Keep the invitation to Rufus conversational.",
+          "pause_after_ms": 85
+        },
+        {
+          "speaker": "RUFUS",
+          "text": "Meta publishes no detailed explanation within the week. That's my prediction, not a fact. I'd be delighted to come back with the explanation and lose this argument.",
+          "mood": "pressure",
+          "direction": "Firm and testable on the prediction; clearly separate not a fact. Warm the delivery substantially on delighted and lose, sounding sincere rather than resigned.",
+          "pause_after_ms": 85
+        },
+        {
+          "speaker": "JAMIE",
+          "text": "I'll hold you to delighted. And tomorrow I'll watch what A.ll's early users say about approval. Can they tell what they've actually authorised? That's the test\u2014not just whether the demo looks easy.",
+          "mood": "pushback",
+          "direction": "Playful first sentence addressed to Rufus, then bright genuine curiosity about users. Lower and sharpen actually authorised. Finish with conviction, not a sales cadence.",
+          "pause_after_ms": 85
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And your experiment today?",
+          "mood": "curiosity",
+          "direction": "Short curious follow-up to Jamie, with room for her answer.",
+          "pause_after_ms": 60
+        },
+        {
+          "speaker": "JAMIE",
+          "text": "That invented recording. One correction, one speaker change, one deadline. Check it against the audio before trusting a real handoff. If the tool saves no time, we get to say so.",
+          "mood": "delight",
+          "direction": "Energetic first answer, three crisp beats for the test, then grounded care on real handoff. End with an independent, slightly mischievous smile: we get to say so.",
+          "pause_after_ms": 85
+        },
+        {
+          "speaker": "RUFUS",
+          "text": "An AI experiment with permission to be unimpressed. Now that I can recommend.",
+          "mood": "amused",
+          "direction": "Genuinely pleased warm British voice, brief amused lift on unimpressed, then sincere approval rather than another dry objection.",
+          "pause_after_ms": 80
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Pick one claim that matters to your work and find the evidence behind it. What would make you trust the careful part? That's the question we're taking into tomorrow.",
+          "mood": "warmth",
+          "direction": "Speak directly and warmly to one listener. Keep the final question curious; no grand sign-off voice.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Replace detached closing monologues with linked concessions, callbacks and a checkable next step.",
+      "operation": "replace"
+    },
+    {
+      "first_row": 190,
+      "last_row": 190,
+      "expected_texts": [
+        "What changed. Who wins. What you do next. That\u2019s The AI Edge. Follow The AI Edge now. Join us next episode for what changes next."
+      ],
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "What changed. Who wins. What you do next. That's The AI Edge. Follow the show, and join Alex, Jamie and Rufus tomorrow.",
+          "mood": "warmth",
+          "direction": "Easy unhurried final delivery, allow each short motto phrase to breathe. Warm invitation, no rush at the end.",
+          "pause_after_ms": 85
+        }
+      ],
+      "reason": "Correct rushed closing cadence identified by independent audio review.",
+      "operation": "replace"
+    }
+  ],
+  "reasons": [
+    "Renewed owner production request; preserve prior takes and evidence.",
+    "Independent sound review identified restrained opening and closing, and limited contrast in early Jamie explanations. Speaker-confused observations excluded.",
+    "Remove repeated interpretability and outage caveats without deleting the substantive qualifiers."
+  ]
+}

@@ -44,3 +44,17 @@ def test_scheduled_restore_cannot_publish_superseded_factual_master(tmp_path):
         require_not_superseded('old','2026-12-14',tmp_path)
     require_not_superseded('new','2026-12-14',tmp_path)
     require_not_superseded('old','2026-12-15',tmp_path)
+
+
+def test_authorized_polish_deletion_preserves_overlap():
+    rows,plan=fixture()
+    plan.update(date='2026-12-14',cycle=3,owner_authorization='Please produce the highly polished episode')
+    plan['repairs'][0].update(turns=[],operation='delete',reason='Repeated explanation')
+    validate_plan(plan,{'rows':rows})
+    source=Sine(440).to_audio_segment(duration=6000)
+    master,timeline,_=assemble(source,{'rows':rows},plan,lambda *args: (_ for _ in ()).throw(AssertionError('No TTS for a cut')))
+    assert len(master)==5000
+    assert master[1000:].raw_data==source[2000:].raw_data
+    assert round(timeline['rows'][0]['end']-timeline['rows'][1]['start'],3)==.16
+    plan.pop('owner_authorization')
+    with pytest.raises(ValueError):validate_plan(plan,{'rows':rows})

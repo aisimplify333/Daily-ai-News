@@ -1,0 +1,63 @@
+name: Produce owner-requested polished Monday edition
+on:
+  push:
+    branches: [main]
+    paths: ['MONDAY_POLISH_RUN_ONCE']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: daily-podcast-socials
+  cancel-in-progress: false
+jobs:
+  polish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      GEMINI_TTS_MODEL: gemini-3.8-flash-tts
+      GEMINI_TTS_MIN_INTERVAL: '20'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episode_audio/
+            !/.tts_cache/
+            /producer_desk/
+            /tests/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt pytest
+      - run: python -m pytest -q tests/test_targeted_episode_repair.py
+      - name: Restore preserved exact master
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 49272668074 --repo "$GITHUB_REPOSITORY" --name monday-final-master-inspection --dir _source
+          mkdir -p episode_audio
+          cp _source/podcast_2026-12-14.* episode_audio/
+          cp _source/episode_metadata.json _source/feed.xml .
+      - name: Render 27 selected performances and remove repeated explanation
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python targeted_episode_repair.py --plan producer_desk/recovery_edits/2026-12-14-repair-3.json --source _source
+      - run: python production_delivery_gate.py --min-minutes 22.01 --max-minutes 30
+      - name: Preserve polished master and all new takes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: monday-polished-master
+          retention-days: 30
+          path: |
+            episode_audio/podcast_2026-12-14.*
+            _targeted_takes/
+            targeted_repair_report.json
+            audio_engineering_report.json
+            production_delivery_report.json
+            episode_metadata.json
+            feed.xml
