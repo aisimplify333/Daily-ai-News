@@ -4,6 +4,8 @@ from pathlib import Path
 REPO=os.environ['GITHUB_REPOSITORY'];BASE='https://aisimplify333.github.io/Daily-ai-News'
 def gh(*args): return subprocess.check_output(['gh',*args],text=True)
 def main():
+ from rss_metadata import synchronize_summaries
+ synchronize_summaries('feed.xml')
  out=Path('_site');shutil.rmtree(out,ignore_errors=True);out.mkdir();mapping={};releases={}
  # Every publishing/recovery route must retain the dated master's review contract.
  import xml.etree.ElementTree as ET

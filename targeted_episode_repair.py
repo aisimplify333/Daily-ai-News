@@ -170,6 +170,8 @@ def update_package(plan, rows, duration, audio):
         if child.tag.endswith('}duration'): child.text=f'{int(duration)//60}:{int(duration)%60:02d}'
         if child.tag.endswith('}encoded'): child.text=description
     feed.write('feed.xml',encoding='utf-8',xml_declaration=True)
+    from rss_metadata import synchronize_summaries
+    synchronize_summaries('feed.xml')
     assert item.findtext('guid')==guid
     chapters=[dict(startTime=r['start'],title={1:'Cold open and cast introduction',2:'Amodei: claims and evidence',3:'Meta outage and Rufus global desk',4:'SK Telecom phone agents and Jamie Try This',5:'The Edge: next actions'}[r['segment']]) for r in rows if r['kind']=='segment']
     audio.with_suffix('.chapters.json').write_text(json.dumps(dict(version='1.2.0',chapters=chapters),indent=2)+'\n')
