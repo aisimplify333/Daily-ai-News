@@ -1,0 +1,23 @@
+# Tuesday December 15 — provisional editorial options
+
+Prepared December14 at 10:21 UTC. These are candidates, not a locked slate, a produced episode, or release approval. Refresh every time-sensitive claim before writing. Monday's factual repair is active; don't launch Tuesday production or duplicate Monday.
+
+## Three searchable title candidates
+1. **SK Telecom's A.ll: What Can a Phone-Call AI Agent Actually Do?** Recheck the December15 South Korean launch and observed access. Separate carrier-neutral inbound questions from app-based delegated actions, approvals, identity checks and outbound-call eligibility. A repeat of Monday's announcement alone is insufficient; require a material launch observation from an attributable source.
+2. **Agentforce Comes to AWS Marketplace in New Zealand—What Changes for Buyers?** Salesforce's December14 original confirms local Marketplace availability of Agentforce, Data360 and core products. The demonstrated change is procurement; consolidated billing and custom pricing are offered mechanisms, not proven cost savings or productivity. Suitable only if a new concrete buyer consequence supports a substantive story. Do not turn a product list into a lead.
+3. **Google Pics Layer Editing: Can AI Change One Thing and Leave the Rest Alone?** Google's December8 Workspace announcement schedules rollout to Scheduled Release domains from December15, with 1–3 days for visibility. Verify rollout before describing it as live. The model announcement is December8, updated December9; an aggregator's newer date is not a new launch. Do not repeat December9's coverage without new access evidence.
+
+## Practical candidate: one controlled visual edit, three checks
+Since Monday's repaired Try This now uses Gemini Transcribe1, do not repeat that exercise Tuesday. Propose a roughly three-minute clearly hypothetical Google Pics/Nano Banana3 example: use a self-owned photo of a plain mug on a desk, change only the mug's color, then ask for a different background. Keep the original. Compare the mug shape, handle, and background objects after each step; undo any unintended change. Label it a mockup, not a photograph of a real manufactured product. No claimed hands-on result or guaranteed time saving.
+
+Google's original release documents object targeting, layers, transparency and multi-turn editing; capabilities vary by product. The Workspace post specifies eligible plans and English-only new features. Confirm existing account access; do not change a subscription or promise API/SVG features in Pics. Google describes SynthID/C2PA provenance. This is a useful creative experiment, not a breaking-news claim or Marketing publication.
+
+Cast direction: Jamie delights in changing one element without rebuilding the scene; Alex asks which details actually stayed fixed; Rufus notices the handle has become a business risk, then concedes when a controlled edit survives inspection. Earn the joke from the object, preserve warmth, and avoid another generic “who checks the checker” exchange. Suggested standalone editorial hook: “I asked it to repaint the mug. Why did the handle move?” This is a hypothetical script hook, not an observed tool failure. Payoff: retain the original and inspect the three unchanged details before using the mockup.
+
+## Source verification and readiness
+- SKT original: https://news.sktelecom.com/233980 — full Korean original inspected December14; launch/access facts must be refreshed Tuesday.
+- Salesforce original: https://www.salesforce.com/au/news/press-releases/2026/12/14/salesforce-available-aws-marketplace-new-zealand/ — December14 original inspected; vendor benefits remain attributed.
+- Google original: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ — full original opened December14; announcement December8, updatedDecember9; product-specific capability/access caveats retained.
+- Workspace rollout original: https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html — full HTTP200 page retrieved December14 after search-open failed; Scheduled Release beginsDecember15, 1–3 days; eligible plans and English feature restriction confirmed.
+
+Refresh broader science, product, infrastructure and public-interest news before selecting three strong stories. These options may all be replaced. No listener submissions, rankings, poll results, tool trials or audience outcomes invented. Marketing Engine receives editorial options only; it owns native clips, promotion, replies and private analytics. No assets or native campaign are approved by this brief.
