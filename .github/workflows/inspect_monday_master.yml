@@ -1,0 +1,46 @@
+name: Inspect preserved Monday final master
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/inspect_monday_master.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Confirm source completed and no production is active
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const {data:r}=await github.rest.actions.getWorkflowRun({...context.repo,run_id:49268823695});
+            if(r.status!=='completed')throw Error('Source still active');
+            const {data}=await github.rest.actions.listWorkflowRunsForRepo({...context.repo,per_page:100});
+            if(data.workflow_runs.some(r=>r.id!==context.runId && ['queued','in_progress','waiting','pending'].includes(r.status) && /daily_podcast|targeted_episode_repair|repair.*audio/i.test(r.path)))throw Error('Production active; do not interfere');
+      - name: Extract saved review and exact master without provider calls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 49268823695 --repo "$GITHUB_REPOSITORY" --name targeted-repair-2026-12-14-cycle-2 --dir checkpoint
+          python - <<'PY'
+          import pathlib,json,shutil,hashlib
+          root=pathlib.Path('checkpoint'); out=pathlib.Path('inspection');out.mkdir()
+          audio=root/'episode_audio/podcast_2026-12-14.mp3'
+          assert hashlib.sha256(audio.read_bytes()).hexdigest()=='06d8a2790a86d4f9dfbc773a21c0e3c01d7257f4ee49a5e564dded54238aec8c'
+          for name in ['rendered_audio_review.json','targeted_repair_report.json','audio_engineering_report.json','production_delivery_report.json','episode_metadata.json','feed.xml']:
+              p=root/name
+              if p.exists():shutil.copy2(p,out/name)
+          for p in (root/'episode_audio').glob('podcast_2026-12-14.*'):shutil.copy2(p,out/p.name)
+          report=json.loads((out/'rendered_audio_review.json').read_text())
+          print('SAVED REVIEW:',json.dumps(report,ensure_ascii=False))
+          print('ENGINEERING:',(out/'audio_engineering_report.json').read_text())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: monday-final-master-inspection
+          path: inspection/
+          retention-days: 14
+          compression-level: 0
