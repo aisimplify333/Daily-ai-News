@@ -24,7 +24,7 @@ def ask(parts,label):
 def main():
     p=Path('episode_audio')/f'podcast_{DATE}.mp3';sha=hashlib.sha256(p.read_bytes()).hexdigest()
     repair=json.loads(Path('targeted_repair_report.json').read_text())
-    assert repair['cycle']==4 and repair['audio_sha256']==sha
+    assert repair['cycle']==5 and repair['audio_sha256']==sha
     t=json.loads(p.with_suffix('.timeline.json').read_text());a=AudioSegment.from_file(p)
     report=dict(source_production_run=int(os.environ['SOURCE_PRODUCTION_RUN']),date=DATE,audio_sha256=sha,duration_seconds=len(a)/1000,model=MODEL,complete=False,human_listened=False,
         basis='Native audio reasoning on all five complete programme segments; measured speaker identities supplied, not performance directions.',

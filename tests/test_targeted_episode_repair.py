@@ -58,3 +58,17 @@ def test_authorized_polish_deletion_preserves_overlap():
     assert round(timeline['rows'][0]['end']-timeline['rows'][1]['start'],3)==.16
     plan.pop('owner_authorization')
     with pytest.raises(ValueError):validate_plan(plan,{'rows':rows})
+
+
+def test_pause_polish_removes_only_long_quiet_gap():
+    from pydub import AudioSegment
+    from targeted_episode_repair import polish_measured_pauses
+    tone=Sine(440).to_audio_segment(duration=1000)
+    source=tone+AudioSegment.silent(duration=800)+tone+tone
+    rows=[dict(kind='speech',speaker='ALEX',text='target',segment=1,start=0,end=2.8),dict(kind='speech',speaker='JAMIE',text='later',segment=1,start=2.8,end=3.8)]
+    result,timeline,events=polish_measured_pauses(source,{'rows':rows},{'pause_polish_texts':['target']})
+    assert events[0]['removed_seconds']==.55
+    assert len(result)==3250
+    assert result[:1000].raw_data==source[:1000].raw_data
+    assert result[1250:].raw_data==source[1800:].raw_data
+    assert timeline['rows'][1]['start']==2.25

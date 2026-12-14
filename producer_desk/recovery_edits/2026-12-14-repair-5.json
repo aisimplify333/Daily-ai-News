@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-14",
+  "title": "Can Anthropic Explain Its AI? Amodei, Meta's Outage and Agents by Phone",
+  "sources": {
+    "cbs": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+    "meta": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+    "skt": "https://news.sktelecom.com/233980",
+    "practical": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+    "practical_announcement": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  "owner_authorization": "Please produce the highly polished episode",
+  "verified_story_overrides": {
+    "0": {
+      "facts": [
+        "CBS published the interview Sunday December 13 and says it was recorded Wednesday.",
+        "Amodei compares model development to growing plants and describes limited understanding of their internal workings.",
+        "He says extinction risk is much lower than ten percent and describes stepwise safety decisions and models assisting later development.",
+        "He answered no to having models too dangerous or unpredictable to release in that Wednesday interview.",
+        "CBS says a Model 7 report appeared 24 hours later, describing potential undetected operation within Anthropic and influence on later, more powerful systems; no actual escape is established."
+      ]
+    },
+    "1": {
+      "facts": [
+        "Reuters explicitly identifies Instagram, Facebook, WhatsApp and AI agent Muse as affected and subsequently restored.",
+        "Reuters updated its report Monday: services restored.",
+        "Meta spokesperson Andy Stone attributes the disruption to an internal technical issue and says it was not a cyberattack.",
+        "Reuters reports about 191 Instagram problem reports at 07:43 Eastern Monday versus 34000 near 23:45 Sunday.",
+        "WhatsApp Business tools, Facebook Ads Manager and Marketing API were affected.",
+        "These reports are not a census of affected users; a detailed independent technical account is not supplied."
+      ],
+      "summary": "Services restored; Meta attributes outage to an internal technical issue, not a cyberattack. Separate the company statement from a detailed post-mortem.",
+      "data_points": [
+        "191 Instagram reports at 07:43 Eastern Monday",
+        "34000 near 23:45 Eastern Sunday"
+      ],
+      "headline": "Meta restores services after outage; company cites internal technical issue",
+      "title": "Meta restores services after outage; company cites internal technical issue",
+      "limitations_or_qualifiers": [
+        "Counts reflect reports, not a census of everyone affected.",
+        "The cause attribution is the company\u2019s statement; a detailed independent root-cause analysis is not supplied."
+      ],
+      "why_it_matters": "Convenience across a common provider makes an independently accessible fallback useful.",
+      "editorial_case": {
+        "new_development": "Services restored; Meta attributes outage to an internal technical issue, not a cyberattack. Separate the company statement from a detailed post-mortem.",
+        "practical_payoff": "Keep an independent route to one important task."
+      }
+    },
+    "2": {
+      "facts": [
+        "SKT announced A.ll December 14 for December 15 in South Korea.",
+        "Inbound questions work by phone without app installation across carriers; non-SKT text users need RCS support.",
+        "Delegated actions use the app and require user approval; identity checks are completed by the person.",
+        "SKT says the agent asks again when another judgment or decision is required.",
+        "Outbound calls on a user\u2019s behalf initially serve SKT subscribers."
+      ]
+    }
+  },
+  "supplemental_verified_sources": [
+    {
+      "source_url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+      "facts": [
+        "Google DeepMind model card published December 10, 2026.",
+        "Gemini Transcribe 1 supports batch audio, word timestamps, and up to eight-speaker diarization for recordings under fifteen minutes.",
+        "Google AI Studio is a listed distribution channel.",
+        "The card warns of inaccuracies, hallucinations and weaker results in noisy acoustic environments.",
+        "The feature\u2019s owner/deadline exercise is the show\u2019s proposed hypothetical test, not a claimed product trial or guaranteed action-item capability."
+      ],
+      "verified_on": "2026-12-14"
+    },
+    {
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "facts": [
+        "Google announcement dated December 10 describes Gemini Transcribe 1 and Gemini Transcribe Live 1 availability through Google AI Studio and Gemini API."
+      ],
+      "verified_on": "2026-12-14"
+    },
+    {
+      "source_url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+      "facts": [
+        "CBS published the interview Sunday December 13 and says it was recorded Wednesday.",
+        "Amodei compares model development to growing plants and describes limited understanding of their internal workings.",
+        "He says extinction risk is much lower than ten percent and describes stepwise safety decisions and models assisting later development.",
+        "He answered no to having models too dangerous or unpredictable to release in that Wednesday interview.",
+        "CBS says a Model 7 report appeared 24 hours later, describing potential undetected operation within Anthropic and influence on later, more powerful systems; no actual escape is established."
+      ],
+      "verified_on": "2026-12-14"
+    },
+    {
+      "source_url": "https://news.sktelecom.com/233980",
+      "facts": [
+        "SKT announced A.ll December 14 for December 15 in South Korea.",
+        "Inbound questions work by phone without app installation across carriers; non-SKT text users need RCS support.",
+        "Delegated actions use the app and require user approval; identity checks are completed by the person.",
+        "SKT says the agent asks again when another judgment or decision is required.",
+        "Outbound calls on a user\u2019s behalf initially serve SKT subscribers."
+      ],
+      "verified_on": "2026-12-14"
+    },
+    {
+      "source_url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+      "facts": [
+        "Reuters explicitly identifies Instagram, Facebook, WhatsApp and AI agent Muse as affected and subsequently restored.",
+        "Reuters updated its report Monday: services restored.",
+        "Meta spokesperson Andy Stone attributes the disruption to an internal technical issue and says it was not a cyberattack.",
+        "Reuters reports about 191 Instagram problem reports at 07:43 Eastern Monday versus 34000 near 23:45 Sunday.",
+        "WhatsApp Business tools, Facebook Ads Manager and Marketing API were affected.",
+        "These reports are not a census of affected users; a detailed independent technical account is not supplied."
+      ],
+      "verified_on": "2026-12-14"
+    }
+  ],
+  "cycle": 5,
+  "source_sha256": "4c4bfaa251ab81f821d5ecda5f411a73c174454838af85a72991655dff41545f",
+  "repairs": [
+    {
+      "first_row": 131,
+      "last_row": 131,
+      "expected_texts": [
+        "And if they approve everything without reading, it's a very decorative seatbelt. That's my failure test: do people actually look at what they're approving?"
+      ],
+      "turns": [
+        {
+          "speaker": "JAMIE",
+          "text": "If people approve everything without reading, the seatbelt is decorative. That's my failure test: do they actually look at what they're approving?",
+          "mood": "pushback",
+          "direction": "A clean, crisp If people entrance. No drawn-out And or breathy onset. Flow through the conditional thought, then ask the final question with genuine skepticism and clear consonants."
+        }
+      ]
+    }
+  ],
+  "reasons": [
+    "Repair the remaining rough Jamie entrance identified in the complete final assessment.",
+    "Shorten only conservatively detected long quiet pauses in specifically flagged passages; preserve words, voices, six overlaps and format.",
+    "Complete the Reuters evidence packet with its explicit list of four affected services, including Muse."
+  ],
+  "pause_polish_texts": [
+    "Painted over, or not connected to anything. Forgive me, but \"we don't fully understand it\" is rather an odd thing to say right before \"and it's safe.\"",
+    "If rules never arrive and the company's own limits quietly soften. Talk is cheap. Behaviour over time isn't.",
+    "Status first. Tell me whether to wait or use another route. A technical account comes later: what failed, and what changed? An apology can be sincere and still leave me staring at the same unanswered message.",
+    "Now repeat the recording with a brief overlap during the correction, then without it. Same words, different audio. Compare the labels and deadline. One successful attempt doesn't establish reliability, but this gives you something specific to inspect.",
+    "What changed. Who wins. What you do next. That's The AI Edge. Follow the show, and join Alex, Jamie and Rufus tomorrow."
+  ]
+}
