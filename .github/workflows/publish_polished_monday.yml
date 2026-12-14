@@ -1,0 +1,56 @@
+name: Publish accepted polished Monday edition
+on:
+  workflow_run:
+    workflows: ['Verify polished Monday master']
+    types: [completed]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: daily-podcast-socials
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episode_audio/*.mp3
+            !/episode_audio/*.mp4
+            !/episode_audio/corrected/*.mp3
+            !/.tts_cache/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+      - name: Retrieve accepted review and its exact source master
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REVIEW_RUN: ${{ github.event.workflow_run.id }}
+        run: |
+          gh run download "$REVIEW_RUN" --repo "$GITHUB_REPOSITORY" --name polished-monday-final-assessment --dir _review
+          source_run=$(python -c "import json; print(json.load(open('_review/polished_audio_review.json'))['source_production_run'])")
+          gh run download "$source_run" --repo "$GITHUB_REPOSITORY" --name monday-polished-master --dir _polished
+      - name: Verify exact master and preserve episode identities
+        run: python publish_polished_monday.py
+      - name: Commit accepted dated release once
+        run: |
+          git config user.name 'AI Edge production'
+          git config user.email 'production@users.noreply.github.com'
+          git add --sparse feed.xml episode_metadata.json episode_audio/podcast_2026-12-14.* producer_desk/2026-12-14-polish-result.json producer_desk/2026-12-14-polished-engineering.json producer_desk/2026-12-14-polished-audio-review.json producer_desk/recovery_edits/2026-12-14-hold.json distribution/2026-12-14 episodes sitemap.xml
+          git commit -m 'Publish accepted polished Monday edition with original permanent GUID'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
+      - name: Publish immutable media and verify listener-visible delivery
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish_media_site.yml --ref main --repo "$GITHUB_REPOSITORY"

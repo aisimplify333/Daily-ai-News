@@ -43,6 +43,7 @@ jobs:
       - name: Assess all five complete programme segments and editorial quality
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SOURCE_PRODUCTION_RUN: ${{ github.event.workflow_run.id }}
         run: python review_polished_episode.py
       - uses: actions/upload-artifact@v4
         if: always()
