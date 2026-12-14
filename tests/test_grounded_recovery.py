@@ -14,7 +14,12 @@ def story(index, **changes):
                source_url=f"https://reuters.com/technology/event-{index}",
                published_at=dt.datetime.now(dt.timezone.utc).isoformat(),
                summary="Confirmed factual description of a newly reported AI development. " * 3,
-               facts=["First sourced fact", "Second sourced fact"],
+               facts=["First sourced fact", "Second sourced fact",
+                      "Third sourced fact", "Fourth sourced fact"],
+               editorial_case=dict(new_development="A newly released capability",
+                                   affected_listener="People using the tool",
+                                   distinct_question="What does this change?",
+                                   practical_payoff="Check the announced availability"),
                original_publication_verified=True)
     row.update(changes)
     return row

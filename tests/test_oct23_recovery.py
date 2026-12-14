@@ -22,7 +22,11 @@ def test_search_absence_is_not_a_story():
                 published_at=now.isoformat(), original_publication_verified=True,
                 source_url='https://www.apple.com/newsroom/archive/?month=10',
                 summary='A long enough description of a concrete verified launch. ' * 3,
-                facts=['One fact', 'Two facts'])
+                facts=['One fact', 'Two facts', 'Three facts', 'Four facts'],
+                editorial_case=dict(new_development='A concrete launch',
+                                    affected_listener='Tool users',
+                                    distinct_question='Who can use it?',
+                                    practical_payoff='Check availability'))
     assert _normalize_story(base, now) is None
     base['source_url'] = 'https://www.apple.com/newsroom/2026/10/real-release/'
     assert _normalize_story(base, now) is not None
