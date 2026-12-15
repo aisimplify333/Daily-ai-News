@@ -92,6 +92,10 @@ jobs:
             if [[ -f _resume_review/rendered_audio_review.json ]]; then
               cp _resume_review/rendered_audio_review.json rendered_audio_review.json
             fi
+            if [[ -f "_resume_review/episode_audio/podcast_$EPISODE_DATE.upgrade-review.json" ]]; then
+              mkdir -p episode_audio
+              cp "_resume_review/episode_audio/podcast_$EPISODE_DATE.upgrade-review.json" episode_audio/
+            fi
           fi
           python - <<'PYCODE'
           import hashlib, json, os, re, shutil, subprocess
@@ -124,6 +128,14 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg
           pip install google-genai pydub feedparser requests
+      - name: Resolve measured review-window false positives
+        env:
+          EPISODE_DATE: ${{ steps.request.outputs.episode_date }}
+        run: |
+          saved="episode_audio/podcast_${EPISODE_DATE}.upgrade-review.json"
+          if [[ -f "$saved" ]] && python -c "import json,sys; sys.exit(0 if json.load(open('$saved')).get('complete') else 1)"; then
+            python review_finding_disposition.py --date "$EPISODE_DATE"
+          fi
       - name: Complete exact-master review only
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
