@@ -171,7 +171,7 @@ jobs:
         run: |
           git config user.name 'AI Edge production'
           git config user.email 'production@users.noreply.github.com'
-          git add feed.xml episode_metadata.json episodes sitemap.xml distribution \
+          git add --sparse feed.xml episode_metadata.json episodes sitemap.xml distribution \
             "episode_audio/podcast_${EPISODE_DATE}."* "episode_audio/clip_${EPISODE_DATE}."* \
             "producer_desk/${EPISODE_DATE}-release-readiness.json"
           git commit -m "Publish preserved ${EPISODE_DATE} master after completed exact-master review"
