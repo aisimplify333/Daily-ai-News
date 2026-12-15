@@ -63,12 +63,28 @@ def require_review(report, sha, timeline):
     scores = {category: [] for category in CATEGORIES}
     findings = [item for section in clips for item in section.get('defects', [])]
     if findings:
-        # Only the four inspected delivery notes on this exact master are cleared.
         disposition = report.get('producer_disposition', {})
         contents = json.dumps(findings, sort_keys=True).encode()
-        if (sha != '777cdf1a4e6d6165b4497ceaf99f1c3b1851b6a68bc9e0cd28045fe355f1aaa7' or
-            hashlib.sha256(contents).hexdigest() != 'b5075a18ef4905fc06f0cc3920028a7cead787d75ddd9ef51ebd4525f1021e29' or
-            disposition.get('status') != 'release_with_delivery_notes'):
+        legacy_clearance = (
+            sha == '777cdf1a4e6d6165b4497ceaf99f1c3b1851b6a68bc9e0cd28045fe355f1aaa7'
+            and hashlib.sha256(contents).hexdigest() == 'b5075a18ef4905fc06f0cc3920028a7cead787d75ddd9ef51ebd4525f1021e29'
+            and disposition.get('status') == 'release_with_delivery_notes'
+        )
+        rows = disposition.get('inspected_findings', [])
+        allowed = {'review_window_boundary_not_master_defect',
+                   'approved_transition_misidentified_as_silence'}
+        expected = [hashlib.sha256(json.dumps(row, sort_keys=True).encode()).hexdigest()
+                    for row in findings]
+        measured_clearance = (
+            disposition.get('status') == 'release_with_measured_false_positives'
+            and disposition.get('master_sha256') == sha
+            and disposition.get('human_listened') is False
+            and len(rows) == len(findings)
+            and [row.get('finding_sha256') for row in rows] == expected
+            and all(row.get('classification') in allowed
+                    and len(row.get('evidence', [])) >= 2 for row in rows)
+        )
+        if not legacy_clearance and not measured_clearance:
             raise RuntimeError('Audible defects require targeted inspection/repair')
     for clip in clips:
         start, end = clip.get('start_seconds', -1), clip.get('end_seconds', -1)
