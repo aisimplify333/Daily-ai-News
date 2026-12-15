@@ -20,3 +20,18 @@ def test_feature_provider_outage_keeps_core_without_inventing_research(tmp_path,
 def test_bad_feature_does_not_replace_core(tmp_path,monkeypatch):
     monkeypatch.chdir(tmp_path)
     assert optional_feature('core','2026-12-09',lambda:{'source':'verified'},lambda *a:'broken')==('core',None)
+
+def test_complete_recovered_feature_skips_another_research_call(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    script = """ALEX: Jamie, show us the AI transformation.
+JAMIE: A sourced practical step.
+RUFUS: A measured objection.
+ALEX: A useful response.
+ALEX: That's Jamie's AI transformation.
+"""
+    def should_not_run():
+        raise AssertionError("complete recovery must not spend another research call")
+    assert optional_feature(script, '2026-12-15', should_not_run, lambda *args: None) == (script, None)
+    report = (tmp_path/'optional_feature_report.json').read_text()
+    assert 'included_recovered' in report
+
