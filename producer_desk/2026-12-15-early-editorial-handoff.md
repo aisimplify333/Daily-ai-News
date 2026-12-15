@@ -13,6 +13,7 @@ The exact saved draft is bound to recovery edit `producer_desk/recovery_edits/20
 - OpenAI says the app does not store screen images, video or microphone audio. When safety checks flag a concern, it may retain the prompt transcript, a text screen summary and an action record.
 - Pro access excludes the EEA, UK and Switzerland at launch. Business Premium is available globally. Windows is planned.
 - Reuters' November tests found Android notification access and macOS accessibility plus screenshot permissions. The practical advice must cover Muse's activity log, connected apps and relevant device permissions.
+- Rufus's market feature must explicitly identify its trading-floor setting as imagined. Remove the abandoned sponsor fragment before the approved midroll.
 
 Sources verified December 15:
 
