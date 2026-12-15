@@ -36,8 +36,13 @@ def align_evidence(result, timeline, start, end):
             matching=[]
             for i,row in enumerate(rows):
                 if speaker and row['speaker']!=speaker:continue
-                for count in range(1,2 if speaker else 4):
+                for count in range(1,4):
                     candidates=rows[i:i+count]
+                    # TTS can split one quoted sentence into adjacent rows. A
+                    # named-voice rating may span those rows, but never borrow
+                    # words from another cast member.
+                    if speaker and any(candidate['speaker'] != speaker for candidate in candidates):
+                        break
                     combined=' '.join(words(' '.join(r['text'] for r in candidates)))
                     offset=(' '+combined+' ').find(' '+anchor+' ')
                     if 0 <= offset < len(' '.join(words(row['text']))):
