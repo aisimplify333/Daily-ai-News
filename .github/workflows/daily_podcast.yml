@@ -185,6 +185,15 @@ jobs:
           recovery_dir="$(mktemp -d "$RUNNER_TEMP/editorial-recovery.XXXXXX")"
           gh run download "$recovery_run" --repo "$GITHUB_REPOSITORY" \
             --name the-ai-edge-v3-1-hybrid-tts-artifacts --dir "$recovery_dir"
+          research_report="${{ steps.research_restore.outputs.report }}"
+          if [[ -n "$research_report" ]]; then
+            research_dir="$(dirname "$research_report")"
+            for file in grounded_story_slate.json story_slate_decision.json grounded_research_report.json; do
+              if [[ ! -f "$recovery_dir/$file" && -f "$research_dir/$file" ]]; then
+                cp "$research_dir/$file" "$recovery_dir/$file"
+              fi
+            done
+          fi
           if [[ -f ${recovery_dir}/script_editorial_blocked.txt ]]; then
             cp ${recovery_dir}/script_editorial_blocked.txt "${recovery_dir}/script_fact_repaired_${recovery_date}.txt"
           elif [[ -s "${recovery_dir}/script_fact_repaired_${recovery_date}.txt" ]]; then
