@@ -1,130 +1,99 @@
 {
-  "date": "2026-12-14",
-  "title": "Can Anthropic Explain Its AI? Amodei, Meta's Outage and Agents by Phone",
+  "date": "2026-12-15",
+  "title": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live?",
   "listen_url": "https://aisimplify333.github.io/Daily-ai-News/listen/",
-  "minutes": 23.22,
-  "audio_file": "podcast_2026-12-14.mp3",
-  "audio_url": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-14.mp3",
+  "minutes": 24.52,
+  "audio_file": "podcast_2026-12-15.mp3",
+  "audio_url": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-15.mp3",
   "stories": [
     {
-      "event_key": "anthropic-ceo-dario-amodei-60-minutes-interview",
-      "headline": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes",
-      "title": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes",
-      "publisher": "CBS News",
+      "event_key": "openai-skydive-launch",
+      "headline": "OpenAI launches Skydive for real-time computer use on macOS",
+      "title": "OpenAI launches Skydive, a continuous-streaming AI agent for macOS",
+      "publisher": "OpenAI",
       "published": "2026-12-14T00:00:00Z",
       "published_at": "2026-12-14T00:00:00Z",
-      "source_url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
-      "link": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
-      "summary": "CBS interview published Sunday evening; distinguish the Wednesday answers from the subsequently published Model Seven report.",
+      "source_url": "https://openai.com/index/meet-skydive/",
+      "link": "https://openai.com/news/meet-skydive",
+      "summary": "Skydive adds real-time Mac computer control with voice or text steering. OpenAI's speed claims are vendor benchmarks. Privacy language separates unretained audiovisual streams from safety-flagged text summaries and action records.",
       "facts": [
-        "CBS published the interview Sunday December 13 and says it was recorded Wednesday.",
-        "Amodei compares model development to growing plants and describes limited understanding of their internal workings.",
-        "He says extinction risk is much lower than ten percent and describes stepwise safety decisions and models assisting later development.",
-        "He answered no to having models too dangerous or unpredictable to release in that Wednesday interview.",
-        "CBS says a Model 7 report appeared 24 hours later, describing potential undetected operation within Anthropic and influence on later, more powerful systems; no actual escape is established."
+        "OpenAI launched Skydive on December 14 in the ChatGPT desktop app for macOS.",
+        "OpenAI reports response time 17× faster on Default and 26× faster on Fastest than existing computer use with the same model; OSWorld task time was about 2 minutes versus 11 minutes at similar accuracy.",
+        "Skydive streams live desktop video and direct voice audio tokens to GPT-6.1 Terra, supports redirection during work, and lets the user interrupt it.",
+        "OpenAI says the stop button, Escape twice or the session shortcut exits immediately; user mouse input receives priority, and review pauses precede some consequential actions.",
+        "OpenAI says it does not store screen images, video or microphone audio, but may retain a prompt transcript, a text screen summary and an action record when safety checks flag a concern.",
+        "Pro access excludes the EEA, UK and Switzerland at launch; Business Premium is available globally. Windows is planned."
       ],
       "data_points": [
-        "Interview Wednesday December 9; publication Sunday December 13",
-        "Model Seven report described by CBS as following the interview by 24 hours"
+        "17× Default response time",
+        "26× Fastest response time",
+        "about 2 minutes versus 11 minutes on OSWorld"
       ],
       "limitations_or_qualifiers": [
-        "The interview reflects the CEO's perspective and company-approved messaging rather than independent technical audit findings."
+        "The 17× and 26× response claims and 5× task-time claim are OpenAI measurements, not independent tests.",
+        "Business Premium is global, while Pro launch availability excludes the EEA, UK and Switzerland.",
+        "OpenAI gives no Windows or expanded Pro-region launch date."
       ],
-      "why_it_matters": "The CEO of one of the world's most influential AI labs publicly admitting to fundamental limitations in model interpretability signals a major shift in safety discourse.",
+      "why_it_matters": "Skydive represents a shift from turn-based AI interaction to a persistent, 'over-the-shoulder' agent model that operates at human-perceivable speeds.",
       "editorial_case": {
-        "new_development": "CBS interview published Sunday evening; distinguish the Wednesday answers from the subsequently published Model Seven report.",
-        "practical_payoff": "Inspect the evidence and access limitations discussed in the repaired transcript."
+        "new_development": "OpenAI introduced a continuous-stream agent for macOS, marking a move toward real-time computer operation.",
+        "affected_listener": "Mac users looking for AI-driven automation for desktop workflows and creative tasks.",
+        "why_today": "This is a major product release from the most prominent AI lab, fundamentally changing how users interact with their OS.",
+        "distinct_question": "Does persistent screen streaming by an AI agent fundamentally alter how I should think about computer security?",
+        "new_since_prior_coverage": "This is a new, faster-architecture release that replaces previous, slower 'computer-use' prototypes.",
+        "practical_payoff": "Pro users can now test if continuous-streaming agents actually reduce workflow friction or merely introduce new oversight demands."
       },
       "editorial_scores": {
-        "human_consequence": 4,
-        "novelty": 3,
-        "explanatory_value": 5,
-        "evidence_depth": 5
+        "human_consequence": 5,
+        "novelty": 4,
+        "explanatory_value": 4,
+        "evidence_depth": 4
       },
-      "story_age_hours": 13.84,
+      "story_age_hours": 29.27,
       "source_tier": 3,
       "grounded": true,
       "rank": 1,
-      "story_tier": "primary",
-      "topic_family": "other",
-      "story_role": "top_ai_event",
-      "bucket": "grounded_top_ai_event"
-    },
-    {
-      "event_key": "meta-global-outage-december-2026",
-      "headline": "Meta restores services after outage; company cites internal technical issue",
-      "title": "Meta restores services after outage; company cites internal technical issue",
-      "publisher": "Reuters",
-      "published": "2026-12-14T07:45:00Z",
-      "published_at": "2026-12-14T07:45:00Z",
-      "source_url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
-      "link": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
-      "summary": "Services restored; Meta attributes outage to an internal technical issue, not a cyberattack. Separate the company statement from a detailed post-mortem.",
-      "facts": [
-        "Reuters explicitly identifies Instagram, Facebook, WhatsApp and AI agent Muse as affected and subsequently restored.",
-        "Reuters updated its report Monday: services restored.",
-        "Meta spokesperson Andy Stone attributes the disruption to an internal technical issue and says it was not a cyberattack.",
-        "Reuters reports about 191 Instagram problem reports at 07:43 Eastern Monday versus 34000 near 23:45 Sunday.",
-        "WhatsApp Business tools, Facebook Ads Manager and Marketing API were affected.",
-        "These reports are not a census of affected users; a detailed independent technical account is not supplied."
-      ],
-      "data_points": [
-        "191 Instagram reports at 07:43 Eastern Monday",
-        "34000 near 23:45 Eastern Sunday"
-      ],
-      "limitations_or_qualifiers": [
-        "Counts reflect reports, not a census of everyone affected.",
-        "The cause attribution is the company\u2019s statement; a detailed independent root-cause analysis is not supplied."
-      ],
-      "why_it_matters": "Convenience across a common provider makes an independently accessible fallback useful.",
-      "editorial_case": {
-        "new_development": "Services restored; Meta attributes outage to an internal technical issue, not a cyberattack. Separate the company statement from a detailed post-mortem.",
-        "practical_payoff": "Keep an independent route to one important task."
-      },
-      "editorial_scores": {
-        "human_consequence": 3,
-        "novelty": 2,
-        "explanatory_value": 3,
-        "evidence_depth": 4
-      },
-      "story_age_hours": 1.09,
-      "source_tier": 3,
-      "grounded": true,
-      "rank": 2,
       "story_tier": "primary",
       "topic_family": "products",
       "story_role": "top_ai_event",
       "bucket": "grounded_top_ai_event"
     },
     {
-      "event_key": "sk-telecom-a.ll-agent-launch-2026-12-14",
-      "headline": "SK Telecom says A.ll AI agent will launch on December 15 with phone and text access",
-      "title": "SK Telecom says A.ll AI agent will launch on December 15 with phone and text access",
-      "publisher": "SK Telecom",
-      "published": "2026-12-13T15:00:00Z",
-      "published_at": "2026-12-13T15:00:00Z",
-      "source_url": "https://news.sktelecom.com/233980",
-      "link": "https://news.sktelecom.com/233980",
-      "summary": "Question access and delegated app actions have distinct eligibility and authentication requirements.",
+      "event_key": "global-markets-ai-linked-slide-2026-12-15",
+      "headline": "Asian AI-linked shares fall during Tuesday trading",
+      "title": "AP reports AI-linked stocks slide as Asian markets react to renewed selling in U.S. tech",
+      "publisher": "Associated Press",
+      "published": "2026-12-15T04:52:10Z",
+      "published_at": "2026-12-15T04:52:10Z",
+      "source_url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381",
+      "link": "https://apnews.com/article/4f089a26e21e8fa2b92123be84a96381",
+      "summary": "Tuesday's live market report showed declines across several Asian indexes and mixed pressure around Anthropic's lock-up and planned index inclusion.",
       "facts": [
-        "SKT announced A.ll December 14 for December 15 in South Korea.",
-        "Inbound questions work by phone without app installation across carriers; non-SKT text users need RCS support.",
-        "Delegated actions use the app and require user approval; identity checks are completed by the person.",
-        "SKT says the agent asks again when another judgment or decision is required.",
-        "Outbound calls on a user\u2019s behalf initially serve SKT subscribers."
+        "AP's latest Tuesday report says Asian shares fell after U.S. stocks retreated amid renewed selling of AI-linked companies.",
+        "At that update, South Korea's Kospi was down 2.4%, Taiwan's Taiex 2.5%, and Japan's Nikkei 225 0.8%.",
+        "Anthropic had reversed an early loss to a 1.3% gain.",
+        "Some longtime investors became eligible to sell up to 303 million Anthropic shares starting Tuesday; eligibility is not proof of actual sales.",
+        "Anthropic was set to join the Nasdaq 100 on December 21."
       ],
       "data_points": [
-        "2026-12-14",
-        "2026-12-15"
+        "Kospi −2.4%",
+        "Taiex −2.5%",
+        "Nikkei 225 −0.8%",
+        "Anthropic +1.3% at the cited update",
+        "up to 303 million eligible shares"
       ],
       "limitations_or_qualifiers": [
-        "South Korean launch; inbound questions, texts, and delegated app actions have different requirements.",
-        "Outbound agent calls initially available to SKT customers."
+        "The index figures are live Tuesday observations, not closing prices.",
+        "A single trading session does not establish a lasting verdict on the AI trade or prove AI caused every index move."
       ],
-      "why_it_matters": "This matters because it turns AI-agent access into a mainstream telecom service that ordinary users can reach without installing a dedicated app.",
+      "why_it_matters": "AI is now moving capital markets as well as products, so listeners with portfolios, retirement accounts or supplier exposure need to know when sentiment turns.",
       "editorial_case": {
-        "new_development": "Question access and delegated app actions have distinct eligibility and authentication requirements.",
-        "practical_payoff": "Inspect the evidence and access limitations discussed in the repaired transcript."
+        "new_development": "Markets in Asia sold off on Dec. 15 after renewed pressure on AI-linked stocks in the U.S., while Anthropic shares moved around its lock-up and index inclusion timetable.",
+        "affected_listener": "Investors, portfolio managers and employees at AI-exposed firms are the main audience.",
+        "why_today": "It is one of the clearest AI-market consequence stories in the window and it crosses from tech into finance.",
+        "distinct_question": "Are AI stocks still acting like a market leader, or are investors starting to unwind the trade?",
+        "new_since_prior_coverage": "This is a new market move, not a repeat of earlier infrastructure or policy coverage.",
+        "practical_payoff": "Watch whether the AI trade remains sensitive to lock-up, index and valuation news over the next several sessions."
       },
       "editorial_scores": {
         "human_consequence": 4,
@@ -132,41 +101,194 @@
         "explanatory_value": 4,
         "evidence_depth": 4
       },
-      "story_age_hours": 17.84,
+      "story_age_hours": 0.4,
+      "source_tier": 3,
+      "grounded": true,
+      "rank": 2,
+      "story_tier": "primary",
+      "topic_family": "markets",
+      "story_role": "top_ai_event",
+      "bucket": "grounded_top_ai_event"
+    },
+    {
+      "event_key": "meta-muse-florida-subpoena",
+      "headline": "Florida subpoenas Meta over Muse privacy concerns",
+      "title": "Florida subpoenas Meta over Muse AI agent privacy concerns",
+      "publisher": "Reuters",
+      "published": "2026-12-14T23:10:00Z",
+      "published_at": "2026-12-14T23:10:00Z",
+      "source_url": "https://www.reuters.com/legal/government/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-2026-12-14/",
+      "link": "https://www.reuters.com/technology/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-2026-12-14/",
+      "summary": "Florida joined state scrutiny of Meta's Muse agent. The current action is a subpoena and investigation, not a finding of wrongdoing.",
+      "facts": [
+        "Florida Attorney General James Uthmeier said his office sent Meta a subpoena on December 14.",
+        "The investigation follows reports that Muse accessed text messages without clear permission.",
+        "Florida joined a multistate investigation led by Montana concerning data about contacts, non-users, minors and age verification.",
+        "Reuters' November testing found Android notification access and macOS accessibility plus screenshot permissions could expose message text; the same requests were blocked on iPhone in those tests.",
+        "Meta says safety and security are priorities and cites employee testing, agentic red teaming and a private bug bounty."
+      ],
+      "data_points": [
+        "Florida subpoena December 14",
+        "Montana demand allows 30 days to respond"
+      ],
+      "limitations_or_qualifiers": [
+        "These are allegations and investigative steps; no formal finding of wrongdoing is established.",
+        "Permission pathways differed by operating system in Reuters' tests.",
+        "Meta described the earlier reported examples as isolated incidents and says apps are accessed through granted permissions."
+      ],
+      "why_it_matters": "The subpoena marks an escalation in state-level regulatory scrutiny over the 'black box' data-gathering practices of consumer AI agents.",
+      "editorial_case": {
+        "new_development": "Florida has formally joined the multistate effort to subpoena Meta over its Muse AI agent.",
+        "affected_listener": "Any Meta user currently interacting with the Muse AI agent who is concerned about their data privacy.",
+        "why_today": "Regulatory actions like these often signal the beginning of significant compliance shifts for major tech companies.",
+        "distinct_question": "Does granting an AI agent 'accessibility' permissions on my phone give it the right to read my private communications?",
+        "new_since_prior_coverage": "Formal escalation to a state subpoena following earlier reports of privacy concerns.",
+        "practical_payoff": "Users should review their device permission settings for AI agents to see what level of access they have inadvertently granted."
+      },
+      "editorial_scores": {
+        "human_consequence": 4,
+        "novelty": 3,
+        "explanatory_value": 4,
+        "evidence_depth": 4
+      },
+      "story_age_hours": 6.1,
       "source_tier": 3,
       "grounded": true,
       "rank": 3,
       "story_tier": "primary",
-      "topic_family": "products",
+      "topic_family": "governance",
+      "story_role": "top_ai_event",
+      "bucket": "grounded_top_ai_event"
+    },
+    {
+      "event_key": "g20-summit-ai-governance-split-2026-12-14",
+      "headline": "AP says G20 leaders open summit split over AI governance, trade and Ukraine",
+      "title": "AP says G20 leaders open summit split over AI governance, trade and Ukraine",
+      "publisher": "Associated Press",
+      "published": "2026-12-14T03:31:26Z",
+      "published_at": "2026-12-14T03:31:26Z",
+      "source_url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
+      "link": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
+      "summary": "AP reports that G20 leaders opened their summit on Monday divided over artificial intelligence governance, trade and the war in Ukraine. The article says the opening session underscored competing views on whether deregulation, trade protectionism or supply-chain stability should define the response. AP also reports that several major tech CEOs attended a dinner hosted by President Donald Trump, including OpenAI’s Sam Altman and Google’s Sundar Pichai. The story is a policy backdrop rather than a product launch, but it captures how AI governance is now part of top-tier global diplomacy.",
+      "facts": [
+        "AP published the report on December 14, 2026 at 03:31:26 UTC.",
+        "AP says G20 leaders opened the summit split on AI governance.",
+        "AP says the opening session also reflected divisions over trade and Ukraine.",
+        "AP reports that several high-profile tech CEOs attended a dinner hosted by President Donald Trump.",
+        "AP names OpenAI’s Sam Altman and Google’s Sundar Pichai among the attendees."
+      ],
+      "data_points": [
+        "December 14, 2026 03:31:26 UTC"
+      ],
+      "limitations_or_qualifiers": [
+        "This is a diplomatic setting story, not a rule change or signed agreement.",
+        "The attendance at a dinner does not prove a policy outcome."
+      ],
+      "why_it_matters": "Global AI rules can affect model deployment, chip supply, data flows and safety oversight far beyond any single company.",
+      "editorial_case": {
+        "new_development": "AI governance surfaced as a formal point of division at the G20 summit in the reporting window.",
+        "affected_listener": "Developers, regulators and companies that sell AI systems across borders are affected by the direction of these talks.",
+        "why_today": "It signals that AI is now embedded in top-level economic diplomacy, not just tech policy.",
+        "distinct_question": "How close are world leaders to agreeing on AI rules that could affect cross-border deployment?",
+        "new_since_prior_coverage": "This is a new summit development, not the earlier U.S. policy story.",
+        "practical_payoff": "Listeners should watch whether the summit produces any coordinated language on AI governance, trade or supply-chain resilience."
+      },
+      "editorial_scores": {
+        "human_consequence": 4,
+        "novelty": 3,
+        "explanatory_value": 4,
+        "evidence_depth": 3
+      },
+      "story_age_hours": 25.75,
+      "source_tier": 3,
+      "grounded": true,
+      "rank": 4,
+      "story_tier": "supporting",
+      "topic_family": "governance",
+      "story_role": "top_ai_event",
+      "bucket": "grounded_top_ai_event"
+    },
+    {
+      "event_key": "oracle-q2-fy27-results",
+      "headline": "Oracle reports record cloud infrastructure revenue growth driven by AI demand",
+      "title": "Oracle reports record cloud infrastructure revenue growth driven by AI demand",
+      "publisher": "Oracle Corporation",
+      "published": "2026-12-14T16:00:00Z",
+      "published_at": "2026-12-14T16:00:00Z",
+      "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Strong-Q2-Results",
+      "link": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Strong-Q2-Results",
+      "summary": "Oracle announced its fiscal second-quarter 2027 results, showing total revenues of $22.1 billion, a 38% year-over-year increase. The growth was heavily driven by its Cloud Infrastructure (IaaS) division, which surged 146% to $10 billion. The company also announced the completion of its gigawatt-scale AI data center in Abilene, Texas, and signed $42 billion in new cloud contracts with major customers including Alphabet and Meta.",
+      "facts": [
+        "Total quarterly revenue reached $22.1 billion, up 38% year-over-year.",
+        "Cloud Infrastructure (IaaS) revenue grew 146% to $10 billion.",
+        "Oracle signed $42 billion in new cloud infrastructure contracts during the quarter.",
+        "The company completed a gigawatt-scale AI data center in Abilene, Texas.",
+        "Non-GAAP earnings per share rose to $2.04."
+      ],
+      "data_points": [
+        "$22.1 billion total revenue",
+        "146% growth in IaaS",
+        "$638 billion total contracted revenue backlog"
+      ],
+      "limitations_or_qualifiers": [
+        "Free cash flow fell to negative $24.4 billion due to accelerated capital spending.",
+        "Company performance remains heavily reliant on a small number of large-scale AI customer contracts."
+      ],
+      "why_it_matters": "Oracle’s results provide a clear signal that enterprise demand for massive AI compute capacity remains high, despite significant capital expenditures.",
+      "editorial_case": {
+        "new_development": "Strong fiscal Q2 results and the completion of a major gigawatt-scale AI data center.",
+        "affected_listener": "Investors and those tracking the energy and infrastructure costs supporting the 'AI buildout'.",
+        "why_today": "This serves as a crucial data point in the debate over whether AI companies can translate massive data center investment into sustainable profit.",
+        "distinct_question": "Can the current pace of AI infrastructure expansion be sustained without massive cash burn?",
+        "new_since_prior_coverage": "Official disclosure of the completion of the Abilene data center and specific new contract figures.",
+        "practical_payoff": "Watch the cash flow metrics for the largest AI-cloud providers as a proxy for the health of the entire industry."
+      },
+      "editorial_scores": {
+        "human_consequence": 3,
+        "novelty": 2,
+        "explanatory_value": 4,
+        "evidence_depth": 5
+      },
+      "story_age_hours": 13.27,
+      "source_tier": 1,
+      "grounded": true,
+      "rank": 5,
+      "story_tier": "supporting",
+      "topic_family": "other",
       "story_role": "top_ai_event",
       "bucket": "grounded_top_ai_event"
     }
   ],
   "marketing_pack": {
-    "title": "Can Anthropic Explain Its AI? Amodei, Meta's Outage and Agents by Phone",
-    "yt_title": "Can Anthropic Explain Its AI? Amodei, Meta's Outage and Agents by Phone",
-    "youtube_title": "Can Anthropic Explain Its AI? Amodei, Meta's Outage and Agents by Phone",
-    "spotify_title": "Can Anthropic Explain Its AI? Amodei, Meta's Outage and Agents by Phone",
-    "hook": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes. Alex, Jamie and Rufus explain what changes and what to watch next.",
-    "show_notes_hook": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes. Alex, Jamie and Rufus explain what changes and what to watch next.",
-    "description": "Does an AI builder's honesty make its safety claims more convincing? Alex, Jamie and Rufus disagree\u2014and change their minds.\n\nAmodei spoke to 60 Minutes on Wednesday, before the Model 7 report. Rufus questions what safety means. Amodei did not guarantee safety.\n\nMeta says an internal technical issue interrupted services. Instagram report counts do not measure the number of people who lost access to Muse. SK Telecom announced its South Korean A.ll launch for December 15. Asking questions and approving delegated actions have different requirements.\n\nJamie's Try This: an invented two-speaker recording with one changed deadline. Test the transcript against the audio; this is a proposed experiment, not a claimed result.\n\nChapters:\n00:00 Cold open and cast introduction\n01:06 Amodei: claims and evidence\n08:13 Meta outage and Rufus global desk\n14:24 SK Telecom phone agents and Jamie Try This\n21:08 The Edge: next actions\n\nSources:\nhttps://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/\nhttps://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/\nhttps://news.sktelecom.com/233980\nhttps://deepmind.google/models/model-cards/gemini-transcribe-1/\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\n\nListener question: Does admitting AI uncertainty earn your trust\u2014or make you want stronger outside tests?\n\nFollow The AI Edge for weekday AI news and practical analysis.\n\nThis episode is brought to you by The Ledger \u2014 decision-grade AI signal. https://theledgr.io",
-    "show_notes": "Does an AI builder's honesty make its safety claims more convincing? Alex, Jamie and Rufus disagree\u2014and change their minds.\n\nAmodei spoke to 60 Minutes on Wednesday, before the Model 7 report. Rufus questions what safety means. Amodei did not guarantee safety.\n\nMeta says an internal technical issue interrupted services. Instagram report counts do not measure the number of people who lost access to Muse. SK Telecom announced its South Korean A.ll launch for December 15. Asking questions and approving delegated actions have different requirements.\n\nJamie's Try This: an invented two-speaker recording with one changed deadline. Test the transcript against the audio; this is a proposed experiment, not a claimed result.\n\nChapters:\n00:00 Cold open and cast introduction\n01:06 Amodei: claims and evidence\n08:13 Meta outage and Rufus global desk\n14:24 SK Telecom phone agents and Jamie Try This\n21:08 The Edge: next actions\n\nSources:\nhttps://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/\nhttps://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/\nhttps://news.sktelecom.com/233980\nhttps://deepmind.google/models/model-cards/gemini-transcribe-1/\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\n\nListener question: Does admitting AI uncertainty earn your trust\u2014or make you want stronger outside tests?\n\nFollow The AI Edge for weekday AI news and practical analysis.\n\nThis episode is brought to you by The Ledger \u2014 decision-grade AI signal. https://theledgr.io",
-    "yt_description": "Does an AI builder's honesty make its safety claims more convincing? Alex, Jamie and Rufus disagree\u2014and change their minds.\n\nAmodei spoke to 60 Minutes on Wednesday, before the Model 7 report. Rufus questions what safety means. Amodei did not guarantee safety.\n\nMeta says an internal technical issue interrupted services. Instagram report counts do not measure the number of people who lost access to Muse. SK Telecom announced its South Korean A.ll launch for December 15. Asking questions and approving delegated actions have different requirements.\n\nJamie's Try This: an invented two-speaker recording with one changed deadline. Test the transcript against the audio; this is a proposed experiment, not a claimed result.\n\nChapters:\n00:00 Cold open and cast introduction\n01:06 Amodei: claims and evidence\n08:13 Meta outage and Rufus global desk\n14:24 SK Telecom phone agents and Jamie Try This\n21:08 The Edge: next actions\n\nSources:\nhttps://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/\nhttps://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/\nhttps://news.sktelecom.com/233980\nhttps://deepmind.google/models/model-cards/gemini-transcribe-1/\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\n\nListener question: Does admitting AI uncertainty earn your trust\u2014or make you want stronger outside tests?\n\nFollow The AI Edge for weekday AI news and practical analysis.\n\nThis episode is brought to you by The Ledger \u2014 decision-grade AI signal. https://theledgr.io",
+    "title": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live?",
+    "yt_title": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live?",
+    "youtube_title": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live?",
+    "spotify_title": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live?",
+    "hook": "OpenAI launches Skydive for real-time computer use on macOS. Alex, Jamie and Rufus explain what changes and what to watch next.",
+    "show_notes_hook": "OpenAI launches Skydive for real-time computer use on macOS. Alex, Jamie and Rufus explain what changes and what to watch next.",
+    "description": "OpenAI launches Skydive for real-time computer use on macOS. Alex, Jamie and Rufus explain what changes and what to watch next.\n\nAlex, Jamie, and Rufus debate the biggest artificial intelligence news from the last 24–48 hours, with three distinct stories, competing perspectives and practical takeaways.\n\nWhat we covered:\n• OpenAI launches Skydive for real-time computer use on macOS\n• Asian AI-linked shares fall during Tuesday trading\n• Florida subpoenas Meta over Muse privacy concerns\n\nWhat changed. Who wins. What you do next.\n\nThe Edge: what changed, who wins, who is exposed, and what to watch next.\n\nListener question: OpenAI launches Skydive, a continuous-streaming AI agent for macOS: what actually changes, who benefits, and what remains uncertain?\n\nFollow The AI Edge on Spotify for a new AI news and analysis episode every weekday.\n\nSubscribe to TheLEDGR for decision-grade AI signal: https://theledgr.io?utm_source=podcast&utm_medium=show_notes&utm_campaign=daily_ai_edge",
+    "show_notes": "OpenAI launches Skydive for real-time computer use on macOS. Alex, Jamie and Rufus explain what changes and what to watch next.\n\nAlex, Jamie, and Rufus debate the biggest artificial intelligence news from the last 24–48 hours, with three distinct stories, competing perspectives and practical takeaways.\n\nWhat we covered:\n• OpenAI launches Skydive for real-time computer use on macOS\n• Asian AI-linked shares fall during Tuesday trading\n• Florida subpoenas Meta over Muse privacy concerns\n\nWhat changed. Who wins. What you do next.\n\nThe Edge: what changed, who wins, who is exposed, and what to watch next.\n\nListener question: OpenAI launches Skydive, a continuous-streaming AI agent for macOS: what actually changes, who benefits, and what remains uncertain?\n\nFollow The AI Edge on Spotify for a new AI news and analysis episode every weekday.\n\nSubscribe to TheLEDGR for decision-grade AI signal: https://theledgr.io?utm_source=podcast&utm_medium=show_notes&utm_campaign=daily_ai_edge",
+    "yt_description": "OpenAI launches Skydive for real-time computer use on macOS. Alex, Jamie and Rufus explain what changes and what to watch next.\n\nAlex, Jamie, and Rufus debate the biggest artificial intelligence news from the last 24–48 hours, with three distinct stories, competing perspectives and practical takeaways.\n\nWhat we covered:\n• OpenAI launches Skydive for real-time computer use on macOS\n• Asian AI-linked shares fall during Tuesday trading\n• Florida subpoenas Meta over Muse privacy concerns\n\nWhat changed. Who wins. What you do next.\n\nThe Edge: what changed, who wins, who is exposed, and what to watch next.\n\nListener question: OpenAI launches Skydive, a continuous-streaming AI agent for macOS: what actually changes, who benefits, and what remains uncertain?\n\nFollow The AI Edge on Spotify for a new AI news and analysis episode every weekday.\n\nSubscribe to TheLEDGR for decision-grade AI signal: https://theledgr.io?utm_source=podcast&utm_medium=show_notes&utm_campaign=daily_ai_edge",
     "listener_promise": "What changed. Who wins. What you do next.",
     "profile_bio": "Daily AI news with Alex, Jamie and Rufus. What changed. Who wins. What you do next.",
     "episode_blurb": "Alex, Jamie and Rufus tell you what changed in AI, who wins, and what you do next.",
     "tomorrow_tease": "Tomorrow: not which AI headline was loudest, but which one quietly changed the rules.",
-    "listener_question": "Does admitting AI uncertainty earn your trust\u2014or make you want stronger outside tests?",
-    "tweet1": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes\n\nAnthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes. Alex, Jamie and Rufus explain what changes and what to watch next.\n\nListen: https://aisimplify333.github.io/Daily-ai-News/listen/?utm_source=podcast&utm_medium=audio&utm_campaign=podcast-2026-12-14-anthropic-ceo-dario-amodei-discusses-ai&utm_content=episode_listen&model_version=podcast-growth-v3.2-hard-debate-top-ai-events",
-    "tweet2": "What changed. Who wins. What you do next.\n\nFollow The AI Edge: https://aisimplify333.github.io/Daily-ai-News/listen/?utm_source=podcast&utm_medium=audio&utm_campaign=podcast-2026-12-14-anthropic-ceo-dario-amodei-discusses-ai&utm_content=episode_listen&model_version=podcast-growth-v3.2-hard-debate-top-ai-events\n\n#AI #TheAIEdge #AINews",
-    "seo_keywords": "AI news, artificial intelligence, Anthropic, Meta, AWS, Salesforce, EU, AI agents",
+    "listener_question": "OpenAI launches Skydive, a continuous-streaming AI agent for macOS: what actually changes, who benefits, and what remains uncertain?",
+    "poll_options": [
+      "Necessary progress",
+      "Too much control",
+      "Too early to tell"
+    ],
+    "tweet1": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live?\n\nOpenAI launches Skydive for real-time computer use on macOS. Alex, Jamie and Rufus explain what changes and what to watch next.\n\nListen: https://aisimplify333.github.io/Daily-ai-News/listen/?utm_source=podcast&utm_medium=audio&utm_campaign=podcast-2026-12-15-openai-skydive-would-you-let-an-ai-watch&utm_content=episode_listen&model_version=podcast-growth-v3.2-hard-debate-top-ai-events",
+    "tweet2": "What changed. Who wins. What you do next.\n\nFollow The AI Edge: https://aisimplify333.github.io/Daily-ai-News/listen/?utm_source=podcast&utm_medium=audio&utm_campaign=podcast-2026-12-15-openai-skydive-would-you-let-an-ai-watch&utm_content=episode_listen&model_version=podcast-growth-v3.2-hard-debate-top-ai-events\n\n#AI #TheAIEdge #AINews",
+    "seo_keywords": "AI news, artificial intelligence, OpenAI, Anthropic, Google, Meta, Oracle, AI agents, AI regulation, AI infrastructure",
     "hashtags": "#AI #TheAIEdge #AINews #AIAgents #AISecurity #HealthAI",
     "title_candidates_v3_3": {
       "format": "hard_debate_hybrid",
-      "published_title": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes",
-      "central_fight": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes: what actually changes, who benefits, and what remains uncertain?",
-      "opening_question": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes: what actually changes, who benefits, and what remains uncertain?",
-      "listener_question": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes: what actually changes, who benefits, and what remains uncertain?",
+      "published_title": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live?",
+      "central_fight": "OpenAI launches Skydive, a continuous-streaming AI agent for macOS: what actually changes, who benefits, and what remains uncertain?",
+      "opening_question": "OpenAI launches Skydive, a continuous-streaming AI agent for macOS: what actually changes, who benefits, and what remains uncertain?",
+      "listener_question": "OpenAI launches Skydive, a continuous-streaming AI agent for macOS: what actually changes, who benefits, and what remains uncertain?",
       "poll_options": [
         "Necessary progress",
         "Too much control",
@@ -181,7 +303,7 @@
       "concession": {},
       "who_wins": "whoever controls distribution, permissions, data, or trust",
       "who_is_exposed": "the operators, users, doctors, developers, or families who inherit the risk without seeing the handoff",
-      "normal_person_payoff": "AI matters when it touches work, money, health, privacy, family, safety, or trust \u2014 not when a press release says so.",
+      "normal_person_payoff": "AI matters when it touches work, money, health, privacy, family, safety, or trust — not when a press release says so.",
       "jamie_rufus_value_conflict": {
         "jamie_value": "",
         "rufus_value": "",
@@ -202,94 +324,95 @@
       "story_scenes": [
         {
           "source_index": 1,
-          "source_url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
-          "new_development": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes",
+          "source_url": "https://openai.com/news/meet-skydive",
+          "new_development": "OpenAI launches Skydive, a continuous-streaming AI agent for macOS",
           "receipt": [
-            "Dario Amodei told 60 Minutes that AI companies do not fully understand the internal workings of their models.",
-            "He explicitly stated that the chance of AI wiping out humanity is 'much lower' than 10%."
+            "Skydive continuously streams screen video and audio to GPT-6.1 Terra for real-time task execution.",
+            "OpenAI claims response speeds 17x to 26x faster than previous computer-use capabilities."
           ],
           "unknown": [
-            "The interview reflects the CEO's perspective and company-approved messaging rather than independent technical audit findings."
+            "Currently limited to macOS; Windows support is planned but not available.",
+            "Geographically restricted from EEA, UK, and Switzerland at initial rollout."
           ]
         },
         {
           "source_index": 2,
-          "source_url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-recover-after-outage-hits-thousands-of-users-2026-12-14/",
-          "new_development": "Meta suffers global service outage affecting Facebook, Instagram, and AI agent Muse",
+          "source_url": "https://apnews.com/article/4f089a26e21e8fa2b92123be84a96381",
+          "new_development": "AP reports AI-linked stocks slide as Asian markets react to renewed selling in U.S. tech",
           "receipt": [
-            "The outage began around 11 p.m. ET on December 13, 2026.",
-            "Platforms affected included Instagram, Facebook, WhatsApp, and the Muse AI agent."
+            "AP published the report on December 15, 2026 at 04:52:10 UTC.",
+            "AP says Asian markets fell after U.S. stocks retreated on renewed selling of AI-linked companies."
           ],
           "unknown": [
-            "Reports are based on crowdsourced data; actual numbers of affected users may be higher or lower.",
-            "Meta has not released a post-mortem or technical explanation for the root cause."
+            "This is a market reaction story and does not by itself prove causation for each move.",
+            "The AP report reflects trading on a specific day and can change quickly."
           ]
         },
         {
           "source_index": 3,
-          "source_url": "https://news.sktelecom.com/233980",
-          "new_development": "SK Telecom says A.ll AI agent will launch on December 15 with phone and text access",
+          "source_url": "https://www.reuters.com/technology/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-2026-12-14/",
+          "new_development": "Florida subpoenas Meta over Muse AI agent privacy concerns",
           "receipt": [
-            "SK Telecom announced A.ll on December 14, 2026.",
-            "The company said A.ll will launch on December 15, 2026."
+            "Florida Attorney General James Uthmeier issued a subpoena to Meta on December 14, 2026.",
+            "The investigation focuses on reports that Muse accessed private text messages without user consent."
           ],
           "unknown": [
-            "Some functions are eligibility-limited at launch.",
-            "Text and phone access are not identical in scope."
+            "These are allegations and investigative steps; no formal legal findings of wrongdoing have been established.",
+            "Meta disputes the characterization of unauthorized access, stating the agent operates within device permissions."
           ]
         }
       ],
       "planning_status": "source_only_fallback",
-      "_episode_date": "2026-12-14"
+      "_episode_date": "2026-12-15"
     }
   },
-  "duration_seconds": 1393.344,
-  "show_notes": "Does an AI builder's honesty make its safety claims more convincing? Alex, Jamie and Rufus disagree\u2014and change their minds.\n\nAmodei spoke to 60 Minutes on Wednesday, before the Model 7 report. Rufus questions what safety means. Amodei did not guarantee safety.\n\nMeta says an internal technical issue interrupted services. Instagram report counts do not measure the number of people who lost access to Muse. SK Telecom announced its South Korean A.ll launch for December 15. Asking questions and approving delegated actions have different requirements.\n\nJamie's Try This: an invented two-speaker recording with one changed deadline. Test the transcript against the audio; this is a proposed experiment, not a claimed result.\n\nChapters:\n00:00 Cold open and cast introduction\n01:06 Amodei: claims and evidence\n08:13 Meta outage and Rufus global desk\n14:24 SK Telecom phone agents and Jamie Try This\n21:08 The Edge: next actions\n\nSources:\nhttps://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/\nhttps://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/\nhttps://news.sktelecom.com/233980\nhttps://deepmind.google/models/model-cards/gemini-transcribe-1/\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\n\nListener question: Does admitting AI uncertainty earn your trust\u2014or make you want stronger outside tests?\n\nFollow The AI Edge for weekday AI news and practical analysis.\n\nThis episode is brought to you by The Ledger \u2014 decision-grade AI signal. https://theledgr.io",
+  "duration_seconds": 1471,
+  "show_notes": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live. OpenAI launches Skydive for real-time computer use on macOS. Alex, Jamie and Rufus explain what changes and what to watch next.\n\nWhat we covered:\n• OpenAI launches Skydive for real-time computer use on macOS\n• Asian AI-linked shares fall during Tuesday trading\n• Florida subpoenas Meta over Muse privacy concerns\n\nThree distinct AI stories, with lively debate, useful discoveries and practical takeaways.\n\nListener question: OpenAI launches Skydive, a continuous-streaming AI agent for macOS: what actually changes, who benefits, and what remains uncertain?\n\nWhat to watch next: not which AI headline was loudest, but which one quietly changed the rules.\n\nAlex, Jamie and Rufus tell you what changed in AI, who wins, and what you do next.\n\nWhat changed. Who wins. What you do next.\n\nFollow The AI Edge on Spotify for a new AI news and analysis episode every weekday.\n\nThis episode is brought to you by TheLEDGR — decision-grade AI signal for people who cannot afford to be late.\nSubscribe to TheLEDGR: https://theledgr.io?utm_source=podcast&utm_medium=show_notes&utm_campaign=daily_ai_edge\nIf AI affects your work, your team, your company, your product roadmap, or your career, you should be reading TheLEDGR.\nTheLEDGR helps you make better decisions faster, cut through noise, and walk into your day sharper.",
   "tracking": {
-    "campaign": "podcast-2026-12-14-anthropic-ceo-dario-amodei-discusses-ai",
-    "listen": "https://aisimplify333.github.io/Daily-ai-News/listen/?utm_source=podcast&utm_medium=audio&utm_campaign=podcast-2026-12-14-anthropic-ceo-dario-amodei-discusses-ai&utm_content=episode_listen&model_version=podcast-growth-v3.2-hard-debate-top-ai-events",
-    "subscribe_intro": "https://theledgr.io?utm_source=podcast&utm_medium=audio&utm_campaign=podcast-2026-12-14-anthropic-ceo-dario-amodei-discusses-ai&utm_content=intro_cta&cta_style=career",
-    "subscribe_show_notes": "https://theledgr.io?utm_source=podcast&utm_medium=show_notes&utm_campaign=podcast-2026-12-14-anthropic-ceo-dario-amodei-discusses-ai&utm_content=show_notes_cta&cta_style=career",
-    "subscribe_clip_primary": "https://theledgr.io?utm_source=podcast&utm_medium=short_video&utm_campaign=podcast-2026-12-14-anthropic-ceo-dario-amodei-discusses-ai&utm_content=clip_primary&clip_style=today_lesson",
-    "subscribe_clip_secondary": "https://theledgr.io?utm_source=podcast&utm_medium=short_video&utm_campaign=podcast-2026-12-14-anthropic-ceo-dario-amodei-discusses-ai&utm_content=clip_secondary&clip_style=today_lesson",
-    "subscribe_linkedin": "https://theledgr.io?utm_source=podcast&utm_medium=linkedin&utm_campaign=podcast-2026-12-14-anthropic-ceo-dario-amodei-discusses-ai&utm_content=linkedin_post",
-    "subscribe_x": "https://theledgr.io?utm_source=podcast&utm_medium=x&utm_campaign=podcast-2026-12-14-anthropic-ceo-dario-amodei-discusses-ai&utm_content=x_post",
+    "campaign": "podcast-2026-12-15-openai-skydive-would-you-let-an-ai-watch",
+    "listen": "https://aisimplify333.github.io/Daily-ai-News/listen/?utm_source=podcast&utm_medium=audio&utm_campaign=podcast-2026-12-15-openai-skydive-would-you-let-an-ai-watch&utm_content=episode_listen&model_version=podcast-growth-v3.2-hard-debate-top-ai-events",
+    "subscribe_intro": "https://theledgr.io?utm_source=podcast&utm_medium=audio&utm_campaign=podcast-2026-12-15-openai-skydive-would-you-let-an-ai-watch&utm_content=intro_cta&cta_style=career",
+    "subscribe_show_notes": "https://theledgr.io?utm_source=podcast&utm_medium=show_notes&utm_campaign=podcast-2026-12-15-openai-skydive-would-you-let-an-ai-watch&utm_content=show_notes_cta&cta_style=career",
+    "subscribe_clip_primary": "https://theledgr.io?utm_source=podcast&utm_medium=short_video&utm_campaign=podcast-2026-12-15-openai-skydive-would-you-let-an-ai-watch&utm_content=clip_primary&clip_style=contrarian",
+    "subscribe_clip_secondary": "https://theledgr.io?utm_source=podcast&utm_medium=short_video&utm_campaign=podcast-2026-12-15-openai-skydive-would-you-let-an-ai-watch&utm_content=clip_secondary&clip_style=contrarian",
+    "subscribe_linkedin": "https://theledgr.io?utm_source=podcast&utm_medium=linkedin&utm_campaign=podcast-2026-12-15-openai-skydive-would-you-let-an-ai-watch&utm_content=linkedin_post",
+    "subscribe_x": "https://theledgr.io?utm_source=podcast&utm_medium=x&utm_campaign=podcast-2026-12-15-openai-skydive-would-you-let-an-ai-watch&utm_content=x_post",
     "experiments": {
-      "title_style": "operator_consequence",
+      "title_style": "power_shift",
       "cta_style": "career",
-      "sponsor_style": "career_edge",
-      "clip_style": "today_lesson",
-      "voice_profile": "ai_signal_room_dynamic"
+      "sponsor_style": "less_noise",
+      "clip_style": "contrarian",
+      "voice_profile": "mike_archer_eryn_dialogue"
     }
   },
   "experiments": {
-    "title_style": "operator_consequence",
+    "title_style": "power_shift",
     "cta_style": "career",
-    "sponsor_style": "career_edge",
-    "clip_style": "today_lesson",
-    "voice_profile": "ai_signal_room_dynamic"
+    "sponsor_style": "less_noise",
+    "clip_style": "contrarian",
+    "voice_profile": "mike_archer_eryn_dialogue"
   },
   "model_version": "podcast-growth-v3.2-hard-debate-top-ai-events",
   "forwardable_moments": [
     {
-      "speaker": "ALEX",
-      "text": "Our second story. Late Sunday night, December 13, around eleven p.m. Eastern, Meta's platforms started failing. Instagram, Facebook, WhatsApp, and its new AI agent, Muse.",
-      "score": 11
-    },
-    {
-      "speaker": "ALEX",
-      "text": "Our third story is about reaching an AI agent without opening an app. SK Telecom announced on December 14 that its agent, A.ll, launches December 15, which is tomorrow as we record this. You can use it by phone call or text message.",
-      "score": 8
-    },
-    {
       "speaker": "RUFUS",
-      "text": "Which is telling in itself. When a photo app fails, it's obvious. Pictures stop loading. But an agent failing might simply look like\u2014",
-      "score": 7
+      "text": "I'll take the other side for a moment, because it deserves a hearing. If Meta is right that it stays inside what the device allows, the problem may be the permission system itself, not one company. A subpoena can test that. An allegation can't.",
+      "score": 9
     },
     {
-      "speaker": "ALEX",
-      "text": "Now the number everyone will repeat: the risk of AI wiping out humanity. What did he say?",
+      "speaker": "JAMIE",
+      "text": "Which is a huge spread. Twenty-five hours a week is basically a part-time job's worth of agent time. And 2.7 is a taste.",
+      "score": 9
+    },
+    {
+      "speaker": "JAMIE",
+      "text": "Old computer-use agents worked like a person taking photos of the screen. Look, act, look again. Skydive streams live video of the desktop to GPT-6.1 Terra, while your voice goes to the model as audio tokens. So it sees things as they happen, and you can redirect it mid-task. \"No, not that folder —",
       "score": 6
+    },
+    {
+      "speaker": "JAMIE",
+      "text": "And the index thing. Nasdaq 100 inclusion means funds that track the index have to buy it, right?",
+      "score": 10
     }
   ],
   "learning_promise": {
@@ -306,24 +429,25 @@
     ]
   },
   "episode_aircheck": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "show": "The AI Edge",
     "target_band": "88-95",
     "pass": true,
-    "lead_heat": 64.0,
+    "lead_heat": 50.0,
     "receipt_scores": [
-      9,
+      10,
+      8,
       7,
-      9,
-      8
+      8,
+      10
     ],
-    "summary_heavy_ratio": 0.016,
+    "summary_heavy_ratio": 0.017,
     "duplicate_family_risk": false,
     "blank_story_slot": false,
     "forwardable_count": 4,
-    "forwardable_target_hits": 5,
+    "forwardable_target_hits": 6,
     "sponsor": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "TheLEDGR_Readout_present": false,
       "brand_present": true,
       "spoken_url_present": true,
@@ -331,39 +455,39 @@
       "main_read_present": true,
       "main_read_speaker": "ALEX",
       "rotating_end_tag_present": true,
-      "rotating_end_tag_speaker": "JAMIE",
+      "rotating_end_tag_speaker": "RUFUS",
       "sponsor_bed_expected": false,
       "sponsor_audio_style": "dry_voice_with_separate_boundary_pauses",
       "readout_answers": {
         "what_changed": true,
         "who_wins": true,
-        "who_is_exposed": false,
-        "operator_tomorrow": true
+        "who_is_exposed": true,
+        "operator_tomorrow": false
       },
       "sponsor_tone_score": 7,
-      "strongest_story": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes"
+      "strongest_story": "OpenAI launches Skydive for real-time computer use on macOS"
     },
     "lesson_card": {
       "show_name": "The AI Edge",
-      "concept": "developer leverage",
-      "plain_english": "when a small tool or clone changes what builders can ship, copy, automate, or replace",
-      "big_question": "When does a viral dev tool stop being a toy and start becoming leverage?",
-      "simple_analogy": "one clever repo turning into a forklift for every developer who was previously carrying boxes by hand",
+      "concept": "compute bottleneck",
+      "plain_english": "the constraint created when demand for intelligence outruns chips, power, data centers, or inference economics",
+      "big_question": "What happens when demand for AI outruns the infrastructure underneath it?",
+      "simple_analogy": "a brilliant restaurant with one stove, a mile-long queue, and customers ordering more every minute",
       "common_misunderstanding": "People focus on the launch. The useful question is who gains control, who inherits risk, and what changes tomorrow.",
-      "hard_receipt": "10% (probability threshold he argued against)",
-      "listener_payoff": "By the end, listeners should understand developer leverage well enough to explain why today's AI story matters tomorrow.",
+      "hard_receipt": "17× Default response time",
+      "listener_payoff": "By the end, listeners should understand compute bottleneck well enough to explain why today's AI story matters tomorrow.",
       "operator_lesson": "Do not ask only what launched. Ask what new permission, risk, cost, or accountability chain just appeared.",
-      "episode_spine": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes is a developer-leverage story: who can build, copy, and ship faster than the market can price in.",
+      "episode_spine": "Today’s stories are not five separate headlines; they are evidence of one AI leverage shift.",
       "titles": {
-        "spotify_title": "When Developers Clone the Future Before Companies Can Sell It",
-        "youtube_title": "A Viral AI Code Clone Just Showed Where Developer Power Is Moving",
-        "social_hook": "The clone is not the point. The leverage shift is.",
-        "operator_title": "Today\u2019s AI Lesson: Developer Leverage",
-        "archive_title": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes \u2014 Developer Leverage"
+        "spotify_title": "The Bottleneck Behind the AI Boom",
+        "youtube_title": "The AI Race Is Becoming a Fight Over Who Can Afford the Next Answer",
+        "social_hook": "The next AI winner may be the company that can afford the next answer.",
+        "operator_title": "Today’s AI Lesson: Compute Bottleneck",
+        "archive_title": "OpenAI launches Skydive for real-time computer use on macOS — Compute Bottleneck Explained"
       }
     },
-    "title": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes",
-    "description_first_180": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes. Alex, Jamie and Rufus explain what changes and what to watch next.",
+    "title": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live?",
+    "description_first_180": "OpenAI launches Skydive for real-time computer use on macOS. Alex, Jamie and Rufus explain what changes and what to watch next.",
     "note": "Structural compliance only. No listening or audience rating has been performed.",
     "v3_3_assessment": {
       "version": "v3.3-connection-first",
@@ -384,7 +508,7 @@
         "sponsor_cta_exactly_once": true,
         "rotating_sponsor_end_tag": true,
         "listener_question_present": true,
-        "prior_listener_question_or_poll_acknowledged": true,
+        "prior_listener_question_or_poll_acknowledged": false,
         "show_follow_cta_present": true,
         "single_show_cta": true,
         "listener_promise_present": true,
@@ -404,11 +528,13 @@
         "continuity_callback": false
       },
       "soft_flags": [
-        "alex_extended_exposition (56 words before substantive reply)",
+        "alex_extended_exposition (48 words before substantive reply)",
+        "advisory_prior_listener_question_or_poll_acknowledged",
         "advisory_continuity_callback",
+        "repeated_stale_phrase: 'Exquisite disagreements here'",
         "repeated_stale_phrase: 'turns the noise into five focused briefings'"
       ],
-      "keyword_signal": 97,
+      "keyword_signal": 94,
       "keyword_signal_note": "Informational only. Real quality = listener retention in Spotify/Apple analytics, not this number.",
       "score": null,
       "target": 84,
@@ -418,40 +544,40 @@
             "basis": "literal transcript patterns, not listening or audience measurement",
             "blocking": false,
             "quality_score": null,
-            "script_sha256": "43fcf3fa46ae164994134b1dbb0ebd46e07ad30f8f898e3690e0bca8be6dc287",
+            "script_sha256": "04d5ea8d018bdaf41a83d84e8dab26aab5ca577dd5a91884e21035ee61bfc768",
             "findings": []
           },
           "basis": "transcript heuristics only; no listening or audience measurement",
           "blocking": false,
           "story_words": {
-            "2": 1511,
-            "3": 912,
-            "4": 1075
+            "2": 1650,
+            "3": 1191,
+            "4": 793
           },
           "story_word_shares": {
-            "2": 0.432,
-            "3": 0.261,
-            "4": 0.307
+            "2": 0.454,
+            "3": 0.328,
+            "4": 0.218
           },
           "repeated_sentences": [],
           "flags": []
         },
-        "words": 4224,
+        "words": 4225,
         "runtime_word_band": [
           3900,
           5270
         ],
-        "speaker_lines": 186,
+        "speaker_lines": 181,
         "segments": 5,
-        "receipts": 17,
+        "receipts": 36,
         "concessions": 0,
         "callback_present": false,
         "show_follow_cta_count": 1,
         "competing_show_cta": false,
-        "listener_memory_acknowledged": true,
+        "listener_memory_acknowledged": false,
         "shareable_exchange": {
           "passed": true,
-          "segment": 4,
+          "segment": 3,
           "estimated_seconds": 44.7,
           "word_count": 108,
           "speakers": [
@@ -462,43 +588,49 @@
           "score": 6,
           "turns": [
             {
-              "segment": 4,
-              "block": 11,
-              "speaker": "ALEX",
-              "text": "So what does SK Telecom say it actually does?"
-            },
-            {
-              "segment": 4,
-              "block": 11,
-              "speaker": "JAMIE",
-              "text": "It's meant to carry out everyday tasks that the user approves. That approval piece matters, and I'll come back to it. First, the edges. Coverage around the announcement says some call-based functions have narrower eligibility than text access, and text is broader. So the call and the text aren't the same product in scope."
-            },
-            {
-              "segment": 4,
-              "block": 11,
+              "segment": 3,
+              "block": 6,
               "speaker": "RUFUS",
-              "text": "And announced is not available to everyone. We have no independent verdicts on how well it works, because it hasn't launched."
+              "text": "Ha. And the attendance figures arrive later, if they arrive at all. Quite right."
             },
             {
-              "segment": 4,
-              "block": 11,
+              "segment": 3,
+              "block": 6,
               "speaker": "JAMIE",
-              "text": "Right. I'm excited about a design choice, not a result."
+              "text": "Which is my problem with how a number like that gets passed around. Somebody screenshots \"303 million shares unlocked\" and it reads like a flood that already happened."
             },
             {
-              "segment": 4,
-              "block": 11,
+              "segment": 3,
+              "block": 6,
               "speaker": "ALEX",
-              "text": "Okay, but why does \"no app\" matter that much? People download apps all day."
+              "text": "Whereas the honest sentence is that the gate's open and nobody's counted the swimmers."
+            },
+            {
+              "segment": 3,
+              "block": 6,
+              "speaker": "JAMIE",
+              "text": "Then here's the uncomfortable question. Is Anthropic the bellwether for AI stocks, the one you watch to read the whole sector?"
+            },
+            {
+              "segment": 3,
+              "block": 6,
+              "speaker": "RUFUS",
+              "text": "Not on this evidence. For one morning it went one way while the sector went the other."
+            },
+            {
+              "segment": 3,
+              "block": 6,
+              "speaker": "ALEX",
+              "text": "Which means either it's special, or one morning is far too short to tell."
             }
           ],
           "test": "Would this exact exchange make sense and feel worth sending without the full episode?"
         },
-        "alex_questions": 28,
-        "jamie_reactions": 14,
+        "alex_questions": 26,
+        "jamie_reactions": 5,
         "jamie_comic_beats": 1,
-        "rufus_dry_lines": 17,
-        "friction_beats": 2,
+        "rufus_dry_lines": 13,
+        "friction_beats": 4,
         "interruptions": 12,
         "jamie_rufus_exchange_segments": [
           2,
@@ -507,9 +639,9 @@
         ],
         "spoken_production_language": false,
         "max_turn_words": 54,
-        "max_alex_exposition_words": 56,
-        "title": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes",
-        "lead_actor": "Anthropic"
+        "max_alex_exposition_words": 48,
+        "title": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live?",
+        "lead_actor": "OpenAI"
       }
     },
     "legacy_heuristic_score": 62.5,
@@ -550,7 +682,7 @@
       "sponsor_cta_exactly_once": true,
       "rotating_sponsor_end_tag": true,
       "listener_question_present": true,
-      "prior_listener_question_or_poll_acknowledged": true,
+      "prior_listener_question_or_poll_acknowledged": false,
       "show_follow_cta_present": true,
       "single_show_cta": true,
       "listener_promise_present": true,
@@ -569,12 +701,12 @@
       "temporal_consistency": true,
       "continuity_callback": false
     },
-    "keyword_signal": 97,
+    "keyword_signal": 94,
     "passed": true,
     "failed": []
   },
   "sponsor_delivery_report": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "TheLEDGR_Readout_present": false,
     "brand_present": true,
     "spoken_url_present": true,
@@ -582,117 +714,76 @@
     "main_read_present": true,
     "main_read_speaker": "ALEX",
     "rotating_end_tag_present": true,
-    "rotating_end_tag_speaker": "JAMIE",
+    "rotating_end_tag_speaker": "RUFUS",
     "sponsor_bed_expected": false,
     "sponsor_audio_style": "dry_voice_with_separate_boundary_pauses",
     "readout_answers": {
       "what_changed": true,
       "who_wins": true,
-      "who_is_exposed": false,
-      "operator_tomorrow": true
+      "who_is_exposed": true,
+      "operator_tomorrow": false
     },
     "sponsor_tone_score": 7,
-    "strongest_story": "Anthropic CEO Dario Amodei discusses AI risks and unpredictability on 60 Minutes"
+    "strongest_story": "OpenAI launches Skydive for real-time computer use on macOS"
+  },
+  "listener_poll": {
+    "version": "the-ai-edge-listener-poll-v1",
+    "date": "2026-12-15",
+    "episode_title": "OpenAI Skydive: Would You Let an AI Watch Your Screen Live?",
+    "question": "OpenAI launches Skydive, a continuous-streaming AI agent for macOS: what actually changes, who benefits, and what remains uncertain?",
+    "options": [
+      "Necessary progress",
+      "Too much control",
+      "Too early to tell"
+    ],
+    "multiple_choice": false,
+    "status": "ready_for_spotify_creators"
   },
   "companion_files": {
-    "transcript": "podcast_2026-12-14.txt",
-    "chapters": "podcast_2026-12-14.chapters.json"
+    "transcript": "podcast_2026-12-15.txt",
+    "chapters": "podcast_2026-12-15.chapters.json"
   },
   "audio_qa": {
     "version": "the-ai-edge-audio-qa-v1",
     "passed": true,
     "intro_present": true,
     "outro_present": true,
-    "outro_tail_dbfs": -17.64,
+    "outro_tail_dbfs": -17.66,
     "outro_tail_minimum_dbfs": -32.0,
     "transition_count": 4,
     "script_transition_markers": 4,
     "transition_measurements": [
       {
         "segment": 2,
-        "start": 56.86,
-        "end": 59.86,
-        "dbfs": -23.09,
+        "start": 64.18,
+        "end": 66.73,
+        "dbfs": -22.59,
         "audible_level": true
       },
       {
         "segment": 3,
-        "start": 583.767,
-        "end": 586.317,
-        "dbfs": -22.32,
+        "start": 663.667,
+        "end": 665.827,
+        "dbfs": -21.69,
         "audible_level": true
       },
       {
         "segment": 4,
-        "start": 941.602,
-        "end": 943.762,
-        "dbfs": -21.56,
+        "start": 1094.979,
+        "end": 1097.739,
+        "dbfs": -22.7,
         "audible_level": true
       },
       {
         "segment": 5,
-        "start": 1332.013,
-        "end": 1334.773,
-        "dbfs": -22.64,
+        "start": 1400.757,
+        "end": 1403.757,
+        "dbfs": -23.03,
         "audible_level": true
       }
     ],
     "expected_transition_count": 4,
-    "estimated_program_dynamic_range_db": 8.82,
+    "estimated_program_dynamic_range_db": 8.17,
     "note": "Completed audio is preserved on failure; this report never triggers a second paid render."
-  },
-  "supplemental_verified_sources": [
-    {
-      "source_url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
-      "facts": [
-        "Google DeepMind model card published December 10, 2026.",
-        "Gemini Transcribe 1 supports batch audio, word timestamps, and up to eight-speaker diarization for recordings under fifteen minutes.",
-        "Google AI Studio is a listed distribution channel.",
-        "The card warns of inaccuracies, hallucinations and weaker results in noisy acoustic environments.",
-        "The feature\u2019s owner/deadline exercise is the show\u2019s proposed hypothetical test, not a claimed product trial or guaranteed action-item capability."
-      ],
-      "verified_on": "2026-12-14"
-    },
-    {
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "facts": [
-        "Google announcement dated December 10 describes Gemini Transcribe 1 and Gemini Transcribe Live 1 availability through Google AI Studio and Gemini API."
-      ],
-      "verified_on": "2026-12-14"
-    },
-    {
-      "source_url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
-      "facts": [
-        "CBS published the interview Sunday December 13 and says it was recorded Wednesday.",
-        "Amodei compares model development to growing plants and describes limited understanding of their internal workings.",
-        "He says extinction risk is much lower than ten percent and describes stepwise safety decisions and models assisting later development.",
-        "He answered no to having models too dangerous or unpredictable to release in that Wednesday interview.",
-        "CBS says a Model 7 report appeared 24 hours later, describing potential undetected operation within Anthropic and influence on later, more powerful systems; no actual escape is established."
-      ],
-      "verified_on": "2026-12-14"
-    },
-    {
-      "source_url": "https://news.sktelecom.com/233980",
-      "facts": [
-        "SKT announced A.ll December 14 for December 15 in South Korea.",
-        "Inbound questions work by phone without app installation across carriers; non-SKT text users need RCS support.",
-        "Delegated actions use the app and require user approval; identity checks are completed by the person.",
-        "SKT says the agent asks again when another judgment or decision is required.",
-        "Outbound calls on a user\u2019s behalf initially serve SKT subscribers."
-      ],
-      "verified_on": "2026-12-14"
-    },
-    {
-      "source_url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
-      "facts": [
-        "Reuters explicitly identifies Instagram, Facebook, WhatsApp and AI agent Muse as affected and subsequently restored.",
-        "Reuters updated its report Monday: services restored.",
-        "Meta spokesperson Andy Stone attributes the disruption to an internal technical issue and says it was not a cyberattack.",
-        "Reuters reports about 191 Instagram problem reports at 07:43 Eastern Monday versus 34000 near 23:45 Sunday.",
-        "WhatsApp Business tools, Facebook Ads Manager and Marketing API were affected.",
-        "These reports are not a census of affected users; a detailed independent technical account is not supplied."
-      ],
-      "verified_on": "2026-12-14"
-    }
-  ]
+  }
 }
