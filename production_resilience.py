@@ -25,6 +25,11 @@ def restore_spoken_boundaries(script):
 
 def optional_feature(script, date, research, add):
     report = {'date': date, 'blocking': False}
+    from jamie_transformation import status
+    if status(script)['pass']:
+        report['status'] = 'included_recovered'
+        Path('optional_feature_report.json').write_text(json.dumps(report, indent=2) + '\n')
+        return script, None
     try:
         case = research()
         candidate = add(script, case)
