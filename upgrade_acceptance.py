@@ -73,13 +73,22 @@ def require_review(report, sha, timeline):
         rows = disposition.get('inspected_findings', [])
         allowed = {'review_window_boundary_not_master_defect',
                    'approved_transition_misidentified_as_silence'}
+        inspected_findings = report.get('defects_for_inspection', [])
+        inspected_match = (
+            len(inspected_findings) == len(findings)
+            and all(flat.get('seconds') == raw.get('seconds')
+                    and flat.get('description') == raw.get('description')
+                    and isinstance(flat.get('episode_seconds'), (int, float))
+                    for flat, raw in zip(inspected_findings, findings))
+        )
         expected = [hashlib.sha256(json.dumps(row, sort_keys=True).encode()).hexdigest()
-                    for row in findings]
+                    for row in inspected_findings]
         measured_clearance = (
             disposition.get('status') == 'release_with_measured_false_positives'
             and disposition.get('master_sha256') == sha
             and disposition.get('human_listened') is False
-            and len(rows) == len(findings)
+            and inspected_match
+            and len(rows) == len(inspected_findings)
             and [row.get('finding_sha256') for row in rows] == expected
             and all(row.get('classification') in allowed
                     and len(row.get('evidence', [])) >= 2 for row in rows)
