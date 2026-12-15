@@ -90,14 +90,32 @@ def main():
     clip = AudioSegment.from_file(path)
     client = genai.Client(api_key=os.environ['GEMINI_API_KEY'])
     model = os.getenv('AUDIO_REVIEW_MODEL', 'gemini-3.8-flash')
-    report = {'date': args.date, 'basis': 'automated model review of the encoded master',
-              'human_listened': False, 'model': model, 'audio_sha256': hashlib.sha256(path.read_bytes()).hexdigest(),
+    sha = hashlib.sha256(path.read_bytes()).hexdigest()
+    output = Path('rendered_audio_review.json')
+    prior = None
+    if output.exists():
+        try:
+            candidate = json.loads(output.read_text())
+            if (candidate.get('date') == args.date and candidate.get('audio_sha256') == sha
+                and not candidate.get('complete') and isinstance(candidate.get('clips'), list)):
+                prior = candidate
+        except (OSError, ValueError):
+            pass
+    report = prior or {'date': args.date, 'basis': 'automated model review of the encoded master',
+              'human_listened': False, 'model': model, 'audio_sha256': sha,
               'duration_seconds': len(clip)/1000, 'complete': False, 'clips': []}
     report['evidence_contract']='measured-speaker-anchors-v1'
+    report.pop('error_type', None)
+    report.pop('validation_error', None)
     timeline=json.loads(path.with_suffix('.timeline.json').read_text())
-    output = Path('rendered_audio_review.json')
     output.write_text(json.dumps(report, indent=2))
     for start, end in windows(len(clip),size=120000):
+        completed = next((row for row in report['clips']
+                          if abs(row.get('start_seconds', -1)-start/1000) < .001
+                          and abs(row.get('end_seconds', -1)-end/1000) < .001), None)
+        if completed:
+            print(f'Reused exact-master audio review {start/1000:.0f}-{end/1000:.0f}s', flush=True)
+            continue
         buf = io.BytesIO()
         clip[start:end].export(buf, format='mp3', bitrate='96k')
         prompt = '''Evaluate the AUDIO itself for this three-person conversational news podcast.
@@ -152,7 +170,7 @@ Assess each clip independently; do not award missing effects or assume later rep
             prompt += json.dumps([dict(speaker=r['speaker'], text=r['text'],
                 start=round(max(0, r['start']-start/1000),3)) for r in timeline['rows']
                 if r.get('kind')=='speech' and r['start'] < end/1000 and r['end'] > start/1000])
-        for attempt in range(2):
+        for attempt in range(4):
             candidate = None
             try:
                 response = client.models.generate_content(model=model,
@@ -176,7 +194,7 @@ Assess each clip independently; do not award missing effects or assume later rep
                     correction += '\nRetain these original scores exactly while fixing evidence: '+json.dumps(locked_scores)
                     report.setdefault('format_failures', []).append(dict(start_seconds=start/1000,
                         attempt=attempt+1, error=str(exc)[:300], candidate=candidate))
-                if attempt == 1:
+                if attempt == 3:
                     report['error_type'] = type(exc).__name__
                     if isinstance(exc, ValueError):
                         report['validation_error'] = str(exc)[:200]
