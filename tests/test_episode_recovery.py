@@ -1,4 +1,5 @@
 import datetime as dt
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -53,3 +54,35 @@ class RecoveryTests(unittest.TestCase):
     def test_normal_runs_do_not_use_recovery(self):
         with patch.dict(os.environ, {'EPISODE_RECOVERY_DIR': ''}):
             self.assertIsNone(recovery.load_recovery('2026-09-22'))
+
+    def test_hash_bound_recovery_can_refresh_verified_story_facts(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            date = '2026-09-22'
+            script = SCRIPT
+            story = {'published_at': '2026-09-22T10:00:00Z', 'grounded': True,
+                     'facts': ['Stale live figure'], 'headline': 'Market snapshot'}
+            (root/'grounded_story_slate.json').write_text(json.dumps(
+                {'date': date, 'selected': [dict(story) for _ in range(3)]}))
+            (root/'story_slate_decision.json').write_text(json.dumps(
+                {'date': date, 'v3_3_debate_board': {'published_title': 'Old title'}}))
+            (root/f'script_fact_repaired_{date}.txt').write_text(script)
+            repair_root = root/'producer_desk'/'recovery_edits'
+            repair_root.mkdir(parents=True)
+            digest = hashlib.sha256(script.encode()).hexdigest()
+            (repair_root/f'{date}-{digest}.json').write_text(json.dumps({
+                'published_title': 'Verified title',
+                'verified_story_overrides': {'0': {
+                    'facts': ['Fresh verified figure'],
+                    'limitations_or_qualifiers': ['Live observation, not a close']}}
+            }))
+            with patch.dict(os.environ, {'EPISODE_RECOVERY_DIR': folder}), \
+                    patch.object(recovery, '__file__', str(root/'episode_recovery.py')), \
+                    patch.object(recovery.dt, 'datetime', wraps=dt.datetime) as clock:
+                clock.now.return_value = dt.datetime(2026, 9, 22, 18, tzinfo=dt.timezone.utc)
+                restored = recovery.load_recovery(date)
+            self.assertEqual(restored['board']['published_title'], 'Verified title')
+            self.assertEqual(restored['stories'][0]['facts'], ['Fresh verified figure'])
+            self.assertEqual(restored['stories'][0]['limitations_or_qualifiers'],
+                             ['Live observation, not a close'])
+

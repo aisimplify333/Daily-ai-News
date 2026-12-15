@@ -42,22 +42,30 @@ def load_recovery(date_str):
     digest = hashlib.sha256(script.encode("utf-8")).hexdigest()
     edits = Path(__file__).parent / "producer_desk" / "recovery_edits" / f"{date_str}-{digest}.json"
     if edits.is_file():
-        reviewed = json.loads(edits.read_text())
-        if isinstance(reviewed, dict):
-            title = reviewed.get("published_title", "").strip()
+        packet = json.loads(edits.read_text())
+        if isinstance(packet, dict):
+            title = packet.get("published_title", "").strip()
             if title:
                 board["published_title"] = title
-            order = reviewed.get("story_order")
+            order = packet.get("story_order")
             if order is not None:
                 if sorted(order) != list(range(len(stories))):
                     raise ValueError("Reviewed story order must preserve every story exactly once")
                 stories = [stories[index] for index in order]
-            reviewed = reviewed.get("script_edits", [])
-        for old, new in reviewed:
+            for raw_index, updates in packet.get("verified_story_overrides", {}).items():
+                index = int(raw_index)
+                if not 0 <= index < len(stories) or not isinstance(updates, dict):
+                    raise ValueError("Reviewed story override is invalid")
+                stories[index].update(updates)
+            reviewed_edits = packet.get("script_edits", [])
+        else:
+            reviewed_edits = packet
+        for old, new in reviewed_edits:
             if script.count(old) != 1:
                 raise ValueError("Reviewed recovery edit did not match exactly once")
             script = script.replace(old, new, 1)
     if not script.strip():
         raise ValueError("Empty recovery script")
     return {"stories": stories, "board": board, "script": script}
+
 

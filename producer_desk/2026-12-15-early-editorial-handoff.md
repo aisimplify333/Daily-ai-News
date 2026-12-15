@@ -33,3 +33,12 @@ Sources verified December 15:
 Practical candidate — use one folder containing copies of five non-sensitive files. Ask Skydive to rename only the copies using a simple pattern. Keep the originals outside the working folder, close private windows, keep Escape available, and compare the final filenames with the written rule. Record total time including review. This is a proposed reversible test based on OpenAI's documented controls, not a claimed hands-on result.
 
 Marketing status — editorial findings only. No native clip, poll, comment, promotion, audience result or private analytics action is authorized here. Wait for a verified public Tuesday master before marking assets ready.
+
+
+## Completed source master at 08:54 UTC
+
+Run 49489945676 completed and preserved a 24:20.832 timeline master, SHA-256 `d1c484ebc9b215c9264c69415979991bbd33ec52fd9dde089b0f55532c8b444e`, plus every take and the complete audio review. It was not published. The exact-master review reported no audible defects and measured −16.33 LUFS, −1.72 dBTP and 3.1 LU loudness range. These are automated measurements and model observations, not human listening.
+
+The release failed the technical overlap check. It contains two measured 160 ms overlap pairs. The contract requires three to six. Automated editorial scores were story strength 8.5, structure 9.0 and practical value 8.5. Minor presentation scores remain advisory.
+
+Recovery plan `producer_desk/recovery_edits/2026-12-15-7f888b51fdf73baac62604c354dda4e94e1f2a41539eb69dff812bb7c78a05e5.json` binds the latest saved script to refreshed story facts, the twelve targeted dialogue repairs and one additional eligible cut-in. It reuses the preserved voice cache and keeps the completed master as the source asset.
