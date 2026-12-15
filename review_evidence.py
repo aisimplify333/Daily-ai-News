@@ -21,8 +21,13 @@ def validate_timeline_evidence(clip,timeline):
                 raise ValueError(category+': observation must identify a word in its spoken anchor, not generic praise')
             absolute=start+evidence['seconds'];matched=False
             for i,row in enumerate(rows):
-                candidates=[row] if speaker else rows[i:i+3]
                 if speaker and row['speaker']!=speaker:continue
+                candidates=rows[i:i+3]
+                if speaker:
+                    candidates=[]
+                    for candidate in rows[i:i+3]:
+                        if candidate['speaker'] != speaker:break
+                        candidates.append(candidate)
                 text=' '.join(words(' '.join(r['text'] for r in candidates)))
                 if needle in text and row['start']-8<=absolute<=candidates[-1]['end']+8:
                     matched=True;break
