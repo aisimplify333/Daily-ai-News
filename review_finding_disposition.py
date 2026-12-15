@@ -74,6 +74,8 @@ def main():
     qa = json.loads(Path('audio_qa_report.json').read_text())
     sha = hashlib.sha256(master.read_bytes()).hexdigest()
     report = classify_findings(report, timeline, sound, qa, sha)
+    from upgrade_acceptance import require_review
+    report['upgrade_acceptance'] = require_review(report, sha, timeline)
     text = json.dumps(report, indent=2) + '\n'
     root.write_text(text)
     saved.write_text(text)
