@@ -1,0 +1,150 @@
+name: Recover completed daily master after incomplete review
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: Failed production run containing the completed dated master
+        required: true
+        type: string
+      episode_date:
+        description: Episode date (YYYY-MM-DD)
+        required: true
+        type: string
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: daily-podcast-socials
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episode_audio/*.mp3
+            !/episode_audio/*.mp4
+            !/.tts_cache/
+      - name: Guard date, duplicate release and active generation
+        uses: actions/github-script@v7
+        env:
+          EPISODE_DATE: ${{ inputs.episode_date }}
+        with:
+          script: |
+            const fs = require('fs');
+            const date = process.env.EPISODE_DATE;
+            if (!/^20\d\d-\d\d-\d\d$/.test(date)) throw Error('Invalid episode date');
+            const calendar = JSON.parse(fs.readFileSync('production_calendar.json'));
+            if (calendar.skipped_dates?.[date]) throw Error('Owner skipped date: '+date);
+            if (fs.readFileSync('feed.xml','utf8').includes('podcast_'+date+'.mp3'))
+              throw Error('Dated release already exists; inspect instead of overwriting');
+            const {data}=await github.rest.actions.listWorkflowRunsForRepo({...context.repo,per_page:100});
+            const other=data.workflow_runs.find(r => r.id!==context.runId &&
+              ['queued','in_progress','waiting','pending'].includes(r.status) &&
+              /daily_podcast|targeted_episode_repair|recover_completed_daily_master/i.test(r.path));
+            if (other) throw Error('Another production or recovery is active: '+other.id);
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Restore completed master and dated evidence without generation
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_RUN_ID: ${{ inputs.source_run_id }}
+          EPISODE_DATE: ${{ inputs.episode_date }}
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+          gh run download "$SOURCE_RUN_ID" --repo "$GITHUB_REPOSITORY" \
+            --name the-ai-edge-v3-1-hybrid-tts-artifacts --dir _completed_master
+          python - <<'PYCODE'
+          import hashlib, json, os, re, shutil, subprocess
+          from pathlib import Path
+          date=os.environ['EPISODE_DATE']; source=Path('_completed_master'); target=Path('episode_audio')
+          target.mkdir(exist_ok=True)
+          required=[f'podcast_{date}.mp3',f'podcast_{date}.json',f'podcast_{date}.txt',f'podcast_{date}.timeline.json',f'podcast_{date}.chapters.json']
+          for name in required:
+              if not (source/name).is_file(): raise RuntimeError('Missing completed asset: '+name)
+              shutil.copy2(source/name,target/name)
+          for name in (f'clip_{date}.mp3',f'clip_{date}.mp4',f'clip_{date}.vtt'):
+              if (source/name).is_file(): shutil.copy2(source/name,target/name)
+          for name in ('feed.xml','episode_metadata.json','final_acceptance_report.json','audio_engineering_report.json',
+                       'audio_qa_report.json','conversation_overlap_report.json','sound_design_report.json',
+                       'production_delivery_report.json'):
+              if (source/name).is_file(): shutil.copy2(source/name,name)
+          master=target/f'podcast_{date}.mp3'; timeline=json.loads((target/f'podcast_{date}.timeline.json').read_text())
+          sha=hashlib.sha256(master.read_bytes()).hexdigest()
+          if timeline.get('duration_seconds',0)<=1320: raise RuntimeError('Completed master is shorter than 22 minutes')
+          if not re.search(r'podcast_'+re.escape(date)+r'\.mp3',Path('feed.xml').read_text()):
+              raise RuntimeError('Preserved feed lacks dated enclosure')
+          subprocess.run(['ffmpeg','-v','error','-i',str(master),'-f','null','-'],check=True)
+          Path('completed_master_recovery.json').write_text(json.dumps({
+              'date':date,'source_run_id':os.environ['SOURCE_RUN_ID'],'audio_sha256':sha,
+              'duration_seconds':timeline['duration_seconds'],'generation_reused':True,'new_tts_calls':0
+          },indent=2)+'\n')
+          PYCODE
+      - name: Install review and delivery dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          pip install google-genai pydub feedparser requests
+      - name: Complete exact-master review only
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python review_rendered_episode.py --date "${{ inputs.episode_date }}"
+      - name: Enforce hard release gates and advisory-score policy
+        env:
+          EPISODE_DATE: ${{ inputs.episode_date }}
+        run: |
+          python - <<'PYCODE'
+          import hashlib,json,os
+          from pathlib import Path
+          from upgrade_acceptance import require_saved_review
+          date=os.environ['EPISODE_DATE']; master=Path(f'episode_audio/podcast_{date}.mp3')
+          result=require_saved_review(master,date)
+          acceptance=json.loads(Path('final_acceptance_report.json').read_text())
+          if acceptance.get('blocking') or not acceptance.get('publication_allowed'):
+              raise RuntimeError('Final acceptance contains a hard blocker')
+          recovery=json.loads(Path('completed_master_recovery.json').read_text())
+          if hashlib.sha256(master.read_bytes()).hexdigest()!=recovery['audio_sha256']:
+              raise RuntimeError('Review changed the completed paid master')
+          Path(f'producer_desk/{date}-release-readiness.json').write_text(json.dumps({
+              **recovery,'upgrade_acceptance':result,'final_acceptance_status':acceptance.get('status'),
+              'automated_review_complete':True,'human_listened':False,
+              'marketing_engine_handoff':'Editorial and asset readiness only; native promotion and private analytics remain out of scope.'
+          },indent=2)+'\n')
+          PYCODE
+          python production_delivery_gate.py --feed feed.xml --min-minutes 22.01 --max-minutes 30
+          python distribution_package.py
+          python episode_pages.py
+      - name: Commit the preserved accepted master and public evidence
+        env:
+          EPISODE_DATE: ${{ inputs.episode_date }}
+        run: |
+          git config user.name 'AI Edge production'
+          git config user.email 'production@users.noreply.github.com'
+          git add feed.xml episode_metadata.json episodes sitemap.xml distribution \
+            "episode_audio/podcast_${EPISODE_DATE}."* "episode_audio/clip_${EPISODE_DATE}."* \
+            "producer_desk/${EPISODE_DATE}-release-readiness.json"
+          git commit -m "Publish preserved ${EPISODE_DATE} master after completed exact-master review"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
+      - name: Verify listener-visible feed, page and playable enclosure
+        run: python verify_publication.py --date "${{ inputs.episode_date }}" --attempts 60 --interval 20
+      - name: Preserve recovery evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: completed-master-recovery-${{ inputs.episode_date }}
+          retention-days: 14
+          path: |
+            completed_master_recovery.json
+            rendered_audio_review.json
+            episode_audio/podcast_${{ inputs.episode_date }}.upgrade-review.json
+            producer_desk/${{ inputs.episode_date }}-release-readiness.json
+            public_delivery_report.json
