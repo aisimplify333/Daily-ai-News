@@ -10,6 +10,9 @@ on:
         description: Episode date (YYYY-MM-DD)
         required: true
         type: string
+  push:
+    branches: [main]
+    paths: [RECOVER_COMPLETED_DAILY_MASTER]
 permissions:
   contents: write
   actions: read
@@ -31,10 +34,27 @@ jobs:
             !/episode_audio/*.mp3
             !/episode_audio/*.mp4
             !/.tts_cache/
+      - name: Resolve bounded recovery request
+        id: request
+        env:
+          INPUT_RUN_ID: ${{ inputs.source_run_id }}
+          INPUT_DATE: ${{ inputs.episode_date }}
+        run: |
+          python - <<'PYCODE'
+          import json,os
+          from pathlib import Path
+          run_id=os.environ.get('INPUT_RUN_ID','').strip(); date=os.environ.get('INPUT_DATE','').strip()
+          if not run_id or not date:
+              request=json.loads(Path('RECOVER_COMPLETED_DAILY_MASTER').read_text())
+              run_id=str(request['source_run_id']); date=str(request['episode_date'])
+          with open(os.environ['GITHUB_OUTPUT'],'a') as output:
+              output.write('source_run_id='+run_id+'\n')
+              output.write('episode_date='+date+'\n')
+          PYCODE
       - name: Guard date, duplicate release and active generation
         uses: actions/github-script@v7
         env:
-          EPISODE_DATE: ${{ inputs.episode_date }}
+          EPISODE_DATE: ${{ steps.request.outputs.episode_date }}
         with:
           script: |
             const fs = require('fs');
@@ -56,8 +76,8 @@ jobs:
       - name: Restore completed master and dated evidence without generation
         env:
           GH_TOKEN: ${{ github.token }}
-          SOURCE_RUN_ID: ${{ inputs.source_run_id }}
-          EPISODE_DATE: ${{ inputs.episode_date }}
+          SOURCE_RUN_ID: ${{ steps.request.outputs.source_run_id }}
+          EPISODE_DATE: ${{ steps.request.outputs.episode_date }}
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
           gh run download "$SOURCE_RUN_ID" --repo "$GITHUB_REPOSITORY" \
@@ -96,10 +116,10 @@ jobs:
       - name: Complete exact-master review only
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python review_rendered_episode.py --date "${{ inputs.episode_date }}"
+        run: python review_rendered_episode.py --date "${{ steps.request.outputs.episode_date }}"
       - name: Enforce hard release gates and advisory-score policy
         env:
-          EPISODE_DATE: ${{ inputs.episode_date }}
+          EPISODE_DATE: ${{ steps.request.outputs.episode_date }}
         run: |
           python - <<'PYCODE'
           import hashlib,json,os
@@ -124,7 +144,7 @@ jobs:
           python episode_pages.py
       - name: Commit the preserved accepted master and public evidence
         env:
-          EPISODE_DATE: ${{ inputs.episode_date }}
+          EPISODE_DATE: ${{ steps.request.outputs.episode_date }}
         run: |
           git config user.name 'AI Edge production'
           git config user.email 'production@users.noreply.github.com'
@@ -135,16 +155,16 @@ jobs:
           git pull --rebase --autostash origin main
           git push origin HEAD:main
       - name: Verify listener-visible feed, page and playable enclosure
-        run: python verify_publication.py --date "${{ inputs.episode_date }}" --attempts 60 --interval 20
+        run: python verify_publication.py --date "${{ steps.request.outputs.episode_date }}" --attempts 60 --interval 20
       - name: Preserve recovery evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: completed-master-recovery-${{ inputs.episode_date }}
+          name: completed-master-recovery-${{ steps.request.outputs.episode_date }}
           retention-days: 14
           path: |
             completed_master_recovery.json
             rendered_audio_review.json
-            episode_audio/podcast_${{ inputs.episode_date }}.upgrade-review.json
-            producer_desk/${{ inputs.episode_date }}-release-readiness.json
+            episode_audio/podcast_${{ steps.request.outputs.episode_date }}.upgrade-review.json
+            producer_desk/${{ steps.request.outputs.episode_date }}-release-readiness.json
             public_delivery_report.json
