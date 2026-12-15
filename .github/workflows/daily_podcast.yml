@@ -189,7 +189,7 @@ jobs:
           if [[ -n "$research_report" ]]; then
             research_dir="$(dirname "$research_report")"
             for file in grounded_story_slate.json story_slate_decision.json grounded_research_report.json; do
-              if [[ ! -f "$recovery_dir/$file" && -f "$research_dir/$file" ]]; then
+              if [[ -f "$research_dir/$file" ]]; then
                 cp "$research_dir/$file" "$recovery_dir/$file"
               fi
             done
