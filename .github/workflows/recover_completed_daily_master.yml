@@ -44,12 +44,15 @@ jobs:
           import json,os
           from pathlib import Path
           run_id=os.environ.get('INPUT_RUN_ID','').strip(); date=os.environ.get('INPUT_DATE','').strip()
+          resume_id=''
           if not run_id or not date:
               request=json.loads(Path('RECOVER_COMPLETED_DAILY_MASTER').read_text())
               run_id=str(request['source_run_id']); date=str(request['episode_date'])
+              resume_id=str(request.get('resume_review_run_id',''))
           with open(os.environ['GITHUB_OUTPUT'],'a') as output:
               output.write('source_run_id='+run_id+'\n')
               output.write('episode_date='+date+'\n')
+              output.write('resume_review_run_id='+resume_id+'\n')
           PYCODE
       - name: Guard date, duplicate release and active generation
         uses: actions/github-script@v7
@@ -78,10 +81,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           SOURCE_RUN_ID: ${{ steps.request.outputs.source_run_id }}
           EPISODE_DATE: ${{ steps.request.outputs.episode_date }}
+          RESUME_REVIEW_RUN_ID: ${{ steps.request.outputs.resume_review_run_id }}
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
           gh run download "$SOURCE_RUN_ID" --repo "$GITHUB_REPOSITORY" \
             --name the-ai-edge-v3-1-hybrid-tts-artifacts --dir _completed_master
+          if [[ -n "$RESUME_REVIEW_RUN_ID" ]]; then
+            gh run download "$RESUME_REVIEW_RUN_ID" --repo "$GITHUB_REPOSITORY" \
+              --name "completed-master-recovery-$EPISODE_DATE" --dir _resume_review
+            if [[ -f _resume_review/rendered_audio_review.json ]]; then
+              cp _resume_review/rendered_audio_review.json rendered_audio_review.json
+            fi
+          fi
           python - <<'PYCODE'
           import hashlib, json, os, re, shutil, subprocess
           from pathlib import Path
