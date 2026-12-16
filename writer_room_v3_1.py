@@ -3180,12 +3180,21 @@ def install_v3_1(g: Dict[str, Any]) -> None:
         # One final bounded scene pass AFTER expansion/trim, BEFORE the fact audit.
         # Exact local edits preserve good scenes; no full-script replacement/retry loop.
         from crew_review import review_final_scenes
-        script, crew_report = review_final_scenes(
-            script, stories, board,
-            request=final_editor_request,
-            normalize=stabilize,
-            assess=lambda candidate: _assess(candidate, stories, board, fuel),
-        )
+        if recovery:
+            crew_report = {
+                "status": "preserved_recovery_script",
+                "blocking": False,
+                "changed": False,
+                "source": "hash-bound same-day recovery checkpoint",
+                "note": "No model rewrite was run; the recovered script was re-normalized and re-assessed.",
+            }
+        else:
+            script, crew_report = review_final_scenes(
+                script, stories, board,
+                request=final_editor_request,
+                normalize=stabilize,
+                assess=lambda candidate: _assess(candidate, stories, board, fuel),
+            )
         Path("crew_review_report.json").write_text(
             json.dumps(crew_report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         assessment = _assess(script, stories, board, fuel)
@@ -3208,37 +3217,74 @@ def install_v3_1(g: Dict[str, Any]) -> None:
             candidate = stabilize(ensure_feature_fallback(candidate))
             return candidate
 
-        script, acceptance = repair_and_verify(
-            script, stories, board,
-            request=final_editor_request,
-            normalize=stabilize,
-            assess=lambda candidate: _assess(candidate, stories, board, fuel),
-            finish=finish_editorial)
+        if recovery:
+            acceptance = {
+                "status": "recovery_revalidated",
+                "pass": bool(assessment.get("pass")),
+                "publication_allowed": bool(assessment.get("pass")),
+                "blocking": not bool(assessment.get("pass")),
+                "changed": False,
+                "source": "hash-bound same-day recovery checkpoint",
+                "note": "No acceptance rewrite was run; the recovered script was re-assessed as-is.",
+            }
+            Path("final_acceptance_report.json").write_text(
+                json.dumps(acceptance, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+        else:
+            script, acceptance = repair_and_verify(
+                script, stories, board,
+                request=final_editor_request,
+                normalize=stabilize,
+                assess=lambda candidate: _assess(candidate, stories, board, fuel),
+                finish=finish_editorial)
 
         # Add a separately researched case AFTER core runtime editing and acceptance.
-        # All three stories, sponsors, Rufus and closing survive unchanged.
+        # A recovery reuses the exact feature and its saved evidence instead of
+        # making another research or rewrite call against a completed checkpoint.
         from jamie_transformation import research as research_jamie, add_feature, status as jamie_status
         from grounded_news_v1 import _grounded_text
         from production_resilience import optional_feature
-        script, case = optional_feature(script, date_str,
-            lambda: research_jamie(date_str, lambda prompt: _grounded_text(prompt, model=GROUNDED_NEWS_MODEL)),
-            lambda core, case: add_feature(core, case, final_editor_request))
+        case = None
+        if recovery:
+            recovery_root = Path(os.getenv("EPISODE_RECOVERY_DIR", ""))
+            for artifact_name in (
+                "jamie_transformation_case.json",
+                "jamie_transformation_report.json",
+                "jamie_research_report.json",
+                "optional_feature_report.json",
+            ):
+                source = recovery_root / artifact_name
+                if source.is_file():
+                    Path(artifact_name).write_bytes(source.read_bytes())
+            case_path = recovery_root / "jamie_transformation_case.json"
+            if case_path.is_file():
+                try:
+                    case = json.loads(case_path.read_text(encoding="utf-8"))
+                except (ValueError, OSError):
+                    case = None
+        else:
+            script, case = optional_feature(script, date_str,
+                lambda: research_jamie(date_str, lambda prompt: _grounded_text(prompt, model=GROUNDED_NEWS_MODEL)),
+                lambda core, case: add_feature(core, case, final_editor_request))
         stories = [dict(story) for story in stories]
         if case:
             stories[0]['jamie_transformation_case'] = case
 
-        # Repair the actual shortfall with source-supported scene development,
-        # preserving existing stories, sponsors and the complete Jamie feature.
+        # Repair a new script shortfall with source-supported scene development.
+        # A recovery checkpoint already passed this bounded stage; never expand it
+        # again because that can break segments, sponsors and approved dialogue.
         from production_standards import MIN_SPOKEN_WORDS, spoken_words, require_script
-        for _ in range(3):
-            deficit = MIN_SPOKEN_WORDS - spoken_words(script)
-            if deficit <= 0:
-                break
-            candidate = _expand_segment_four(g, script, stories, date_str, board,
-                                              add_words=min(650, deficit + 100))
-            if spoken_words(candidate) <= spoken_words(script):
-                break
-            script = candidate
+        if not recovery:
+            for _ in range(3):
+                deficit = MIN_SPOKEN_WORDS - spoken_words(script)
+                if deficit <= 0:
+                    break
+                candidate = _expand_segment_four(g, script, stories, date_str, board,
+                                                  add_words=min(650, deficit + 100))
+                if spoken_words(candidate) <= spoken_words(script):
+                    break
+                script = candidate
         Path(f"script_length_checkpoint_{date_str}.txt").write_text(script)
         require_script(script, date_str)
 
