@@ -1,16 +1,18 @@
 {
   "schema": "the-ai-edge-editorial-readiness-v1",
   "date": "2026-12-16",
-  "verified_at_utc": "2026-12-16T08:58:26Z",
+  "verified_at_utc": "2026-12-16T12:03:15.941Z",
   "owner": "Daniel Wabs",
   "public_safe": true,
   "privacy_note": "No listener identities, private analytics, credentials, or subscription data are included.",
-  "status": "blocked_before_tts",
-  "marketing_engine_action": "do_not_publish_or_promote_2026-12-16; no playable asset exists",
+  "status": "published_playable",
+  "marketing_engine_action": "Editorial package and public assets are ready. The Marketing Engine owns any Spotify-native clips, polls, routine replies, promotion experiments and audience reporting. Do not claim human listening; Spotify RSS ingestion remained pending at the recorded check.",
   "release_target": {
     "time": "06:30",
     "timezone": "America/New_York",
-    "status": "not_met_at_verification"
+    "status": "missed",
+    "playable_verified_at_utc": "2026-12-16T11:57:00Z",
+    "approximate_lateness_minutes": 27
   },
   "assets": {
     "research": {
@@ -22,84 +24,146 @@
       "complete": true,
       "reused": true,
       "spoken_word_checkpoint": 4166,
-      "working_title": "Meta launches Muse AI agent in India through app and WhatsApp",
+      "title": "Meta launches Muse AI agent in India through app and WhatsApp",
       "source_checkpoint_sha256": "29b21281d861ae46c6f602106d26a963b31eb388f8f3bee174b500f3377990f2",
-      "latest_revalidated_script_sha256": "c396edda5aeae089669e14035b6d45270d372ad4b976d640b0b34d10e8da4bf7"
+      "latest_revalidated_script_sha256": "c396edda5aeae089669e14035b6d45270d372ad4b976d640b0b34d10e8da4bf7",
+      "structure": "five segments / three major stories"
     },
     "audio": {
-      "complete": false,
-      "generated": false,
-      "paid_takes_created": false,
-      "master_present": false,
-      "human_listened": false
+      "complete": true,
+      "generated": true,
+      "master_present": true,
+      "human_listened": false,
+      "duration_seconds": 1363.514,
+      "duration_display": "22:43.5",
+      "size_bytes": 32726061,
+      "bitrate_bps": 192003,
+      "sha256": "3c4adc724f4599d4ffea48d917915b4f0a09735d8a06d25e7fd632b11d063ae7",
+      "full_decode_errors": 0,
+      "voice_overlap": {
+        "eligible_mixes": 3,
+        "overlap_ms_each": 160
+      },
+      "paid_takes_preserved": true
     },
     "deployment": {
-      "dispatched": false,
-      "completed": false
+      "dispatched": true,
+      "completed": true,
+      "production_run": {
+        "number": 781,
+        "id": 49776809025,
+        "result": "success"
+      },
+      "publisher_run": {
+        "number": 55,
+        "id": 49789939505,
+        "result": "success"
+      }
     },
     "publication": {
-      "rss_item": false,
-      "dated_enclosure": false,
-      "episode_page": false,
-      "playable_media": false,
-      "spotify_episode": false
+      "rss_item": true,
+      "dated_enclosure": true,
+      "episode_page": true,
+      "playable_media": true,
+      "episode_url": "https://aisimplify333.github.io/Daily-ai-News/episodes/2026-12-16/",
+      "enclosure_url": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-16.mp3",
+      "enclosure_length": "32726061",
+      "rss_pub_date": "Wed, 16 Dec 2026 11:41:39 -0000",
+      "permanent_guid": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-16.mp3",
+      "guid_is_permalink": false,
+      "spotify_episode": false,
+      "spotify_checked_at_utc": "2026-12-16T12:03:15.941Z",
+      "spotify_blocker": "Spotify show collection still listed 2026-12-15 as the newest playable episode; RSS ingestion/propagation for 2026-12-16 was not yet observable."
     }
+  },
+  "quality": {
+    "assessment_basis": "Automated encoded-master review with timestamped spoken anchors, measured timeline inspection, public playback start verification and full binary decode. No end-to-end human listening was performed.",
+    "factual_defects": [],
+    "technical_defects": [],
+    "audio_review_status": "no_audible_defects_reported_by_automated_review",
+    "creative_target_met": false,
+    "audio_scores_minimums": {
+      "clarity": 6.5,
+      "cast_connection": 6,
+      "jamie_range": 6,
+      "rufus_range": 6,
+      "pacing": 6
+    },
+    "editorial_scores": {
+      "story_strength": 8.5,
+      "structure": 9,
+      "practical_value": 8.5
+    },
+    "presentation_warnings": [
+      "Runtime cleared the hard 22-minute safeguard but missed the 24-27 minute creative target.",
+      "Automated audio review scored several cast-connection, range and pacing sections at 6.0-7.0; the advisory 9/10 creative target was not met.",
+      "Metadata repeats a generic listener question derived from the title.",
+      "Transition and sound-design events are present in the timeline, but background-music ducking was not independently verified by end-to-end listening."
+    ]
+  },
+  "editorial_evidence": {
+    "jamie_try_this": {
+      "topic": "PlantVillage Nuru",
+      "duration_seconds": 164.224,
+      "source_backed": true,
+      "example_labeling": "real capability with clearly stated limitations and human-verification advice"
+    },
+    "rufus_framing": "Explicitly imagined/theoretical on-location framing.",
+    "transitions": {
+      "count": 4,
+      "source": "approved ai-edge-studio-v2 transition asset",
+      "varied": true
+    },
+    "review_anchors": [
+      "The script distinguishes Reuters-reported facts from analysis and refuses an unsupported causal link.",
+      "The script identifies syndicated Reuters copy rather than presenting it as a primary product source.",
+      "The practical segment states image-quality and trained-disease-set limitations and requires human verification for complex cases."
+    ]
   },
   "runs": [
     {
       "run_number": 778,
       "run_id": 49753636792,
       "result": "failed_before_tts",
-      "blocker": "three spaced rhetorical cut-ins required",
       "paid_tts_calls": 0
     },
     {
       "run_number": 779,
       "run_id": 49756168875,
       "result": "failed_before_tts",
-      "blocker": "recovery reran optional feature/expansion and broke the structural contract",
       "paid_tts_calls": 0
     },
     {
       "run_number": 780,
       "run_id": 49757305735,
       "result": "failed_before_tts",
-      "blocker": "saved script had four numbered segment headers; the missing Segment 1 header made the opening sponsor window invisible to the structural gate",
       "paid_tts_calls": 0
+    },
+    {
+      "run_number": 781,
+      "run_id": 49776809025,
+      "result": "success",
+      "note": "Reused completed research and revalidated script; no duplicate production run was started."
     }
-  ],
-  "hard_defects": [
-    "The saved script contained Segment 2 through Segment 5 headings but omitted the Segment 1 formatting header.",
-    "Because the gate derives the welcome and two-line opening sponsor read from Segment 1, five_segments, welcome_after_music, sponsor_at_segment1_break, sponsor_opener_exact and sponsor_alex_two_line_read all failed.",
-    "No dated audio master, deployment, RSS item, public episode page or Spotify episode exists for 2026-12-16."
-  ],
-  "presentation_warnings": [
-    "Script telemetry flagged a generic listener question, one 57-word Alex exposition run, repeated sponsor language and no continuity callback.",
-    "These are script-level warnings only; no audio was rendered or listened to."
   ],
   "corrective_changes": [
     {
       "commit": "178399ee3411299417198f56972e44311b6a0699",
-      "change": "Preserve a completed recovery script and reuse saved Jamie feature evidence instead of rerunning model rewrites or expansion."
+      "change": "Preserve completed recovery script and reuse saved Jamie evidence."
     },
     {
       "commit": "a41dcbb0ef1dc4ad6906471f08eaec6da60df0fc",
-      "change": "Restore a missing Segment 1 header deterministically only when headings 2-5 are present; no spoken lines are changed."
+      "change": "Restore the missing Segment 1 formatting header without changing spoken lines."
     },
     {
       "commit": "1d21378031dbd8a35545f14d79427aae32a861d7",
       "change": "Add regression coverage for the missing opening-header case."
+    },
+    {
+      "commit": "31fef549de2eccdf1325786e468590b23fdfa95d",
+      "change": "Run the bounded recovery from the preserved research/script checkpoints."
     }
   ],
-  "verification": {
-    "repository_feed_latest_date": "2026-12-15",
-    "repository_feed_latest_enclosure": "https://github.com/aisimplify333/Daily-ai-News/releases/download/media-2026-12/4d1cc8178be4f145-podcast_2026-12-15.mp3",
-    "public_feed_last_build_date": "Tue, 15 Dec 2026 10:15:59 -0000",
-    "public_dated_page_2026_12_16": "unavailable",
-    "spotify_latest_release_date": "2026-12-15",
-    "spotify_latest_status": "PLAYABLE",
-    "spotify_latest_duration_ms": "1471995"
-  },
   "reliability": {
     "five_consecutive_on_time_weekday_releases": "target_not_achieved"
   },
@@ -107,24 +171,26 @@
     {
       "title": "Your AI Assistant Has an Email Address Now—What Should You Forward?",
       "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "refresh_required": true
+      "source_date": "2026-12-15",
+      "refreshed_on": "2026-12-16"
     },
     {
       "title": "Google’s Decision Model vs. Human Judgment: Who Gets the Final Call?",
       "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "refresh_required": true
+      "source_date": "2026-12-15",
+      "refreshed_on": "2026-12-16"
     },
     {
       "title": "Anthropic Wants Independent AI Evaluators Inside the Lab",
       "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "refresh_required": true
+      "source_date": "2026-12-15",
+      "refreshed_on": "2026-12-16"
     }
   ],
   "next_cycle_practical_candidate": {
     "name": "Dot email boundary test",
     "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "example": "Forward a copied, non-sensitive sample invoice or a hypothetical scheduling thread. Ask for comparison or a draft only, prohibit sending or commitments, inspect the draft and permissions, and count review time as part of the result.",
-    "evidence_label": "proposed test, not a measured outcome",
-    "refresh_required": true
+    "evidence_label": "proposed test, not a measured outcome"
   }
 }
