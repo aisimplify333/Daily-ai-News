@@ -13,8 +13,12 @@ def checkpoint(folder, date):
     # A completed master must be recovered for publication, never regenerated.
     if (root / f'podcast_{date}.mp3').exists():
         return 'completed_master'
+    # Prefer the exact script closest to TTS. A substantive length checkpoint
+    # must not be discarded in favor of an earlier, shorter fact candidate.
     for name in (f'script_pre_tts_{date}.txt', 'script_editorial_blocked.txt',
-                 f'script_fact_repaired_{date}.txt', f'script_fact_candidate_{date}.txt'):
+                 f'script_fact_repaired_{date}.txt',
+                 f'script_length_checkpoint_{date}.txt',
+                 f'script_fact_candidate_{date}.txt'):
         p = root / name
         if p.is_file() and p.stat().st_size and all((root / f).exists() for f in
                 ('grounded_story_slate.json','story_slate_decision.json')):
