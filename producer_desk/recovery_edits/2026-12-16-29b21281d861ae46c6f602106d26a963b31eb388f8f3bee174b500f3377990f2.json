@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16",
+  "source_sha256": "29b21281d861ae46c6f602106d26a963b31eb388f8f3bee174b500f3377990f2",
+  "purpose": "Targeted pre-TTS rhetorical cut-in repair. Preserve all research, structure and unaffected dialogue.",
+  "published_title": "Meta launches Muse AI agent in India through app and WhatsApp",
+  "script_edits": [
+    [
+      "JAMIE: Hold on. Are you saying you'd want a list of —\nRUFUS: Merchants, yes. Which shops, which travel sites. If I'm going to hand over a task, I'd like to know whose shelves it's browsing.",
+      "JAMIE: Hold on. You'd want a list of —\nRUFUS: Merchants, yes. Which shops and travel sites are actually on the other side?"
+    ],
+    [
+      "ALEX: Let me try a theory. Reuters framed this as a direct competitive move against Meta and OpenAI. So Google launches Monday and Meta launches in India on Wednesday, and, well, you see where I'm going—",
+      "ALEX: So Google launches Monday and Meta arrives Wednesday, and you're thinking—"
+    ]
+  ],
+  "verification": {
+    "expected_eligible_spaced_cutins": 3,
+    "existing_cutin": "RUFUS: Right, and that's where I get— / JAMIE: Suspicious? Go on, say it, you're dying to.",
+    "repair_scope": "two localized dialogue replacements; no source, story, sponsor, cast or runtime target changes",
+    "listening_claim": false
+  }
+}
