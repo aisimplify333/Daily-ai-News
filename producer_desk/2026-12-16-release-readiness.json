@@ -1,0 +1,130 @@
+{
+  "schema": "the-ai-edge-editorial-readiness-v1",
+  "date": "2026-12-16",
+  "verified_at_utc": "2026-12-16T08:58:26Z",
+  "owner": "Daniel Wabs",
+  "public_safe": true,
+  "privacy_note": "No listener identities, private analytics, credentials, or subscription data are included.",
+  "status": "blocked_before_tts",
+  "marketing_engine_action": "do_not_publish_or_promote_2026-12-16; no playable asset exists",
+  "release_target": {
+    "time": "06:30",
+    "timezone": "America/New_York",
+    "status": "not_met_at_verification"
+  },
+  "assets": {
+    "research": {
+      "complete": true,
+      "reused": true,
+      "artifact_run_id": 49753636792
+    },
+    "script": {
+      "complete": true,
+      "reused": true,
+      "spoken_word_checkpoint": 4166,
+      "working_title": "Meta launches Muse AI agent in India through app and WhatsApp",
+      "source_checkpoint_sha256": "29b21281d861ae46c6f602106d26a963b31eb388f8f3bee174b500f3377990f2",
+      "latest_revalidated_script_sha256": "c396edda5aeae089669e14035b6d45270d372ad4b976d640b0b34d10e8da4bf7"
+    },
+    "audio": {
+      "complete": false,
+      "generated": false,
+      "paid_takes_created": false,
+      "master_present": false,
+      "human_listened": false
+    },
+    "deployment": {
+      "dispatched": false,
+      "completed": false
+    },
+    "publication": {
+      "rss_item": false,
+      "dated_enclosure": false,
+      "episode_page": false,
+      "playable_media": false,
+      "spotify_episode": false
+    }
+  },
+  "runs": [
+    {
+      "run_number": 778,
+      "run_id": 49753636792,
+      "result": "failed_before_tts",
+      "blocker": "three spaced rhetorical cut-ins required",
+      "paid_tts_calls": 0
+    },
+    {
+      "run_number": 779,
+      "run_id": 49756168875,
+      "result": "failed_before_tts",
+      "blocker": "recovery reran optional feature/expansion and broke the structural contract",
+      "paid_tts_calls": 0
+    },
+    {
+      "run_number": 780,
+      "run_id": 49757305735,
+      "result": "failed_before_tts",
+      "blocker": "saved script had four numbered segment headers; the missing Segment 1 header made the opening sponsor window invisible to the structural gate",
+      "paid_tts_calls": 0
+    }
+  ],
+  "hard_defects": [
+    "The saved script contained Segment 2 through Segment 5 headings but omitted the Segment 1 formatting header.",
+    "Because the gate derives the welcome and two-line opening sponsor read from Segment 1, five_segments, welcome_after_music, sponsor_at_segment1_break, sponsor_opener_exact and sponsor_alex_two_line_read all failed.",
+    "No dated audio master, deployment, RSS item, public episode page or Spotify episode exists for 2026-12-16."
+  ],
+  "presentation_warnings": [
+    "Script telemetry flagged a generic listener question, one 57-word Alex exposition run, repeated sponsor language and no continuity callback.",
+    "These are script-level warnings only; no audio was rendered or listened to."
+  ],
+  "corrective_changes": [
+    {
+      "commit": "178399ee3411299417198f56972e44311b6a0699",
+      "change": "Preserve a completed recovery script and reuse saved Jamie feature evidence instead of rerunning model rewrites or expansion."
+    },
+    {
+      "commit": "a41dcbb0ef1dc4ad6906471f08eaec6da60df0fc",
+      "change": "Restore a missing Segment 1 header deterministically only when headings 2-5 are present; no spoken lines are changed."
+    },
+    {
+      "commit": "1d21378031dbd8a35545f14d79427aae32a861d7",
+      "change": "Add regression coverage for the missing opening-header case."
+    }
+  ],
+  "verification": {
+    "repository_feed_latest_date": "2026-12-15",
+    "repository_feed_latest_enclosure": "https://github.com/aisimplify333/Daily-ai-News/releases/download/media-2026-12/4d1cc8178be4f145-podcast_2026-12-15.mp3",
+    "public_feed_last_build_date": "Tue, 15 Dec 2026 10:15:59 -0000",
+    "public_dated_page_2026_12_16": "unavailable",
+    "spotify_latest_release_date": "2026-12-15",
+    "spotify_latest_status": "PLAYABLE",
+    "spotify_latest_duration_ms": "1471995"
+  },
+  "reliability": {
+    "five_consecutive_on_time_weekday_releases": "target_not_achieved"
+  },
+  "next_cycle_title_candidates": [
+    {
+      "title": "Your AI Assistant Has an Email Address Now—What Should You Forward?",
+      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "refresh_required": true
+    },
+    {
+      "title": "Google’s Decision Model vs. Human Judgment: Who Gets the Final Call?",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "refresh_required": true
+    },
+    {
+      "title": "Anthropic Wants Independent AI Evaluators Inside the Lab",
+      "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "refresh_required": true
+    }
+  ],
+  "next_cycle_practical_candidate": {
+    "name": "Dot email boundary test",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "example": "Forward a copied, non-sensitive sample invoice or a hypothetical scheduling thread. Ask for comparison or a draft only, prohibit sending or commitments, inspect the draft and permissions, and count review time as part of the result.",
+    "evidence_label": "proposed test, not a measured outcome",
+    "refresh_required": true
+  }
+}
