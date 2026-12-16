@@ -2305,6 +2305,13 @@ def _deterministic_structure_repair(
             redundant.add(i)
         else:
             collapsed.append(number)
+    # The cold open is Segment 1 even when a model omits only its formatting
+    # header. Repair that narrow case without rewriting any spoken line. This
+    # keeps the assessment window aligned with the actual opening/sponsor block.
+    if collapsed == [2, 3, 4, 5] and headings and headings[0][0] > 0:
+        lines.insert(0, "### SEGMENT 1 — Cold Open and Welcome")
+        collapsed.insert(0, 1)
+        redundant = {index + 1 for index in redundant}
     if collapsed == [1, 2, 3, 4, 5]:
         lines = [line for i, line in enumerate(lines) if i not in redundant]
     failed = set(assessment.get("failed") or [])
