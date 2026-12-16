@@ -1,65 +1,26 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-16",
   "attempts": [
     {
       "case": {
         "feature_mode": "real_case",
-        "subject": "Optimizing agricultural water usage via sensor-driven AI",
-        "tool": "Hydrosat / Predictive AI Analytics",
-        "problem": "Farmers often over-water or under-water crops because they lack localized, real-time data on plant stress, leading to resource waste and lower yields.",
-        "workflow": "The system combines satellite thermal imagery with AI models to track evapotranspiration levels across specific fields. It generates daily reports for farmers indicating exactly which zones are water-stressed. The farmer reviews the digital heatmap on a tablet, then adjusts irrigation pivots accordingly.",
-        "result": "Farmers can target irrigation precisely to stressed zones rather than blanketing entire fields, reducing water consumption while maintaining or improving crop health.",
-        "result_basis": "Independent reporting and agricultural trade press documenting field-level deployment.",
-        "measurement_context": "Reported reduction in water usage compared to standard scheduled irrigation.",
-        "case_date": "October 14, 2026",
-        "source_url": "https://www.agdaily.com/technology/ai-satellite-data-transforming-precision-irrigation/",
-        "source_quote": "By processing satellite-based thermal data, the AI identifies plant-level water stress before it is visible to the human eye, allowing for precise irrigation.",
-        "limitation": "The tool relies on satellite clear-sky conditions and requires existing variable-rate irrigation infrastructure on the farm to be effective.",
-        "listener_action": "Check if your local agricultural extension service provides access to thermal imagery tools or if your irrigation controller supports automated data-driven scheduling.",
-        "availability": "Commercially available for mid-to-large scale farming operations.",
-        "episode_date": "2026-12-11"
+        "subject": "Early crop disease detection for smallholder farmers",
+        "tool": "Nuru (by PlantVillage)",
+        "problem": "Smallholder farmers often lack access to agronomists to diagnose crop diseases, leading to widespread harvest loss before damage is visible.",
+        "workflow": "A farmer uses a smartphone to take a photo of a crop leaf. The Nuru app, running an on-device AI model that does not require an internet connection, analyzes the image to identify specific diseases or pests and provides a treatment plan.",
+        "result": "Farmers can receive immediate, actionable diagnoses for crops like cassava, helping them treat issues before they spread across the field.",
+        "result_basis": "Independent reporting and project documentation from Penn State's PlantVillage.",
+        "measurement_context": "Reported usage for diagnosing crops across Africa since 2018; documented as a practical solution for farmers without data plans or expert access.",
+        "case_date": "November 27, 2026 (checked availability)",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-RM659wag9ePam8FcVThvMEuCXRWMUgwP6m4tdnLovcAs8dy73I8QP7n0-4FH_bddagVyFt0tvWFjnEdopLshSrgWnV60uk68V_bc3MXVl4tseF1VBndvR-WdmxFPvFmY8TmAtMfjD2VktWLJg9I5KO2GxI3ag10=",
+        "source_quote": "",
+        "limitation": "Accuracy depends on image quality and the specific diseases the model was trained to recognize; human verification remains essential for complex cases.",
+        "listener_action": "Search for PlantVillage Nuru to see how offline-first mobile AI supports field diagnostics in resource-constrained environments.",
+        "availability": "Available as a mobile application for Android.",
+        "episode_date": "2026-12-16",
+        "source_acceptance": "single_major_source_attributed"
       },
-      "reason": "source_quote_not_found"
-    },
-    {
-      "case": {
-        "feature_mode": "real_case",
-        "subject": "Precision irrigation management using thermal satellite data",
-        "tool": "Hydrosat IrriWatch",
-        "problem": "Farmers often over-water or under-water crops due to a lack of precise, field-level real-time data on soil moisture and plant water stress.",
-        "workflow": "The system processes high-resolution thermal infrared satellite data through proprietary AI algorithms to measure evapotranspiration, root zone soil moisture, and crop water deficit, providing actionable irrigation schedules to growers via a web portal or app.",
-        "result": "Growers can target irrigation to specific stressed zones based on thermal signatures, reducing water consumption and energy use while protecting yield.",
-        "result_basis": "Company case documentation; industry reporting on thermal infrared satellite application in agriculture.",
-        "measurement_context": "Reported reduction in water usage and optimization of irrigation efficiency compared to traditional scheduling.",
-        "case_date": "November 20, 2026",
-        "source_url": "https://www.icid.org/Session_HS6.9_Meeting_Organizer.pdf",
-        "source_quote": "Hydrosat leverages land surface temperature measured by thermal infrared (TIR) satellite technology to help growers save water and increase yields.",
-        "limitation": "Effectiveness depends on satellite revisit frequency, clear-sky conditions, and the presence of variable-rate irrigation infrastructure on the farm.",
-        "listener_action": "Evaluate whether your current irrigation system supports variable-rate application and if your crops show water-stress patterns identifiable through thermal mapping tools.",
-        "availability": "Commercially available via Hydrosat's IrriWatch platform for agricultural operations.",
-        "episode_date": "2026-12-11"
-      },
-      "reason": "source_quote_not_found"
-    },
-    {
-      "case": {
-        "feature_mode": "real_case",
-        "subject": "Optimizing agricultural water usage via satellite thermal intelligence",
-        "tool": "Hydrosat IrriWatch",
-        "problem": "Traditional farming lacks precise, real-time data on plant water stress, often leading to over-irrigation or yield loss due to hidden drought conditions.",
-        "workflow": "Hydrosat processes thermal infrared satellite imagery using AI-driven energy balance models. The system generates daily, field-scale heat maps that identify early-stage plant water stress\u2014well before visual symptoms appear\u2014allowing farmers to precisely target irrigation to specific zones.",
-        "result": "Farmers can shift from blanket irrigation to data-driven, zone-specific water application, demonstrably reducing water use while maintaining or increasing crop yields.",
-        "result_basis": "Company case documentation; reported analysis of 1,230 hectares in California demonstrating water savings.",
-        "measurement_context": "Reported potential savings of 41.95 million cubic meters of water when extrapolated across Madera County's irrigated land.",
-        "case_date": "November 25, 2026",
-        "source_url": "https://www.sspi.org/sites/default/files/inline-images/SSPI%20Homepage%20Banners%20-%202140x1019%281%29.png",
-        "source_quote": "These insights allow growers to identify water stress earlier, target irrigation more precisely, and reduce unnecessary groundwater extraction.",
-        "limitation": "Effectiveness relies on satellite coverage frequency and the ability of growers to interpret and act on thermal data inputs.",
-        "listener_action": "Evaluate whether your current irrigation system supports variable-rate application and if crop stress patterns in your fields are identifiable via thermal mapping tools.",
-        "availability": "Commercially available via the IrriWatch platform for global agricultural operations.",
-        "episode_date": "2026-12-11"
-      },
-      "reason": "source_quote_not_found"
+      "reason": "verified"
     }
   ]
 }
