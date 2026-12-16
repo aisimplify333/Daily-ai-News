@@ -15,3 +15,20 @@ def test_repeated_heading_preserves_every_non_heading_line():
 def test_invalid_structure_stays_visible_to_gate(numbers):
     original = script(numbers)
     assert _deterministic_structure_repair(original, {}, {}) == original
+
+def test_missing_opening_header_is_restored_without_changing_spoken_lines():
+    original = "\n".join([
+        "ALEX: Cold open.",
+        "[MUSIC]",
+        "ALEX: Welcome to The AI Edge.",
+        "ALEX: Today’s episode is brought to you by The Ledger.",
+        "ALEX: Subscribe at T-H-E-L-E-D-G-R dot I-O.",
+        script([2, 3, 4, 5]),
+    ])
+    repaired = _deterministic_structure_repair(original, {}, {})
+    assert repaired.startswith("### SEGMENT 1 — Cold Open and Welcome\n")
+    assert repaired.count("### SEGMENT") == 5
+    assert _deterministic_structure_repair(repaired, {}, {}) == repaired
+    assert [line for line in repaired.splitlines() if not line.startswith("###")] == [
+        line for line in original.splitlines() if not line.startswith("###")
+    ]
