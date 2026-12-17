@@ -1,0 +1,289 @@
+{
+  "schema": "the-ai-edge-editorial-readiness-v1",
+  "date": "2026-12-17",
+  "public_safe": true,
+  "release_target": {
+    "time": "06:30",
+    "timezone": "America/New_York"
+  },
+  "reliability": {
+    "five_consecutive_on_time_weekday_releases": "target_not_achieved"
+  },
+  "runs": [
+    {
+      "run_number": 787,
+      "run_id": 50010437913,
+      "result": "failed_before_tts",
+      "reason": "Mandatory Jamie research/feature failed. No voice artifact.",
+      "artifact": 17095292362
+    },
+    {
+      "run_number": 788,
+      "run_id": 50015357397,
+      "result": "success",
+      "publisher_run_id": 50029928904,
+      "artifact": 17103898499,
+      "publisher_result": "success",
+      "publication_verification_artifact": 17104326809
+    }
+  ],
+  "repair": {
+    "source": "producer_desk/recovery_edits/2026-12-17-e6ca908137cf2512eaa52bf30e7c114a4e6b2e794a0d199f31a5cbd10b53c6e9.json",
+    "source_run": 50010437913,
+    "cycle": 1,
+    "script_only": {
+      "words": 4363,
+      "eligible_cut_ins": 4,
+      "jamie_words": 423,
+      "rufus_imagined_words": 131,
+      "structure_pass": true,
+      "live_feed_history_compared": true
+    },
+    "verification": [
+      "Google identifies CodeMender and includes early partner evidence. Distinguish discovery and quality from time to deploy a fix.",
+      "Rhode Island docket 1:26-cv-00944 filed Wednesday December 16. Requested limits and outside monitoring remain proposed relief.",
+      "TSMC's Dec 17 estimate is approximate. Off-site orders and land purchases do not establish production or poured concrete.",
+      "Jamie uses fictional party invitation changes with Gemini Live Duplex 1 in AI Studio. No measured result.",
+      "The automatic post-script checker is retired. Upstream checks and primary-source editorial review used here. The retained feature error describes the failed discovery step. The dated recovery script, measured timeline and review contain Jamie's replacement feature."
+    ],
+    "sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "https://riag.ri.gov/media/9586/download",
+      "https://pr.tsmc.com/system/files/newspdf/attachment/292ba38fd62413d47da1c1c46f22f17c9b82ca3b/TSMC%20Announces%20Plan%20to%20Build%20and%20Operate%20an%20Advanced%20Semiconductor%20Fab%20in%20Texas%20%28E%29_final_wmn.pdf",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    ]
+  },
+  "next_cycle_title_candidates": [
+    {
+      "title": "Samsung’s AI Fridge Has a Blind Spot. What’s in Your Freezer?",
+      "source": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+      "note": "Dec 17 preview for CES 2027. Supported items only. The freezer is excluded."
+    },
+    {
+      "title": "Adobe Wants Brands to Win Over Your AI Shopping Agent. Who Gets the Better Deal?",
+      "source": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+      "note": "Dec 16 vendor announcement. No claim of demonstrated savings."
+    },
+    {
+      "title": "Can Google Flow Fix One Shot Without Remaking Your Whole Video?",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "note": "Dec 15 early access for eligible Ultra users on desktop web. Refresh before production or replace if stale."
+    }
+  ],
+  "next_cycle_practical_candidate": {
+    "name": "The one-shot swap",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "example": "If already eligible with a suitable existing draft, plan a fictional three-shot bakery ad. Ask Flow to change just the middle shot. Check the opening, final price card, narration timing and continuity. Count review time and credits. Planning only without approved credits.",
+    "evidence_label": "Proposed test only. No result claimed.",
+    "continuity": "Alex returns to the second oven. Jamie wants to save the good shots. Rufus counts the cost of checking them and asks where the second cake went. Refresh every source at writing time.",
+    "direction": "Jamie tries changing just the middle shot. Alex asks whether the whole job was faster. Rufus finds out how long it takes to check every frame. Keep the outcome open."
+  },
+  "title": "Google Gemini Titanium Can Find Security Flaws. How Fast Can You Get a Fix?",
+  "master": {
+    "sha256": "65213b1486ce730c30643c502892cca3f4a4e40fbfd99bc9f91525d875c5089b",
+    "seconds": 1535.62,
+    "voices": [
+      "ALEX/gemini/Charon",
+      "JAMIE/gemini/Sulafat",
+      "RUFUS/gemini/Iapetus"
+    ],
+    "review_file": "episode_audio/podcast_2026-12-17.upgrade-review.json",
+    "timeline_file": "episode_audio/podcast_2026-12-17.timeline.json",
+    "script_file": "episode_audio/podcast_2026-12-17.txt"
+  },
+  "review": {
+    "basis": "automated model review of the encoded master",
+    "human_listened": false,
+    "clips": 14,
+    "material_defects_flagged": 0,
+    "automated_minimum_by_category": {
+      "clarity": 6.5,
+      "cast_connection": 6,
+      "jamie_range": 6,
+      "rufus_range": 6,
+      "pacing": 6
+    },
+    "editorial_scores": {
+      "story_strength": 8.5,
+      "structure": 8.5,
+      "practical_value": 9
+    },
+    "advisory_target_met": false,
+    "editorial_basis": "Automated script assessment, separate from audio scores. No score-driven retake.",
+    "anchor_note": "Seconds refer to the beginning of a measured turn, not individual words. Six anchors use a clip boundary inside the turn. At 490.233 Jamie asks 'You’d admit that?' and Rufus replies at 491.120. Treat the model's joined quote as two speakers.",
+    "lowest_section_examples": {
+      "clarity": [
+        {
+          "start_seconds": 459.361,
+          "speaker": "JAMIE",
+          "anchor": "vetted teams actually patch faster and Google shows",
+          "model_observation": "Clear articulation on the word patch with crisp separation across the phrase."
+        },
+        {
+          "start_seconds": 506.688,
+          "speaker": "RUFUS",
+          "anchor": "One finds a hundred problems and ships ten fixes",
+          "model_observation": "Rufus articulates the word problems distinctly with controlled, even cadence and sharp consonants."
+        }
+      ],
+      "cast_connection": [
+        {
+          "start_seconds": 490.233,
+          "speaker": "JAMIE",
+          "anchor": "You'd admit that?",
+          "model_observation": "Jamie stresses admit with an amused upward lilt prompting Rufus's dry reply."
+        },
+        {
+          "start_seconds": 544.123,
+          "speaker": "ALEX",
+          "anchor": "Rufus take your time We'll still be here",
+          "model_observation": "Alex delivers time with warm relaxed cadence directly engaging Rufus between turns."
+        }
+      ],
+      "jamie_range": [
+        {
+          "start_seconds": 719.446,
+          "speaker": "JAMIE",
+          "anchor": "I'm with you on the footnote. I'm less worried about who pays",
+          "model_observation": "Jamie uses an amused, relaxed pitch on worried before transitioning into a sharper, analytical interrogative stance."
+        },
+        {
+          "start_seconds": 756.167,
+          "speaker": "JAMIE",
+          "anchor": "I really don't want my conversation in the warning.",
+          "model_observation": "Her vocal emphasis deepens on really, providing a grounded and concerned contrast to earlier playful delivery."
+        }
+      ],
+      "rufus_range": [
+        {
+          "start_seconds": 476.71,
+          "speaker": "RUFUS",
+          "anchor": "happily admit I was being fussy",
+          "model_observation": "Dry descending pitch on fussy conveys self-deprecating humor with restrained British inflection."
+        },
+        {
+          "start_seconds": 548.459,
+          "speaker": "RUFUS",
+          "anchor": "least glamorous sentence in technology and it still beats",
+          "model_observation": "Understated, deadpan tone on glamorous highlights his characteristically restrained ironic delivery."
+        }
+      ],
+      "pacing": [
+        {
+          "start_seconds": 449.566,
+          "speaker": "ALEX",
+          "anchor": "Rufus you sound like a man holding the clipboard",
+          "model_observation": "Alex spaces out clipboard allowing the playful characterization room to breathe."
+        },
+        {
+          "start_seconds": 515.515,
+          "speaker": "JAMIE",
+          "anchor": "You've left out the most important thing Which",
+          "model_observation": "Rapid pickup on important accelerates tempo immediately following Rufus's hypothetical question."
+        }
+      ]
+    },
+    "secondary_job": "After publication, auxiliary rendered review 50030706518 hit GitHub HTTP 403 rate limit before downloading the feed. The completed hash-bound master review and independently decoded file stand. Do not rescore this master. Feed lookup changed to use the existing read-only workflow token. Offline date fixture passed. No repeat scoring."
+  },
+  "producer_notes": {
+    "story": "Google’s patch comparison does not answer the cold open’s hospital question. Alex returns at 24:19 to the deployment clock and concedes Jamie's engineer-time argument. Rufus offers a hypothetical counterexample at 08:27. Jamie answers with severity and reach. The filing and fab each change what to watch next.",
+    "presentation": "The opening repeats the find, validate, patch sequence around 01:17–02:00. Replace the second explanation with an exception. Keep the doorman reversal and the second-oven concession. Let Rufus sound genuinely surprised before the dry reply and let Jamie slow down on the check after her excited pickup. One audience question, correct Friday outlook. The generic show-note question differs from the spoken one. Use the spoken question in future metadata.",
+    "practical": "21:55.696–24:13.282, about 2:18 from Jamie's first instruction to the end of her payoff. Rehearse a fictional invitation with Gemini Live Duplex 1, correct date and time, compare with a non-interrupted run. A useful control. Next time spend another 30 seconds showing one wrong output and the smallest correction. Link the primary source in the notes.",
+    "sound": {
+      "basis": "Assembly report and measured timeline. Not human listening.",
+      "overlap_seconds": [
+        185.505,
+        700.844,
+        1433.681
+      ],
+      "overlap_ms_each": 160,
+      "transitions_seconds": [
+        2.76,
+        3,
+        2.55,
+        2.16
+      ],
+      "transitions": "Four tail and fade variants from the same theme. Separate Rufus and Jamie entrances.",
+      "rufus": "11:08.627 explicitly imagined Providence conference room. Office bed mixed for 10 seconds at -35.6 dBFS. Three other attempts had no approved matching asset at chunks 66, 68, 72.",
+      "music": "7.2 s welcome bed reported at -36.16 dBFS and 15 s outro. No independent confirmation of speech duck depth or continuous music. Do not infer audible balance from settings.",
+      "sponsor": "Dry by design. The Ledger URL, main read and end tag present. Distinct Readout flag false.",
+      "measured_overlap_levels_dbfs": [
+        [
+          -23.06,
+          -15.08
+        ],
+        [
+          -31.54,
+          -16.4
+        ],
+        [
+          -30.62,
+          -15.15
+        ]
+      ],
+      "note": "Second and third outgoing tails are about 15 dB below the entering voice. Check the final syllables on a phone before assuming the overlaps land."
+    },
+    "next_repair": "When Jamie discovery fails, retry once with a primary-source tool card before voice generation. Derive the written question from the final spoken close. Keep the runtime and evidence checks."
+  },
+  "marketing_engine": {
+    "ownership": "Editorial handoff only. Native actions and private analytics stay with Marketing Engine.",
+    "suggested_excerpt": {
+      "start_seconds": 506.688,
+      "end_seconds": 528.036,
+      "hook": "Which vendor did better, ten fixes out of a hundred or twenty out of twenty?",
+      "payoff": "One severe flaw can outweigh the longer list. Check reach before counting fixes.",
+      "status": "Master timecodes only. Verify cut boundaries by ear before use. No native post."
+    },
+    "existing_assets": {
+      "formats": [
+        "mp3",
+        "mp4",
+        "vtt"
+      ],
+      "artifact": 17103898499,
+      "start_seconds": 600.875,
+      "end_seconds": 628.149,
+      "assessment": "Jamie’s challenge opens with 'the states' without identifying the case. Strong closing distinction between requests and a ruling. Needs context such as 'Four states sue AI developers over computing power' if used. VTT inspected. No native posting."
+    }
+  },
+  "delivery": {
+    "pass": true,
+    "date": "2026-12-17",
+    "title": "Google Gemini Titanium Can Find Security Flaws. How Fast Can You Get a Fix?",
+    "audio_url": "https://github.com/aisimplify333/Daily-ai-News/releases/download/media-2026-12/65213b1486ce730c-podcast_2026-12-17.mp3",
+    "page_url": "https://aisimplify333.github.io/Daily-ai-News/episodes/2026-12-17/",
+    "pub_date": "Thu, 17 Dec 2026 10:08:43 -0000",
+    "verified_at": "2026-12-17T10:22:54.578935+00:00",
+    "listening_review": false,
+    "feed": "https://aisimplify333.github.io/Daily-ai-News/feed.xml",
+    "dated_entries": 1,
+    "archive_listing": true,
+    "permanent_guid": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-17.mp3",
+    "isPermaLink": false,
+    "bytes": 36856557,
+    "public_checks": "Initial 404 cleared. Unmodified URL returned HTTP 206 for bytes 0–4095. Full GET matched artifact and hash-bound review. Full FFmpeg decode succeeded. Archive and dated episode link verified.",
+    "duration_seconds_ffprobe": 1535.664,
+    "decoded_seconds": 1535.62,
+    "integrated_lufs_ebur128": -16.2,
+    "true_peak_dbtp": -1.7,
+    "verified_before_target": true,
+    "archive_recovery": {
+      "legacy_build": 50030866740,
+      "issue": "After initial publication a legacy build from the package commit reverted enclosure addresses. The same permanent GUID remained. A publisher job retry hit two artifacts with the same name.",
+      "fix": "Per-attempt artifact names and a fresh immutable deployment. Extend the legacy build guard to successful cast package completion. Check that follow-up trigger on the next edition.",
+      "publisher_commit": "86151691a411d63928d93c3d18ef54ccc4d64ff8",
+      "publisher_run": 50034211030,
+      "verification_artifact": 17105313667,
+      "verified_at": "2026-12-17T10:47:43Z",
+      "master_changed": false
+    }
+  },
+  "spotify": {
+    "show": "5awh0CJZ0qm6l2d69FWD2n",
+    "episode": "https://open.spotify.com/episode/6nzyYgxHhZTMey770oKvi1",
+    "status": "PLAYABLE",
+    "duration_ms": 1535620,
+    "verified_at": "2026-12-17T10:34:03Z",
+    "previous_edition": "December 16 also confirmed playable, 1363514 ms."
+  }
+}

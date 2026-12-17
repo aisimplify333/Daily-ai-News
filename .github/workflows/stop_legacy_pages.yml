@@ -2,6 +2,11 @@ name: Stop obsolete full-archive Pages builds
 on:
   push:
     branches: [main]
+  # The package's bot push can start a legacy Pages build without firing push workflows.
+  workflow_run:
+    workflows: ['Cast promotion package']
+    types: [completed]
+    branches: [main]
 permissions:
   contents: read
   actions: write
@@ -10,6 +15,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   stop-obsolete-build:
+    if: github.event_name == 'push' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     steps:

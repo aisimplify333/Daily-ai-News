@@ -20,10 +20,15 @@ jobs:
     steps:
       - name: Set episode checkout date
         id: checkout_date
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python - <<'PYDATE'
           import os, re, json, base64, urllib.request, xml.etree.ElementTree as ET
-          payload = json.load(urllib.request.urlopen('https://api.github.com/repos/aisimplify333/Daily-ai-News/contents/feed.xml', timeout=30))
+          request = urllib.request.Request(
+              'https://api.github.com/repos/aisimplify333/Daily-ai-News/contents/feed.xml',
+              headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN']})
+          payload = json.load(urllib.request.urlopen(request, timeout=30))
           feed = ET.fromstring(base64.b64decode(payload['content']))
           dates = [m[1] for e in feed.findall('./channel/item/enclosure')
                    if (m := re.search(r'/podcast_(\d{4}-\d{2}-\d{2})\.mp3$', e.get('url', '')))]
