@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "show": "The AI Edge",
   "target_band": "88-95",
   "pass": true,
-  "lead_heat": 0.0,
+  "lead_heat": 72.0,
   "receipt_scores": [
+    10,
+    9,
     7,
-    6,
-    7,
-    6,
-    7
+    8,
+    6
   ],
-  "summary_heavy_ratio": 0.022,
+  "summary_heavy_ratio": 0.005,
   "duplicate_family_risk": false,
   "blank_story_slot": false,
-  "forwardable_count": 4,
-  "forwardable_target_hits": 5,
+  "forwardable_count": 2,
+  "forwardable_target_hits": 6,
   "sponsor": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "TheLEDGR_Readout_present": false,
     "brand_present": true,
     "spoken_url_present": true,
@@ -25,39 +25,39 @@
     "main_read_present": true,
     "main_read_speaker": "ALEX",
     "rotating_end_tag_present": true,
-    "rotating_end_tag_speaker": "JAMIE",
+    "rotating_end_tag_speaker": "RUFUS",
     "sponsor_bed_expected": false,
     "sponsor_audio_style": "dry_voice_with_separate_boundary_pauses",
     "readout_answers": {
       "what_changed": true,
       "who_wins": true,
       "who_is_exposed": false,
-      "operator_tomorrow": false
+      "operator_tomorrow": true
     },
-    "sponsor_tone_score": 6,
-    "strongest_story": "Meta launches Muse AI agent in India through app and WhatsApp"
+    "sponsor_tone_score": 7,
+    "strongest_story": "Google unveils Gemini Titanium for frontier cyber defense"
   },
   "lesson_card": {
     "show_name": "The AI Edge",
-    "concept": "developer leverage",
-    "plain_english": "when a small tool or clone changes what builders can ship, copy, automate, or replace",
-    "big_question": "When does a viral dev tool stop being a toy and start becoming leverage?",
-    "simple_analogy": "one clever repo turning into a forklift for every developer who was previously carrying boxes by hand",
+    "concept": "agent surface area",
+    "plain_english": "every tool, server, connector, and permission an agent can touch becomes a new place for risk",
+    "big_question": "If an AI agent can touch more tools, does that make it more useful or more dangerous?",
+    "simple_analogy": "giving an intern keys to every room in the building and then acting surprised when a door opens",
     "common_misunderstanding": "People focus on the launch. The useful question is who gains control, who inherits risk, and what changes tomorrow.",
-    "hard_receipt": "December 16, 2026",
-    "listener_payoff": "By the end, listeners should understand developer leverage well enough to explain why today's AI story matters tomorrow.",
+    "hard_receipt": "Fairwind Beacon access tier",
+    "listener_payoff": "By the end, listeners should understand agent surface area well enough to explain why today's AI story matters tomorrow.",
     "operator_lesson": "Do not ask only what launched. Ask what new permission, risk, cost, or accountability chain just appeared.",
-    "episode_spine": "Meta launches Muse AI agent in India through app and WhatsApp is a developer-leverage story: who can build, copy, and ship faster than the market can price in.",
+    "episode_spine": "Google unveils Gemini Titanium for frontier cyber defense shows that every new agent connector also creates a new place for risk.",
     "titles": {
-      "spotify_title": "When Developers Clone the Future Before Companies Can Sell It",
-      "youtube_title": "A Viral AI Code Clone Just Showed Where Developer Power Is Moving",
-      "social_hook": "The clone is not the point. The leverage shift is.",
-      "operator_title": "Today’s AI Lesson: Developer Leverage",
-      "archive_title": "Meta launches Muse AI agent in India through app and WhatsApp — Developer Leverage Explained"
+      "spotify_title": "The Hidden Attack Surface Inside AI Agents",
+      "youtube_title": "Your AI Agent Can Act. That Means It Can Break Things.",
+      "social_hook": "Every connector an AI agent touches becomes a new door someone has to lock.",
+      "operator_title": "Today’s AI Lesson: Agent Surface Area",
+      "archive_title": "Google unveils Gemini Titanium for frontier cyber defense — Agent Surface Area Explained"
     }
   },
-  "title": "Meta launches Muse AI agent in India through app and WhatsApp",
-  "description_first_180": "Meta launches Muse AI agent in India through app and WhatsApp. Alex, Jamie and Rufus explain what changes and what to watch next.",
+  "title": "Google Gemini Titanium Can Find Security Flaws. How Fast Can You Get a Fix?",
+  "description_first_180": "Google unveils Gemini Titanium for frontier cyber defense. Alex, Jamie and Rufus explain what changes and what to watch next.",
   "note": "Structural compliance only. No listening or audience rating has been performed.",
   "v3_3_assessment": {
     "version": "v3.3-connection-first",
@@ -95,16 +95,14 @@
       "no_spoken_stage_directions": true,
       "no_spoken_production_language": true,
       "temporal_consistency": true,
-      "continuity_callback": false
+      "continuity_callback": true
     },
     "soft_flags": [
-      "generic_listener_question",
-      "alex_extended_exposition (57 words before substantive reply)",
+      "alex_extended_exposition (47 words before substantive reply)",
       "advisory_prior_listener_question_or_poll_acknowledged",
-      "advisory_continuity_callback",
       "repeated_stale_phrase: 'turns the noise into five focused briefings'"
     ],
-    "keyword_signal": 94,
+    "keyword_signal": 97,
     "keyword_signal_note": "Informational only. Real quality = listener retention in Spotify/Apple analytics, not this number.",
     "score": null,
     "target": 84,
@@ -114,51 +112,42 @@
           "basis": "literal transcript patterns, not listening or audience measurement",
           "blocking": false,
           "quality_score": null,
-          "script_sha256": "a593ff9bf75ad6a5fcdd7828bea7efe636ec78b8b125a19b588c4177094f2460",
-          "findings": [
-            {
-              "code": "generic_listener_question",
-              "line": 181,
-              "text": "ALEX: Today’s question for you: Meta launches Muse AI agent in India through app and WhatsApp: what actually changes, who benefits, and what remains uncertain?",
-              "action": "Review in context; preserve facts and the adjacent reply."
-            }
-          ]
+          "script_sha256": "edf1708b93d0fcaffff8d8bce785cfd3c5b6bf25de57148505fb25ee6be1461e",
+          "findings": []
         },
         "basis": "transcript heuristics only; no listening or audience measurement",
         "blocking": false,
         "story_words": {
-          "2": 1389,
-          "3": 942,
-          "4": 1113
+          "2": 1434,
+          "3": 1194,
+          "4": 1298
         },
         "story_word_shares": {
-          "2": 0.403,
-          "3": 0.274,
-          "4": 0.323
+          "2": 0.365,
+          "3": 0.304,
+          "4": 0.331
         },
         "repeated_sentences": [],
-        "flags": [
-          "generic_listener_question"
-        ]
+        "flags": []
       },
-      "words": 4152,
+      "words": 4619,
       "runtime_word_band": [
         3900,
         5270
       ],
-      "speaker_lines": 178,
+      "speaker_lines": 194,
       "segments": 5,
-      "receipts": 11,
+      "receipts": 9,
       "concessions": 0,
-      "callback_present": false,
+      "callback_present": true,
       "show_follow_cta_count": 1,
       "competing_show_cta": false,
       "listener_memory_acknowledged": false,
       "shareable_exchange": {
         "passed": true,
-        "segment": 2,
-        "estimated_seconds": 43.0,
-        "word_count": 104,
+        "segment": 3,
+        "estimated_seconds": 43.9,
+        "word_count": 106,
         "speakers": [
           "ALEX",
           "JAMIE",
@@ -167,43 +156,37 @@
         "score": 6,
         "turns": [
           {
-            "segment": 2,
-            "block": 5,
+            "segment": 3,
+            "block": 6,
             "speaker": "JAMIE",
-            "text": "Now here's the part I actually want answered. Shopping, booking travel, sending emails. Those are three very different promises. Sending an email is one thing. Booking travel means dealing with somebody else's system."
+            "text": "Hang on. The states want a say in what the computers actually spend their time doing?"
           },
           {
-            "segment": 2,
-            "block": 5,
-            "speaker": "ALEX",
-            "text": "Go on. Why does that matter?"
-          },
-          {
-            "segment": 2,
-            "block": 5,
-            "speaker": "JAMIE",
-            "text": "Because the chat is only the front door. To book a flight, the agent has to reach an airline or a booking site. Reuters doesn't say which ones, or how that handoff works."
-          },
-          {
-            "segment": 2,
-            "block": 5,
+            "segment": 3,
+            "block": 6,
             "speaker": "RUFUS",
-            "text": "And that's where the doorman question returns in a gentler form. Not who's kept out of WhatsApp, but who's let in on the other side."
+            "text": "Yes. Read the end of the complaint. The states want at least ten percent of computing power devoted to safety research and at most ten percent devoted to research and development on advancing capabilities. Those are two distinct requests."
           },
           {
-            "segment": 2,
-            "block": 5,
+            "segment": 3,
+            "block": 6,
+            "speaker": "ALEX",
+            "text": "Which is the line I want to keep bright. This is a civil lawsuit. It's not a court ruling and not an immediate injunction."
+          },
+          {
+            "segment": 3,
+            "block": 6,
             "speaker": "JAMIE",
-            "text": "Hold on. You'd want a list of —"
+            "text": "So if somebody tells you the court has already rationed computing power, ask them to show you the order. The complaint tells you what the states want."
           }
         ],
         "test": "Would this exact exchange make sense and feel worth sending without the full episode?"
       },
-      "alex_questions": 19,
-      "jamie_reactions": 11,
+      "alex_questions": 30,
+      "jamie_reactions": 9,
       "jamie_comic_beats": 1,
-      "rufus_dry_lines": 12,
-      "friction_beats": 6,
+      "rufus_dry_lines": 13,
+      "friction_beats": 4,
       "interruptions": 11,
       "jamie_rufus_exchange_segments": [
         2,
@@ -211,13 +194,13 @@
         4
       ],
       "spoken_production_language": false,
-      "max_turn_words": 53,
-      "max_alex_exposition_words": 57,
-      "title": "Meta launches Muse AI agent in India through app and WhatsApp",
-      "lead_actor": "Meta"
+      "max_turn_words": 49,
+      "max_alex_exposition_words": 47,
+      "title": "Google Gemini Titanium Can Find Security Flaws. How Fast Can You Get a Fix?",
+      "lead_actor": "Google"
     }
   },
-  "legacy_heuristic_score": 62.5,
+  "legacy_heuristic_score": 56.2,
   "legacy_checks": {
     "lead_story_heat": true,
     "lead_receipts": true,
@@ -227,7 +210,7 @@
     "title_quality": true,
     "description_quality": true,
     "sponsor_quality": false,
-    "forwardable_moments": true,
+    "forwardable_moments": false,
     "learning_arc": false,
     "scene_shape": false,
     "signal_or_static": false,
@@ -272,9 +255,9 @@
     "no_spoken_stage_directions": true,
     "no_spoken_production_language": true,
     "temporal_consistency": true,
-    "continuity_callback": false
+    "continuity_callback": true
   },
-  "keyword_signal": 94,
+  "keyword_signal": 97,
   "passed": true,
   "failed": []
 }

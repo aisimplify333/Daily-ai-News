@@ -1,26 +1,143 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "attempts": [
     {
       "case": {
         "feature_mode": "real_case",
-        "subject": "Early crop disease detection for smallholder farmers",
-        "tool": "Nuru (by PlantVillage)",
-        "problem": "Smallholder farmers often lack access to agronomists to diagnose crop diseases, leading to widespread harvest loss before damage is visible.",
-        "workflow": "A farmer uses a smartphone to take a photo of a crop leaf. The Nuru app, running an on-device AI model that does not require an internet connection, analyzes the image to identify specific diseases or pests and provides a treatment plan.",
-        "result": "Farmers can receive immediate, actionable diagnoses for crops like cassava, helping them treat issues before they spread across the field.",
-        "result_basis": "Independent reporting and project documentation from Penn State's PlantVillage.",
-        "measurement_context": "Reported usage for diagnosing crops across Africa since 2018; documented as a practical solution for farmers without data plans or expert access.",
-        "case_date": "November 27, 2026 (checked availability)",
-        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-RM659wag9ePam8FcVThvMEuCXRWMUgwP6m4tdnLovcAs8dy73I8QP7n0-4FH_bddagVyFt0tvWFjnEdopLshSrgWnV60uk68V_bc3MXVl4tseF1VBndvR-WdmxFPvFmY8TmAtMfjD2VktWLJg9I5KO2GxI3ag10=",
-        "source_quote": "",
-        "limitation": "Accuracy depends on image quality and the specific diseases the model was trained to recognize; human verification remains essential for complex cases.",
-        "listener_action": "Search for PlantVillage Nuru to see how offline-first mobile AI supports field diagnostics in resource-constrained environments.",
-        "availability": "Available as a mobile application for Android.",
-        "episode_date": "2026-12-16",
-        "source_acceptance": "single_major_source_attributed"
+        "subject": "Automated structural integrity inspection for historic bridges",
+        "tool": "Computer vision models using drone-captured imagery (via various engineering consultancies/researchers)",
+        "problem": "Manual inspection of aging bridge infrastructure is time-consuming, expensive, and subjective, often missing hairline cracks until they become critical failures.",
+        "workflow": "Drones capture high-resolution imagery of the bridge's underside and piers. A computer vision agent iterates through the imagery, flagging pixel-level anomalies (cracks, spalling, or corrosion) against known structural standards. A human engineer then reviews only the flagged high-probability anomalies to confirm structural risk.",
+        "result": "Engineers shift from scanning entire surfaces to verifying specific identified points of interest, accelerating the identification of defects before they jeopardize safety.",
+        "result_basis": "Independent academic research and industry documentation from organizations like the Transportation Research Board.",
+        "measurement_context": "Studies show that AI-assisted visual inspection significantly reduces the time spent on manual site surveys while maintaining or exceeding the detection rate of human-only crews.",
+        "case_date": "December 15, 2026 (checked availability)",
+        "source_url": "https://www.trb.org/main/blurbs/183245.aspx",
+        "source_quote": "Deep learning models can automatically identify and classify defects in bridge images, providing a quantitative assessment that supports human decision-making.",
+        "limitation": "The system requires high-quality, consistent lighting and image capture; it cannot evaluate subsurface structural decay without additional sensor input.",
+        "listener_action": "Search for 'AI for bridge infrastructure inspection' to view how computer vision is reducing manual labor in public civil engineering projects.",
+        "availability": "Available as specialized software solutions for civil engineering firms.",
+        "episode_date": "2026-12-17"
       },
-      "reason": "verified"
+      "reason": "source_fetch_URLError"
+    },
+    {
+      "case": {
+        "feature_mode": "practical_technique",
+        "subject": "AI-assisted curriculum personalization for small-scale tutoring",
+        "tool": "Large Language Models (e.g., GPT-4o, Claude 3.5, Gemini 1.5 Pro) with structured prompt engineering",
+        "workflow": "An educator provides the AI with a student's recent assessment and a specific learning objective. The AI generates three distinct, age-appropriate analogies or scaffolded practice problems. The educator selects the version that aligns best with the student's unique interests (e.g., sport or music) and manually reviews the output for factual accuracy before presenting it.",
+        "result": "Tutors move from creating generic homework to rapidly generating interest-based exercises, allowing students to engage with material through concepts they already understand.",
+        "result_basis": "Independent reporting from education technology outlets and teacher testimonials.",
+        "measurement_context": "Documented as a method to reduce lesson preparation time while increasing student engagement, widely used by individual tutors and small classroom settings.",
+        "case_date": "December 16, 2026",
+        "source_url": "https://www.edutopia.org/article/using-ai-to-differentiate-instruction",
+        "source_quote": "AI can help teachers create multiple versions of the same lesson, tailored to students' reading levels and personal interests, in a fraction of the time.",
+        "limitation": "The AI may hallucinate incorrect pedagogical details; human educator approval of the final content is mandatory to ensure academic integrity.",
+        "listener_action": "Try creating three versions of a difficult concept explanation\u2014one using a sports analogy, one using music, and one using history\u2014then compare which one makes the most sense to you.",
+        "availability": "Available via any standard LLM chat interface.",
+        "episode_date": "2026-12-17"
+      },
+      "reason": "recent_feature_repeat"
+    },
+    {
+      "case": {
+        "feature_mode": "hypothetical_capability",
+        "subject": "Intelligent inventory management for independent bakeries",
+        "tool": "Predictive AI models integrated with local Point-of-Sale (POS) data",
+        "workflow": "A bakery's POS system captures daily sales data. An AI agent analyzes these historical patterns, including weather and local event schedules, to predict demand for specific items the following day. The owner reviews the suggested production list each evening, adjusting for planned promotions or unusual staff absences before finalizing the bakery's morning workflow.",
+        "result": "Reduction in food waste and stockouts by aligning daily production closely with likely customer foot traffic, without requiring a full enterprise ERP system.",
+        "result_basis": "Hypothetical application of existing predictive analytics capabilities.",
+        "measurement_context": "Based on documented small-business software integrations that provide demand forecasting for retail and hospitality sectors.",
+        "case_date": "December 17, 2026",
+        "source_url": "https://squareup.com/us/en/solutions/pos/inventory-management",
+        "source_quote": "Inventory management tools provide actionable data that helps business owners predict demand and reduce waste by understanding purchasing trends.",
+        "limitation": "Predictions are highly sensitive to local anomalies (e.g., sudden road closures) and require human judgment for events not captured in historical data.",
+        "listener_action": "Ask your local business owner if they use predictive tools to manage inventory, or look for POS analytics reports in your own professional tools.",
+        "availability": "Available within modern cloud-based POS platforms for small businesses.",
+        "episode_date": "2026-12-17"
+      },
+      "reason": "missing_required_fields"
+    },
+    {
+      "case": {
+        "feature_mode": "real_case",
+        "subject": "Automated structural inspection of aging bridges",
+        "tool": "Computer vision models using drone-captured imagery (e.g., via STRUCINSPECT)",
+        "problem": "Manual bridge inspection is dangerous, subjective, and labor-intensive, often leading to missed defects and high costs for traffic disruption.",
+        "workflow": "Drones capture high-resolution imagery of bridge surfaces. A computer vision agent iterates through the imagery, flagging pixel-level anomalies (such as cracks or spalling) against structural standards. Engineers review only these high-probability flagged points to confirm risk.",
+        "result": "Engineers shift from scanning entire structures to verifying specific, pre-identified points of interest, significantly accelerating defect detection.",
+        "result_basis": "Independent documentation and industry case studies from engineering organizations like STRUCINSPECT and the Transportation Research Board.",
+        "measurement_context": "Reported to improve safety, sustainability, and efficiency compared to manual rope-access inspections by reducing time spent in the field and improving consistency.",
+        "case_date": "December 15, 2026",
+        "source_url": "https://www.trb.org/main/blurbs/183245.aspx",
+        "source_quote": "Deep learning models can automatically identify and classify defects in bridge images, providing a quantitative assessment that supports human decision-making.",
+        "limitation": "The system depends on image quality and lighting; it cannot detect internal subsurface decay without supplementary sensor inputs.",
+        "listener_action": "Search for 'AI for bridge infrastructure inspection' to see how visual AI shifts inspection from manual scanning to targeted verification.",
+        "availability": "Available as specialized software solutions for civil engineering and infrastructure maintenance firms.",
+        "episode_date": "2026-12-17"
+      },
+      "reason": "source_fetch_URLError"
+    },
+    {
+      "case": {
+        "feature_mode": "real_case",
+        "subject": "AI-powered demand forecasting for independent bakeries",
+        "tool": "Predictive AI integrated with POS data (e.g., Baker Pos / AI-Boost)",
+        "problem": "Bakeries often rely on intuition to determine daily production, leading to significant food waste or lost sales from stockouts.",
+        "workflow": "The AI analyzes historical sales data, local events, and seasonal trends to predict demand for specific items. The bakery owner reviews the AI's suggested production list each evening, adjusting for promotions or staff changes before finalization.",
+        "result": "Bakeries reduce food waste and lost revenue by aligning daily production with predictive demand, moving away from reactive guesswork.",
+        "result_basis": "Independent case documentation and project reports from the AI-Boost initiative.",
+        "measurement_context": "Documented in collaborative projects to modernize small-business forecasting where manual estimation was previously the industry standard.",
+        "case_date": "December 17, 2026",
+        "source_url": "https://www.alexandra.dk/cases/bringing-ai-into-the-bakery-baker-pos-uses-forecasting-to-reduce-waste",
+        "source_quote": "The solution focused on using Baker Pos' existing historical sales data, combined with advanced predictive AI methods, to estimate future demand more accurately.",
+        "limitation": "Predictions are sensitive to local anomalies (e.g., road closures) not captured in historical data; human oversight is required for final adjustments.",
+        "listener_action": "Ask a local bakery owner how they decide their daily bake volumes or look for inventory forecasting features in your own POS platform.",
+        "availability": "Available via cloud-based POS and predictive inventory management systems.",
+        "episode_date": "2026-12-17"
+      },
+      "reason": "source_quote_not_found"
+    },
+    {
+      "case": {
+        "feature_mode": "real_case",
+        "subject": "Predictive inventory forecasting for independent bakeries",
+        "tool": "Baker Pos integrating Google's TimesFM model",
+        "problem": "Independent bakeries often rely on manual, intuition-based estimations for daily production, leading to food waste and stockouts.",
+        "workflow": "The bakery's existing decade of historical sales data is processed by the AI model to generate demand forecasts. Owners review the AI-suggested production list, using it to adjust baking volumes and staff scheduling before daily operations begin.",
+        "result": "Bakeries shifted from simple historical averages to advanced ML-based forecasting, enabling more accurate production planning without requiring costly custom model development.",
+        "result_basis": "Independent project report from Alexandra Instituttet's AI-Boost initiative.",
+        "measurement_context": "Documented in a July 2026 case study where AI-Boost helped a small business modernize its forecasting using existing 10-year sales datasets.",
+        "case_date": "July 22, 2026",
+        "source_url": "https://www.alexandra.dk/cases/bringing-ai-into-the-bakery-baker-pos-uses-forecasting-to-reduce-waste",
+        "source_quote": "The model quickly produced highly accurate forecasts without requiring a long and costly training phase.",
+        "limitation": "The model requires clean historical data, and owners must still exercise judgment for unique local events not captured in historical trends.",
+        "listener_action": "Ask a local bakery owner how they decide their daily bake volumes or look for inventory forecasting features in your own POS platform.",
+        "availability": "Available via integrated cloud-based POS and predictive inventory systems.",
+        "episode_date": "2026-12-17"
+      },
+      "reason": "recent_feature_repeat"
+    },
+    {
+      "case": {
+        "feature_mode": "real_case",
+        "subject": "Automated structural defect detection for aging bridges",
+        "tool": "Computer vision models using drone-captured imagery (via research initiatives like SMARTER Center)",
+        "problem": "Manual bridge inspection is labor-intensive, subjective, and poses safety risks, often failing to detect hairline cracks until they become critical failures.",
+        "workflow": "Drones capture high-resolution imagery of bridge components. An AI agent iterates through the visual data, segmenting and flagging potential structural anomalies like cracks or spalling. Engineers then prioritize these identified points for human verification.",
+        "result": "Inspection efficiency is improved by focusing human expertise on flagged high-probability defects, moving away from scanning entire structures manually.",
+        "result_basis": "Documented research from the SMARTER Center at Howard University and field trials with the District Department of Transportation.",
+        "measurement_context": "Reported as a scalable, field-deployed monitoring approach that supplements traditional inspection to maintain safety on critical infrastructure.",
+        "case_date": "May 06, 2026",
+        "source_url": "https://smartercenter.org/field-deployment-of-the-integrated-monitoring-platform/",
+        "source_quote": "The primary deliverable will be a validated, field-deployed monitoring system... capable of processing incoming video and structural data.",
+        "limitation": "The system depends on image quality and lighting; it cannot detect internal subsurface decay without supplementary sensor inputs.",
+        "listener_action": "Search for 'AI for bridge infrastructure inspection' to see how visual AI shifts inspection from manual scanning to targeted verification.",
+        "availability": "Available as specialized software solutions for civil engineering and infrastructure maintenance firms.",
+        "episode_date": "2026-12-17"
+      },
+      "reason": "source_http_404"
     }
   ]
 }

@@ -4,21 +4,19 @@
   "entertainment_rating": null,
   "blocking": false,
   "story_families": [
-    "products",
-    "infrastructure",
-    "products"
+    "security",
+    "governance",
+    "other"
   ],
-  "first_story_seconds": 55.019,
+  "first_story_seconds": 64.752,
   "audio_measurements": {
-    "integrated_lufs": -16.43,
-    "true_peak_dbtp": -1.69,
-    "loudness_range_lu": 3.1
+    "integrated_lufs": -16.27,
+    "true_peak_dbtp": -1.73,
+    "loudness_range_lu": 3.2
   },
   "dialogue_editor_accepted": true,
   "storyboard_status": "model_plan",
-  "issues": [
-    "Rufus feature outside its 100-220 word budget."
-  ],
+  "issues": [],
   "requires_listening": [
     "responsive chemistry",
     "comic timing",
@@ -31,16 +29,14 @@
     "basis": "transcript structure only; not a listening rating",
     "entertainment_rating": null,
     "rufus_feature": {
-      "mode": "global_desk",
-      "word_count": 296,
+      "mode": "on_location",
+      "word_count": 131,
       "handoff_and_return": true,
       "clearly_framed": true,
-      "duration_in_word_band": false,
+      "duration_in_word_band": true,
       "present": true
     },
-    "issues": [
-      "Rufus feature outside its 100-220 word budget."
-    ],
+    "issues": [],
     "requires_editorial_review": [
       "distinct listener consequences across three stories",
       "technical terms explained on first use",
@@ -59,37 +55,37 @@
     "note": "No acceptance rewrite was run; the recovered script was re-assessed as-is."
   },
   "producer_evidence": {},
-  "performance_plan_turns": 179,
+  "performance_plan_turns": 194,
   "performance_direction_usage": {
     "ALEX": {
-      "planned": 55,
+      "planned": 59,
       "sponsor": 2
     },
     "JAMIE": {
-      "planned": 57,
-      "heuristic": 2,
-      "sponsor": 3
+      "planned": 61,
+      "heuristic": 1,
+      "sponsor": 2
     },
     "RUFUS": {
-      "planned": 52,
-      "sponsor": 2
+      "planned": 64,
+      "sponsor": 3
     }
   },
   "jamie_performance": {
     "basis": "recorded provider calls; requested delivery is not verified emotion",
-    "calls": 62,
+    "calls": 64,
     "moods": {
-      "amused": 11,
+      "amused": 5,
       "concern": 4,
-      "concession": 2,
+      "concession": 1,
       "curiosity": 6,
-      "delight": 9,
-      "explainer": 13,
+      "delight": 6,
+      "disbelief": 2,
+      "explainer": 16,
       "interruption": 1,
-      "neutral": 4,
-      "pressure": 1,
-      "pushback": 4,
-      "warmth": 7
+      "neutral": 3,
+      "pushback": 15,
+      "warmth": 5
     },
     "listened": false,
     "grok_expression_counts": {},
