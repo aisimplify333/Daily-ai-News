@@ -1,0 +1,331 @@
+{
+  "published_title": "Google Gemini Titanium Can Find Security Flaws. How Fast Can You Get a Fix?",
+  "verified_story_overrides": {
+    "0": {
+      "jamie_transformation_case": {
+        "feature_mode": "hypothetical",
+        "subject": "Correcting a spoken invitation while the model speaks",
+        "tool": "Gemini Live Duplex 1",
+        "problem": "Changing a time and date without losing the venue",
+        "workflow": "Read a fictional invitation, interrupt with a correction, check all details, then compare with the same correction after the answer ends.",
+        "result": "Proposed test only. No outcome claimed.",
+        "result_basis": "Google provider documentation and hypothetical cast example",
+        "measurement_context": "Compare corrected fields, retries and review time. No measured results.",
+        "case_date": "December 16, 2026",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "source_quote": "Gemini Live Duplex 1 can also interject mid-thought",
+        "limitation": "Access and microphone conditions vary. Check the final details.",
+        "listener_action": "Use invented event details and do not send anything.",
+        "availability": "Google AI Studio where available"
+      }
+    },
+    "1": {
+      "publisher": "US District Court for the District of Rhode Island, complaint filed by four states",
+      "source_url": "https://riag.ri.gov/media/9586/download",
+      "link": "https://riag.ri.gov/media/9586/download",
+      "facts": [
+        "Filed December 16 in federal court in Rhode Island.",
+        "Plaintiff states are Rhode Island, New Hampshire, New Mexico and Kentucky.",
+        "States request independent monitoring, disclosure of incidents and near misses, and computing limits.",
+        "The requests are allegations and proposed relief, not a court order."
+      ],
+      "summary": "Four states seek independent oversight of high-risk AI under a federal complaint filed on December 16.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "published": "2026-12-16"
+    },
+    "2": {
+      "source_url": "https://pr.tsmc.com/system/files/newspdf/attachment/292ba38fd62413d47da1c1c46f22f17c9b82ca3b/TSMC%20Announces%20Plan%20to%20Build%20and%20Operate%20an%20Advanced%20Semiconductor%20Fab%20in%20Texas%20%28E%29_final_wmn.pdf",
+      "link": "https://pr.tsmc.com/system/files/newspdf/attachment/292ba38fd62413d47da1c1c46f22f17c9b82ca3b/TSMC%20Announces%20Plan%20to%20Build%20and%20Operate%20an%20Advanced%20Semiconductor%20Fab%20in%20Texas%20%28E%29_final_wmn.pdf",
+      "publisher": "TSMC",
+      "facts": [
+        "TSMC estimates approximately $22.6 billion in capital spending in Brazos County, Texas.",
+        "The facility is planned for two-nanometer wafer production.",
+        "Land purchases have begun and orders placed for equipment.",
+        "TSMC projects more than 2,000 direct high-tech professional jobs."
+      ],
+      "summary": "TSMC plans a third US manufacturing site in Brazos County, Texas. The projected investment is an estimate."
+    }
+  },
+  "script_edits": [
+    [
+      "ALEX: Back to the wider story.",
+      "ALEX: There's another test for this case. Who else thinks it's worth joining?"
+    ],
+    [
+      "ALEX: Google just launched an AI model built to hunt for security holes in software, so defenders can patch them first. And you can't simply sign up. There's a vetting process.",
+      "ALEX: Suppose your hospital gets a warning about a software flaw tonight. Would you rather hear that an AI found it in seconds, or that somebody fixed it before your appointment? Google has a new model called Gemini Titanium. The distance between those two promises is our story."
+    ],
+    [
+      "JAMIE: A velvet rope on a hacking assistant. I love it.",
+      "JAMIE: I want both. And I want to know why the people who need the help have to get past a velvet rope."
+    ],
+    [
+      "RUFUS: Rather the point, I'd have thought. Nobody wants it handed out like a loyalty card.",
+      "RUFUS: Because the burglar is also quite keen to see where the locks are weak."
+    ],
+    [
+      "ALEX: Let's start with the model. Google DeepMind introduced Gemini Titanium on December 16th. Google calls it its frontier cybersecurity model. Frontier just means the most capable tier the company builds. Jamie, what's it actually for?",
+      "ALEX: Google DeepMind introduced Gemini Titanium on Wednesday, December sixteenth. Google calls it a frontier cybersecurity model. Jamie, what problem is it supposed to solve?"
+    ],
+    [
+      "JAMIE: Defense, according to Google. It says Titanium helps with vulnerability research, binary analysis, validation, and patching of exploit chains. Which is a dense sentence, so let me unpack it. A vulnerability is a flaw in software. Binary analysis is examining a program after it's been compiled —",
+      "JAMIE: Google says it can help security teams find weaknesses, check them and propose fixes. Think about getting a warning that a lock might be broken. Someone has to check the lock before they order three thousand replacements."
+    ],
+    [
+      "JAMIE: when all you have is the machine-readable version and not the original code. And an exploit chain is several small flaws linked together, so an attacker can get somewhere none of them could reach alone.",
+      "ALEX: Can it help when all the owner has is the finished program?"
+    ],
+    [
+      "RUFUS: So it reads the locked-down version of a program, finds the weak joints, and helps fix them.",
+      "RUFUS: That's the binary analysis bit. Examining the compiled program. A bit like being handed the finished watch instead of the drawings."
+    ],
+    [
+      "RUFUS: May I say the awkward thing? A model that's good at understanding how exploits chain together is, by construction, good at understanding how exploits chain together. The defender and the burglar share rather a lot of their toolbox.",
+      "RUFUS: I like that outcome. My worry is that the same expertise can help someone looking for a way in. That's why I'm rather attached to Jamie's velvet rope."
+    ],
+    [
+      "JAMIE: That's the real story, honestly. Google says Titanium is available first to approved partners through something called the Fairwind Beacon tier, which requires additional vetting and stronger security controls. And Google says the controls against cyber misuse are configurable only for authorized security testing, only inside Fairwind Beacon.",
+      "JAMIE: Google says approved partners can get Titanium through Fairwind Beacon. That's a tier of its cyber defense program with extra vetting and security controls. Think critical infrastructure operators, allied governments and authorized security testing providers that meet the criteria."
+    ],
+    [
+      "ALEX: Configurable how?",
+      "ALEX: And what changes once you're through the door?"
+    ],
+    [
+      "JAMIE: As I read it, a model like this normally refuses to help with risky security work. Google says those refusals can be adjusted, but only for vetted people doing authorized testing in that tier. So the guardrail has a dial, and the dial sits behind the vetting.",
+      "JAMIE: Google says certain safeguards for authorized security testing are configurable there. Other protections remain in place. I would want to know who can approve an exception and how quickly someone can take it away."
+    ],
+    [
+      "RUFUS: And the dial is the whole question, isn't it? Who holds it, who qualifies, what happens when someone gets it wrong. Google hasn't told us how the vetting works in detail. Not in what we've seen, anyway.",
+      "RUFUS: Yesterday we worried that the doorway and the doorman belonged to the same company. Now we're asking a company to be an extraordinarily good doorman."
+    ],
+    [
+      "ALEX: So we don't know how hard the rope is to get past.",
+      "ALEX: You were suspicious of the doorman yesterday —\nRUFUS: I still am. I've simply given him a job.\nJAMIE: A very specific job. If a town relies on one small software supplier, who makes sure the supplier gets useful help?"
+    ],
+    [
+      "RUFUS: We know there's a rope. That's something. I'd just like to see the doorman's clipboard.",
+      "RUFUS: That's what I'd like to see on the doorman's clipboard."
+    ],
+    [
+      "JAMIE: That's exactly what the capability is aimed at. And to be clear, that's my hypothetical, not a customer Google described. But when you can't read the original code, something that can reason about the compiled program is a big deal. Three people can't reverse-engineer everything by hand.",
+      "JAMIE: Potentially. That's Alex's hypothetical hospital. Google describes work on compiled software. It doesn't promise a hospital can just upload a program and get a safe fix back. Somebody still has to own testing, approval and support."
+    ],
+    [
+      "RUFUS: Though that hospital probably isn't in the first cohort, is it? Initial access goes to vetted organizations. Google says it will roll out more broadly, to select partners, government agencies and critical infrastructure providers, through the Gemini for business API and CodeMender.",
+      "RUFUS: And we can't assume the hospital qualifies. Google says select partners and critical infrastructure customers have access now. The company plans to widen access in stages, including through its business interface. One name to remember is CodeMender."
+    ],
+    [
+      "JAMIE: Google names it as one of the rollout routes, and the announcement doesn't spell out more than that, so I won't guess at its insides. The takeaway is that the wider route is staged and named, not open to everybody.",
+      "JAMIE: Google's automated agent for finding and patching software flaws. Its Chrome team used that agent to test Titanium on Chromium, the open source browser project. Here's the part I think you'll actually like, Rufus. Google reports a hundred and forty previously unknown vulnerabilities in that work.\nRUFUS: I do like a concrete example. Did the company also measure the patches?\nJAMIE: Yes. Google says Titanium produced higher quality patches than the other leading models it tested in over ninety-seven percent of cases. That's a comparison in Google's tests. It doesn't mean ninety-seven percent of everybody's problems went away.\nALEX: Suppose you're reading that over breakfast. There's a perfectly reasonable temptation to think those problems are all fixed on your laptop.\nRUFUS: And there lies the gap you opened with. Someone has to accept the change, distribute it, and get it onto the machine. The laptop may be sitting in a drawer. Mine spends half its working life asking to restart.\nJAMIE: You keep telling it tomorrow, don't you?\nRUFUS: I was rather hoping we could keep the inquiry focused on Google.\nALEX: Let's give Jamie the strongest possible version of her argument. Even if a human reviews every change, a promising fix waiting on the desk when you arrive could save a morning.\nJAMIE: Exactly. And I'd count that morning even if the customer gets the update on the usual day. The engineer gets the time back for another problem. You can create value before the last step.\nRUFUS: Fair. I was measuring the customer's clock. You're measuring the engineer's. I'd accept both figures if someone kept them separately."
+    ],
+    [
+      "JAMIE: So feeding it a mountain of code costs less than having it write long explanations and patches.",
+      "JAMIE: For the same number of tokens, the output rate is five times the input rate. Your total depends on how much goes each way."
+    ],
+    [
+      "RUFUS: Without a comparison, I can't say high or low, and I won't pretend otherwise. What a published rate card does suggest is that this is meant to be a product. Not a lab demo.",
+      "RUFUS: I'd need to know what a team spends to get a useful result. The rate card lets us work through a toy example, though. Shall we?\nJAMIE: Let me do it. Suppose across a batch of work you put in a million tokens and get a hundred thousand back. That's six dollars going in and three coming out. Nine dollars for those tokens at the stated rates.\nALEX: So a nine dollar repair?\nJAMIE: Oh, absolutely not. That's the model bill for my made-up batch. We haven't said how many repairs we got. We could spend nine dollars to discover we have a very expensive afternoon ahead of us.\nRUFUS: I'll make it worse. Imagine one suggestion is genuinely useful, and a second looks convincing enough to eat two hours of an engineer's time before she rejects it. Where does the second one show up on that invoice?\nALEX: Same place as the first one. Just tokens.\nJAMIE: Which is why I want the engineer's timesheet too. Count the review time for the rejected suggestion against the time saved on the good one. That's how you catch a very impressive demo that makes your week longer."
+    ],
+    [
+      "JAMIE: And that's what got me. It's not a benchmark chart. It's a product with a price, a tier and a named rollout path.",
+      "JAMIE: And if the engineer catches a serious problem she would otherwise have missed, ask her about that separately. Time saved isn't the whole benefit."
+    ],
+    [
+      "ALEX: One thing I keep returning to. Google says Titanium helps with these tasks. That's the vendor's claim, and nobody outside has shown us patching numbers.",
+      "ALEX: Google does quote outside partners on early testing. Several talk about finding problems. That's useful evidence. I still want an independent account of how long it took to deliver a fix to customers."
+    ],
+    [
+      "RUFUS: Quite. The claim is that it can speed up defense. Whether it does so at real scale is exactly what we can't yet say.",
+      "RUFUS: Take two hypothetical vendors. One finds a hundred problems and ships ten fixes. The other finds twenty and ships all twenty. Who did better?"
+    ],
+    [
+      "JAMIE: Which makes the big question tricky. Can AI now help security teams find and patch real vulnerabilities at scale? Google says the model is built for it and sold to defenders. But scale is something you demonstrate, not something you announce.",
+      "JAMIE: You've left out the most important thing. Which problems mattered? One of those ten fixes might protect more people than all twenty at the other company. Ask about severity and reach before you reward the bigger pile."
+    ],
+    [
+      "JAMIE: Two things. If you work anywhere near IT, ask your security vendors whether and how they plan to use tools like this, and how quickly their patches reach you. And for everyone else, the dull advice gets more valuable, not less. Update your devices when patches arrive. If defenders get faster at fixing —",
+      "JAMIE: Ask your software vendor how it tells customers about an important update and who checks that it worked. If it's your own device, use its official update settings. Check whether a restart is waiting."
+    ],
+    [
+      "JAMIE: you want to be the person who actually installs the fix.",
+      "ALEX: Rufus, take your time. We'll still be here when the laptop comes back."
+    ],
+    [
+      "JAMIE: Whether access widens beyond that first group, and whether anyone besides Google reports that patching actually sped up. That's the evidence that turns a launch into a result.",
+      "JAMIE: I'd watch for a customer willing to describe one real repair all the way from first warning to rollout. That's the story I'd bring back."
+    ],
+    [
+      "ALEX: Our second story is a legal one, and it landed today. Attorneys general from four U.S. states filed a lawsuit against OpenAI, Google, Meta and other AI developers. Rufus, what's the complaint?",
+      "ALEX: On Wednesday, December sixteenth, Rhode Island, Kentucky, New Mexico and New Hampshire filed a federal lawsuit in Rhode Island. The defendants include OpenAI, Google, Meta and Anthropic, as well as Chinese developers including DeepSeek. Rufus, what are the states asking for?"
+    ],
+    [
+      "RUFUS: The states allege the companies released what they call ultrahazardous technology. They say advanced generative AI models were put in front of the public without adequate safety guardrails. They want a halt to the rollout of certain high-risk models, and they want more transparency about how these systems are built and tested.",
+      "RUFUS: They allege the companies are developing powerful AI without adequate safeguards. They want the court to stop unsafe practices, require independent monitoring and order disclosure of incidents and near misses. They're also asking for limits on how computing power is used."
+    ],
+    [
+      "JAMIE: Ultrahazardous. That sounds like something stamped on a barrel in a cartoon.",
+      "JAMIE: Hang on. The states want a say in what the computers actually spend their time doing?"
+    ],
+    [
+      "RUFUS: Rather, yes. As I understand it, in general legal terms it's a label for activities treated as inherently dangerous. That's my gloss, mind you. The important point is that it's the states' argument in a complaint. It isn't a finding by anyone.",
+      "RUFUS: Yes. Read the end of the complaint. The states want at least ten percent of computing power devoted to safety research and at most ten percent devoted to research and development on advancing capabilities. Those are two distinct requests."
+    ],
+    [
+      "JAMIE: So nothing has been paused by a judge today. A thing was filed.",
+      "JAMIE: So if somebody tells you the court has already rationed computing power, ask them to show you the order. The complaint tells you what the states want."
+    ],
+    [
+      "ALEX: We don't know. Which is the honest answer. Rufus, take us to the global desk.",
+      "ALEX: We'd need to see what falls within the scope of any order. Rufus, take us on location."
+    ],
+    [
+      "RUFUS: Gladly. The mechanism here is power, and specifically which kind. Four state authorities are using a civil lawsuit. They haven't passed a law or waited for a national rule. They filed a case and asked for specific remedies: halt certain rollouts, open up development and safety-testing practices.",
+      "RUFUS: Imagine a conference room in Providence. Entirely imagined, including the terrible coffee. The company has sent its lawyers, the outside monitor has brought a list of questions, and there's an empty chair at the head of the table.\nJAMIE: Who gets the chair?\nRUFUS: Under the states' proposal, the companies would fund outside monitoring, and the court would approve the monitors. The monitors would need access to people, systems and information. Picture the first awkward question. Who gets to decide which models qualify as high risk?\nALEX: I'd assumed the court would name them —\nRUFUS: Read the footnote.\nALEX: You brought us to Rhode Island for a footnote?\nRUFUS: Absolutely. The complaint proposes that the monitor determine which models qualify in consultation with the defendants. That makes the relationship between the company and the monitor rather important.\nALEX: Back to the wider story.\nJAMIE: I'm with you on the footnote. I'm less worried about who pays if the company can't pick the answer it likes. Can the monitor publish something the company hates?\nRUFUS: The states want public methods, findings and evidence, with a time-limited process to redact sensitive material. They also want protection against retaliation and compensation independent of the outcome.\nALEX: What kind of information gets protected?\nRUFUS: The filing names interests including customer information, privacy, intellectual property, security and public safety. I would expect arguments about where those boundaries fall. That's my expectation.\nJAMIE: Yesterday we were asking what happens to a private conversation. If something goes wrong with my account, I want other people warned. I really don't want my conversation in the warning.\nALEX: There it is. A useful public report could tell me what failed, who might be affected and what to do next. I don't need your name or the details of the conversation.\nRUFUS: And if the report says only that a matter occurred and has been addressed, the public learns precisely what it knew before breakfast.\nJAMIE: Which means I just switched sides. I started out happy to let someone else read the details. Now I want enough detail to spot the same problem myself."
+    ],
+    [
+      "JAMIE: Why does that matter more than a speech or a bill?",
+      "JAMIE: Why go through a court to get that?"
+    ],
+    [
+      "RUFUS: Because litigation can force documents into the light. If a case proceeds, the companies may have to explain their safety processes in a formal setting. I can't say that will happen here, and I won't guess at a schedule, because none has been reported. But the transparency demand is the lever.",
+      "RUFUS: A court can impose enforceable duties if the legal case succeeds. What's particularly striking is that the states also propose a route to change or lift relief if later government action provides equivalent or stronger protections."
+    ],
+    [
+      "RUFUS: It's the part with consequences for how these firms work.",
+      "ALEX: So the proposal even anticipates a world where the rules change after an order."
+    ],
+    [
+      "JAMIE: And the rollout halt? That's the part that would hit users.",
+      "JAMIE: And the request to stop unsafe development? That's the part that could hit users."
+    ],
+    [
+      "RUFUS: It would, if a court ever granted anything like it. Today it's a request. The money question is uncertainty. If you're building a product on top of one of these models, you now have something new to monitor: a legal dispute with no ruling and no end date I can see.",
+      "RUFUS: Potentially. But consider a small developer choosing a model for an application that needs to run for years. The useful question today is what happens if access terms or release plans change."
+    ],
+    [
+      "JAMIE: So for a developer, it's more like weather than a storm.",
+      "JAMIE: I'd ask that even if the case disappeared tomorrow."
+    ],
+    [
+      "RUFUS: Weather, yes. A forecast with nothing yet confirmed.",
+      "RUFUS: Quite right. You don't need a lawsuit to have a supplier problem."
+    ],
+    [
+      "RUFUS: It does. Transparency is the easier ask to defend. A halt is the harder one. A court may find them very different in weight.",
+      "RUFUS: It does. Transparency is the easier ask to defend. A limit on what research gets done is the harder one."
+    ],
+    [
+      "RUFUS: Entirely my opinion. Cheerfully labelled.",
+      "RUFUS: Entirely my opinion. Cheerfully labelled.\nALEX: Let me test it. Suppose a lab builds a better model to check another model's work. Is the first project safety research or capability research?\nJAMIE: Oh, that's irritating. I had an answer right up until the second half of that sentence.\nRUFUS: And that's a reason to ask for definitions before you announce that any particular company would meet the proposed limits. We made up that project. We have no allocation figures for it.\nJAMIE: I'm going to push back on you both. Almost any rule produces an awkward example. If you have to describe the work clearly enough for an outsider to challenge the description, you've already gained something.\nALEX: I'd give you that. I'd want a way to challenge the outsider's answer too.\nRUFUS: I rather like Jamie's version. Show me a disputed decision and how it was resolved. That would tell me more about independence than an entire page of biographies."
+    ],
+    [
+      "JAMIE: Here's what I keep chewing on. Four states is a small number for a country this size, so the practical thing to watch is who else signs on.",
+      "JAMIE: I'd watch for another state with a different kind of economy. I'd want to hear which particular harm it thinks an independent monitor could have caught."
+    ],
+    [
+      "ALEX: Right. Do more states join, and does any court get asked to pause anything?",
+      "RUFUS: I'd also look for the defendants' responses and what the judge does with those specific requests."
+    ],
+    [
+      "ALEX: Back to the lawsuit. Rufus, suppose you're an ordinary person who uses one of these chatbots daily. What does today change for you?",
+      "ALEX: Does the filing itself change the chatbot I use at work?"
+    ],
+    [
+      "RUFUS: Nothing, today. Your chatbot works the same tonight as it did last night. The change is in the background: a legal process has started that could shape how models get released and documented. If anything shifts, it will probably be slow and legally untidy.",
+      "RUFUS: It doesn't order your provider to change your account. Read any notice from your provider on its own terms. Don't infer that a product change you notice tomorrow came from this case."
+    ],
+    [
+      "JAMIE: Watch, don't panic. See which states join and whether any court is asked for an emergency order. If you build with these tools for work, keep a plan for swapping models, because sudden change is possible. But possible isn't a prediction.",
+      "JAMIE: Pick one task you rely on and make sure you have a copy of the instructions and a way to do it if your usual tool is unavailable. Use your workplace's approved systems. That's useful on an ordinary outage day too."
+    ],
+    [
+      "RUFUS: Agreed. Allegations aren't findings, and a filing isn't a verdict. That's the whole discipline.",
+      "RUFUS: I'm borrowing that. A spare key is an eminently sensible precaution."
+    ],
+    [
+      "ALEX: Our third story is more concrete, quite literally: poured concrete. TSMC confirmed a $22.6 billion investment in a new semiconductor factory in Texas on December 17th. Rufus, you look happy.",
+      "ALEX: Our third story takes us to Brazos County, Texas. In an announcement dated December seventeenth in Taiwan, chipmaker TSMC put the estimated capital spending for a new factory at about twenty-two point six billion dollars. Rufus, you look happy."
+    ],
+    [
+      "RUFUS: I do rather. Money turning into a building is more honest than most announcements. TSMC is the world-famous chipmaker, and this plant is designed to make advanced semiconductors, aimed at the demand for the computing power behind AI.",
+      "RUFUS: I do rather. There's a sentence in TSMC's announcement about orders for equipment and long-lead parts. That interests me more than the enormous number. It means work has begun off site. The company also says it's started buying land."
+    ],
+    [
+      "RUFUS: Reuters frames it as a major addition to the company's U.S. manufacturing footprint, following ongoing scrutiny of global supply chain dependencies. In plain language, a lot of the world's most advanced chip-making sits in one place. Building more elsewhere spreads the risk.",
+      "RUFUS: This would be TSMC's third American manufacturing site. It already operates in Washington state and Arizona. It also has a design center in Austin. Designing a chip in Texas and making the wafer there are very different activities."
+    ],
+    [
+      "ALEX: So does it fix the shortage? That's the question I wrote down.",
+      "ALEX: Let me stop you on the wafer —\nJAMIE: I was hoping somebody would.\nALEX: What will this place actually make?"
+    ],
+    [
+      "RUFUS: Not yet, and here's the catch. The initial confirmation didn't give a project timeline or a ramp-up schedule. And manufacturing remains subject to regulatory permits and construction milestones. So we know the money and the intent. We don't know the date a single chip rolls out.",
+      "RUFUS: TSMC says it plans to use its two nanometer technology to make semiconductor wafers. Think of a wafer as the disc on which many copies of a chip are made together. There are more steps before you have something you can put in a computer.\nJAMIE: So calling this an AI factory can send you down the wrong path. You're making something that could go into a system. Nobody's moved a chatbot into a building in Texas.\nALEX: Does the announcement tell us which customers get how much of the output?\nRUFUS: I haven't seen a breakdown of allocations in the release. The company points to demand from customers. I'd resist assigning the entire building to one buyer or one use.\nJAMIE: Then I think you're giving the equipment orders too much weight. We've covered plenty of projects where people got excited about what was on order. Can I use any of that capacity today?\nRUFUS: You cannot. But place yourself in the position of a supplier who has to buy materials and make a custom part. A purchase order is rather different from a photograph of a chap holding a shovel.\nALEX: Let me take Jamie's side. If I run a company buying computing time, I can't put a purchase order for a piece of factory equipment into my budget as a discount.\nRUFUS: Granted. And TSMC's announcement doesn't give me a date for the first production wafer. My point is narrower. There are people upstream whose working day could change well before that first wafer ships.\nJAMIE: That's fair. I was counting the people waiting at the far end. You were counting the people who get the first call.\nALEX: What about the people who live there? That's an enormous sum to hear attached to your county.\nRUFUS: TSMC projects more than two thousand direct high-tech professional jobs. It separately talks about construction jobs and indirect jobs. A projection is a long way from a local payroll count.\nJAMIE: If I were considering training for one of those roles, I'd look for actual job descriptions. What credentials do they require? Which jobs are permanent? When would I have to be ready?\nALEX: The sales pitch is a number of jobs. Your decision is whether to spend evenings taking a class next year.\nJAMIE: Yes. Give me a job posting with a start date and I can start making a plan. Until then I can learn about the field, but I'm keeping my evenings.\nRUFUS: And there's our second clock again. A supplier can have an order today while a prospective employee is still waiting for something concrete."
+    ],
+    [
+      "JAMIE: Hang on. Is that even good news, then?",
+      "JAMIE: All right. How do we explain that difference without another chart?"
+    ],
+    [
+      "RUFUS: It's real news, which isn't the same as finished news. A confirmed investment is a commitment. A working factory is an outcome.",
+      "RUFUS: I fear Alex has an analogy."
+    ],
+    [
+      "ALEX: Let me try an everyday version. Imagine a bakery that's constantly sold out because it has one oven. The owner announces a second oven. Customers cheer. But there's nothing extra to eat until it's installed, inspected and running.",
+      "ALEX: Imagine a bakery with one oven. The owner orders a second oven. Someone's getting paid to build it —\nJAMIE: And I'm still waiting for breakfast.\nALEX: Exactly. Even after it arrives, it has to be installed, inspected and running."
+    ],
+    [
+      "JAMIE: And the line still goes round the block in the meantime.",
+      "JAMIE: I'll concede your point about the supplier. I'm still hungry."
+    ],
+    [
+      "RUFUS: It may well be longer by then. Demand isn't standing still. I'd gently note, Alex, that yours is the first bakery on this show to have regulators.",
+      "RUFUS: I do appreciate that Alex has found a bakery where the inspector arrives before the bread."
+    ],
+    [
+      "ALEX: Inspectors count as regulators. I'll fight anyone on that.",
+      "ALEX: A bakery with two ovens and three people standing around debating them. I think we've found our next business."
+    ],
+    [
+      "RUFUS: You buy what chips go into, directly or indirectly. AI services, cloud computing, phones. The editorial view is that investors and hardware firms are most directly affected, along with anyone watching AI compute costs. But I'd be careful. Nothing in the report says prices will fall because of this plant.",
+      "RUFUS: You buy services that depend on chips. There's a chain of decisions between more manufacturing capacity and a cheaper service. Who gets the output? What's the cost of the rest of the system? Does the seller pass on any saving?"
+    ],
+    [
+      "JAMIE: I do like that it's tangible, though. After a day of lawsuits and access tiers, a factory is something you could point at.",
+      "JAMIE: I do like that it's tangible, though. A proposed site you could point to on a map."
+    ],
+    [
+      "RUFUS: You'd be pointing at a field, for now.",
+      "RUFUS: You'd be pointing at a location, rather than a working factory."
+    ],
+    [
+      "RUFUS: Three things. Whether a timeline appears. Whether permits and construction milestones are met. And how TSMC and its big customers fare in the markets over the following weeks, though I'd want dated evidence before reading too much into any share move.",
+      "RUFUS: Watch for a construction timetable, the first hiring notices and a production milestone. If a headline tells you the plant is open, check what opened. An office, a construction site and a working production line are three very different things."
+    ],
+    [
+      "RUFUS: The sensible, boring answer is how most of my money is made.",
+      "RUFUS: I'll take the love. You can keep the spreadsheet."
+    ],
+    [
+      "RUFUS: Quite. Twenty-two point six billion dollars' worth, and I rather admire it.",
+      "RUFUS: Precisely. And if that oven ever arrives, I'll have a croissant.\nALEX: Jamie, show us the AI transformation.\nJAMIE: Oh, I have been waiting for this. I want you to interrupt an AI on purpose. You're going to find out whether it can take a correction while it's talking. Our test is a change to a party invitation. Nobody gets invited. Rufus, you're in charge of the cake.\nRUFUS: My first executive appointment in catering.\nJAMIE: Google just announced Gemini Live Duplex One. Google says it can listen and speak at the same time. You can try it in Google AI Studio if you have access. Look for the Duplex version. The regular Gemini Live One is a different model.\nALEX: What's the difference we're testing?\nJAMIE: Whether a correction gets through before the answer finishes. Use a made-up event, leave the camera off and skip real names. Start a voice session and say, help me rehearse a short invitation. Saturday, three in the afternoon, community hall. Bring a cake. Read it back slowly.\nRUFUS: A whole cake per guest?\nJAMIE: Hold that thought. While it's reading, say, correction, Sunday at four, same place. Then ask for the final invitation in one sentence. Don't send anything. Just compare what you hear with the details you wrote down.\nALEX: Sunday, four, community hall, cake. What counts as a failure?\nJAMIE: Saturday sneaks back in. It moves the time but loses the place. Or it says, absolutely, I've got it, then cheerfully reads out the original. Those are possible mistakes. We haven't run this experiment.\nRUFUS: If I say Sunday while the machine is still speaking, how do I know the microphone picked it up?\nJAMIE: Good catch. Ask it to repeat just the correction. If it misses that, check your microphone and try again somewhere quiet. Then do a second round where you wait for it to finish before changing the day and time.\nALEX: So now you have a comparison. If both rounds fail, you can't blame the interruption.\nJAMIE: Exactly! And if waiting works better, you just learned how to use it for your next rehearsal. Write down how many times you had to correct it and how long you spent checking. I'm interested in whether that saved you any trouble.\nRUFUS: I'd like to correct the cake instruction —\nJAMIE: One cake. Shared.\nRUFUS: Wonderful. You anticipated my objection and still got it wrong. I was going to suggest two.\nJAMIE: Oh, that's good. That's actually the last test. Did the assistant let you finish the correction or did it guess where you were going? A fast answer can still leave you standing outside the wrong hall with two cakes.\nALEX: That's Jamie's AI transformation."
+    ],
+    [
+      "ALEX: So, the opening question: what changed? Google gave a vulnerability-hunting model first to vetted defenders. States sued AI labs over safety. TSMC committed to a Texas factory.",
+      "ALEX: Back to that hospital. I'd want the vendor to tell me when the fix reached the people using the software. Jamie would also give the engineer credit for a morning saved. I think she's right about that."
+    ],
+    [
+      "JAMIE: Each one is a start. Titanium has no outside patching evidence yet, the lawsuit has no ruling, and the factory has no schedule.",
+      "JAMIE: And I'd keep the two clocks separate. When somebody promises a faster result, ask where they started the timer and where they stopped it. Try that on the next AI demo you see."
+    ],
+    [
+      "RUFUS: Quite.",
+      "RUFUS: My watch list for Friday starts with the court docket in Rhode Island. I'll look for an actual order before I change my plans. In Texas I'll be looking for hiring dates. And in the kitchen, a second cake."
+    ],
+    [
+      "ALEX: Today’s question for you: Google unveils Gemini Titanium for frontier cyber defense: what actually changes, who benefits, and what remains uncertain?",
+      "ALEX: Today’s question for you: If an AI finds a security flaw in a minute but the fix takes a week, which part would you change first?"
+    ]
+  ]
+}
