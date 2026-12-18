@@ -8,11 +8,11 @@
   "upgrade_acceptance": {
     "pass": true,
     "minimum_section_scores": {
-      "clarity": 6.0,
-      "cast_connection": 4.0,
+      "clarity": 6,
+      "cast_connection": 4,
       "jamie_range": 6,
       "rufus_range": 6,
-      "pacing": 5.0
+      "pacing": 5
     },
     "editorial_scores": {
       "story_strength": 8,
@@ -28,5 +28,334 @@
   "final_acceptance_status": "recovery_revalidated",
   "automated_review_complete": true,
   "human_listened": false,
-  "marketing_engine_handoff": "Editorial and asset readiness only; native promotion and private analytics remain out of scope."
+  "marketing_engine_handoff": {
+    "asset": "No native clip created or published. No auto-selected stand-alone clip. Candidate for editorial review only.",
+    "in_seconds": 79.355,
+    "out_seconds": 115.371,
+    "hook": "A pull-string bear has six answers. Who checked the seventh?",
+    "payoff": "Jamie gets to the risk of improvised answers. Rufus’s laundry dragon and synthetics joke show why improvisation appeals. Keep both sides and check the cut-in at 01:54 before use.",
+    "limitations": "Avoid recall claims, live tests, guaranteed time savings or finalized Nvidia pricing. Native decisions and private analytics belong to Marketing Engine.",
+    "full_episode": "Public site and Spotify playable. No native clip asset or promotion posted here."
+  },
+  "schema": "the-ai-edge-editorial-readiness-v1",
+  "public_safe": true,
+  "release_target": {
+    "time": "06:30",
+    "timezone": "America/New_York"
+  },
+  "initial_production": {
+    "id": 50266152899,
+    "run_number": 794,
+    "artifact": 17213094282,
+    "status": "blocked before TTS",
+    "voice_calls": 0,
+    "diagnosis": "Mandatory Jamie feature failed after 9 rejected candidates. Six HTTP 403s and three quote mismatches. All six reserve cases expired."
+  },
+  "repair": {
+    "cycle": 1,
+    "id": 50268505116,
+    "run_number": 795,
+    "commit": "d80caa54ab0c75e09355082ffeccb9beede6d8da",
+    "saved_edits": "producer_desk/recovery_edits/2026-12-18-978b5729bc0c4fb98903a6ee920bf51523bff9a41404827c37481ba337d44bea.json",
+    "source_run": 50266152899,
+    "scope": "Restored today's slate, script, sponsor reads and cast exchanges. Replaced the stale lead and repeat court story, revised Nvidia terms, added Jamie and an imagined office. Applied the new listener question and episode hook to the recovery board and rechecked freshness after story reordering.",
+    "script_review": "Local script-only checks passed with 4568 spoken words. Audio review and final timings are separate.",
+    "verification": [
+      "AP coverage on Dec 17 describes restrictions from earlier weeks. Retail rules differ. A missing listing alone is not a recall. eBay explicitly covers toys for children 16 and under that can connect to companion AI.",
+      "Bloomberg's Dec 17 report describes proposed prices from unnamed sources. Do not describe these as settled terms or as a new Dec 18 Huang announcement. Prior public written statement supports ownership and compliance context only.",
+      "Anthropic on Dec 17 distinguishes unconfirmed conjectures from results. Cash and Claude credits are different. Funding ceiling is not money already paid.",
+      "Google Flow early-access shot swap is a fictional test for eligible desktop users. No performance or savings claimed. Same vendor as Thursday, different product and task. Rotate next time."
+    ],
+    "sources": [
+      "https://apnews.com/article/136f07eec327f3bedce3e30873ad2bfc",
+      "https://www.ebay.com/help/policies/prohibited-restricted-items/product-safety-policy?id=4300",
+      "https://uk.finance.yahoo.com/news/nvidia-proposes-revenue-sharing-terms-184055921.html",
+      "https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf",
+      "https://www.anthropic.com/conjectures",
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    ]
+  },
+  "weekly_review": "producer_desk/2026-12-18-weekly-review.md",
+  "title": "Why Retailers Are Pulling AI Chatbot Toys. What If You Already Bought One?",
+  "master_commit": "0a628c2fb04c4a8010a46d87b927241146dbff12",
+  "final_recovery": {
+    "id": 50281562336,
+    "cycle": 2,
+    "commit": "63dd3e971189ca3439d23cf77584e0c0016d0db7",
+    "source_artifact": 17218269359,
+    "voice_artifact": 17218628222,
+    "retained_takes": 182,
+    "scope": "Completed master and its original 15 overlapping review windows reused. Preserved all scores. No regeneration, retiming or additional model review. Optional absent clip no longer prevents committing the episode. Recovery workflow can dispatch the approved archive publisher.",
+    "inspection": {
+      "status": "release_with_measured_false_positives",
+      "master_sha256": "3acca34686438790a80593ce1e0025e2a78a800b20d769767d556b1d610d7d14",
+      "human_listened": false,
+      "basis": "timeline, assembly provenance and encoded-master measurements; not human listening",
+      "inspected_findings": [
+        {
+          "finding_index": 0,
+          "finding_sha256": "65a4d441ed5c1cc53de0b7af403e7f55f85859d99d71a346a5ee8f6ff97961a1",
+          "classification": "review_window_boundary_not_master_defect",
+          "evidence": [
+            "Review starts at 1540.000s inside Alex’s 1531.304–1540.983s closing turn. Previous clean window contains the entire line.",
+            "12 kHz mono PCM against preserved take feca9c512b548fddb0506645f02c6b7bceb7a4654cca20818282b9779c02d8a4. Locally aligned 50 ms waveform correlations at 1539.950, 1540.000, 1540.100 and 1540.300s are 0.999, 0.993, 0.997 and 0.995."
+          ]
+        }
+      ]
+    }
+  },
+  "verification_scope": "Checked against public reporting and provider material. The post-script checker is retired and logged not_run. The script acceptance and upstream source checks are separate. Use the dated files and run 50268505116 reports. Root reports and the archived December 11 slate do not establish Friday’s result. Only the first three stories in episode metadata aired.",
+  "fact_findings": [
+    "Removed a December 14 Gemini launch framed as happening Friday. Replaced Thursday’s repeat court story. Updated last week’s Nvidia ownership story with new reporting on proposed terms.",
+    "The reviewer questioned the toy test attribution in the short packet. The December 17 AP story explicitly identifies the U.S. PIRG Education Fund and prompted lab tests. The episode gives no frequency estimate. No unresolved material defect identified."
+  ],
+  "structure": {
+    "segments": [
+      0,
+      59.766,
+      475.268,
+      948.594,
+      1463.122
+    ],
+    "stories": [
+      "AI companion toys and retailer restrictions",
+      "Bloomberg’s report on proposed Nvidia cloud rental terms",
+      "Claude Conjectures and the difference between grant cash and credits"
+    ],
+    "brand": "Original welcome, The Ledger reads and sign-off retained. Weekend greeting and Monday reference match Friday.",
+    "cold_open": "00:00 wrapped bear, 07:30 model and notice check, 24:26 answer and family consent. The title promises an action, which the close supplies.",
+    "pace": "45 question-bearing dialogue lines in the dated text, no exact duplicate lines among them. Keep the final callback but shorten the gift-tag setup. Avoid paraphrasing the same offer after the buyer has chosen.",
+    "cast": "13:11.627 Jamie concedes the Thursday deadline, 13:19.944 Rufus asks if they switched teams, 13:23.528 Jamie keeps her exit condition. Respectful course change, not a staged consensus.",
+    "rufus": "08:22.813–09:09.947. Imagined office and whiteboard. Jamie circles $2 and Rufus tests whether it is profit. Alex restates attribution. The handoff is present despite the review’s branding concern.",
+    "jamie": "22:04.250–24:20.904 before Alex’s tag, about 2:17. Google Flow, hypothetical bakery and shot change. Save the original, check timing, price and credits. Paper option for ineligible listeners. Short of three minutes. Next time show one failed comparison and its repair, then rotate vendors."
+  },
+  "audio": {
+    "review_path": "episode_audio/podcast_2026-12-18.upgrade-review.json",
+    "measured_timeline": "episode_audio/podcast_2026-12-18.timeline.json",
+    "voice_calls_by_cast": {
+      "Alex Charon": 58,
+      "Jamie Sulafat": 66,
+      "Rufus Iapetus": 58
+    },
+    "fallbacks": 0,
+    "measurements": {
+      "integrated_lufs": -16.3,
+      "true_peak_dbtp": -1.72,
+      "loudness_range_lu": 3
+    },
+    "overlaps_ms": 160,
+    "overlap_starts_s": [
+      114.081,
+      638.67,
+      705.088,
+      1075.76,
+      1409.274
+    ],
+    "sound": "Welcome bed 7.2s at -37.91 dBFS. Four audible transitions, 3.00/2.55/2.16/2.76s using the same source. The early Rufus aside had no matching asset. A 1.881s transition precedes the imagined dispatch and 10s of office atmosphere at -35.07 dBFS. Jamie cue 3s. Dynamic music ducking not independently measured.",
+    "range_estimate": "Decoded mono 8 kHz speech, 65–1100 Hz band, 60 ms frames every 30 ms, periodicity >=0.72, omit overlap rows, marked ambience and turn edges. Approximate 10th–90th percentile pitch span, Thu to Fri in semitones. Jamie 9.7 to 9.7, Rufus 11.4 to 11.2. No clear increase. Different dialogue and pitch errors limit comparisons. Pitch alone cannot establish acting quality.",
+    "advisory_minima": {
+      "clarity": {
+        "score": 6,
+        "anchors": [
+          [
+            1540,
+            "ALEX",
+            "Join us next episode for what",
+            "The word episode has downward pitch inflection before the clip shifts into music."
+          ],
+          [
+            1540,
+            "ALEX",
+            "next episode for what changes next",
+            "Stress falls on changes with a falling tone marking the episode signoff."
+          ]
+        ]
+      },
+      "cast_connection": {
+        "score": 4,
+        "anchors": [
+          [
+            1540,
+            "ALEX",
+            "Join us next episode for what",
+            "Alex delivers episode as a solo host signoff without audible interaction from cohosts."
+          ],
+          [
+            1540,
+            "ALEX",
+            "next episode for what changes next",
+            "The word changes is delivered in isolation without vocal handoffs or cast response."
+          ]
+        ]
+      },
+      "jamie_range": {
+        "score": 6,
+        "anchors": [
+          [
+            115.58,
+            "JAMIE",
+            "See? That's what I like about the idea.",
+            "Jamie lifts her pitch playfully on idea before rapidly descending into a more serious tone."
+          ],
+          [
+            159.99,
+            "JAMIE",
+            "I agree about frequency. I disagree if that means",
+            "Jamie stresses disagree with punchy emphasis, shifting cleanly into an assertive, grounded perspective."
+          ]
+        ]
+      },
+      "rufus_range": {
+        "score": 6,
+        "anchors": [
+          [
+            277.09,
+            "RUFUS",
+            "That's the first thing I'd have got wrong",
+            "Rufus introduces self-deprecating irony with a quiet chuckle and softened pitch on the word \"wrong\" here."
+          ],
+          [
+            322.82,
+            "RUFUS",
+            "I'd go a little further The description should tell",
+            "Rufus drops into an earnest, reflective tone on \"further\" before offering his nuanced technical opinion on toys."
+          ]
+        ]
+      },
+      "pacing": {
+        "score": 5,
+        "anchors": [
+          [
+            1540,
+            "ALEX",
+            "Join us next episode for what",
+            "A brisk cadence on episode quickly leads into extended bed music playback."
+          ],
+          [
+            1540,
+            "ALEX",
+            "next episode for what changes next",
+            "Delivery of next concludes abruptly, leaving extended instrumental duration filling the remaining segment."
+          ]
+        ]
+      }
+    },
+    "interpretation": "Anchor times are seconds at a measured turn or window boundary, not word alignment. The final 16.183s window has less than a second of solo speech, then the outro. Its overlapping Alex fragments are weak evidence for clarity and pace and cannot measure ensemble chemistry. Preserve the raw scores without extrapolation.",
+    "dialogue_window": {
+      "start": 770,
+      "end": 890,
+      "automated": {
+        "clarity": {
+          "score": 9.2,
+          "anchors": [
+            [
+              778.13,
+              "ALEX",
+              "Imagine you run a small company that rents"
+            ],
+            [
+              827.448,
+              "RUFUS",
+              "Ask both for the total cost of delivering"
+            ]
+          ]
+        },
+        "cast_connection": {
+          "score": 9,
+          "anchors": [
+            [
+              799.944,
+              "RUFUS",
+              "Have we switched teams I was just getting"
+            ],
+            [
+              868.417,
+              "JAMIE",
+              "I would have split it down the middle"
+            ]
+          ]
+        },
+        "jamie_range": {
+          "score": 8.8,
+          "anchors": [
+            [
+              791.627,
+              "JAMIE",
+              "Absolutely If I miss Friday those cheap hours"
+            ],
+            [
+              841.279,
+              "JAMIE",
+              "And I'd ask the provider to show"
+            ]
+          ]
+        },
+        "rufus_range": {
+          "score": 8.9,
+          "anchors": [
+            [
+              799.944,
+              "RUFUS",
+              "I was just getting comfortable"
+            ],
+            [
+              870.307,
+              "RUFUS",
+              "Shared is a wonderfully accommodating word"
+            ]
+          ]
+        },
+        "pacing": {
+          "score": 9.1,
+          "anchors": [
+            [
+              814.872,
+              "ALEX",
+              "I like that Make it concrete You get"
+            ],
+            [
+              848.631,
+              "ALEX",
+              "Back to the whiteboard What happens if the"
+            ]
+          ]
+        }
+      }
+    },
+    "inspection_limits": "Full decode and waveform measurements plus model observations. Neither a human listen nor a guarantee of natural acting. No repeat scoring."
+  },
+  "public": {
+    "pass": true,
+    "date": "2026-12-18",
+    "title": "Why Retailers Are Pulling AI Chatbot Toys. What If You Already Bought One?",
+    "audio_url": "https://github.com/aisimplify333/Daily-ai-News/releases/download/media-2026-12/3acca34686438790-podcast_2026-12-18.mp3",
+    "page_url": "https://aisimplify333.github.io/Daily-ai-News/episodes/2026-12-18/",
+    "pub_date": "Fri, 18 Dec 2026 10:51:13 -0000",
+    "verified_at": "2026-12-18T11:09:25.902009+00:00",
+    "listening_review": false,
+    "workflow": "publish_media_site.yml",
+    "run_id": 50281781956,
+    "deadline_met": true,
+    "feed": "https://aisimplify333.github.io/Daily-ai-News/feed.xml",
+    "dated_items": 1,
+    "guid": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-18.mp3",
+    "isPermaLink": false,
+    "archive_verified": true,
+    "checked_mp3_bytes": 37349613,
+    "full_decode": true,
+    "identical_to_reviewed_master": true,
+    "channels": 2,
+    "sample_rate": 48000,
+    "bit_rate": 192000,
+    "pcm_seconds": 1556.1834375
+  },
+  "spotify": {
+    "title": "Why Retailers Are Pulling AI Chatbot Toys. What If You Already Bought One?",
+    "release_date": "2026-12-18",
+    "status": "PLAYABLE",
+    "duration_ms": 1556183,
+    "url": "https://open.spotify.com/episode/35mJUC3xZiI8dbCI4m6bjo",
+    "checked_at": "2026-12-18T11:12:36.308Z",
+    "confirmation": "Spotify catalog playback status and duration. No stream started."
+  }
 }
