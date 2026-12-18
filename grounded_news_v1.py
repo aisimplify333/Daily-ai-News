@@ -252,6 +252,15 @@ Episode label: {date_str}. This is a rolling {MAX_AGE_HOURS:g}-hour window, NOT
 three inclusive calendar days. Search the actual dates, including the year.
 This is for a daily technology
 podcast, not a generic web roundup.
+THE AI EDGE — The AI stories that change how you work, make money and live.
+Search for three distinct listener payoffs across the candidate slate:
+1. A consequential development a listener will want to discuss today.
+2. An overlooked business opportunity or threat. Find who pays or benefits
+   and the mechanism. Separate documented terms from your analysis.
+3. A surprising breakthrough or genuinely useful, fun application. Seek a
+   primary demonstration and its limits. Never pass off a demo as a rollout.
+Show the strongest evidence for each in editorial_case. No trend claims without
+data. Replace thin roundups with original reporting or a primary source.
 
 Return STRICT JSON only:
 {{

@@ -72,7 +72,7 @@ from crew_review import spoken_leaks
 # ----------------------------------------------------------------------------
 SHOW_TITLE = os.getenv("PODCAST_SHOW_TITLE", "The AI Edge").strip() or "The AI Edge"
 LISTENER_PROMISE = "What changed. Who wins. What you do next."
-from show_identity import SHOW_DESCRIPTION
+from show_identity import SHOW_DESCRIPTION, SHOW_SIGNATURE
 
 STORY_BOARD_MODEL = os.getenv("STORY_BOARD_MODEL", "gemini-3.1-flash-lite").strip()
 STORY_BOARD_FALLBACK_MODEL = os.getenv("STORY_BOARD_FALLBACK_MODEL", "gemini-3-flash-preview").strip()
@@ -1157,6 +1157,11 @@ PRIOR-EPISODE THREADS you may call back to (this is episode #{fuel.get('episode_
 LAST SEVEN EDITORIAL PATTERNS:
 {recent_patterns}
 
+SHOW SIGNATURE: {SHOW_SIGNATURE}
+Find the big conversation, the overlooked business opportunity or threat (who
+pays, earns or saves, and how), and a genuinely surprising or useful discovery
+within the three verified stories. Match each payoff to the best evidence.
+Keep story order and avoid predicting popularity. Never recite a checklist.
 FRESHNESS CONTRACT:
 - Give today's evidence its own conflict. Do not recycle a recent central fight with
   company names changed.
@@ -1205,8 +1210,10 @@ TITLE CONTRACT:
   not a policy filing. Put the concrete development, recognizable actor or personal
   stake in the first few words. Avoid administrative noun stacks such as 'House Data
   Center Energy Bill'. Use plain language and a tension the episode actually resolves.
-- Return three genuinely different title candidates in this same call: consequence,
-  surprising sourced development, and a specific question. Select the strongest as
+- Return five genuinely different title candidates in this same call. Try a
+  consequence, a surprising fact, a question, a tradeoff and a practical decision.
+  Compare factual precision, recognizable names, stakes and cold-open payoff.
+  Rank best first. Choose the strongest supported candidate verbatim as
   published_title. Never trade accuracy for outrage or imply a proposal is enacted.
 - The hook must be a complete, conversational one- or two-sentence invitation that
   names what changed and why listening helps. Do not start with 'Whether the', or
@@ -1219,11 +1226,11 @@ TITLE CONTRACT:
 - Sell one specific, evidence-backed listener payoff, not a corporate announcement.
 - A listener unfamiliar with this story should understand the tension immediately.
   Prefer concrete actors, actions and consequences over publisher-led 'X reports' copy.
-  Make the three candidates different ideas, not synonyms. Avoid jargon and empty alarm.
+  Make the five candidates different ideas, not synonyms. Avoid jargon and empty alarm.
   The cold open should dramatize the same sourced question in a short cast exchange;
   establish the news early and pay off the promise within the episode.
 - Consider a practical decision, a consequential tradeoff, and a useful explanation.
-  Return three candidates and select one supported published_title.
+  Return five candidates and select one supported published_title.
 - Name the lead entity and make clear what the listener will understand, decide,
   avoid, or watch after listening. Use plain language, not 'industry consolidation'.
 - Include an explicit payoff cue such as why, how, worth, should, your, risk, cost,
@@ -1237,7 +1244,7 @@ TITLE CONTRACT:
 Return exactly this JSON:
 {{
   "published_title": "6-14 words; lead entity plus specific listener benefit or decision, grounded in Story 1's action or number; follow TITLE CONTRACT; never starts with 'Today' and never the word 'lesson'",
-  "title_candidates": ["consequence angle", "surprising sourced development angle", "specific question angle"],
+  "title_candidates": ["best headline", "second", "third", "fourth", "fifth"],
   "episode_hook": "complete conversational invitation; concrete development and listener payoff; no invented stakes",
   "story_scenes": [{{"story_index": 1, "source_url": "exact supplied URL",
     "new_development": "one sourced sentence", "why_today": "material change",
@@ -1322,11 +1329,20 @@ Return exactly this JSON:
             "new_development": _headline(row), "receipt": (row.get("facts") or [])[:2],
             "unknown": (row.get("limitations_or_qualifiers") or [])[:2]}
             for i, row in enumerate(stories[:3], 1)]
-    candidates = [default.get("published_title", "")] + list(default.get("title_candidates") or [])
-    chosen = next((str(t).strip() for t in candidates if isinstance(t, str)
-        and not t.lower().startswith("today") and "lesson" not in t.lower()
-        and bool(t.strip()) and _title_matches_lead(t, stories)
-        and not _title_is_generic(t) and _title_has_payoff(t)), None)
+    proposed = default.get("title_candidates")
+    candidates = [default.get("published_title", "")] + (proposed if isinstance(proposed, list) else [])
+    distinct = {}
+    for value in candidates:
+        if isinstance(value, str) and value.strip():
+            title = " ".join(value.split())
+            distinct.setdefault(title.casefold(), title)
+    eligible = [t for t in distinct.values() if not t.lower().startswith("today")
+                and "lesson" not in t.lower() and _title_matches_lead(t, stories)
+                and not _title_is_generic(t) and _title_has_payoff(t)]
+    chosen = next(iter(eligible), None)
+    planning_report["distinct_titles"] = len(distinct)
+    planning_report["eligible_titles"] = len(eligible)
+    planning_report["five_title_shortfall"] = len(distinct) < 5
     default["published_title"] = chosen or _hard_title(stories)
     planning_report["title_source"] = "model_candidate" if chosen else "source_headline"
     default["planning_status"] = planning_report["status"]
@@ -1383,6 +1399,11 @@ not longer monologues. Give each story a sustained exchange before its payoff.
 Keep turns responsive; allow a complete thought to breathe before a substantive reply. Do not invent facts to fill time.
 AUDIBLE CAST UPGRADE: Make exchanges build: one host notices a concrete detail, another questions its consequence, the first answers, and the third advances or playfully complicates it. Let a specific tease earn a comeback, and bring back an earlier observation when it adds meaning. Rotate alliances. Jamie can surprise the others with operational detail; Rufus can concede enthusiastically; Alex can be the one challenged. Use earned reactions and pacing contrast, not generic agreement, forced conflict, repeated summaries or extra monologues.
 
+SHOW SIGNATURE: {SHOW_SIGNATURE} Use as direction only. Keep the original open and close.
+Let one friend finish a thought that changes the other's next question. Give Jamie
+a concrete test and Rufus an incentive to challenge. Let Alex be surprised. A
+quick cut-in earns its place by changing a decision. Avoid automatic agreement,
+repeating the question and explaining a joke after it lands.
 PUBLIC TITLE: {board.get('published_title', _hard_title(stories))}
 LISTENER BENEFIT: {board.get('listener_promise', LISTENER_PROMISE)}
 Explain the actual headline immediately; answer the title's question in the closing.
@@ -1549,6 +1570,18 @@ def _clean_script(text: str) -> str:
 
 
 MIDROLL_TREATMENTS = (
+    (
+        "JAMIE: A short sponsor break for The Ledger. Rufus, imagine our team has one hour to try an AI tool. Which one would you pick?",
+        "RUFUS: Can The Ledger save us the meeting about which one to pick?",
+        "ALEX: Start with The Ledger. Five focused briefings to help you decide which AI news deserves your time.",
+        "JAMIE: The Ledger link is in our show notes. Rufus, good news. You have your Thursday morning back. I cancelled the meeting.",
+    ),
+    (
+        "ALEX: A short sponsor break for The Ledger. Jamie, what's the first thing you do when a new AI model comes out?",
+        "JAMIE: After reading The Ledger? I give the model the job the last one got wrong.",
+        "RUFUS: I prefer The Ledger. My inbox has given the model the job of writing to me about itself.",
+        "ALEX: The Ledger connects AI news to decisions at work in five focused briefings. Find The Ledger in our show notes.",
+    ),
     (
         "JAMIE: A short sponsor break for The Ledger. Alex, if everything is breaking news, when are we supposed to get any work done?",
         "ALEX: That's the question The Ledger helps you work through: five focused briefings connecting AI news with the decisions in front of you.",
@@ -2854,7 +2887,7 @@ def _marketing_pack(stories: List[Dict[str, Any]], date_str: str, listen_url: st
         "hook": hook, "show_notes_hook": hook,
         "description": desc, "show_notes": desc, "yt_description": desc[:1500],
         "listener_promise": LISTENER_PROMISE,
-        "profile_bio": "Daily AI news with Alex, Jamie and Rufus. What changed. Who wins. What you do next.",
+        "profile_bio": SHOW_SIGNATURE + " Weekdays with Alex, Jamie and Rufus.",
         "episode_blurb": "Alex, Jamie and Rufus tell you what changed in AI, who wins, and what you do next.",
         "tomorrow_tease": "Tomorrow: not which AI headline was loudest, but which one quietly "
                           "changed the rules.",

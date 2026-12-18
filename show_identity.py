@@ -1,8 +1,7 @@
 """One canonical public show description for RSS, writer and recovery paths."""
+SHOW_SIGNATURE = "THE AI EDGE — The AI stories that change how you work, make money and live."
 SHOW_DESCRIPTION = (
-    "AI is changing your work, your wallet and your everyday life. The AI Edge is your weekday artificial intelligence news and analysis podcast—with three voices you’ll want to spend your morning with. "
-    "Alex asks the question you were thinking and keeps the conversation moving. Jamie brings the heart, the mischief and the excitement when something genuinely deserves it. Rufus follows the money, spots the absurdity and delivers the dry English observation nobody saw coming. "
-    "They challenge the claims, tease each other and work through the possibilities together. Three distinct AI stories, useful discoveries, honest uncertainty and something to take into your day. "
+    SHOW_SIGNATURE + " Weekdays with Alex, Jamie and Rufus. One story worth talking about, one overlooked business opportunity or threat, and one discovery you can try or tell a friend about. Alex presses for proof. Jamie tests the idea. Rufus follows the money. They disagree, change sides and occasionally admit it. "
     "What changed. Who wins. What you do next. New episodes Monday through Friday. Follow The AI Edge and join the conversation. "
     "Sponsored by The Ledger: https://theledgr.io"
 )

@@ -11,13 +11,13 @@ import subprocess
 import textwrap
 from typing import Any, Callable
 
-from pydub import AudioSegment
 
 
 def build_timeline(
     files: list[Path], markers: list[dict[str, Any]], final_seconds: float,
     padding_seconds: float = 0.0, duration_reader: Callable | None = None,
 ) -> dict[str, Any]:
+    from pydub import AudioSegment
     reader = duration_reader or (lambda path: len(AudioSegment.from_file(path)) / 1000.0)
     offsets = [0.0]
     durations: dict[Path, float] = {}
@@ -53,7 +53,7 @@ def choose_clip(timeline: dict[str, Any]) -> dict[str, Any] | None:
             if len(window) != count or len({row["segment"] for row in window}) != 1:
                 continue
             # Do not start a share asset with a context-dependent rebuttal.
-            if re.match(r"^(?:those|that|it|yes|no|which|but|and|precisely|gladly|exactly|right)\b", window[0]["text"].strip(), re.I):
+            if re.match(r"^(?:those|that|it|yes|no|which|but|and|precisely|gladly|exactly|fair|right)\b", window[0]["text"].strip(), re.I):
                 continue
             if any(re.search(r"sponsor|the ledger|theledgr", row["text"], re.I) for row in window):
                 continue
@@ -129,6 +129,7 @@ def export_promo_assets(master_path: Path, timeline: dict[str, Any], date: str, 
     if not clip:
         report["warnings"].append("No self-contained measured 20–45 second candidate; producer review needed.")
         return report
+    from pydub import AudioSegment
     master = AudioSegment.from_mp3(master_path)
     clip_path = output_dir / f"clip_{date}.mp3"
     caption_path = output_dir / f"clip_{date}.vtt"

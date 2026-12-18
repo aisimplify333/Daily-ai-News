@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['PROMOTION_RUN_ONCE']
   workflow_run:
-    workflows: ['Daily Podcast & Socials']
+    workflows: ['Daily Podcast & Socials', 'Recover completed daily master after incomplete review']
     types: [completed]
   workflow_dispatch:
 permissions:
@@ -42,14 +42,35 @@ jobs:
           if (output/'cast_clip.mp4').exists():
               with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('skip=true\n')
               raise SystemExit(0)
+          import xml.etree.ElementTree as ET
+          dated='podcast_'+date+'.mp3'
+          if not any(item.get('url','').endswith(dated) for item in ET.parse('feed.xml').findall('.//enclosure')):
+              raise SystemExit('No matching dated enclosure')
+          timeline=json.loads(Path('episode_audio',dated.replace('.mp3','.timeline.json')).read_text())
           override=Path('promotion_specs')/(date+'.json')
           if override.exists():
               spec=json.loads(override.read_text())
           else:
-              report=json.loads(Path('promo_assets_report.json').read_text())
-              if report.get('date') != date: raise SystemExit('Stale promo source report')
-              spec=report['clip']
-              spec['display_heading']='THE AI EDGE | Useful AI, lively debate'
+              from production_assets import choose_clip
+              spec=choose_clip(timeline)
+              if not spec:
+                  print('::warning::No complete exchange. Send a measured override for editorial review.')
+                  with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('skip=true\n')
+                  raise SystemExit(0)
+              spec['display_heading']='THE AI EDGE | Work, money and life'
+          keys=('speaker','start','end','text')
+          expected=[tuple(row[k] for k in keys) for row in timeline['rows']
+                    if row['kind']=='speech' and spec['start']<=row['start']<=spec['turns'][-1]['start']]
+          if not expected or expected!=[tuple(row[k] for k in keys) for row in spec['turns']] or expected[0][1]!=spec['start'] or expected[-1][2]!=spec['end']:
+              raise SystemExit('Excerpt does not match dated timeline')
+          if not 20 <= spec['end']-spec['start'] <= 45 or len({t[0] for t in expected})<2:
+              raise SystemExit('Need 20-45 seconds of cast dialogue')
+          review_path=Path('episode_audio',dated.replace('.mp3','.upgrade-review.json'))
+          if review_path.exists():
+              digest=json.loads(review_path.read_text()).get('audio_sha256')
+              if digest:
+                  if spec.get('audio_sha256', digest)!=digest: raise SystemExit('Master changed')
+                  spec['audio_sha256']=digest
           Path('/tmp/cast-spec.json').write_text(json.dumps(spec))
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:
               f.write('date='+date+'\n')

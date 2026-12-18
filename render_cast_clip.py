@@ -3,6 +3,7 @@
 No new voices, synthetic interview footage, or generative API calls.
 """
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -20,6 +21,8 @@ def stamp(value):
 
 def render(master, spec_path, portraits, output):
     spec = json.loads(Path(spec_path).read_text())
+    if spec.get('audio_sha256') and hashlib.sha256(Path(master).read_bytes()).hexdigest() != spec['audio_sha256']:
+        raise ValueError('Clip timing belongs to a different master')
     rows = spec['turns']
     start, end = spec['start'], spec['end']
     if not rows or not 15 <= end-start <= 60:
@@ -41,18 +44,18 @@ def render(master, spec_path, portraits, output):
         duration=(rows[i+1]['start'] if i+1<len(rows) else end)-row['start']
         asset=Path(portraits)/f"{row['speaker'].lower()}_master.png"
         part=out/f'part_{i}.mp4'; parts.append(part)
-        filt="scale=1080:1320:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:218:color=0x101827,setsar=1"
+        filt="scale=1080:860:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(1536-ih)/2:color=0x070D21,setsar=1"
         run('ffmpeg','-y','-v','error','-loop','1','-i',asset,'-t',duration,'-vf',filt,'-an','-r','25','-c:v','libx264','-preset','fast','-crf','24','-pix_fmt','yuv420p',part)
     (out/'parts.txt').write_text(''.join(f"file '{p.name}'\n" for p in parts))
     run('ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',out/'parts.txt','-c','copy',out/'silent.mp4')
     heading = spec.get('display_heading', 'THE AI EDGE | Useful AI, lively debate')
-    (out/'heading.txt').write_text('\n'.join(textwrap.wrap(heading, 37)))
-    header="drawtext=textfile="+str(out/'heading.txt')+":fontcolor=white:fontsize=44:x=(w-tw)/2:y=60:line_spacing=10"
-    footer="drawtext=text='THE AI EDGE  |  Follow for useful AI':fontcolor=white:fontsize=36:x=(w-tw)/2:y=1830"
-    filt=header+','+footer+",subtitles="+str(out/'captions.vtt')+":force_style='FontName=DejaVu Sans,FontSize=18,MarginV=90,Outline=3'"
+    (out/'heading.txt').write_text('\n'.join(textwrap.wrap(heading, 32)))
+    header="drawtext=textfile="+str(out/'heading.txt')+":fontcolor=white:fontsize=48:x=(w-tw)/2:y=205:line_spacing=10"
+    footer="drawtext=text='THE AI EDGE    /    WEEKDAYS':fontcolor=0x62EFFF:fontsize=36:x=(w-tw)/2:y=1618"
+    filt=header+','+footer+",subtitles="+str(out/'captions.vtt')+":force_style='FontName=DejaVu Sans,FontSize=10,MarginV=57,Outline=1,Alignment=2'"
     target=out/'cast_clip.mp4'
     run('ffmpeg','-y','-v','error','-i',out/'silent.mp4','-ss',start,'-i',Path(master).resolve(),'-t',end-start,'-map','0:v','-map','1:a','-vf',filt,'-c:v','libx264','-crf','23','-preset','fast','-c:a','aac','-b:a','192k','-movflags','+faststart',target)
-    (out/'review.json').write_text(json.dumps({'source_start':start,'source_end':end,'duration':end-start,'format':'1080x1920 portrait cuts; not lip-synced video','caption_timing':'measured turns, estimated word groups','publication':'not_uploaded_to_spotify','editorial_selection':'continuous explanation, analogy, response and punchline; no unanswered ending'},indent=2))
+    (out/'review.json').write_text(json.dumps({'source_start':start,'source_end':end,'duration':end-start,'format':'1080x1920 portrait cuts; not lip-synced video','caption_timing':'measured turns, estimated word groups','publication':'not_uploaded_to_spotify','editorial_selection':'continuous excerpt selected for editorial review; native posting requires separate checks'},indent=2))
     print(target)
 
 
