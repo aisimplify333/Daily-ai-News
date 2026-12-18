@@ -51,6 +51,8 @@ jobs:
           if override.exists():
               spec=json.loads(override.read_text())
           else:
+              import subprocess, sys
+              subprocess.run([sys.executable,'-m','pip','install','pydub==0.25.1'],check=True)
               from production_assets import choose_clip
               spec=choose_clip(timeline)
               if not spec:

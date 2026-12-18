@@ -11,13 +11,13 @@ import subprocess
 import textwrap
 from typing import Any, Callable
 
+from pydub import AudioSegment
 
 
 def build_timeline(
     files: list[Path], markers: list[dict[str, Any]], final_seconds: float,
     padding_seconds: float = 0.0, duration_reader: Callable | None = None,
 ) -> dict[str, Any]:
-    from pydub import AudioSegment
     reader = duration_reader or (lambda path: len(AudioSegment.from_file(path)) / 1000.0)
     offsets = [0.0]
     durations: dict[Path, float] = {}
@@ -129,7 +129,6 @@ def export_promo_assets(master_path: Path, timeline: dict[str, Any], date: str, 
     if not clip:
         report["warnings"].append("No self-contained measured 20–45 second candidate; producer review needed.")
         return report
-    from pydub import AudioSegment
     master = AudioSegment.from_mp3(master_path)
     clip_path = output_dir / f"clip_{date}.mp3"
     caption_path = output_dir / f"clip_{date}.vtt"

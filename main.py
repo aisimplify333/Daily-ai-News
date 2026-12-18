@@ -5002,7 +5002,9 @@ def update_feed_xml(meta: Dict) -> None:
     cat.set("text", RSS_SETTINGS["category"])
 
     img = ET.SubElement(channel, f"{{{ITUNES_NS}}}image")
-    img.set("href", cover_image_url)
+    # Keep the 2048px show mark stable across directories. Host art still rotates on episodes.
+    img.set("href", os.getenv("PODCAST_COVER_IMAGE_URL", "").strip() or
+            "https://aisimplify333.github.io/Daily-ai-News/assets/cover.png")
 
     owner = ET.SubElement(channel, f"{{{ITUNES_NS}}}owner")
     ET.SubElement(owner, f"{{{ITUNES_NS}}}name").text = RSS_SETTINGS["author"]
