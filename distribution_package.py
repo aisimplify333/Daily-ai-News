@@ -1,5 +1,6 @@
 """Build repeatable discovery copy from published assets; no paid calls or outreach."""
 import html
+from cast_handoff import cast_file
 import json
 import re
 from pathlib import Path
@@ -79,7 +80,7 @@ def package(root=Path('.')):
         payload = {'date':date, 'title':title, 'description':desc, 'episode_url':f'{SITE}/episodes/{date}/',
             'artwork':art, 'chapters':chapters, 'community_prompt':question[1] if question else None,
             'share_copy':f'{title}\nAlex, Jamie and Rufus unpack what changed, who wins and what you do next.\n{SITE}/episodes/{date}/?utm_source=share&utm_medium=episode',
-            'clip_file':f'episode_audio/clip_{date}.mp4' if (root/'episode_audio'/f'clip_{date}.mp4').exists() else None,
+            'clip_file': cast_file(root, date) or (f'episode_audio/clip_{date}.mp4' if (root/'episode_audio'/f'clip_{date}.mp4').exists() else None),
             'spotify_native_status':{'clip_upload':'unverified','pinned_question':'unverified','best_place_to_start':'unverified'},
             'analytics':{'starts':None,'completion_rate':None,'follows':None,'shares':None},
             'publication':'RSS metadata only; this file does not post messages or configure Spotify-native features'}

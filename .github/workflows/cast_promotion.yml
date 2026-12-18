@@ -93,6 +93,7 @@ jobs:
           OUTPUT_DIR: ${{ steps.select.outputs.output }}
         run: |
           python render_cast_clip.py "episode_audio/podcast_${EPISODE_DATE}.mp3" /tmp/cast-spec.json assets "$OUTPUT_DIR"
+          python cast_handoff.py "$EPISODE_DATE"
           rm "$OUTPUT_DIR"/part_*.mp4 "$OUTPUT_DIR"/silent.mp4 "$OUTPUT_DIR"/parts.txt
       - uses: actions/upload-artifact@v4
         if: steps.select.outputs.skip != 'true'
@@ -106,7 +107,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$OUTPUT_DIR"
+          git add "$OUTPUT_DIR" "$(dirname "$OUTPUT_DIR")/package.json"
           git commit -m "Publish cast promotion package; native platform upload still pending"
           git pull --rebase origin main
           git push origin main

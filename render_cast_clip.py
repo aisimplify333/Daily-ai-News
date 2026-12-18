@@ -3,7 +3,6 @@
 No new voices, synthetic interview footage, or generative API calls.
 """
 import argparse
-import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -21,7 +20,9 @@ def stamp(value):
 
 def render(master, spec_path, portraits, output):
     spec = json.loads(Path(spec_path).read_text())
-    if spec.get('audio_sha256') and hashlib.sha256(Path(master).read_bytes()).hexdigest() != spec['audio_sha256']:
+    from cast_handoff import digest
+    master_hash = digest(Path(master))
+    if spec.get('audio_sha256') and master_hash != spec['audio_sha256']:
         raise ValueError('Clip timing belongs to a different master')
     rows = spec['turns']
     start, end = spec['start'], spec['end']
@@ -55,7 +56,8 @@ def render(master, spec_path, portraits, output):
     filt=header+','+footer+",subtitles="+str(out/'captions.vtt')+":force_style='FontName=DejaVu Sans,FontSize=10,MarginV=57,Outline=1,Alignment=2'"
     target=out/'cast_clip.mp4'
     run('ffmpeg','-y','-v','error','-i',out/'silent.mp4','-ss',start,'-i',Path(master).resolve(),'-t',end-start,'-map','0:v','-map','1:a','-vf',filt,'-c:v','libx264','-crf','23','-preset','fast','-c:a','aac','-b:a','192k','-movflags','+faststart',target)
-    (out/'review.json').write_text(json.dumps({'source_start':start,'source_end':end,'duration':end-start,'format':'1080x1920 portrait cuts; not lip-synced video','caption_timing':'measured turns, estimated word groups','publication':'not_uploaded_to_spotify','editorial_selection':'continuous excerpt selected for editorial review; native posting requires separate checks'},indent=2))
+    run('ffmpeg','-v','error','-xerror','-i',target,'-map','0:v:0','-map','0:a:0','-f','null','-')
+    (out/'review.json').write_text(json.dumps({'audio_sha256': master_hash, 'clip_sha256': digest(target), 'source_start':start,'source_end':end,'duration':end-start,'format':'1080x1920 portrait cuts; not lip-synced video','caption_timing':'measured turns, estimated word groups','publication':'not_uploaded_to_spotify','editorial_selection':'continuous excerpt selected for editorial review; native posting requires separate checks'},indent=2))
     print(target)
 
 
