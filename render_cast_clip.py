@@ -18,7 +18,24 @@ def stamp(value):
     return f'{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02}.{ms%1000:03}'
 
 
-def render(master, spec_path, portraits, output):
+CLIP_REMINDERS = {
+    "spotify": "FOLLOW THE AI EDGE",
+    "youtube": "LIKE AND SUBSCRIBE",
+    "social": "LIKE AND FOLLOW",
+}
+
+
+def footer_filter(duration, platform="spotify"):
+    """Switch the existing footer during the final four seconds of the excerpt."""
+    switch = max(0, duration - 4)
+    style = ":fontcolor=0x62EFFF:fontsize=36:x=(w-tw)/2:y=1618"
+    return (
+        f"drawtext=text='THE AI EDGE    /    WEEKDAYS'{style}:enable='lt(t,{switch:.3f})',"
+        f"drawtext=text='{CLIP_REMINDERS[platform]}'{style}:enable='gte(t,{switch:.3f})'"
+    )
+
+
+def render(master, spec_path, portraits, output, platform="spotify"):
     spec = json.loads(Path(spec_path).read_text())
     from cast_handoff import digest
     master_hash = digest(Path(master))
@@ -52,15 +69,16 @@ def render(master, spec_path, portraits, output):
     heading = spec.get('display_heading', 'THE AI EDGE | Useful AI, lively debate')
     (out/'heading.txt').write_text('\n'.join(textwrap.wrap(heading, 32)))
     header="drawtext=textfile="+str(out/'heading.txt')+":fontcolor=white:fontsize=48:x=(w-tw)/2:y=205:line_spacing=10"
-    footer="drawtext=text='THE AI EDGE    /    WEEKDAYS':fontcolor=0x62EFFF:fontsize=36:x=(w-tw)/2:y=1618"
+    footer=footer_filter(end-start, platform)
     filt=header+','+footer+",subtitles="+str(out/'captions.vtt')+":force_style='FontName=DejaVu Sans,FontSize=10,MarginV=57,Outline=1,Alignment=2'"
     target=out/'cast_clip.mp4'
     run('ffmpeg','-y','-v','error','-i',out/'silent.mp4','-ss',start,'-i',Path(master).resolve(),'-t',end-start,'-map','0:v','-map','1:a','-vf',filt,'-c:v','libx264','-crf','23','-preset','fast','-c:a','aac','-b:a','192k','-movflags','+faststart',target)
     run('ffmpeg','-v','error','-xerror','-i',target,'-map','0:v:0','-map','0:a:0','-f','null','-')
-    (out/'review.json').write_text(json.dumps({'audio_sha256': master_hash, 'clip_sha256': digest(target), 'source_start':start,'source_end':end,'duration':end-start,'format':'1080x1920 portrait cuts; not lip-synced video','caption_timing':'measured turns, estimated word groups','publication':'not_uploaded_to_spotify','editorial_selection':'continuous excerpt selected for editorial review; native posting requires separate checks'},indent=2))
+    (out/'review.json').write_text(json.dumps({'audio_sha256': master_hash, 'clip_sha256': digest(target),'footer_reminder':CLIP_REMINDERS[platform], 'source_start':start,'source_end':end,'duration':end-start,'format':'1080x1920 portrait cuts; not lip-synced video','caption_timing':'measured turns, estimated word groups','publication':'not_uploaded_to_spotify','editorial_selection':'continuous excerpt selected for editorial review; native posting requires separate checks'},indent=2))
     print(target)
 
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('master');p.add_argument('spec');p.add_argument('portraits');p.add_argument('output')
-    a=p.parse_args();render(a.master,a.spec,a.portraits,a.output)
+    p.add_argument('--platform', choices=CLIP_REMINDERS, default='spotify')
+    a=p.parse_args();render(a.master,a.spec,a.portraits,a.output,a.platform)

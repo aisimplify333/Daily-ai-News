@@ -373,11 +373,13 @@ class ProductionContractTests(unittest.TestCase):
     def test_connection_normalization_is_idempotent(self):
         first = final_script()
         second = writer._normalize_primary_sponsor(
-            writer._ensure_connection_elements(first, STORIES, BOARD, "2026-09-04")
+            writer._ensure_connection_elements(first + "\nJAMIE: Like and subscribe!", STORIES, BOARD, "2026-09-04")
         )
         self.assertEqual(first, second)
         self.assertEqual(first.count(writer.LISTENER_PROMISE), 1)
         self.assertEqual(first.count("Follow The AI Edge now."), 1)
+        self.assertEqual(first.lower().count("like and subscribe"), 1)
+        self.assertIn("If you’re watching on YouTube, hit like and subscribe.", first.split("### SEGMENT 5")[-1])
         self.assertEqual(first.count("T-H-E-L-E-D-G-R dot I-O"), 1)
         self.assertIn("### SEGMENT 1 — Google expands AI security access", first)
         self.assertIn("### SEGMENT 5 — The Edge: What Changed and What Happens Next", first)

@@ -1399,7 +1399,7 @@ not longer monologues. Give each story a sustained exchange before its payoff.
 Keep turns responsive; allow a complete thought to breathe before a substantive reply. Do not invent facts to fill time.
 AUDIBLE CAST UPGRADE: Make exchanges build: one host notices a concrete detail, another questions its consequence, the first answers, and the third advances or playfully complicates it. Let a specific tease earn a comeback, and bring back an earlier observation when it adds meaning. Rotate alliances. Jamie can surprise the others with operational detail; Rufus can concede enthusiastically; Alex can be the one challenged. Use earned reactions and pacing contrast, not generic agreement, forced conflict, repeated summaries or extra monologues.
 
-SHOW SIGNATURE: {SHOW_SIGNATURE} Use as direction only. Keep the original open and close.
+SHOW SIGNATURE: {SHOW_SIGNATURE} Use as direction only. Keep the original open and close. The assembler adds the follow and like-and-subscribe reminder. Leave it out of the dialogue.
 Let one friend finish a thought that changes the other's next question. Give Jamie
 a concrete test and Rufus an incentive to challenge. Let Alex be surprised. A
 quick cut-in earns its place by changing a decision. Avoid automatic agreement,
@@ -1787,6 +1787,11 @@ def _ensure_connection_elements(
         match = SPEAKER_RE.match(line.strip())
         if match:
             speaker, spoken = match.group(1).upper(), match.group(2)
+            if in_closing and re.fullmatch(
+                r"(?:if you[’']re watching on YouTube,?\s+)?(?:please\s+)?(?:hit\s+)?"
+                r"like (?:and|&) subscribe(?: on YouTube)?[.!]?", spoken.strip(), re.I
+            ):
+                continue
             if in_closing and re.match(
                 r"(?:A quick final note:\s*)?(?:(?:This|Today[’']s) episode (?:was|is) "
                 r"(?:also )?brought to you by|(?:One last|A final|A quick) (?:thank you|thanks) to) "
@@ -1837,7 +1842,7 @@ def _ensure_connection_elements(
         *([] if closing_question_seen else [f"ALEX: Today’s question for you: {question}"]),
         f"{tag_speaker}: A quick final note: today’s episode was brought to you by The Ledger—decision-grade AI signal for people who cannot afford to be late.",
         "ALEX: What changed. Who wins. What you do next. That’s The AI Edge.",
-        "ALEX: Follow The AI Edge now. Join us next episode for what changes next.",
+        "ALEX: Follow The AI Edge now. If you’re watching on YouTube, hit like and subscribe. Join us next episode for what changes next.",
     ]
     segment5 = next(
         (i for i, line in enumerate(lines) if re.match(r"^###\s*SEGMENT\s*5\b", line, flags=re.IGNORECASE)),
