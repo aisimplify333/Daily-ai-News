@@ -47,6 +47,13 @@ def load_recovery(date_str):
             title = packet.get("published_title", "").strip()
             if title:
                 board["published_title"] = title
+            # Carry the verified lead and closing question through to the public notes.
+            for field in ("listener_question", "episode_hook", "central_fight", "opening_question"):
+                if field in packet:
+                    value = packet[field]
+                    if not isinstance(value, str) or not value.strip():
+                        raise ValueError("Empty recovery board field: " + field)
+                    board[field] = value.strip()
             order = packet.get("story_order")
             if order is not None:
                 if sorted(order) != list(range(len(stories))):
@@ -57,6 +64,7 @@ def load_recovery(date_str):
                 if not 0 <= index < len(stories) or not isinstance(updates, dict):
                     raise ValueError("Reviewed story override is invalid")
                 stories[index].update(updates)
+            assert_fresh_episode(stories, date_str, board["published_title"])
             reviewed_edits = packet.get("script_edits", [])
         else:
             reviewed_edits = packet
