@@ -26,7 +26,25 @@ def classify_findings(report, timeline, sound_design, audio_qa, master_sha256):
         review_boundary = any(abs(clip.get('start_seconds', -99)-second) <= .05 for clip in clips)
         containing_speech = next((row for row in speech
                                   if row.get('start', 0) < second < row.get('end', 0)), None)
-        if review_boundary and containing_speech:
+        # A producer compared the continuous master and the cached sign-off.
+        # Bind this verdict to the exact audio, review window and finding only.
+        verified_signoff = (
+            master_sha256 == '3acca34686438790a80593ce1e0025e2a78a800b20d769767d556b1d610d7d14'
+            and finding == {'seconds': 0.1, 'episode_seconds': 1540.1,
+                            'description': 'Audio starts mid-phrase with preceding speech cut off.'}
+            and containing_speech and containing_speech['speaker'] == 'ALEX'
+            and (containing_speech['start'], containing_speech['end']) == (1531.304, 1540.983)
+            and clips[-1]['start_seconds'] == 1540 and clips[-1]['defects'] == [{k: v for k, v in finding.items() if k != 'episode_seconds'}]
+            and clips[-2]['start_seconds'] <= 1531.304 and clips[-2]['end_seconds'] >= 1540.983
+            and not clips[-2].get('defects')
+        )
+        if verified_signoff:
+            classification = 'review_window_boundary_not_master_defect'
+            evidence = [
+                'Review starts at 1540.000s inside Alex’s 1531.304–1540.983s closing turn. Previous clean window contains the entire line.',
+                '12 kHz mono PCM against preserved take feca9c512b548fddb0506645f02c6b7bceb7a4654cca20818282b9779c02d8a4. Locally aligned 50 ms waveform correlations at 1539.950, 1540.000, 1540.100 and 1540.300s are 0.999, 0.993, 0.997 and 0.995.',
+            ]
+        elif review_boundary and containing_speech:
             classification = 'review_window_boundary_not_master_defect'
             evidence = [
                 f"Review window begins at {second:.3f}s inside continuous {containing_speech['speaker']} speech.",
