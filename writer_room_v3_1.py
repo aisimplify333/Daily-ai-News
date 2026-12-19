@@ -1399,7 +1399,7 @@ not longer monologues. Give each story a sustained exchange before its payoff.
 Keep turns responsive; allow a complete thought to breathe before a substantive reply. Do not invent facts to fill time.
 AUDIBLE CAST UPGRADE: Make exchanges build: one host notices a concrete detail, another questions its consequence, the first answers, and the third advances or playfully complicates it. Let a specific tease earn a comeback, and bring back an earlier observation when it adds meaning. Rotate alliances. Jamie can surprise the others with operational detail; Rufus can concede enthusiastically; Alex can be the one challenged. Use earned reactions and pacing contrast, not generic agreement, forced conflict, repeated summaries or extra monologues.
 
-SHOW SIGNATURE: {SHOW_SIGNATURE} Use as direction only. Keep the original open and close. The assembler adds one podcast follow reminder at the close. Do not add your own or promote any social channels.
+SHOW SIGNATURE: {SHOW_SIGNATURE} Use as direction only. Keep the original open and close. The assembler adds the audience question, Spotify comment cue and a single follow-and-share close. Do not write extra requests or promote social channels.
 Let one friend finish a thought that changes the other's next question. Give Jamie
 a concrete test and Rufus an incentive to challenge. Let Alex be surprised. A
 quick cut-in earns its place by changing a decision. Avoid automatic agreement,
@@ -1441,7 +1441,7 @@ Jamie's AI Transformation is appended separately after this core story. Do not
 write it here or shorten any of the three stories to make room for it.
 ### SEGMENT 5 — Payoff
 Answer the opening question with what we know and what remains uncertain. One useful
-checkable prediction, one listener question, one show-follow CTA. Keep the ending
+checkable prediction and one useful next step. Leave audience invitations to the assembler. Keep the ending
 180-240 words. Do not introduce another Jamie case, practical feature, hypothetical
 scenario or before-and-after story here; the separately sourced feature owns that job. Do not replay all three debates. Existing end sponsor and outro remain.
 
@@ -1778,7 +1778,6 @@ def _ensure_connection_elements(
     # continuation chunks containing poll answer options. Preserve editorial turns.
     cleaned = []
     in_closing = False
-    closing_question_seen = False
     board_question = str(board.get("listener_question") or "").strip()
     skip_speaker = None
     for line in lines:
@@ -1799,9 +1798,7 @@ def _ensure_connection_elements(
             ):
                 continue
             if (in_closing and spoken.strip() == board_question) or re.match(r"Today[’']s question(?: for (?:you|listeners))?:", spoken, re.I):
-                if not closing_question_seen:
-                    cleaned.append("ALEX: Today’s question for you: " + re.sub(r"^Today[’']s question(?: for (?:you|listeners))?:\s*", "", spoken, flags=re.I))
-                    closing_question_seen = True
+                # Rebuild the question once from the same board as the Spotify poll.
                 continue
             if in_closing and re.search(r"that[’']s The AI Edge|we[’']ll see you tomorrow|t-h-e-l-e-d-g-r dot i-o", spoken, re.I):
                 continue
@@ -1830,19 +1827,24 @@ def _ensure_connection_elements(
 
     # Closing connection loop. Alternate the house-tag voice by date so it stays fresh.
     try:
-        day_number = _dt.date.fromisoformat(date_str).toordinal()
+        episode_day = _dt.date.fromisoformat(date_str)
+        day_number = episode_day.toordinal()
     except Exception:
+        episode_day = None
         day_number = sum(ord(ch) for ch in date_str)
     tag_speaker = "JAMIE" if day_number % 2 == 0 else "RUFUS"
     question = re.sub(
         r"\s+", " ", str(board.get("listener_question") or _central_fight(stories))
     ).strip()
     question = question.rstrip(" .?!") + "?"
+    # Keep the comment prompt with Friday's debate, away from the sign-off.
+    if episode_day and episode_day.weekday() == 4:
+        question += " Tell us in the Spotify comments."
     closing_lines = [
-        *([] if closing_question_seen else [f"ALEX: Today’s question for you: {question}"]),
+        f"ALEX: Today’s question for you: {question}",
         f"{tag_speaker}: A quick final note: today’s episode was brought to you by The Ledger—decision-grade AI signal for people who cannot afford to be late.",
         "ALEX: What changed. Who wins. What you do next. That’s The AI Edge.",
-        "ALEX: Follow The AI Edge now. Join us next episode for what changes next.",
+        "ALEX: Follow The AI Edge now. If you liked this episode, send it to a friend or coworker who could use it.",
     ]
     segment5 = next(
         (i for i, line in enumerate(lines) if re.match(r"^###\s*SEGMENT\s*5\b", line, flags=re.IGNORECASE)),
@@ -2883,8 +2885,8 @@ def _marketing_pack(stories: List[Dict[str, Any]], date_str: str, listen_url: st
         f"and practical takeaways.\n\nWhat we covered:\n{bullets}\n\n"
         f"{LISTENER_PROMISE}\n\n"
         f"The Edge: what changed, who wins, who is exposed, and what to watch next.\n\n"
-        f"Listener question: {listener_question}\n\n"
-        f"Follow The AI Edge in your podcast app for a new episode every weekday.\n\n"
+        f"Listener question: {listener_question} Tell us in the Spotify comments.\n\n"
+        f"Follow The AI Edge on Spotify for new weekday episodes. Send this one to a friend or coworker who could use it.\n\n"
         f"Subscribe to TheLEDGR for decision-grade AI signal: {subscribe}"
     )
     return {

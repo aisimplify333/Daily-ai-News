@@ -131,6 +131,21 @@ class ProductionContractTests(unittest.TestCase):
         self.assertNotIn("we'll have your answers", once)
         self.assertIn("The price deserves a harder conversation", once)
 
+    def test_share_once_and_keep_friday_comment_with_the_actual_question(self):
+        script = SCRIPT
+        for day in range(21, 26):
+            date = f"2026-12-{day}"
+            script = writer._ensure_connection_elements(script, STORIES, BOARD, date)
+            self.assertEqual(script, writer._ensure_connection_elements(script, STORIES, BOARD, date))
+            self.assertEqual(script.count(BOARD["listener_question"]), 1)
+            self.assertEqual(script.count("Spotify comments"), int(day == 25))
+            self.assertEqual(script.count("Follow The AI Edge now."), 1)
+            self.assertEqual(script.count("send it to a friend or coworker"), 1)
+            self.assertIn(writer.LISTENER_PROMISE, script)
+        self.assertIn(BOARD["listener_question"] + " Tell us in the Spotify comments.", script)
+        monday = writer._ensure_connection_elements(script, STORIES, BOARD, "2026-12-28")
+        self.assertNotIn("Spotify comments", monday)
+
     def test_chapters_name_the_independent_second_and_third_stories(self):
         lines = writer._apply_topic_chapter_headers(["### SEGMENT 3", "### SEGMENT 4"], STORIES)
         self.assertIn("Story 2: Nvidia faces infrastructure questions", lines[0])
@@ -466,7 +481,9 @@ class ProductionContractTests(unittest.TestCase):
         exec(compile(ast.fix_missing_locations(module), "main.py", "exec"), namespace)
         notes = namespace["build_episode_show_notes"]({}, {}, STORIES)
         self.assertIn(writer.LISTENER_PROMISE, notes)
-        self.assertIn("Follow The AI Edge in your podcast app", notes)
+        self.assertEqual(notes.count("Follow The AI Edge on Spotify"), 1)
+        self.assertIn("a friend or coworker", notes)
+        self.assertEqual(notes.count("Spotify comments"), 1)
         self.assertNotIn("AI-generated voices", notes)
         self.assertIn("What we covered:", notes)
         self.assertIn("Listener question:", notes)
