@@ -1399,7 +1399,7 @@ not longer monologues. Give each story a sustained exchange before its payoff.
 Keep turns responsive; allow a complete thought to breathe before a substantive reply. Do not invent facts to fill time.
 AUDIBLE CAST UPGRADE: Make exchanges build: one host notices a concrete detail, another questions its consequence, the first answers, and the third advances or playfully complicates it. Let a specific tease earn a comeback, and bring back an earlier observation when it adds meaning. Rotate alliances. Jamie can surprise the others with operational detail; Rufus can concede enthusiastically; Alex can be the one challenged. Use earned reactions and pacing contrast, not generic agreement, forced conflict, repeated summaries or extra monologues.
 
-SHOW SIGNATURE: {SHOW_SIGNATURE} Use as direction only. Keep the original open and close. The assembler adds the AI voice disclosure after the welcome and one podcast follow reminder at the close. Do not add your own or promote any social channels.
+SHOW SIGNATURE: {SHOW_SIGNATURE} Use as direction only. Keep the original open and close. The assembler adds one podcast follow reminder at the close. Do not add your own or promote any social channels.
 Let one friend finish a thought that changes the other's next question. Give Jamie
 a concrete test and Rufus an incentive to challenge. Let Alex be surprised. A
 quick cut-in earns its place by changing a decision. Avoid automatic agreement,
@@ -1819,16 +1819,6 @@ def _ensure_connection_elements(
         cleaned.append(line)
     lines = cleaned
     lines = _apply_topic_chapter_headers(lines, stories)
-
-    # Place the short disclosure outside the cold open. Keep it through rewrites.
-    disclosure = "Alex, Jamie and Rufus are AI-generated voices."
-    for i, line in enumerate(lines):
-        if re.match(r"^###\s*SEGMENT\s*2\b", line, re.I):
-            break
-        if SPEAKER_RE.match(line.strip()) and "welcome to the ai edge" in line.lower():
-            if disclosure.lower() not in " ".join(lines[i:i+2]).lower():
-                lines.insert(i + 1, "ALEX: " + disclosure)
-            break
 
     # Avoid repeating a headline the cast has already explained. If absent,
     # insert one source-backed signpost at Story 1, not another opening roll call.
@@ -2887,7 +2877,7 @@ def _marketing_pack(stories: List[Dict[str, Any]], date_str: str, listen_url: st
             topic_terms.append(label)
     seo_keywords = ["AI news", "artificial intelligence"] + entity_terms[:5] + topic_terms[:4]
     desc = (
-        f"{hook}\n\nAlex, Jamie and Rufus are AI-generated voices.\n\n"
+        f"{hook}\n\n"
         f"Alex, Jamie, and Rufus debate the biggest artificial intelligence news from "
         f"the last 24–48 hours, with three distinct stories, competing perspectives "
         f"and practical takeaways.\n\nWhat we covered:\n{bullets}\n\n"

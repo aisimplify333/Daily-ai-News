@@ -4673,8 +4673,6 @@ def build_episode_show_notes(
     parts = [
         discovery_open,
         "",
-        "Alex, Jamie and Rufus are AI-generated voices.",
-        "",
         "What we covered:",
         story_bullets,
         "",

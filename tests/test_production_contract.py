@@ -380,10 +380,7 @@ class ProductionContractTests(unittest.TestCase):
         self.assertEqual(first.count("Follow The AI Edge now."), 1)
         self.assertNotIn("like and subscribe", first.lower())
         self.assertNotIn("YouTube", first)
-        disclosure = "Alex, Jamie and Rufus are AI-generated voices."
-        self.assertEqual(first.count(disclosure), 1)
-        self.assertLess(first.index("Welcome to The AI Edge"), first.index(disclosure))
-        self.assertLess(first.index(disclosure), first.index("### SEGMENT 2"))
+        self.assertNotIn("Alex, Jamie and Rufus are AI-generated voices.", first)
         self.assertEqual(first.count("T-H-E-L-E-D-G-R dot I-O"), 1)
         self.assertIn("### SEGMENT 1 — Google expands AI security access", first)
         self.assertIn("### SEGMENT 5 — The Edge: What Changed and What Happens Next", first)
@@ -470,7 +467,7 @@ class ProductionContractTests(unittest.TestCase):
         notes = namespace["build_episode_show_notes"]({}, {}, STORIES)
         self.assertIn(writer.LISTENER_PROMISE, notes)
         self.assertIn("Follow The AI Edge in your podcast app", notes)
-        self.assertIn("AI-generated voices", notes.split("What we covered:")[0])
+        self.assertNotIn("AI-generated voices", notes)
         self.assertIn("What we covered:", notes)
         self.assertIn("Listener question:", notes)
 
