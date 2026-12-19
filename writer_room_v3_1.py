@@ -1778,6 +1778,13 @@ def _ensure_connection_elements(
     # continuation chunks containing poll answer options. Preserve editorial turns.
     cleaned = []
     in_closing = False
+    closing_question_seen = False
+    try:
+        episode_day = _dt.date.fromisoformat(date_str)
+    except (TypeError, ValueError):
+        episode_day = None
+    comment_cue = " Tell us in the Spotify comments."
+    cue = comment_cue if episode_day and episode_day.weekday() == 4 else ""
     board_question = str(board.get("listener_question") or "").strip()
     skip_speaker = None
     for line in lines:
@@ -1798,7 +1805,11 @@ def _ensure_connection_elements(
             ):
                 continue
             if (in_closing and spoken.strip() == board_question) or re.match(r"Today[’']s question(?: for (?:you|listeners))?:", spoken, re.I):
-                # Rebuild the question once from the same board as the Spotify poll.
+                # A saved script may contain the full question even if the poll was truncated.
+                if not closing_question_seen:
+                    original = re.sub(r"^Today[’']s question(?: for (?:you|listeners))?:\s*", "", spoken, flags=re.I)
+                    cleaned.append("ALEX: Today’s question for you: " + original.strip().removesuffix(comment_cue) + cue)
+                    closing_question_seen = True
                 continue
             if in_closing and re.search(r"that[’']s The AI Edge|we[’']ll see you tomorrow|t-h-e-l-e-d-g-r dot i-o", spoken, re.I):
                 continue
@@ -1826,22 +1837,14 @@ def _ensure_connection_elements(
         lines.insert(index, f"ALEX: Our lead story today is {lead}.")
 
     # Closing connection loop. Alternate the house-tag voice by date so it stays fresh.
-    try:
-        episode_day = _dt.date.fromisoformat(date_str)
-        day_number = episode_day.toordinal()
-    except Exception:
-        episode_day = None
-        day_number = sum(ord(ch) for ch in date_str)
+    day_number = episode_day.toordinal() if episode_day else sum(ord(ch) for ch in date_str)
     tag_speaker = "JAMIE" if day_number % 2 == 0 else "RUFUS"
     question = re.sub(
         r"\s+", " ", str(board.get("listener_question") or _central_fight(stories))
     ).strip()
     question = question.rstrip(" .?!") + "?"
-    # Keep the comment prompt with Friday's debate, away from the sign-off.
-    if episode_day and episode_day.weekday() == 4:
-        question += " Tell us in the Spotify comments."
     closing_lines = [
-        f"ALEX: Today’s question for you: {question}",
+        *([] if closing_question_seen else [f"ALEX: Today’s question for you: {question}{cue}"]),
         f"{tag_speaker}: A quick final note: today’s episode was brought to you by The Ledger—decision-grade AI signal for people who cannot afford to be late.",
         "ALEX: What changed. Who wins. What you do next. That’s The AI Edge.",
         "ALEX: Follow The AI Edge now. If you liked this episode, send it to a friend or coworker who could use it.",
