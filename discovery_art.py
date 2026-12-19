@@ -22,6 +22,20 @@ def monthly_cover(date, root=Path('.')):
     return relative
 
 
+def rss_cover(relative, root=Path('.')):
+    """Prefer monthly art. Use approved show art for out-of-spec PNG dimensions."""
+    relative = Path(relative)
+    if relative.suffix.lower() == '.png':
+        with (Path(root) / relative).open('rb') as image:
+            header = image.read(24)
+        if header.startswith(b'\x89PNG\r\n\x1a\n'):
+            width = int.from_bytes(header[16:20], 'big')
+            height = int.from_bytes(header[20:24], 'big')
+            if width != height or not 1400 <= width <= 3000:
+                return Path('assets/cover.png')
+    return relative
+
+
 def create_art(title, date, root=Path('.')):
     # Preserve the interface; episode titles belong in metadata, never on faces.
     root = Path(root)

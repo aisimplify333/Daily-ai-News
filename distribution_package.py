@@ -63,8 +63,8 @@ def package(root=Path('.')):
                 art = {'status': 'not_generated', 'reason': type(exc).__name__}
         # Link approved monthly source directly; retire old typographic overrides.
         try:
-            from discovery_art import monthly_cover
-            cover = monthly_cover(date, root).as_posix()
+            from discovery_art import monthly_cover, rss_cover
+            cover = rss_cover(monthly_cover(date, root), root).as_posix()
             if 'xmlns:itunes=' in source:
                 tag = f'<itunes:image href="{SITE}/{cover}" />'
                 if re.search(r'<itunes:image\b[^>]*/>', block):

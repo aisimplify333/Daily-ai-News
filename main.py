@@ -4673,6 +4673,8 @@ def build_episode_show_notes(
     parts = [
         discovery_open,
         "",
+        "Alex, Jamie and Rufus are AI-generated voices.",
+        "",
         "What we covered:",
         story_bullets,
         "",
@@ -4686,7 +4688,7 @@ def build_episode_show_notes(
         "",
         "What changed. Who wins. What you do next.",
         "",
-        "Follow The AI Edge on Spotify for a new AI news and analysis episode every weekday.",
+        "Follow The AI Edge in your podcast app for a new episode every weekday.",
         "",
         "This episode is brought to you by TheLEDGR — decision-grade AI signal for people who cannot afford to be late.",
         f"Subscribe to TheLEDGR: {cta_url}",
@@ -4884,6 +4886,8 @@ def _active_cover_image_url() -> str:
         manifest = json.loads((BASE_DIR / "assets" / "cover_rotation_manifest.json").read_text(encoding="utf-8"))
         selected = str(manifest.get("selected_cover") or "").strip().lstrip("/")
         if selected:
+            from discovery_art import rss_cover
+            selected = rss_cover(Path(selected), BASE_DIR).as_posix()
             return f"https://raw.githubusercontent.com/aisimplify333/Daily-ai-News/main/{selected}"
     except Exception:
         pass

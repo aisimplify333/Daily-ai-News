@@ -378,8 +378,12 @@ class ProductionContractTests(unittest.TestCase):
         self.assertEqual(first, second)
         self.assertEqual(first.count(writer.LISTENER_PROMISE), 1)
         self.assertEqual(first.count("Follow The AI Edge now."), 1)
-        self.assertEqual(first.lower().count("like and subscribe"), 1)
-        self.assertIn("If you’re watching on YouTube, hit like and subscribe.", first.split("### SEGMENT 5")[-1])
+        self.assertNotIn("like and subscribe", first.lower())
+        self.assertNotIn("YouTube", first)
+        disclosure = "Alex, Jamie and Rufus are AI-generated voices."
+        self.assertEqual(first.count(disclosure), 1)
+        self.assertLess(first.index("Welcome to The AI Edge"), first.index(disclosure))
+        self.assertLess(first.index(disclosure), first.index("### SEGMENT 2"))
         self.assertEqual(first.count("T-H-E-L-E-D-G-R dot I-O"), 1)
         self.assertIn("### SEGMENT 1 — Google expands AI security access", first)
         self.assertIn("### SEGMENT 5 — The Edge: What Changed and What Happens Next", first)
@@ -441,6 +445,21 @@ class ProductionContractTests(unittest.TestCase):
         self.assertIn("### SEGMENT 5 — The Edge: What Changed and What Happens Next", script)
         self.assertNotIn("The Ledger Readout + Final Button", script)
 
+    def test_episode_cover_dimensions(self):
+        tree = ast.parse((ROOT / "main.py").read_text(encoding="utf-8"))
+        fn = next(n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == "_active_cover_image_url")
+        with tempfile.TemporaryDirectory() as folder, patch.dict(os.environ, {"PODCAST_COVER_IMAGE_URL": ""}):
+            base = Path(folder)
+            (base / "assets").mkdir()
+            (base / "assets/cover_rotation_manifest.json").write_text('{"selected_cover":"assets/month.png"}')
+            ns = dict(os=os, BASE_DIR=base, json=json, Path=Path, RSS_SETTINGS={"image":"fallback"})
+            exec(compile(ast.Module(body=[fn], type_ignores=[]), "main.py", "exec"), ns)
+            for width, height, ok in [(1254,1254,False),(1400,1400,True),(2048,1800,False),(3000,3000,True),(3001,3001,False)]:
+                (base / "assets/month.png").write_bytes(
+                    b"\x89PNG\r\n\x1a\n" + bytes(8) + width.to_bytes(4,"big") + height.to_bytes(4,"big"))
+                url = ns["_active_cover_image_url"]()
+                self.assertTrue(url.endswith("assets/month.png" if ok else "assets/cover.png"))
+
     def test_final_show_notes_include_promise_even_without_writer_pack(self):
         # Compile just this pure formatter, not main.py's provider setup.
         tree = ast.parse((ROOT / "main.py").read_text(encoding="utf-8"))
@@ -450,7 +469,8 @@ class ProductionContractTests(unittest.TestCase):
         exec(compile(ast.fix_missing_locations(module), "main.py", "exec"), namespace)
         notes = namespace["build_episode_show_notes"]({}, {}, STORIES)
         self.assertIn(writer.LISTENER_PROMISE, notes)
-        self.assertIn("Follow The AI Edge on Spotify", notes)
+        self.assertIn("Follow The AI Edge in your podcast app", notes)
+        self.assertIn("AI-generated voices", notes.split("What we covered:")[0])
         self.assertIn("What we covered:", notes)
         self.assertIn("Listener question:", notes)
 
