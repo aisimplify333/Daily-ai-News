@@ -1680,6 +1680,11 @@ def _normalize_primary_sponsor(script: str) -> str:
             and (
                 "the ledger" in spoken_low
                 or "t-h-e-l-e-d-g-r dot i-o" in spoken_low
+                # Detached house copy can survive after the brand line is removed.
+                or spoken_low.strip().rstrip(".").replace("’", "'") in {
+                    "decision-grade ai signal for operators, builders, and buyers",
+                    "that's ledgr, with no e between g and r",
+                }
             )
         ):
             continue
@@ -1702,29 +1707,21 @@ def _normalize_primary_sponsor(script: str) -> str:
     ).strip()
 
 
-def _short_chapter_label(value: str, max_chars: int = 72) -> str:
+def _short_chapter_label(value: str, max_chars: int = 100) -> str:
     clean = re.sub(r"\s+", " ", value or "").strip(" .,:;—-")
     if len(clean) <= max_chars:
         return clean
-    words: List[str] = []
-    for word in clean.split():
-        if words and len(" ".join(words + [word])) > max_chars:
-            break
-        words.append(word)
-    return " ".join(words).rstrip(" .,:;—-")
+    prefix = clean[:max_chars].rsplit(" ", 1)[0][:max_chars - 1]
+    return prefix.rstrip(" .,:;—-") + "…"
 
 
 def _apply_topic_chapter_headers(
     lines: List[str], stories: List[Dict[str, Any]]
 ) -> List[str]:
-    lead = _short_chapter_label(_headline(stories[0]) if stories else "Today's AI Fight")
-    actor = _lead_actor(stories) or "The Lead Story"
-    story_three = _short_chapter_label(
-        _headline(stories[1]) if len(stories) > 1 else "Second AI Story"
-    )
-    story_four = _short_chapter_label(
-        _headline(stories[2]) if len(stories) > 2 else "Third AI Story"
-    )
+    # Apply the length limit once, after adding the story number.
+    lead = _headline(stories[0]) if stories else "Today's AI Fight"
+    story_three = _headline(stories[1]) if len(stories) > 1 else "Second AI Story"
+    story_four = _headline(stories[2]) if len(stories) > 2 else "Third AI Story"
     labels = {
         1: lead or "Today's AI Fight",
         2: f"Story 1: {lead}",
