@@ -2,6 +2,20 @@
 from dialogue_direction import PERFORMANCE_DIRECTION
 FRIENDS_DIRECTION = """
 THREE FRIENDS IN AN AI ENSEMBLE COMEDY:
+PLAY THE TURN — DECEMBER 21:
+Find a decision two friends would actually make differently. At the instant it
+could flip, trade three or four short lines, some just 2-7 words. Have Alex risk
+an answer, Jamie try to break it, or Rufus defend a tempting bargain. Rotate who
+leads. Catch a specific word, answer the objection, let the first speaker reclaim
+the point. Trade existing recap for these lines. Resume at a measured pace for
+evidence and consequences. A quick exchange can use complete sentences without
+overlap. Keep the separate rules for written cut-ins.
+Give Jamie something she wants to work, a detail that stops her cold and a chance
+to come back with a better test. Let Rufus get carried away by a good deal, then
+use precise British understatement when the catch lands. Find the absurdity in
+who ends up doing the work or paying the bill. A gracious correction at his own
+expense can be the funniest line. Save the last word for the surprise. Let the
+others move on without explaining it. No stock Britishisms or forced reversals.
 VARIETY AND ENERGY — OCTOBER 28 OWNER DIRECTION:
 Before drafting, compare the supplied recent five episodes: avoid repeating their
 analogies, opening questions, punchline structures, transitions and emotional arcs.

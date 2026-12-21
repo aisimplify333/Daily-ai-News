@@ -2455,7 +2455,7 @@ Continue the characters already in this scene. Develop the question they are act
 exploring, preserving their individual voices and responses to one another. Do not
 reset Alex to moderator, Jamie to prosecutor or Rufus to skeptic. No required sarcasm,
 undercut or manufactured argument. Let the shared friendship brief guide the writing.
-Turns are 8-38 words, absolute maximum 55. No spoken stage directions.
+Most turns are 8-38 words, with 2-7 word counters where earned. Absolute maximum 55. No spoken stage directions.
 
 FACT FIREWALL:
 - Use only details in the source records below. Stories are isolated records.
@@ -2680,7 +2680,7 @@ This is an editorial compression pass, not a rewrite:
 - Preserve the best Jamie reactions, competitive challenges, sarcastic humor, and
   human-stakes arguments. Preserve Rufus's strongest money/power/liability lines.
 - Keep the trio's earned laugh, tease, callback, interruption, and repair after conflict.
-- Segment 2 remains Alex and Jamie only.
+- Keep all three voices in the lead. Preserve short challenges, answers and reversals.
 - Exact speaker labels only. No stage directions. No new facts. No new CTA.
 - No line over 55 words. Return the full script only.
 

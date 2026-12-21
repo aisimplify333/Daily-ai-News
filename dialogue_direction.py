@@ -147,6 +147,11 @@ def boundary_pause(text, speaker, next_text="", next_speaker="", mood="neutral",
     # Written interruption only. Preserve the entire audio and every spoken word.
     if body.endswith(("—", "–")) or reply.startswith(("—", "–")):
         return {"milliseconds": 0, "reason": "written_interruption"}
+    # Only a deliberately paired, short reply may take the faster handoff.
+    if len(body.split()) <= 14 and len(reply.split()) <= 10:
+        from performance_plan import quick_reply
+        if quick_reply(body, speaker, reply, next_speaker, mood):
+            return {"milliseconds": 25, "reason": "directed_quick_reply"}
     if mood in {"pushback", "interruption", "disbelief"} and len(reply.split()) <= 18:
         return {"milliseconds": 35, "reason": "rapid_counterargument"}
     if body.endswith("?"):
