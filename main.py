@@ -4876,13 +4876,19 @@ def _write_audio_qa_report(
 # ----------------------------
 # RSS FEED WRITER
 # ----------------------------
-def _active_cover_image_url() -> str:
+def _active_cover_image_url(episode_date=None) -> str:
     env_url = os.getenv("PODCAST_COVER_IMAGE_URL", "").strip()
     if env_url:
         return env_url
     try:
         manifest = json.loads((BASE_DIR / "assets" / "cover_rotation_manifest.json").read_text(encoding="utf-8"))
         selected = str(manifest.get("selected_cover") or "").strip().lstrip("/")
+        if episode_date and manifest.get("rotation_pattern"):
+            from discovery_art import monthly_cover
+            date = datetime.date.fromisoformat(episode_date)
+            if not (manifest.get("manual_override") and manifest.get("month") == date.month
+                    and manifest.get("updated_utc", "")[:4] == str(date.year)):
+                selected = monthly_cover(episode_date, BASE_DIR).as_posix()
         if selected:
             from discovery_art import rss_cover
             selected = rss_cover(Path(selected), BASE_DIR).as_posix()
@@ -4934,7 +4940,6 @@ def update_feed_xml(meta: Dict) -> None:
         except Exception:
             return False
 
-    cover_image_url = _active_cover_image_url()
 
     def make_item(title: str, description: str, audio_filename: str, pubdate_rfc2822: str,
                   duration_seconds: int = 0) -> ET.Element:
@@ -4964,7 +4969,7 @@ def update_feed_xml(meta: Dict) -> None:
             dur.text = str(int(duration_seconds))
 
         ep_img = ET.SubElement(item, f"{{{ITUNES_NS}}}image")
-        ep_img.set("href", cover_image_url)
+        ep_img.set("href", _active_cover_image_url(_date_from_episode_filename(audio_filename)))
         ET.SubElement(item, f"{{{ITUNES_NS}}}episodeType").text = "full"
 
         stem = Path(audio_filename).stem
@@ -5004,9 +5009,8 @@ def update_feed_xml(meta: Dict) -> None:
     cat.set("text", RSS_SETTINGS["category"])
 
     img = ET.SubElement(channel, f"{{{ITUNES_NS}}}image")
-    # Keep the 2048px show mark stable across directories. Host art still rotates on episodes.
-    img.set("href", os.getenv("PODCAST_COVER_IMAGE_URL", "").strip() or
-            "https://aisimplify333.github.io/Daily-ai-News/assets/cover.png")
+    # The show identity stays fixed even during a monthly episode override.
+    img.set("href", "https://aisimplify333.github.io/Daily-ai-News/assets/rss/cover_trio_master.png")
 
     owner = ET.SubElement(channel, f"{{{ITUNES_NS}}}owner")
     ET.SubElement(owner, f"{{{ITUNES_NS}}}name").text = RSS_SETTINGS["author"]
@@ -6426,7 +6430,7 @@ def produce_episode() -> None:
     if timeline:
         try:
             from production_assets import export_promo_assets
-            promo_report = export_promo_assets(final_mp3, timeline, today, BASE_DIR / "cover.png")
+            promo_report = export_promo_assets(final_mp3, timeline, today, BASE_DIR / "assets/rss/cover_trio_master.png")
             (BASE_DIR / "promo_assets_report.json").write_text(json.dumps(promo_report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             _safe_print(f" ✅ Promotional assets processed; new TTS calls=0; warnings={len(promo_report['warnings'])}")
         except Exception as exc:

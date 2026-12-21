@@ -136,6 +136,13 @@ def export_promo_assets(master_path: Path, timeline: dict[str, Any], date: str, 
     master[round(clip["start"] * 1000):round(clip["end"] * 1000)].export(clip_path, format="mp3", bitrate="192k").close()
     write_clip_captions(clip, caption_path)
     report["clip"] = {**clip, "audio": clip_path.name, "captions": caption_path.name, "caption_timing": "measured-turn-boundaries-with-estimated-word-groups", "needs_editorial_review": True}
+    from discovery_art import feature_art
+    feature = feature_art(timeline, clip)
+    if feature:
+        portrait = Path(__file__).resolve().parent / feature
+        if portrait.is_file():
+            cover = portrait
+    report["clip"]["artwork"] = cover.name
     if cover.exists():
         command = ["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(cover.resolve()), "-i", clip_path.name,
                    "-vf", f"scale=720:720:force_original_aspect_ratio=decrease,pad=720:1280:(ow-iw)/2:120:color=0x101827,subtitles={caption_path.name}:force_style='FontName=DejaVu Sans,FontSize=20,MarginV=70,Outline=2'",

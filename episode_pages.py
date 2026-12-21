@@ -39,11 +39,11 @@ def build(root=Path('.')):
 <title>{escape(title)} | The AI Edge</title><link rel="canonical" href="{canonical}">
 <meta name="description" content="{escape(description.split(chr(10))[0][:220], quote=True)}">
 <meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:url" content="{canonical}">
-<meta property="og:image" content="{SITE}/assets/cover_trio_master.png">
+<meta property="og:image" content="{SITE}/assets/web_trio.jpg">
 <script type="application/ld+json">{schema}</script>
 <style>body{{max-width:850px;margin:40px auto;padding:24px;background:#101921;color:#f4f1e8;font:18px/1.65 system-ui}}a{{color:#b4ee86}}h1{{line-height:1.2}}audio{{width:100%}}.copy{{white-space:pre-wrap;overflow-wrap:anywhere}}details{{margin-top:32px}}nav{{display:flex;gap:24px;flex-wrap:wrap}}</style></head><body>
 <nav><a href="{SITE}/listen/">The AI Edge</a><a href="../">All episodes</a><a href="{SPOTIFY}">Follow on Spotify</a></nav>
-<main><p>{date} · AI news and analysis</p><h1>{escape(title)}</h1>
+<main><img src="https://aisimplify333.github.io/Daily-ai-News/assets/web_trio.jpg" width="100" height="100" alt="THE AI EDGE cast" style="float:right;margin:0 0 12px 16px;border-radius:10px"><p>{date} · AI news and analysis</p><h1>{escape(title)}</h1>
 <audio controls preload="none" src="{escape(audio, quote=True)}"></audio>
 <div class="copy">{escape(description)}</div>
 <p>Our sponsor: <a href="https://theledgr.io">The Ledger</a></p>
@@ -53,7 +53,7 @@ def build(root=Path('.')):
         links.append((date,title,canonical))
     directory = root/'episodes';directory.mkdir(exist_ok=True)
     rows = ''.join(f'<li>{d}: <a href="{u}">{escape(t)}</a></li>' for d,t,u in links)
-    (directory/'index.html').write_text(f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>The AI Edge episode archive</title><body><a href="{SITE}/listen/">The AI Edge</a><h1>Episode archive</h1><ul>{rows}</ul></body></html>',encoding='utf-8')
+    (directory/'index.html').write_text(f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>THE AI EDGE episode archive</title><meta property="og:image" content="https://aisimplify333.github.io/Daily-ai-News/assets/web_trio.jpg"><body><a href="{SITE}/listen/">The AI Edge</a><h1>Episode archive</h1><img src="https://aisimplify333.github.io/Daily-ai-News/assets/web_trio.jpg" alt="THE AI EDGE with Alex, Jamie and Rufus" width="160" height="160"><ul>{rows}</ul></body></html>',encoding='utf-8')
     sitemap = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
     for url in [SITE+'/listen/',SITE+'/episodes/']+[u for _,_,u in links]:
         ET.SubElement(ET.SubElement(sitemap,'url'),'loc').text=url

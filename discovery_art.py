@@ -62,3 +62,23 @@ def create_art(title, date, root=Path('.')):
         shutil.copyfile(source, path)
         paths[label] = str(path)
     return paths
+
+
+def feature_art(timeline, clip):
+    """Use a solo cover only inside a measured, fully bounded feature."""
+    active = None
+    for row in timeline.get('rows', []):
+        kind = row.get('kind')
+        if kind in ('segment', 'transition'):
+            active = None
+        elif kind in ('jamie_entrance', 'rufus_entrance'):
+            active = (kind.split('_')[0], row['end'])
+        elif active and kind == 'speech' and row.get('speaker') == 'ALEX':
+            text = row.get('text', '').lower().replace('’', "'")
+            host, start = active
+            end_phrase = "that's jamie's ai transformation" if host == 'jamie' else 'back to the wider story'
+            if end_phrase in text:
+                if start <= clip['start'] < clip['end'] <= row['start']:
+                    return Path(f'assets/edge_{host}.png')
+                active = None
+    return None

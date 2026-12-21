@@ -61,11 +61,11 @@ def package(root=Path('.')):
                 art = create_art(title, date, root)
             except (ImportError, OSError) as exc:
                 art = {'status': 'not_generated', 'reason': type(exc).__name__}
-        # Link approved monthly source directly; retire old typographic overrides.
+        # Preserve existing archive images. Only assign artwork to the newest package.
         try:
             from discovery_art import monthly_cover, rss_cover
             cover = rss_cover(monthly_cover(date, root), root).as_posix()
-            if 'xmlns:itunes=' in source:
+            if not packages and 'xmlns:itunes=' in source:
                 tag = f'<itunes:image href="{SITE}/{cover}" />'
                 if re.search(r'<itunes:image\b[^>]*/>', block):
                     block = re.sub(r'<itunes:image\b[^>]*/>', tag, block)
@@ -78,7 +78,7 @@ def package(root=Path('.')):
         target.mkdir(parents=True, exist_ok=True)
         question = re.search(r'Listener question:\s*([^\n]+)', desc)
         payload = {'date':date, 'title':title, 'description':desc, 'episode_url':f'{SITE}/episodes/{date}/',
-            'artwork':art, 'chapters':chapters, 'community_prompt':question[1] if question else None,
+            'artwork':art, 'brand_assets':'growth/brand.json', 'chapters':chapters, 'community_prompt':question[1] if question else None,
             'share_copy':f'{title}\nAlex, Jamie and Rufus unpack what changed, who wins and what you do next.\n{SITE}/episodes/{date}/?utm_source=share&utm_medium=episode',
             'clip_file': cast_file(root, date) or (f'episode_audio/clip_{date}.mp4' if (root/'episode_audio'/f'clip_{date}.mp4').exists() else None),
             'spotify_native_status':{'clip_upload':'unverified','pinned_question':'unverified','best_place_to_start':'unverified'},
