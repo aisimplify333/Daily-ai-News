@@ -22,18 +22,31 @@ def monthly_cover(date, root=Path('.')):
     return relative
 
 
-def rss_cover(relative, root=Path('.')):
-    """Prefer monthly art. Use approved show art for out-of-spec PNG dimensions."""
-    relative = Path(relative)
-    if relative.suffix.lower() == '.png':
-        with (Path(root) / relative).open('rb') as image:
+def _rss_png_size_ok(path):
+    try:
+        with path.open('rb') as image:
             header = image.read(24)
-        if header.startswith(b'\x89PNG\r\n\x1a\n'):
-            width = int.from_bytes(header[16:20], 'big')
-            height = int.from_bytes(header[20:24], 'big')
-            if width != height or not 1400 <= width <= 3000:
-                return Path('assets/cover.png')
-    return relative
+    except OSError:
+        return False
+    if len(header) != 24 or not header.startswith(b'\x89PNG\r\n\x1a\n'):
+        return False
+    width = int.from_bytes(header[16:20], 'big')
+    height = int.from_bytes(header[20:24], 'big')
+    return width == height and 1400 <= width <= 3000
+
+
+def rss_cover(relative, root=Path('.')):
+    """Keep each episode's cast art stable when the monthly selection changes."""
+    relative = Path(relative)
+    if relative.suffix.lower() != '.png' or _rss_png_size_ok(Path(root) / relative):
+        return relative
+    # The approved 1254px originals have 2048px exports from rotate_cover_art.
+    # Never link dated items to current_cover.png, which changes every month.
+    if relative.parent == Path('assets'):
+        export = relative.parent / 'rss' / relative.name
+        if _rss_png_size_ok(Path(root) / export):
+            return export
+    return Path('assets/cover.png')
 
 
 def create_art(title, date, root=Path('.')):
