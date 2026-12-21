@@ -4,15 +4,15 @@
   "entertainment_rating": null,
   "blocking": false,
   "story_families": [
-    "security",
-    "governance",
-    "other"
+    "infrastructure",
+    "products",
+    "science_access"
   ],
-  "first_story_seconds": 64.752,
+  "first_story_seconds": 59.82,
   "audio_measurements": {
-    "integrated_lufs": -16.27,
-    "true_peak_dbtp": -1.73,
-    "loudness_range_lu": 3.2
+    "integrated_lufs": -16.3,
+    "true_peak_dbtp": -1.75,
+    "loudness_range_lu": 3.1
   },
   "dialogue_editor_accepted": true,
   "storyboard_status": "model_plan",
@@ -30,7 +30,7 @@
     "entertainment_rating": null,
     "rufus_feature": {
       "mode": "on_location",
-      "word_count": 131,
+      "word_count": 191,
       "handoff_and_return": true,
       "clearly_framed": true,
       "duration_in_word_band": true,
@@ -55,19 +55,20 @@
     "note": "No acceptance rewrite was run; the recovered script was re-assessed as-is."
   },
   "producer_evidence": {},
-  "performance_plan_turns": 194,
+  "performance_plan_turns": 193,
   "performance_direction_usage": {
     "ALEX": {
-      "planned": 59,
-      "sponsor": 2
+      "planned": 65,
+      "sponsor": 3
     },
     "JAMIE": {
-      "planned": 61,
+      "planned": 62,
       "heuristic": 1,
-      "sponsor": 2
+      "sponsor": 1
     },
     "RUFUS": {
-      "planned": 64,
+      "planned": 54,
+      "heuristic": 1,
       "sponsor": 3
     }
   },
@@ -75,17 +76,17 @@
     "basis": "recorded provider calls; requested delivery is not verified emotion",
     "calls": 64,
     "moods": {
-      "amused": 5,
-      "concern": 4,
-      "concession": 1,
-      "curiosity": 6,
-      "delight": 6,
+      "amused": 8,
+      "concern": 3,
+      "concession": 5,
+      "curiosity": 7,
+      "delight": 5,
       "disbelief": 2,
-      "explainer": 16,
-      "interruption": 1,
-      "neutral": 3,
-      "pushback": 15,
-      "warmth": 5
+      "explainer": 11,
+      "neutral": 1,
+      "pressure": 1,
+      "pushback": 12,
+      "warmth": 9
     },
     "listened": false,
     "grok_expression_counts": {},
