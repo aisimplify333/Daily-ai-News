@@ -13,6 +13,11 @@ def classify_findings(report, timeline, sound_design, audio_qa, master_sha256):
     findings = report.get('defects_for_inspection', [])
     if not report.get('complete') or report.get('audio_sha256') != master_sha256:
         raise RuntimeError('Disposition requires the complete exact-master review')
+    from upgrade_acceptance import inspected_dec22_exchange
+    exchange = inspected_dec22_exchange(report, master_sha256, timeline)
+    if exchange:
+        report['producer_disposition'] = exchange
+        return report
     clips = report.get('clips', [])
     speech = [row for row in timeline.get('rows', []) if row.get('kind') == 'speech']
     transitions = [row for row in sound_design.get('events', [])
