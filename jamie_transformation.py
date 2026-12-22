@@ -83,7 +83,7 @@ def recently_covered(case, history):
 def repeated_vendor(case, history):
     """Avoid consecutive vendor showcases, including product-name aliases."""
     candidate = ' '.join(str(case.get(k, '')) for k in ('tool', 'subject')).casefold()
-    aliases = (('salesforce', 'agentforce'), ('microsoft', 'copilot'),
+    aliases = (('salesforce', 'agentforce', 'slackbot'), ('microsoft', 'copilot'),
                ('google', 'gemini'), ('anthropic', 'claude'), ('openai', 'chatgpt'),
                ('sap', 'joule'), ('n8n',), ('oracle',), ('adobe', 'enhance speech'),
                ('cornell', 'merlin', 'sound id'), ('be my eyes', 'be my ai'))

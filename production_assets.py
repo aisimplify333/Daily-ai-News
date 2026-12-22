@@ -58,7 +58,12 @@ def choose_clip(timeline: dict[str, Any]) -> dict[str, Any] | None:
             if any(re.search(r"sponsor|the ledger|theledgr", row["text"], re.I) for row in window):
                 continue
             # Never advertise an exchange that ends before its answer.
-            if window[-1]["text"].rstrip().endswith("?"):
+            if window[-1]["text"].rstrip().rstrip('"”’').endswith(("?", "—", "–", "-", "…", "...", ",", ":")):
+                continue
+            # A continuous excerpt cannot separate the two sides of a mixed cut-in.
+            if ((start and turns[start-1]["end"] > window[0]["start"] + .08)
+                    or (start + count < len(turns)
+                        and turns[start+count]["start"] < window[-1]["end"] - .08)):
                 continue
             seconds = window[-1]["end"] - window[0]["start"]
             if not 20 <= seconds <= 45:

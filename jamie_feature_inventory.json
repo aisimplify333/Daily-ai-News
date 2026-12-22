@@ -138,6 +138,24 @@
       "measurement_context": "Compare against a manual check. Do not claim performance, reliability or savings."
     },
     {
+      "tool": "Microsoft Copilot in Excel",
+      "subject": "Find an uncovered shift on a full volunteer roster",
+      "case_date": "Established capability checked December 22, 2026",
+      "source_url": "https://support.microsoft.com/en-au/excel/get-direct-answers-to-your-data-analysis-questions",
+      "source_quote": "",
+      "problem": "Four assignments can hide a missed shift when the same code appears twice.",
+      "workflow": "Use a fictional workbook with two tables. Required codes A, B, C, D each need one volunteer. Assigned codes are A, B, B, D. In chat mode ask which required codes are absent or repeated, with row references. Request no edits. Check each row manually. Replace the second B with C by hand and ask again. Then discuss how the conclusion changes if B deliberately needs two people. Recall the chart missing December.",
+      "listener_action": "Check the rule and each row before deciding there is a gap. Use invented codes only. No messages or staffing changes.",
+      "limitation": "A repeated assignment can be intentional. Check the coverage rule with the organizer. This is a hypothetical exercise, with no actual volunteer or measured AI result.",
+      "availability": "Where Copilot in Excel is enabled with an eligible license and organization settings. Use chat mode on desktop or web. No purchase needed for the manual check.",
+      "feature_mode": "hypothetical_capability",
+      "verified_on": "2026-12-22",
+      "review_by": "2026-12-25",
+      "result": "The invented list lacks C and repeats B. After substitution it covers each code once under the original rule. These are manual answers to check against any AI response.",
+      "result_basis": "Microsoft documents analysis over multiple tables. The roster and expected answers are illustrative.",
+      "measurement_context": "Compare with a manual tally and ask when the extra check is worth it. Avoid claims about time saved or accuracy."
+    },
+    {
       "tool": "Salesforce Slackbot",
       "subject": "Find the change of venue buried in a volunteer thread",
       "case_date": "2026-06-17",

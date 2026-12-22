@@ -93,3 +93,11 @@ def test_recovery_draft_requires_same_case_and_date(tmp_path, monkeypatch):
     import pytest
     with pytest.raises(AssertionError, match='writer called'):
         add_feature('### SEGMENT 5 — Close', dict(case, episode_date='2026-11-02'), no_paid_call)
+
+
+def test_spoken_slackbot_excludes_branded_replay():
+    from jamie_transformation import repeated_feature
+    history = [{'dialogue': 'JAMIE: Now ask Slackbot which room is confirmed.'}]
+    assert repeated_feature({'tool': 'Salesforce Slackbot'}, history)
+    assert not repeated_feature({'tool': 'Microsoft Copilot in Excel'}, history)
+    assert not repeated_feature({'tool': 'Salesforce Slackbot'}, [{'dialogue': 'Slackbotany'}])
