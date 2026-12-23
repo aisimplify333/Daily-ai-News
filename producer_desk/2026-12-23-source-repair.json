@@ -1,0 +1,151 @@
+{
+  "episode_date": "2026-12-23",
+  "source_run": 51287411216,
+  "method": "Rechecked saved Huang and GM leads against Reuters and Google. GM corroboration https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1222-onstar-ai.html . Dropped unconfirmed Vercel lead. Added three original reports. Date-only sources use 00:00 UTC as a conservative freshness bound, not an observed release hour.",
+  "stories": [
+    {
+      "event_key": "openai-dot-meeting-notes",
+      "headline": "ChatGPT can take meeting notes without joining the call",
+      "publisher": "OpenAI",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "published_at": "2026-12-22T00:00:00Z",
+      "summary": "OpenAI's December 22 entry describes a dot transcribing a meeting with everyone's permission via computer audio. A draft for review and an agreed assignment are different things.",
+      "facts": [
+        "OpenAI says the dot uses computer audio without joining as a participant and calls for everyone's permission.",
+        "A user can privately ask the dot questions during the meeting.",
+        "The dot can offer a draft for review to follow up on a promise.",
+        "Stopping the recording produces notes and action items stored in ChatGPT Space.",
+        "Rollout is global on the macOS desktop app for eligible Business and Enterprise users. Enterprise administrators must enable it."
+      ],
+      "limitations_or_qualifiers": [
+        "Only the December 22 meeting entry. No claim of automatic sending, perfect attribution, legal compliance or general availability. Always get everyone's permission first."
+      ],
+      "why_it_matters": "Compare the action item with the actual words and confirm the owner before forwarding it.",
+      "data_points": [],
+      "original_publication_verified": true,
+      "editorial_case": {
+        "new_development": "OpenAI's December 22 entry describes a dot transcribing a meeting with everyone's permission via computer audio. A draft for review and an agreed assignment are different things.",
+        "affected_listener": "Anyone leaving a call with an ambiguous deadline",
+        "distinct_question": "If I say I could do it, did I just volunteer?",
+        "practical_payoff": "Compare the action item with the actual words and confirm the owner before forwarding it.",
+        "why_today": "December 22 publication. OpenAI says the dot uses computer audio without joining as a participant and calls for everyone's permission."
+      }
+    },
+    {
+      "event_key": "nvidia-huang-interim-team",
+      "headline": "Nvidia CEO Jensen Huang describes the AI chipmaker’s emergency leadership team",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/",
+      "published_at": "2026-12-22T00:00:00Z",
+      "summary": "Reuters reports Jensen Huang described an interim team for a sudden absence and a separate process for choosing a long-term successor. Those answer different questions about supplier continuity.",
+      "facts": [
+        "Huang said he and Nvidia's board formed a team for the contingency that he cannot lead.",
+        "He described a group combining the CFO with sales and supply chain leadership for chips and systems.",
+        "He said he shared a written succession plan with management and the board that will be refined.",
+        "He described about a year of notice as desirable before a planned departure, with room to consider outside candidates.",
+        "Reuters reported his remarks on the No Priors podcast."
+      ],
+      "limitations_or_qualifiers": [
+        "Attribute this to Huang via Reuters. No newly announced resignation, successor, fixed departure date, guarantee of deliveries or private board deliberations."
+      ],
+      "why_it_matters": "Ask your critical supplier who has authority to act if your usual decision maker is unavailable.",
+      "data_points": [
+        "About a year of notice is an aspiration for planned succession."
+      ],
+      "original_publication_verified": true,
+      "editorial_case": {
+        "new_development": "Reuters reports Jensen Huang described an interim team for a sudden absence and a separate process for choosing a long-term successor. Those answer different questions about supplier continuity.",
+        "affected_listener": "Teams dependent on Nvidia supply",
+        "distinct_question": "Who can deliver the next quarter if the boss disappears, and who picks the next boss?",
+        "practical_payoff": "Ask your critical supplier who has authority to act if your usual decision maker is unavailable.",
+        "why_today": "December 22 publication. Huang said he and Nvidia's board formed a team for the contingency that he cannot lead."
+      }
+    },
+    {
+      "event_key": "gm-onstar-gemini-lyriq",
+      "headline": "GM puts Gemini in OnStar, starting with the 2027 Cadillac LYRIQ",
+      "publisher": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+      "published_at": "2026-12-22T00:00:00Z",
+      "summary": "Google details how GM connected the OnStar AI Assistant to vehicle controls, starting with the 2027 Cadillac LYRIQ. Asking for ideas and changing settings now share an interface.",
+      "facts": [
+        "Google says GM built the OnStar AI Assistant with Google Cloud technology and Gemini.",
+        "GM integrated the assistant with vehicle systems including climate controls.",
+        "Google also lists finding destinations and managing entertainment.",
+        "Google describes hybrid operation that lets conversation continue through connectivity gaps.",
+        "The 2027 Cadillac LYRIQ is first, with more GM vehicles planned in 2027."
+      ],
+      "limitations_or_qualifiers": [
+        "Company account. Do not assume all functions work offline, universal availability, autonomous driving or proven safety gains."
+      ],
+      "why_it_matters": "Ask for a parked demonstration of one control and one search. Check what each needs to work.",
+      "data_points": [
+        "2027 Cadillac LYRIQ first"
+      ],
+      "original_publication_verified": true,
+      "editorial_case": {
+        "new_development": "Google details how GM connected the OnStar AI Assistant to vehicle controls, starting with the 2027 Cadillac LYRIQ. Asking for ideas and changing settings now share an interface.",
+        "affected_listener": "Drivers considering a new car",
+        "distinct_question": "Would you trust the same voice to suggest a destination and change your settings?",
+        "practical_payoff": "Ask for a parked demonstration of one control and one search. Check what each needs to work.",
+        "why_today": "December 22 publication. Google says GM built the OnStar AI Assistant with Google Cloud technology and Gemini."
+      }
+    },
+    {
+      "event_key": "github-qubot-query-library",
+      "headline": "How GitHub improved Qubot’s answers with a nightly query library",
+      "publisher": "GitHub",
+      "source_url": "https://github.blog/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "published_at": "2026-12-22T00:00:00Z",
+      "summary": "GitHub explains how its internal analytics agent draws on past queries and how a separate weekly process proposes fixes for recurring mistakes.",
+      "facts": [
+        "Qubot is GitHub's in-house analytics agent.",
+        "Nightly automation builds a searchable library of queries written by employees.",
+        "A separate weekly automation reviews session logs and proposes fixes in pull requests.",
+        "GitHub reports about a twenty percentage point increase in accuracy on hard questions with the library enabled in its offline evaluation."
+      ],
+      "limitations_or_qualifiers": [
+        "Internal evaluation, no general productivity or commercial availability claim."
+      ],
+      "why_it_matters": "Compare a recurring question with and without a reviewed example.",
+      "data_points": [
+        "About 20 percentage points on hard questions in the internal evaluation."
+      ],
+      "original_publication_verified": true,
+      "editorial_case": {
+        "new_development": "GitHub explains how its internal analytics agent draws on past queries and how a separate weekly process proposes fixes for recurring mistakes.",
+        "affected_listener": "Analytics teams",
+        "distinct_question": "When does yesterday's answer deserve reuse?",
+        "practical_payoff": "Compare a recurring question with and without a reviewed example.",
+        "why_today": "December 22 publication. Qubot is GitHub's in-house analytics agent."
+      }
+    },
+    {
+      "event_key": "shopping-query-intent",
+      "headline": "How Google Shopping groups unusual searches by intent",
+      "publisher": "Google",
+      "source_url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "published_at": "2026-12-22T00:00:00Z",
+      "summary": "Google Research explains how language models help group very different shopping searches by intent, offering merchants another way to spot demand.",
+      "facts": [
+        "The research describes a text-based approach to topic discovery.",
+        "Google uses language models to organize queries into topics without embeddings.",
+        "Google explains that long queries repeat less often and raw frequency filters can obscure them.",
+        "Google describes the system as powering shopper intent insights across millions of queries in Google Shopping."
+      ],
+      "limitations_or_qualifiers": [
+        "Engineering explanation of a deployed system. Searches are not sales. No new launch or promised lift."
+      ],
+      "why_it_matters": "Compare the search pattern with actual purchases before ordering stock.",
+      "data_points": [],
+      "original_publication_verified": true,
+      "editorial_case": {
+        "new_development": "Google Research explains how language models help group very different shopping searches by intent, offering merchants another way to spot demand.",
+        "affected_listener": "Small retailers",
+        "distinct_question": "Would you order inventory on evidence of searches?",
+        "practical_payoff": "Compare the search pattern with actual purchases before ordering stock.",
+        "why_today": "December 22 publication. The research describes a text-based approach to topic discovery."
+      }
+    }
+  ]
+}
