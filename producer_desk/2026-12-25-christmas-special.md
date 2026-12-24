@@ -1,0 +1,27 @@
+# THE AI EDGE — Christmas Day 2026 special
+Owner authorized December 24. Replaces, not supplements, Friday's ordinary episode. One date only. Normal weekday schedule, duplicate/recovery guards, cast voices, five segments, three current major stories, sponsor reads, original theme/sign-off, artwork rotation, RSS GUID/archive and publication checks remain. Do not run production today for tomorrow or change the release calendar. Monday resumes standard format automatically. No Apple/marketing actions here.
+
+**Creative:** Warm fast holiday banter, responsive arguments, Jamie's delight and practical curiosity, Rufus's affectionate British dry wit, Alex probing and getting teased. Title and opening explain a real current lead, not an unsupported year-end superlative; a holiday look toward 2027 is an explicitly labeled forecast. Tell listeners one useful distinction before the opener sponsor. End with a sincerely Merry Christmas, practical action and one earned follow/send-to-a-friend cue owned by assembler; Friday comment cue, next edition Monday. Keep >22 minutes without padding, 24–27 target, 9/10 creative advisory with specific measured/audio-review evidence; never trade delivery/facts for stars.
+
+## Fresh story leads (recheck on December 25)
+- [Bank of Japan Dec 24 speech](https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm) and [chart PDF](https://www.boj.or.jp/en/about/press/koen_2026/data/ko261224a1.pdf). Why can AI affect an ordinary gift buyer? Japanese prices, memory/copper and yen, not a universal cost claim.
+- [SK hynix disclosure via Kiwoom](https://invest.kiwoom.com/inv/disclosure_detail?code=01&date=2026.12.24&keyword=%EC%8B%9D%EC%9D%B4%EB%8B%89%EC%8A%A4&seq=00129509&stockCode=&tp=&type=02) and [Reuters](https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/). Plan for managed fund in 2027, not committed factory orders; confirm disclosure and dates. Rufus in an imagined supplier's holiday dispatch office if supported: would you reserve capacity without a purchase order? Jamie wants the upside; Alex probes the difference between capital and customer demand. If different story, let its evidence set the scene.
+- [Google Research Dec 23 NMR agent report](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/). Scientific surprise: collaborators and chemistry tools solved 95% of a 20-problem test per the authors; limited research benchmark, not a general success rate or medical outcome. Prefer equally strong fresher news if the original date no longer fits the window. Seasonal [TNG](https://www.tngtech.com/ueber-uns/news/weihnachtsgruesse-von-tng-2026/) video is a discovery lead, not proof of robot autonomy and not sufficient by itself to justify a full story. No invented ties between companies.
+
+Five conditional headline candidates if the Bank of Japan story leads. Use only when facts and title promise still match final research:
+1. Why AI Is Raising PC Prices in Japan | Christmas Special
+2. AI and Japan’s Tech Gift Prices: What’s Really Driving Them?
+3. Bank of Japan’s AI Cost Warning: What Shoppers Should Know
+4. Why AI Demand Matters Even If You Never Use a Chatbot (Japan)
+5. Japan’s AI Price Pressure: Is the Chip Boom Good for Shoppers?
+
+## Jamie's AI Christmas gift exchange (inside segment four)
+Primary preferred [Claude 3D Builds](https://claude.com/changelog/design-3d-parts-in-claude) and [Help Center](https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds) checked Dec 24. Reopen at production. Beta on Pro/Max/Ultra, design/refine/export, printable templates depending on design. No guarantee of a successful physical build. Three fictional desk gifts; one practical workflow, a non-load-bearing flat decorative model, honest material and dimension checks. No actual physical creation/test claimed. Rufus's tiny 'Not a Forecast' ornament, Alex's 'Ask One More Question' plaque, Jamie's 'Test It First' decoration are suggested playful character beats. If another sourced tool wins, tailor gift exchange to that verified case, do not invent capability. Approximately 3 minutes. Keep normal feature boundaries and current cast voices.
+
+## Audio and handoff
+New Sound-generated foley assets, retained originals and private continuation files; only edited MP3 cues in repository. All date-gated; no new synthesis by daily pipeline.
+- A short sleigh-bell flourish after the original intro and before the original outro.
+- A wrapping-paper reveal following Jamie's existing cue.
+- Optional quiet, level-ducked shipping-office ambience under Rufus's explicitly imagined setting only. If incompatible with story or missing, retain normal appropriate bed.
+- Technical decode/levels/length/hash measured. Reviewer playback was unavailable; don't claim audible content from prompts alone. Confirm actual cue events in dated timeline, audio review and full decode tomorrow. Original themes and transitions remain. Missing optional cues never justify replacing good paid takes or blocking a technically valid edition. 
+Marketing handoff: invite listener to share what AI-enabled small practical gift they would make (or the strongest verified lead-specific disagreement). Audience: family members, tech gift shoppers, small-business builders and makers. The native Spotify clip is Marketing's job; once actual gift exchange is rendered, choose a measured standalone 20–45 sec range with an earned reveal and payoff. No promotional claims until published/playable.

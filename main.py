@@ -6046,6 +6046,18 @@ def produce_episode() -> None:
     jamie_entrance_played = False
     rufus_atmosphere_played = False
     from specialty_audio.mixer import mix_reviewed_bed, mix_welcome_music
+    from holiday_audio import DATE as CHRISTMAS_DATE, prepare_effect, mix_dispatch
+
+    def add_holiday_effect(name, kind):
+        if today != CHRISTMAS_DATE:
+            return
+        audit = {}
+        cue = prepare_effect(today, name, run_tmp / f"christmas_{name}.mp3", audit)
+        sound_design_attempts.append(audit)
+        if cue is not None:
+            assembly_markers.append({"kind": kind, "sound_design": audit, "segment": assembly_segment,
+                                     "start_index": len(concat_files), "end_index": len(concat_files) + 1})
+            concat_files.append(cue)
     for render_index, (speaker, text) in enumerate(render_items):
         if speaker == "MUSIC":
             if not intro_done:
@@ -6056,6 +6068,7 @@ def produce_episode() -> None:
                     assembly_markers.append({"kind": "intro", "start_index": len(concat_files), "end_index": len(concat_files) + 1})
                     concat_files.append(p)
                     concat_files.append(silence_path)
+                add_holiday_effect("bells", "christmas_bells")
                 pending_intro_bed = True
                 intro_done = True
             else:
@@ -6170,8 +6183,16 @@ def produce_episode() -> None:
 
             atmosphere_audit = {}
             if speaker == "RUFUS" and assembly_segment == 3 and not rufus_atmosphere_played:
-                atmosphere = mix_reviewed_bed(final_voice_path,
-                    run_tmp / f"rufus_atmosphere_{seg_idx}.mp3", chunk, audit=atmosphere_audit)
+                atmosphere = None
+                if today == CHRISTMAS_DATE:
+                    atmosphere = mix_dispatch(today, final_voice_path,
+                        run_tmp / f"christmas_dispatch_{seg_idx}.mp3", chunk, atmosphere_audit)
+                    if atmosphere is None:
+                        sound_design_attempts.append(dict(atmosphere_audit, speech_chunk=seg_idx))
+                        atmosphere_audit = {}
+                if atmosphere is None:
+                    atmosphere = mix_reviewed_bed(final_voice_path,
+                        run_tmp / f"rufus_atmosphere_{seg_idx}.mp3", chunk, audit=atmosphere_audit)
                 sound_design_attempts.append(dict(atmosphere_audit, speech_chunk=seg_idx))
                 if atmosphere is not None:
                     final_voice_path = atmosphere
@@ -6260,6 +6281,7 @@ def produce_episode() -> None:
                                          "segment": assembly_segment, "start_index": len(concat_files),
                                          "end_index": len(concat_files) + 1})
                 concat_files.append(cue)
+                add_holiday_effect("gift", "christmas_gift_unwrap")
             if sponsor_chunk:
                 concat_files.append(sponsor_pause_path)
             else:
@@ -6274,6 +6296,7 @@ def produce_episode() -> None:
 
     if outro_seg is not None:
         concat_files.append(silence_path)
+        add_holiday_effect("bells", "christmas_farewell")
         p = run_tmp / "outro.mp3"
         outro_seg.export(p, format="mp3", bitrate="192k")
         assembly_markers.append({"kind": "outro", "start_index": len(concat_files), "end_index": len(concat_files) + 1})

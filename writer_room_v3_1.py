@@ -1106,6 +1106,8 @@ def _preproduction(g: Dict[str, Any], stories: List[Dict[str, Any]],
         "story_scenes": [],
     }
 
+    from episode_editorial import dated_direction
+    seasonal_plan = dated_direction(date_str, "planning_direction")
     callbacks_txt = "\n".join(f"- {c}" for c in fuel.get("callbacks", [])) or "- (no prior episodes yet)"
     recent_patterns = json.dumps(
         fuel.get("recent_editorial_patterns", []), ensure_ascii=False, indent=2
@@ -1113,6 +1115,7 @@ def _preproduction(g: Dict[str, Any], stories: List[Dict[str, Any]],
     prompt = f"""Return STRICT JSON only. You are the showrunner for {SHOW_TITLE}, a daily
 AI debate podcast. Design today's episode. Do NOT write dialogue.
 {_report_context(stories)}
+{seasonal_plan}
 Plan three distinct stories: Story 1 leads Segment 2, Story 2 owns Segment 3,
 and Story 3 owns Segment 4. Each needs its own stakes and takeaway. Allocate
 editorial discussion roughly 50/28/22 when the lead deserves depth; these are flexible
@@ -2857,6 +2860,8 @@ def _marketing_pack(stories: List[Dict[str, Any]], date_str: str, listen_url: st
     title = SIGNAL_ROOM_RE.sub(SHOW_TITLE, str(board.get("published_title") or _hard_title(stories)))
     if title.lower().startswith("today") or "lesson" in title.lower():
         title = _hard_title(stories)
+    if date_str == "2026-12-25" and "christmas" not in title.casefold():
+        title += " | Christmas Special"
     bullets = "\n".join(f"• {_headline(s)}" for s in stories[:3] if _headline(s))
     listen = tracking.get("listen", listen_url)
     subscribe = "https://theledgr.io?utm_source=podcast&utm_medium=show_notes&utm_campaign=daily_ai_edge"

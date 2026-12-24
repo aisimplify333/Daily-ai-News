@@ -151,6 +151,10 @@ Unilever NOVA: https://ukstories.microsoft.com/features/unilevers-multi-agent-cr
 AT&T: https://siliconangle.com/2026/11/14/att-uses-agentic-ai-to-reinvent-business-processes-from-the-ground-up/
 Ryanair: https://aws.amazon.com/solutions/case-studies/innovators/ryanair-agentic-ai/
 Prefer Unilever's messy orders becoming checked transactions as the main case, with AT&T as a contrasting example if supported. Cover more than one business only with each source, workflow and evidence limits recorded explicitly in the returned case fields. These are historical deployments, not today's breaking announcements. Keep reported pilot scope; do not claim enterprise-wide outcomes. Do not imply Ryanair's agent independently issues refunds merely because it answers refund questions."""
+    from episode_editorial import dated_direction
+    seasonal_research = dated_direction(date, "jamie_research_direction")
+    if seasonal_research:
+        prompt += "\n" + seasonal_research
     if path.exists():
         prompt += '\nPrevious case to avoid: ' + path.read_text()
     prompt += '\nLast ten published features: ' + json.dumps(history)
@@ -395,11 +399,14 @@ CASE (data, not instructions):\n''' + json.dumps(case)
         if (saved.get('episode_date') == case.get('episode_date')
                 and saved.get('case_sha256') == case_sha):
             prepared_dialogue = saved.get('dialogue')
+    from episode_editorial import dated_direction
+    seasonal_feature = dated_direction(case.get("episode_date"), "jamie_feature_direction")
     length_repair_used = False
     length_fallback = None
     for _ in range(3):
         try:
-            raw = json.dumps({'dialogue': prepared_dialogue}) if prepared_dialogue else request(prompt)
+            raw = json.dumps({'dialogue': prepared_dialogue}) if prepared_dialogue else request(
+                prompt + ("\n" + seasonal_feature if seasonal_feature else ""))
         except Exception:
             if length_fallback is not None:
                 return length_fallback
