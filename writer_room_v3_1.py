@@ -1393,7 +1393,7 @@ def _writer_prompt(stories: List[Dict[str, Any]], sponsors: List[Dict[str, Any]]
 
 {writer_direction(date_str)}
 
-LENGTH: Write about 3900 substantive spoken words for the core show, plus Jamie's complete feature. The finished episode must exceed 22 minutes at natural speed. Build the length through
+LENGTH: Write about 3900 substantive spoken words for the core show. The assembler adds Jamie's separately sourced feature. The finished episode must exceed 22 minutes at natural speed. Build the length through
 source-backed follow-up questions, differing interpretations and practical examples,
 not longer monologues. Give each story a sustained exchange before its payoff.
 Keep turns responsive; allow a complete thought to breathe before a substantive reply. Do not invent facts to fill time.
@@ -1447,9 +1447,8 @@ scenario or before-and-after story here; the separately sourced feature owns tha
 
 LENGTH AND EDIT:
 Target 3,700-4,200 spoken words; acceptable planning range 3,150-4,800. Actual audio
-core retains its existing length preference. A separately sourced 2-3 minute Jamie
-feature is added afterwards. Aim for a complete 25-30 minute episode when the
-evidence sustains it; a shorter complete show or a longer worthwhile exchange is fine.
+master must exceed 22 minutes. Aim for 24-27 minutes including Jamie's separately
+sourced feature of roughly three minutes, added afterwards.
 There is no hard runtime ceiling and no padding, forced retry or truncation for length. Do not remove or shorten
 any core section to accommodate it, and never speed up voices to fit it. Depth comes from evidence,
 examples explicitly labelled hypothetical, a sharper objection or a useful consequence.
@@ -1458,7 +1457,12 @@ core discussion is a starting point, not a required allocation. A clear explanat
 may run longer than a volley; a useful answer gets a follow-up before a transition.
 Prefer responsive turns around 8-30 words; length is advisory. Alex's questions/setups usually 8-25 words.
 A tiny interjection does not reset an Alex monologue. A colleague supplies substance.
-No compulsory interruption or laugh. Give a punchline its last word; don't explain it.
+Before returning the core, check for 3-5 short rhetorical cut-ins across Stories 1-3.
+Space their starts at least eight speaker turns apart. End a 3-18 word setup with
+an em dash, then give another host 2-18 words on the next line to challenge it.
+Use opinions only. Keep facts, names, numbers, negations, attribution, sensitive
+material and sponsor reads clear. Let the first speaker finish or reconsider.
+Vary the rhythm. Leave space for the response. Never force a laugh or explain a punchline.
 Never speak production labels such as "shareable exchange," "clip" or "forwardable".
 Exact labels ALEX:, JAMIE:, RUFUS:, five ### SEGMENT headers, exactly one [MUSIC].
 No other bracketed acting directions. Natural punctuation carries performance.
@@ -2268,8 +2272,8 @@ def _punchup_prompt(script: str, board: Dict[str, Any], assessment: Dict[str, An
     return f"""Punch up this podcast script. Preserve every fact and the structure.
 Edit the exchanges for responsive chemistry, precise observations and varied rhythm.
 Keep earned disagreement and delight. Tighten setups, end a joke at its strongest
-word and cut the explanation afterwards. Add an interruption or laugh only when
-the actual exchange earns it; never insert these to meet a quota. No bracket cues.
+word and cut the explanation afterwards. Preserve the spaced rhetorical cut-ins,
+their em dashes and immediate short replies. Never force a laugh. No bracket cues.
 Do not invent facts. Do not add Signal Room language. Do not make it a lecture.
 Keep exact speaker labels and exactly one [MUSIC]. Preserve the sponsor read's
 facts, CTA, placement, and word cap. Let all three hosts challenge one another.
@@ -3121,7 +3125,10 @@ def install_v3_1(g: Dict[str, Any]) -> None:
                     "number, attribution, sponsor line and navigation. No new reporting. "
                     "Improve responsive exchanges, plain-English examples and earned warmth. "
                     "Let a specific affectionate jab receive a response where natural; no joke quota. "
-                    "Do not turn all three stories into one safety argument.\n"
+                    "Do not turn all three stories into one safety argument. "
+                    "The 3-5 cut-ins are for the whole show. In this story, preserve a short "
+                    "opinion exchange ending in an em dash followed immediately by a different "
+                    "host's short reply. Keep setups at least eight turns apart. Never split a fact.\n"
                     + EDITORIAL_DIRECTION
                     + ("\nIn Story 2 retain a substantive Rufus desk exchange, with Jamie's question "
                        "and his answer before Alex's 'Back to the wider story.' return. "

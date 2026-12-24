@@ -29,8 +29,8 @@ capability and label the example hypothetical. Never invent a test, a guest, a
 customer result, personal experience or audience feedback. Actual practitioner
 contributions require supplied attributable material and permission to use it.
 Preserve the original cast identities, truthful sourcing and required navigation.
-End with one relevant listener question, one closing credit and one follow invitation.
-Aim for a complete 25-30 minutes when the material earns it; length remains advisory.
+Leave the listener question, closing credit and single follow-and-share invitation to the assembler.
+Target 24-27 minutes overall with substantive exchanges. The master must exceed 22 minutes.
 """.strip()
 
 PATTERNS = {
