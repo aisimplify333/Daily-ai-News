@@ -41,6 +41,7 @@ def load_recovery(date_str):
     # A reviewed patch is keyed to this exact saved draft, never to the live master.
     digest = hashlib.sha256(script.encode("utf-8")).hexdigest()
     edits = Path(__file__).parent / "producer_desk" / "recovery_edits" / f"{date_str}-{digest}.json"
+    reviewed_jamie_case = None
     if edits.is_file():
         packet = json.loads(edits.read_text())
         if isinstance(packet, dict):
@@ -65,6 +66,14 @@ def load_recovery(date_str):
                     raise ValueError("Reviewed story override is invalid")
                 stories[index].update(updates)
             assert_fresh_episode(stories, date_str, board["published_title"])
+            if "reviewed_jamie_case" in packet:
+                from jamie_transformation import valid_case
+                case = packet["reviewed_jamie_case"]
+                if (not isinstance(case, dict) or case.get("episode_date") != date_str
+                        or not valid_case(case) or case.get("source_acceptance") !=
+                        "producer_checked_primary_source_for_dated_recovery"):
+                    raise ValueError("Invalid source-verified Jamie recovery case")
+                reviewed_jamie_case = case
             reviewed_edits = packet.get("script_edits", [])
         else:
             reviewed_edits = packet
@@ -74,6 +83,7 @@ def load_recovery(date_str):
             script = script.replace(old, new, 1)
     if not script.strip():
         raise ValueError("Empty recovery script")
-    return {"stories": stories, "board": board, "script": script}
+    return {"stories": stories, "board": board, "script": script,
+            "reviewed_jamie_case": reviewed_jamie_case}
 
 

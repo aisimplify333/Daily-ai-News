@@ -3322,6 +3322,17 @@ def install_v3_1(g: Dict[str, Any]) -> None:
                     case = json.loads(case_path.read_text(encoding="utf-8"))
                 except (ValueError, OSError):
                     case = None
+            if recovery.get("reviewed_jamie_case"):
+                case = recovery["reviewed_jamie_case"]
+                Path("jamie_transformation_case.json").write_text(
+                    json.dumps(case, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                Path("jamie_transformation_report.json").write_text(json.dumps({
+                    "case": case, "feature": jamie_status(script), "audio_verified": False,
+                    "source": "hash-bound same-day editorial recovery",
+                }, indent=2) + "\n", encoding="utf-8")
+                Path("optional_feature_report.json").write_text(json.dumps({
+                    "date": date_str, "status": "included_recovered", "blocking": False,
+                }, indent=2) + "\n", encoding="utf-8")
         else:
             script, case = optional_feature(script, date_str,
                 lambda: research_jamie(date_str, lambda prompt: _grounded_text(prompt, model=GROUNDED_NEWS_MODEL)),
