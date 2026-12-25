@@ -27,7 +27,7 @@ Fifteen analyzed windows. Three initial evidence-format responses were rejected;
 
 **Marketing-ready audition range.** 22:00.482–22:31.513, 31.031 seconds. The exchange names Claude 3D Builds and the imaginary Secret Santa, reveals Rufus’s “Not a Forecast” ornament and pays off on Jamie’s disclaimer line. The [generated 39.299-second medical-story video](https://github.com/aisimplify333/Daily-ai-News/releases/download/media-2026-12/15e6fac25c0eea5a-clip_2026-12-25.mp4) decoded and its archive copy matched the artifact. Captions are in the production artifact. The video is available for review, but its opening begins with a rate without naming the study. Use the holiday range for a standalone editorial cut. The Marketing Engine owns any native upload.
 
-The public Spotify show and collection still led with December 24 at 05:25 Eastern. The Christmas RSS enclosure and episode page were already playable. [Spotify show](https://open.spotify.com/show/5awh0CJZ0qm6l2d69FWD2n).
+The public Spotify show and collection still led with December 24 in checks through 05:28 Eastern. The Christmas RSS enclosure and episode page were already playable. [Spotify show](https://open.spotify.com/show/5awh0CJZ0qm6l2d69FWD2n).
 
 ## Editorial and factual checks before recording
 
