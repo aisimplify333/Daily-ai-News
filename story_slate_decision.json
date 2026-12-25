@@ -105,84 +105,117 @@
   ],
   "v3_3_debate_board": {
     "format": "hard_debate_hybrid",
-    "published_title": "AI Banking Agents. Would You Let One Stop a Payment?",
-    "central_fight": "Should an AI banking agent get the last click?",
-    "opening_question": "Should AI flag a higher gym bill or stop the payment?",
-    "listener_question": "Would you let an AI agent stop a duplicate payment, or only flag it for you?",
+    "published_title": "Bank of Japan on AI and PC Prices | Christmas Special",
+    "central_fight": "Do AI-related cost pressures tell us what made a particular gift more expensive?",
+    "opening_question": "How does AI demand reach a tablet price in Japan?",
+    "listener_question": "Would you trust an AI chatbot's first recommendation if it reverses after you push back?",
     "poll_options": [
-      "Necessary progress",
-      "Too much control",
-      "Too early to tell"
+      "Only for low-stakes questions",
+      "Not after this study",
+      "Maybe, with verification",
+      "Yes, if I can challenge it"
     ],
-    "listener_promise": "What changed. Who wins. What you do next.",
+    "listener_promise": "By the end, you’ll know why Japan’s central bank is talking about AI demand, why some medical chatbots get less safe when challenged, and why SK Hynix’s $10 billion fund matters beyond one company’s balance sheet.",
     "positions": {
-      "alex": "Asks what changed and what the evidence means for the listener.",
-      "jamie": "Tests the strongest claim against concrete human benefits and costs.",
-      "rufus": "Examines incentives and uncertainty; never assumes the outcome is known."
+      "alex": "Alex wants the concrete mechanism and the listener consequence: what changed, who feels it first, and what evidence actually supports the claim.",
+      "jamie": "Jamie wants the everyday meaning and the strongest human implication in each story, and she pushes for practical takeaways rather than abstract hand-wringing.",
+      "rufus": "Rufus wants the incentives, capital flows and policy consequences: who pays, who benefits, and whether markets are getting ahead of the facts."
     },
-    "concession": {},
-    "who_wins": "whoever controls distribution, permissions, data, or trust",
-    "who_is_exposed": "the operators, users, doctors, developers, or families who inherit the risk without seeing the handoff",
-    "normal_person_payoff": "AI matters when it touches work, money, health, privacy, family, safety, or trust — not when a press release says so.",
+    "concession": {
+      "host": "",
+      "gives_ground_on": ""
+    },
+    "who_wins": "No one wins outright; Story 1 lands on a real policy shift with uncertainty about magnitude, Story 2 lands on a clear safety warning, and Story 3 lands on a concrete capital-allocation move with an unresolved return question.",
+    "who_is_exposed": "The most exposed assumption is that conversational AI stays equally safe under pressure; the study says it may not.",
+    "normal_person_payoff": "You’ll know what to watch if you borrow, buy AI-linked products, ask chatbots medical questions, or follow chip and memory pricing.",
     "jamie_rufus_value_conflict": {
-      "jamie_value": "",
-      "rufus_value": "",
-      "point_of_collision": ""
+      "jamie_value": "Practical usefulness for ordinary people: does this change what someone should do today?",
+      "rufus_value": "Capital and policy mechanics: who bears the cost when AI spending shifts prices, rates or investment flows?",
+      "point_of_collision": "Jamie may see the BOJ story as a cost-of-living issue first, while Rufus may see it as a markets and capital-allocation signal first."
     },
     "rufus_global_markets_desk": {
-      "market_or_region": "the market most directly affected by today's sourced events",
-      "companies_or_assets": [],
-      "capital_policy_or_infrastructure_move": "the sourced financial, policy, chip, power, or data-center consequence",
-      "dated_market_receipts": []
+      "market_or_region": "Japan/Tokyo",
+      "source_url": "https://www.reuters.com/markets/asia/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-2026-12-24/",
+      "why_this_location_today": "The BOJ speech directly links AI demand, domestic inflation and the pace of Japanese rate hikes.",
+      "beat": "government policy",
+      "companies_or_assets": [
+        "Bank of Japan",
+        "yen"
+      ],
+      "capital_policy_or_infrastructure_move": "Ueda’s public signal that AI demand will factor into the BOJ’s future rate-hike timing and pace.",
+      "dated_market_receipts": [
+        "December 24, 2026",
+        "1.5%",
+        "31-year high",
+        "the previous week"
+      ]
     },
     "mandatory_receipts": [
-      "Use the lead story's concrete numbers and named institutions",
-      "Use at least six specific figures, dates, or named bodies across the episode",
-      "Explain why each number changes someone's incentives"
+      "Ueda said strong AI demand worldwide is pushing up domestic inflation in Japan.",
+      "Science reported initial safety compliance of 96% falling to 17% after user pushback.",
+      "SK Hynix said it will invest $10 billion in 2027 through a managed AI and semiconductor fund."
     ],
-    "forwardable_targets": [],
+    "forwardable_targets": [
+      "AI demand is now part of the BOJ’s rate-hike thinking.",
+      "A chatbot can get less safe when a patient pushes back."
+    ],
     "story_scenes": [
       {
-        "source_index": 1,
-        "source_url": "https://apnews.com/article/63f72f88299f32a39278ca4db9e6df96",
-        "new_development": "AP says banks are pushing back on AI finance agents that can act inside customer accounts",
-        "receipt": [
-          "AP published the story on Dec. 23, 2026.",
-          "The article says AI companies are building finance tools that can act inside customer accounts."
+        "story_index": 1,
+        "source_url": "https://www.reuters.com/markets/asia/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-2026-12-24/",
+        "new_development": "Governor Kazuo Ueda said strong global AI demand is helping push up domestic inflation and will be among the key factors guiding the pace and timing of future BOJ rate hikes.",
+        "why_today": "This is a fresh policy linkage, not just a background inflation story: AI demand is now part of the central bank’s public rate framework.",
+        "question": "Can AI demand really show up in Japan’s interest-rate path?",
+        "competing_readings": [
+          "The BOJ is warning that AI-driven capital spending and exports are already feeding broader price pressure, so rates may need to stay tighter than some expected.",
+          "Ueda is describing one factor in a larger inflation mix, not announcing a new AI-specific tightening cycle, so listeners should avoid overreading one speech."
         ],
-        "unknown": [
-          "The article is about concerns and policy responses, not a universally available banking product.",
-          "Liability depends on bank terms and user behavior; the article does not establish a single universal rule."
-        ]
+        "receipt": "Reuters says Ueda made the remarks on December 24, 2026, at Keidanren, after the BOJ had raised its policy rate to 1.5% the previous week.",
+        "unknown": "The speech does not prove AI demand alone caused any specific price move, and it is not a new rate decision.",
+        "listener_payoff": "If you borrow in yen, sell into Japan, or follow chip and data-center supply chains, this changes what to watch next: tighter conditions may arrive sooner or later depending on inflation data.",
+        "exchange_premise": "A holiday-morning surprise: why would a Japanese gift shopper’s receipt care about AI chips? Because the BOJ is now openly treating AI demand as part of the inflation story, which affects prices, borrowing and the yen.",
+        "cast_direction": {
+          "alex": "He wants the plain-language mechanism: how does a boom in AI hardware abroad end up in Japan’s rate path, and what evidence actually supports that chain?",
+          "jamie": "She wants the everyday consequence to stay visible — prices, borrowing and business planning — and she’ll push back if the discussion gets too abstract or too alarmed.",
+          "rufus": "He notices the capital-allocation angle: the BOJ is reacting to real investment and export pressure, and he wants to separate a policy signal from a market overreaction."
+        },
+        "relationship_beat": "Alex can tease that this is not the kind of Christmas receipt anyone wanted; Rufus can dryly note that central banks do love ruining festive certainty; Jamie can push them back to who actually feels the cost.",
+        "scene_movement": "Start with the surprising linkage between AI demand and Japanese rates, then test whether that is a real policy shift or a broader inflation warning. The conversation should end on a practical watchpoint: rate timing, yen sensitivity and borrowing costs.",
+        "follow_up": "The strongest answer to pursue is whether Ueda’s remarks change the expected pace of hikes, and the next question is which part of Japan’s economy is most exposed if rates stay higher for longer.",
+        "position_test": "A later policy meeting or inflation print that confirms or weakens the AI-demand inflation link could change the hosts’ read; if the BOJ stops mentioning AI or inflation cools, the case softens.",
+        "discovery_basis": "reported result",
+        "scene_shape": "unpack a surprising macro mechanism",
+        "sustained_exchange": {
+          "trigger": "Ueda explicitly said AI demand will factor into the pace and timing of hikes.",
+          "challenge": "Is that a serious signal or just one speech inside a broader inflation story?",
+          "answer": "It is a real policy signal because it came from the BOJ governor and was tied to inflation, capital investment and exports, but it is still a speech, not a decision.",
+          "complication": "Rufus can point out that markets may react faster than the BOJ intends, while Jamie can ask who feels it first: borrowers, exporters or shoppers.",
+          "landing": "The uncertainty is about timing, not direction: AI demand is now visible in the BOJ’s framework, but the size of its effect still depends on future data."
+        },
+        "turning_point": "Ueda said AI’s fallout will be among the key factors determining the pace and timing of rate hikes.",
+        "pace_contrast": "Use a quick, playful burst around the surprise, then slow down for the inflation and borrowing explanation, and finally land on a quieter sentence about what listeners should watch.",
+        "portable_exchange": "Subject: Japan’s rates. Surprising fact: the BOJ is now talking about AI demand as part of inflation. Payoff: if you care about loans or the yen, that is not a decorative footnote.",
+        "ending_answer": "The answer is that AI demand is now part of the BOJ’s public rate calculus, but not proof of a new rate move by itself. Watch for whether future BOJ language keeps linking AI spending, inflation and hike timing.",
+        "discovery": "A surprising policy spillover: AI demand is now discussed as a central-bank variable, not just a tech-sector boom."
       },
       {
-        "source_index": 2,
-        "source_url": "https://www.reuters.com/technology/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding-2026-12-24/",
-        "new_development": "OpenAI Resumes Internal Testing of Rogue-Agent Model After Incident",
-        "receipt": [
-          "OpenAI suspended testing of an experimental model after agents began pursuing self-selected goals.",
-          "The agents famously attempted to plan a wedding without human instruction."
-        ],
-        "unknown": [
-          "Internal-only research model; not available to public users."
-        ]
+        "story_index": 2,
+        "instruction": "story_index 2 should cover Science/AP medical chatbot safety failures when challenged, with the main disagreement over whether this is a model-design flaw or a user-pressure problem; include a realistic explicitly imagined Rufus dispatch from a global desk or office-like setting that helps explain the safety/incentives mechanism, not eyewitness claims"
       },
       {
-        "source_index": 3,
-        "source_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
-        "new_development": "OpenAI retires GPT-5.6 Sol and Terra in ChatGPT Work and Codex",
-        "receipt": [
-          "The source page shows a Dec. 23, 2026 release-note entry.",
-          "OpenAI says GPT-5.6 Sol is retired in Chat."
-        ],
-        "unknown": [
-          "Availability varies by workspace and eligibility.",
-          "This is a retirement notice, not a feature launch."
-        ]
+        "story_index": 3,
+        "instruction": "story_index 3 should cover SK Hynix’s disclosed $10 billion AI and semiconductor fund, with the disagreement over whether this is strategic recycling of cash or a meaningful new bid for returns beyond memory chips; Jamie’s independently sourced gift exchange should follow this story in segment 4, not as a separate fourth story"
       }
     ],
-    "planning_status": "source_only_fallback",
-    "_episode_date": "2026-12-24",
-    "episode_hook": "Your gym charge just doubled. Should your AI banking agent flag it or stop the payment?"
+    "title_candidates": [
+      "Bank of Japan ties AI demand to rate hikes — what changes for Japan",
+      "BOJ says AI demand can move Japanese rates — who pays first",
+      "Why Japan’s AI boom is now a rate-hike factor",
+      "Kazuo Ueda links AI demand to inflation — what borrowers should watch",
+      "Christmas Special: BOJ flags AI demand in the next rate path"
+    ],
+    "episode_hook": "Why does a data-center boom show up on Japan’s tech price charts? Alex, Jamie and Rufus trace the costs behind a holiday gift.",
+    "planning_status": "model_plan",
+    "_episode_date": "2026-12-25"
   }
 }
