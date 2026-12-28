@@ -75,6 +75,11 @@ def load_recovery(date_str):
                     raise ValueError("Invalid source-verified Jamie recovery case")
                 reviewed_jamie_case = case
             reviewed_edits = packet.get("script_edits", [])
+            reviewed_script = packet.get("reviewed_script")
+            if reviewed_script is not None:
+                if not isinstance(reviewed_script, str) or not reviewed_script.strip() or reviewed_edits:
+                    raise ValueError("Provide one nonempty reviewed script or exact script edits")
+                script = reviewed_script
         else:
             reviewed_edits = packet
         for old, new in reviewed_edits:
