@@ -5,8 +5,8 @@ from pathlib import Path
 
 def dated_direction(date, key, path='editor_discovery.json'):
     # The owner-approved special is isolated from the rolling discovery file.
-    if date == '2026-12-25' and path == 'editor_discovery.json':
-        path = Path(__file__).parent / 'producer_desk' / '2026-12-25-creative-direction.json'
+    if date in ('2026-12-25', '2026-12-29', '2026-12-30', '2026-12-31') and path == 'editor_discovery.json':
+        path = Path(__file__).parent / 'producer_desk' / f'{date}-creative-direction.json'
     try:
         brief = json.loads(Path(path).read_text())
     except (OSError, ValueError):

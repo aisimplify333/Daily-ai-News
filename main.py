@@ -3919,7 +3919,9 @@ def merge_dialogue_for_tts(dialogue: List[Tuple[str, str]], max_chars: int = 240
             cur_txt = [txt]
             continue
         force_break = (
-            is_forwardable_line_text(txt)
+            (re.match(r"Number (?:ten|nine|eight|seven|six|five|four|three|two|one) on our countdown:", txt or "", re.I) is not None)
+            or (txt or "").startswith("Happy New Year, from all of us at The AI Edge")
+            or is_forwardable_line_text(txt)
             or is_forwardable_line_text(current_blob)
             or INTERRUPTION_CUE_RE.search(txt or "") is not None
             or REACTION_CUE_RE.search(txt or "") is not None
@@ -4877,6 +4879,9 @@ def _write_audio_qa_report(
 # RSS FEED WRITER
 # ----------------------------
 def _active_cover_image_url(episode_date=None) -> str:
+    from yearend_countdown import DATES as yearend_dates
+    if episode_date in yearend_dates and (BASE_DIR / "assets/rss/cover_trio_master.png").is_file():
+        return "https://raw.githubusercontent.com/aisimplify333/Daily-ai-News/main/assets/rss/cover_trio_master.png"
     env_url = os.getenv("PODCAST_COVER_IMAGE_URL", "").strip()
     if env_url:
         return env_url
@@ -6058,6 +6063,22 @@ def produce_episode() -> None:
             assembly_markers.append({"kind": kind, "sound_design": audit, "segment": assembly_segment,
                                      "start_index": len(concat_files), "end_index": len(concat_files) + 1})
             concat_files.append(cue)
+    from yearend_countdown import DATES as YE_DATES, rank_in as yearend_rank
+    from yearend_audio import prepare as prepare_yearend
+    yearend_played = set()
+
+    def add_yearend_effect(name, kind):
+        if today not in YE_DATES or kind in yearend_played:
+            return
+        yearend_played.add(kind)
+        audit = {}
+        cue = prepare_yearend(today, name, run_tmp / f"{kind}.mp3", audit)
+        sound_design_attempts.append(audit)
+        if cue is not None:
+            assembly_markers.append({"kind": kind, "sound_design": audit, "segment": assembly_segment,
+                                     "start_index": len(concat_files), "end_index": len(concat_files) + 1})
+            concat_files.append(cue)
+
     for render_index, (speaker, text) in enumerate(render_items):
         if speaker == "MUSIC":
             if not intro_done:
@@ -6069,6 +6090,7 @@ def produce_episode() -> None:
                     concat_files.append(p)
                     concat_files.append(silence_path)
                 add_holiday_effect("bells", "christmas_bells")
+                add_yearend_effect("intro", "yearend_opening")
                 pending_intro_bed = True
                 intro_done = True
             else:
@@ -6087,6 +6109,13 @@ def produce_episode() -> None:
                 else:
                     concat_files.append(silence_path)
             continue
+
+        # Rank stings follow the spoken script, not a guessed chapter count.
+        rank = yearend_rank(text) if today in YE_DATES and isinstance(text, str) else None
+        if rank:
+            add_yearend_effect("rank", f"yearend_rank_{rank}")
+        if today == YE_DATES[-1] and isinstance(text, str) and "Happy New Year, from all of us at The AI Edge" in text:
+            add_yearend_effect("midnight", "yearend_midnight")
 
         if speaker == "SCENE":
             scene = text
@@ -6297,6 +6326,11 @@ def produce_episode() -> None:
     if outro_seg is not None:
         concat_files.append(silence_path)
         add_holiday_effect("bells", "christmas_farewell")
+        if today == YE_DATES[-1]:
+            add_yearend_effect("midnight", "yearend_midnight")
+            add_yearend_effect("celebration", "yearend_celebration")
+        elif today in YE_DATES:
+            add_yearend_effect("intro", "yearend_farewell")
         p = run_tmp / "outro.mp3"
         outro_seg.export(p, format="mp3", bitrate="192k")
         assembly_markers.append({"kind": "outro", "start_index": len(concat_files), "end_index": len(concat_files) + 1})

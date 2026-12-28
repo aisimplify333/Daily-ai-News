@@ -2863,6 +2863,16 @@ def _marketing_pack(stories: List[Dict[str, Any]], date_str: str, listen_url: st
     if date_str == "2026-12-25" and "christmas" not in title.casefold():
         title += " | Christmas Special"
     bullets = "\n".join(f"• {_headline(s)}" for s in stories[:3] if _headline(s))
+    from yearend_countdown import LABELS as yearend_labels, cards as yearend_cards, expected as yearend_expected
+    yearend_notes = ""
+    if date_str in yearend_labels and board.get("yearend_countdown_verified"):
+        if yearend_labels[date_str] not in title:
+            title += " | " + yearend_labels[date_str]
+        selected_ranks = yearend_expected(date_str) or list(range(10, 0, -1))
+        rank_cards = yearend_cards()
+        yearend_notes = "\n\nOur editorial 2026 ranking (not an audience vote):\n" + "\n".join(
+            f"{n}. {rank_cards[n]['name']} ({rank_cards[n]['date']}) — {rank_cards[n]['source']}"
+            for n in selected_ranks) + "\n"
     listen = tracking.get("listen", listen_url)
     subscribe = "https://theledgr.io?utm_source=podcast&utm_medium=show_notes&utm_campaign=daily_ai_edge"
     hook = str(board.get("episode_hook") or "").strip()
@@ -2892,6 +2902,7 @@ def _marketing_pack(stories: List[Dict[str, Any]], date_str: str, listen_url: st
         f"Alex, Jamie, and Rufus debate the biggest artificial intelligence news from "
         f"the last 24–48 hours, with three distinct stories, competing perspectives "
         f"and practical takeaways.\n\nWhat we covered:\n{bullets}\n\n"
+        f"{yearend_notes}\n"
         f"{LISTENER_PROMISE}\n\n"
         f"The Edge: what changed, who wins, who is exposed, and what to watch next.\n\n"
         f"Listener question: {listener_question} Tell us in the Spotify comments.\n\n"
@@ -3298,6 +3309,12 @@ def install_v3_1(g: Dict[str, Any]) -> None:
                 assess=lambda candidate: _assess(candidate, stories, board, fuel),
                 finish=finish_editorial)
 
+        # Date-specific primary-source retrospective; not a fourth current news story.
+        # Insert the paid-asset-independent, exact producer-authored interludes only once.
+        from yearend_countdown import insert as insert_yearend, audit as audit_yearend
+        if not recovery:
+            script = insert_yearend(script, date_str)
+
         # Add a separately researched case AFTER core runtime editing and acceptance.
         # A recovery reuses the exact feature and its saved evidence instead of
         # making another research or rewrite call against a completed checkpoint.
@@ -3368,6 +3385,11 @@ def install_v3_1(g: Dict[str, Any]) -> None:
         script = _repair_relative_dates(script, date_str)
         from listener_quality import clean as clean_listener_quality
         script = clean_listener_quality(script)
+        yearend_report = audit_yearend(script, date_str)
+        if yearend_report:
+            Path("yearend_countdown_report.json").write_text(json.dumps(yearend_report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            board["yearend_countdown_verified"] = yearend_report["historical_dialogue_retained"]
+            # Missing interludes are a presentation issue, never a reason to discard a good take.
         assessment = _assess(script, stories, board, fuel)
 
         if not jamie_status(script)['pass']:

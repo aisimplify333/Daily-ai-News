@@ -7,6 +7,9 @@ from pathlib import Path
 
 def monthly_cover(date, root=Path('.')):
     root = Path(root)
+    from yearend_countdown import DATES as yearend_dates
+    if date in yearend_dates and (root / 'assets/cover_trio_master.png').is_file():
+        return Path('assets/cover_trio_master.png')
     month = datetime.date.fromisoformat(date).month
     manifest_path = root / 'assets/cover_rotation_manifest.json'
     manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
@@ -82,3 +85,4 @@ def feature_art(timeline, clip):
                     return Path(f'assets/edge_{host}.png')
                 active = None
     return None
+

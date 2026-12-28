@@ -1,0 +1,59 @@
+name: One-time 2026 year-end sound effects (no episode production)
+on:
+  push:
+    branches: [main]
+    paths: ['producer_desk/2026-year-end-sfx-request.json']
+permissions:
+  contents: write
+concurrency:
+  group: yearend-sound-package-2026
+  cancel-in-progress: false
+jobs:
+  effects:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /yearend_audio.py
+            /yearend_countdown.py
+            /specialty_audio/yearend_2026/
+            /producer_desk/2026-year-end-sfx-request.json
+      - name: Render only the two approved effects
+        env:
+          AI_EDGE_PODCAST_ELEVENLABS: ${{ secrets.AI_EDGE_PODCAST_ELEVENLABS || secrets.ELEVENLABS_API_KEY }}
+        run: |
+          set -euo pipefail
+          test -x "$(command -v ffmpeg)"
+          python3 yearend_audio.py --build-once
+      - name: Preserve effects and request receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-edge-yearend-sound-2026
+          path: specialty_audio/yearend_2026/
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Commit only validated effects and receipt for daily reuse
+        if: success()
+        run: |
+          set -euo pipefail
+          git config user.name "AI Edge production"
+          git config user.email "actions@users.noreply.github.com"
+          git add specialty_audio/yearend_2026/elevenlabs.json
+          python3 - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          root=Path('specialty_audio/yearend_2026')
+          for row in json.loads((root/'elevenlabs.json').read_text())['assets'].values():
+              subprocess.run(['git','add',str(root/row['file'])],check=True)
+          PY
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Preserve one-time year-end ElevenLabs effects and receipt"
+          git pull --rebase origin main
+          git push origin HEAD:main
