@@ -12,7 +12,7 @@ The reviewed recovery reused the Singapore lead, sponsor reads and usable exchan
 - Dated enclosure: [Archived MP3](https://github.com/aisimplify333/Daily-ai-News/releases/download/media-2026-12/e33961666832bd96-podcast_2026-12-28.mp3)
 - File identity: 36,082,413 bytes and SHA-256 `e33961666832bd965e0cec58b93d3d40c5dca952dd7e715425ee9173d0993036`, matching both the production artifact and the dated review.
 
-**Spotify ingestion.** At 02:14 Pacific, the public catalog could play the December 25 special and still showed it as the newest item. The December 28 website and RSS are already playable. Spotify confirmation is pending.
+**Spotify verified playable at 02:19:36 Pacific / 05:19:36 Eastern.** The catalog lists the December 28 title and a duration of 25:03.376. The first check at 02:14 Pacific still showed the Christmas special. [Spotify episode](https://open.spotify.com/episode/3dPYYIrCZJ6p0oqCkEvYG5)
 
 Five consecutive weekday episodes playable by 03:30 Pacific / 06:30 Eastern remains the reliability target. Scheduled times and published feed dates are not observations of first playable delivery.
 
