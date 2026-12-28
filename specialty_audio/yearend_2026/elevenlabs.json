@@ -1,8 +1,32 @@
 {
   "provider": "ElevenLabs",
   "model": "eleven_text_to_sound_v3",
-  "basis": "provider response / full decode / SHA-256; not listening review",
+  "basis": "Two ElevenLabs provider takes, full decode and hash verification; derived edits preserve original files. No human listening review.",
   "assets": {
+    "rank": {
+      "file": "rank_countdown.mp3",
+      "sha256": "3b8362db378c9fd4863686f39f003d65b93209a653c5d1d11b12fe03856af009",
+      "seconds": 1.097143,
+      "source_sha256": [
+        "a01df3d87587519323baf70b9b464d2e67a06c6d6f567961490084fd7367222e",
+        "85cbd0964ac04847b33e1e4c2594a992fd91e78bd06cd95443fabdde04b189c1"
+      ]
+    },
+    "midnight": {
+      "file": "midnight_final.mp3",
+      "sha256": "b3cb57f34aa8ededeecff6f90ab32c39eeeeffe157a72b6351348e9df500b4c4",
+      "seconds": 3.578776,
+      "source_sha256": [
+        "85cbd0964ac04847b33e1e4c2594a992fd91e78bd06cd95443fabdde04b189c1"
+      ]
+    }
+  },
+  "attempts": {
+    "rank": "decoded",
+    "midnight": "decoded"
+  },
+  "status": "complete",
+  "raw_assets": {
     "rank": {
       "file": "rank.mp3",
       "sha256": "a01df3d87587519323baf70b9b464d2e67a06c6d6f567961490084fd7367222e",
@@ -14,9 +38,5 @@
       "seconds": 4.04898
     }
   },
-  "attempts": {
-    "rank": "decoded",
-    "midnight": "decoded"
-  },
-  "status": "complete"
+  "edit_notes": "Rank: three separated short clock pulses from midnight take followed by rank impact; removed long quiet tail. Midnight: removed quiet tail. No new requests. Original raw files retained in repo."
 }

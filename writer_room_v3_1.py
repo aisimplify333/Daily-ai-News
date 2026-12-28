@@ -1392,11 +1392,14 @@ def _scene_plan(board, segment, story):
 def _writer_prompt(stories: List[Dict[str, Any]], sponsors: List[Dict[str, Any]],
                    date_str: str, board: Dict[str, Any], fuel: Dict[str, Any]) -> str:
     from episode_editorial import writer_direction
+    from yearend_countdown import DATES as yearend_dates
+    core_length = "3400–3650" if date_str in yearend_dates else "3900"
+    core_band = "3,400–3,650" if date_str in yearend_dates else "3,700-4,200"
     return f"""Write The AI Edge for {date_str}. Return the full spoken script only.
 
 {writer_direction(date_str)}
 
-LENGTH: Write about 3900 substantive spoken words for the core show. The assembler adds Jamie's separately sourced feature. The finished episode must exceed 22 minutes at natural speed. Build the length through
+LENGTH: Write about {core_length} substantive spoken words for the core show. The assembler adds Jamie's separately sourced feature. The finished episode must exceed 22 minutes at natural speed. Build the length through
 source-backed follow-up questions, differing interpretations and practical examples,
 not longer monologues. Give each story a sustained exchange before its payoff.
 Keep turns responsive; allow a complete thought to breathe before a substantive reply. Do not invent facts to fill time.
@@ -1449,7 +1452,7 @@ checkable prediction and one useful next step. Leave audience invitations to the
 scenario or before-and-after story here; the separately sourced feature owns that job. Do not replay all three debates. Existing end sponsor and outro remain.
 
 LENGTH AND EDIT:
-Target 3,700-4,200 spoken words; acceptable planning range 3,150-4,800. Actual audio
+Target {core_band} spoken words; acceptable planning range 3,150-4,800. Actual audio
 master must exceed 22 minutes. Aim for 24-27 minutes including Jamie's separately
 sourced feature of roughly three minutes, added afterwards.
 There is no hard runtime ceiling and no padding, forced retry or truncation for length. Do not remove or shorten
