@@ -1,1 +1,8 @@
-{"authorized_on":"2026-12-28","purpose":"Existing ElevenLabs credits, two short effects only, for Dec 29-31. No voice generation, subscription change, episode creation, or automatic retry.","max_requests":2,"effect_seconds_requested":6}
+{
+  "authorized_on": "2026-12-28",
+  "purpose": "Existing ElevenLabs credits, two short effects only, for Dec 29-31. No voice generation, subscription change, episode creation, or automatic retry.",
+  "max_requests": 2,
+  "effect_seconds_requested": 6,
+  "preflight_repair_previous_run": 52356413804,
+  "preflight_evidence": "Runner exited at ffmpeg presence test before python; artifact contained only the committed music and its manifest, no SFX receipt or takes. Thus no API requests occurred. One bounded setup repair allowed, not another paid render."
+}

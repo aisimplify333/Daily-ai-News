@@ -12,7 +12,7 @@ jobs:
   effects:
     if: github.run_attempt == 1
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,6 +24,21 @@ jobs:
             /yearend_countdown.py
             /specialty_audio/yearend_2026/
             /producer_desk/2026-year-end-sfx-request.json
+      - name: Install FFmpeg before any paid request
+        timeout-minutes: 8
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            for source in /etc/apt/apt-mirrors.txt /etc/apt/sources.list /etc/apt/sources.list.d/ubuntu.sources; do
+              if [[ -f "$source" ]]; then
+                sudo sed -i -E 's#https?://(azure\.archive\.ubuntu\.com|[a-z0-9-]+\.ec2\.archive\.ubuntu\.com)/ubuntu#https://archive.ubuntu.com/ubuntu#g' "$source"
+              fi
+            done
+            sudo timeout --kill-after=10s 180s apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 update
+            sudo timeout --kill-after=10s 240s apt-get -o DPkg::Lock::Timeout=60 -o Acquire::Retries=2 install -y --no-install-recommends ffmpeg
+          fi
+          ffmpeg -version | head -n 1
+          ffprobe -version | head -n 1
       - name: Render only the two approved effects
         env:
           AI_EDGE_PODCAST_ELEVENLABS: ${{ secrets.AI_EDGE_PODCAST_ELEVENLABS || secrets.ELEVENLABS_API_KEY }}
