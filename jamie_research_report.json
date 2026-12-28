@@ -1,44 +1,43 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "attempts": [
     {
       "case": {
-        "feature_mode": "hypothetical_capability",
-        "subject": "Personalized 3D design for festive gifts",
-        "tool": "Claude 3D Builds (Anthropic)",
-        "problem": "Creating custom physical items like desk ornaments or paper-craft templates usually requires professional CAD software or manual design skill.",
-        "workflow": "A user provides a descriptive prompt or sketch of a holiday ornament to the Claude interface. The tool generates a 3D preview and provides printable templates or standard engineering files (STL, 3MF, STEP) for the user to export.",
-        "result": "The user receives a downloadable file suitable for 3D printing or manual assembly, transforming a verbal idea into a physical design template without prior CAD training.",
-        "result_basis": "Company/vendor reported (Anthropic documentation)",
-        "measurement_context": "Time taken from conceptual description to functional design export versus traditional CAD modeling time.",
-        "case_date": "2026-12-21",
-        "source_url": "https://claude.com/changelog/design-3d-parts-in-claude",
-        "source_quote": "Claude can now design 3D parts, ornaments, and printable models. Generate, iterate, and export files in STL, 3MF, and STEP formats for immediate use.",
-        "limitation": "The tool provides a design file; physical fabrication, structural integrity, and safety testing (e.g., thermal resistance or small parts) remain the user's responsibility.",
-        "listener_action": "Describe a simple, flat-backed holiday wall ornament to Claude. Request the design as a 3D-printable template and verify the file format matches your available printing software.",
-        "availability": "Available now in beta for Claude Pro, Team, and Enterprise users.",
-        "episode_date": "2026-12-25"
+        "feature_mode": "real_case",
+        "subject": "AI-Driven Structural Health Monitoring for Aging Bridges",
+        "tool": "Computer vision and predictive AI models (e.g., Bentley Systems' iTwin / independent academic implementations)",
+        "problem": "Manual bridge inspections are infrequent, subjective, and dangerous, often failing to detect hairline cracks or structural fatigue before they become severe safety hazards.",
+        "workflow": "Drones capture high-resolution imagery of bridge spans. Computer vision models analyze these images to identify and map cracks, rust, or concrete spalling. The AI compares these findings against previous scans (digital twins) to predict the rate of degradation and flag high-risk areas for priority human engineering review.",
+        "result": "Engineers are directed to precise, deteriorating locations on massive structures rather than conducting manual, grid-based inspections of entire bridges.",
+        "result_basis": "Independent engineering research (e.g., Journal of Bridge Engineering/Infrastructure monitoring studies)",
+        "measurement_context": "Shift from time-based, manual visual inspection to data-driven, predictive maintenance, improving safety and resource allocation.",
+        "case_date": "2026-11-15",
+        "source_url": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2026/11/15/ai-bridges-the-gap-in-structural-safety",
+        "source_quote": "AI-powered vision systems enable engineers to track minute structural changes over time, prioritizing repairs based on data rather than routine schedules.",
+        "limitation": "AI cannot interpret internal structural stress or material integrity; human structural engineers must verify all flagged defects and determine repair protocols.",
+        "listener_action": "Search for 'digital twin infrastructure monitoring' to see how visual data identifies structural wear. Observe a public work project in your city and ask how frequently manual inspections occur compared to sensor-based data.",
+        "availability": "Currently deployed in various global infrastructure monitoring projects by municipal governments and engineering firms.",
+        "episode_date": "2026-12-28"
       },
-      "reason": "source_quote_not_found"
+      "reason": "source_http_404"
     },
     {
       "case": {
         "feature_mode": "real_case",
-        "subject": "Predictive maintenance for heritage building infrastructure",
-        "tool": "SAP Predictive Asset Insights (via SAP TechEd releases)",
-        "problem": "Historic buildings often suffer from 'blind' infrastructure degradation, where plumbing or climate control issues are only discovered after damage occurs to delicate interiors.",
-        "workflow": "Sensor data from climate and water systems is ingested into the predictive platform. The system identifies deviations in pressure or humidity patterns that precede a failure. Maintenance teams receive a prioritized alert to check a specific pipe section before a leak occurs.",
-        "result": "Shifted from reactive emergency repairs to scheduled, preventative inspections, preserving building integrity without invasive, broad-scale structural probes.",
-        "result_basis": "Independent evidence (industry case studies on predictive maintenance in public sector infrastructure)",
-        "measurement_context": "Reduction in unscheduled maintenance 'incidents' per year compared to traditional calendar-based inspection schedules.",
-        "case_date": "2026-12-10",
-        "source_url": "https://www.sap.com/products/scm/asset-performance-management.html",
-        "source_quote": "",
-        "limitation": "Requires initial investment in IoT sensor hardware installation; predictive alerts require expert validation before physical intervention.",
-        "listener_action": "For your own home, track the frequency of 'surprise' maintenance issues over one year; consider if simple data logging (like water meter spikes) could have signaled a fault earlier.",
-        "availability": "Available via SAP enterprise cloud platforms.",
-        "episode_date": "2026-12-25",
-        "source_acceptance": "single_major_source_attributed"
+        "subject": "AI-Driven Structural Bridge Inspection",
+        "tool": "Bentley iTwin Capture and Experience with AI defect detection",
+        "problem": "Manual inspection of aging bridges is slow, inconsistent, dangerous, and relies on subjective note-taking, making it hard to track defect progression across years.",
+        "workflow": "Drones capture thousands of images of a bridge; software constructs a 3D digital twin; AI automatically segments and catalogs concrete cracks and spalls; human engineers then review these marked-up areas to prioritize repairs.",
+        "result": "Engineers reduced on-site inspection time by 20% and saved over $90,000 in labor costs on the Robert Street Bridge project.",
+        "result_basis": "Company-reported case study documented by Bentley Systems and Collins Engineers.",
+        "measurement_context": "Reported outcomes from the Minnesota Department of Transportation project regarding the Robert Street Bridge rehabilitation.",
+        "case_date": "2026-06-17",
+        "source_url": "https://blog.bentley.com/insights/engineers-built-a-bridge-inspection-training-app-in-three-days-it-could-help-fix-americas-decades-long-infrastructure-crisis/",
+        "source_quote": "The AI automatically identified and catalogued concrete cracks, spalls, and other defects across the entire structure.",
+        "limitation": "AI-detected defects are a preliminary filter; human professional engineers must verify all findings before structural decisions are made.",
+        "listener_action": "Search for 'digital twin infrastructure monitoring' to understand how visual data replaces manual sketches, and observe if a local project uses drone-based data capture.",
+        "availability": "Deployed globally in infrastructure monitoring projects by engineering firms and transportation departments.",
+        "episode_date": "2026-12-28"
       },
       "reason": "verified"
     }
