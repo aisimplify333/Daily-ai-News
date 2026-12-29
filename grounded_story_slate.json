@@ -1,259 +1,128 @@
 {
   "version": "grounded-story-slate-v1",
-  "date": "2026-12-11",
+  "date": "2026-12-29",
   "pass": true,
   "candidate_target": 5,
   "required_air_stories": 3,
   "selected": [
     {
-      "event_key": "nvidia-jensen-huang-congressional-testimony-december-2026",
-      "headline": "Nvidia to retain ownership of AI systems supplied to foreign cloud providers",
-      "title": "Nvidia to retain ownership of AI systems supplied to foreign cloud providers",
-      "publisher": "Business Insider",
-      "published": "2026-12-10T10:45:00Z",
-      "published_at": "2026-12-10T10:45:00Z",
-      "source_url": "https://www.businessinsider.com/jensen-huang-congress-testimony-nvidia-chip-diversion-china-2026-12",
-      "link": "https://www.businessinsider.com/jensen-huang-congress-testimony-nvidia-chip-diversion-china-2026-12",
-      "summary": "Nvidia CEO Jensen Huang testified before the House Intelligence Committee on December 10, outlining a major strategic shift to prevent unauthorized diversion of advanced AI chips to China. Under the new model, Nvidia will no longer sell chips directly to certain regional cloud providers; instead, it will supply fully integrated computer systems and retain ownership for their entire useful life. This change aims to provide Nvidia with granular visibility into the location and usage of its hardware, following reports of its technology surfacing in restricted markets. Huang also acknowledged during the hearing that he should have been more careful with his personal security and devices while in China.",
+      "event_key": "yearend-2026-rank-10",
+      "headline": "Google's NMR research: how AI checks molecular structures",
+      "title": "Google's NMR research: how AI checks molecular structures",
+      "publisher": "Google Research",
+      "published": "2026-12-23",
+      "published_at": "2026-12-23",
+      "source_url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "summary": "Retrospective, original event 2026-12-23: Google Research reported its agent team on December 23, 2026. The system combines chemistry constraints, simulation and cooperating agents to infer structures from experimental NMR data. In the reported 20-problem test, the best-ranked candidate matched 19 structures (95%). The correct structure appeared among the three highest-ranked candidates in all 20 problems. The researchers described an interactive workbench for comparing alternatives.",
       "facts": [
-        "Nvidia will move to a model where it retains ownership of hardware supplied to regional cloud providers.",
-        "The policy change is designed to stop the diversion of AI chips to restricted markets like China.",
-        "Nvidia plans to supply complete, integrated systems rather than individual GPUs.",
-        "Jensen Huang testified at a classified House Intelligence Committee hearing on December 10, 2026.",
-        "Huang admitted to poor judgment regarding personal device security in his prepared statement.",
-        "The shift applies to newer chip generations, including the Vera Rubin architecture."
+        "Google Research reported its agent team on December 23, 2026.",
+        "The system combines chemistry constraints, simulation and cooperating agents to infer structures from experimental NMR data.",
+        "In the reported 20-problem test, the best-ranked candidate matched 19 structures (95%).",
+        "The correct structure appeared among the three highest-ranked candidates in all 20 problems.",
+        "The researchers described an interactive workbench for comparing alternatives."
       ],
-      "data_points": [
-        "December 10, 2026",
-        "3 hours (approximate duration of the hearing)"
-      ],
+      "data_points": [],
       "limitations_or_qualifiers": [
-        "The new ownership model primarily targets regional cloud providers outside the U.S. and Europe.",
-        "Implementation is ongoing; the effectiveness of tracking remains subject to operational execution."
+        "Small benchmark, not a universal chemistry accuracy figure or a demonstrated clinical result.",
+        "Attribution: Google Research's own study."
       ],
-      "why_it_matters": "This represents a fundamental pivot in Nvidia’s business model from a hardware vendor to a platform operator, driven by intense national security pressure and potential regulatory risk.",
-      "editorial_case": {
-        "new_development": "Nvidia's move to a permanent-ownership model for foreign-deployed hardware.",
-        "affected_listener": "Investors, global cloud infrastructure firms, and supply-chain stakeholders tracking AI chip distribution.",
-        "why_today": "This was the primary policy outcome of Huang's high-stakes testimony to the House Intelligence Committee.",
-        "distinct_question": "How will Nvidia guarantee its chips stop ending up in restricted jurisdictions?",
-        "new_since_prior_coverage": "Formal commitment to retain hardware ownership, moving beyond simple compliance promises.",
-        "practical_payoff": "Watch whether regional cloud providers in Asia accept this 'operator-only' arrangement, which could limit their autonomy and future scalability."
-      },
-      "editorial_scores": {
-        "human_consequence": 5,
-        "novelty": 5,
-        "explanatory_value": 5,
-        "evidence_depth": 5
-      },
-      "story_age_hours": 22.62,
-      "source_tier": 2,
+      "why_it_matters": "Why does a testable physical signal matter more than a fluent answer?",
+      "source_tier": 3,
       "grounded": true,
+      "story_age_hours": null,
+      "retrospective": true,
+      "countdown_rank": 10,
       "rank": 1,
-      "story_tier": "primary",
-      "topic_family": "other",
       "story_role": "top_ai_event",
-      "bucket": "grounded_top_ai_event"
-    },
-    {
-      "event_key": "nscale-monarch-compute-campus-pause-2026",
-      "headline": "Nvidia-backed Nscale pauses Monarch Compute Campus construction due to financing crunch",
-      "title": "Nvidia-backed Nscale pauses Monarch Compute Campus construction due to financing crunch",
-      "publisher": "Reuters",
-      "published": "2026-12-10T16:45:00Z",
-      "published_at": "2026-12-10T16:45:00Z",
-      "source_url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
-      "link": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
-      "summary": "Nscale, a neocloud provider backed by Nvidia, has initiated a managed ramp-down of construction at its massive Monarch Compute Campus in West Virginia. The decision stems from difficulties in securing the necessary financing to complete the project, which is central to a $45 billion compute agreement with Anthropic. Nscale has stated it plans to resume construction in the first quarter of 2027 once funding is finalized. The halt has triggered broader market concerns regarding the sustainability of the capital-intensive 'neocloud' business model, which relies on heavy debt to build infrastructure before generating revenue.",
-      "facts": [
-        "Nscale is pausing construction on its 8-gigawatt Monarch Compute Campus.",
-        "Anthropic has a contract to rent compute capacity worth roughly $45 billion from the project.",
-        "Nscale expects to resume construction in Q1 2027.",
-        "The company has reportedly delayed its $35 billion initial public offering.",
-        "Nvidia has faced internal financial reporting delays and is scrutinizing the viability of its neocloud partners.",
-        "Nscale reported a net loss of $1.02 billion for the first half of 2026."
-      ],
-      "data_points": [
-        "8 gigawatts (planned capacity)",
-        "$45 billion (Anthropic contract value)",
-        "$1.02 billion (H1 2026 net loss)"
-      ],
-      "limitations_or_qualifiers": [
-        "Construction pause is currently described as temporary.",
-        "The stability of the Anthropic contract depends on Nscale meeting future construction milestones."
-      ],
-      "why_it_matters": "This pause serves as a bellwether for the 'AI infrastructure bubble,' highlighting the risks when high-growth compute demand meets limited capital liquidity.",
+      "story_tier": "primary",
+      "bucket": "grounded_top_ai_event",
       "editorial_case": {
-        "new_development": "First concrete construction halt of a flagship AI data center project.",
-        "affected_listener": "Investors and enterprise leaders who rely on projected AI compute capacity timelines.",
-        "why_today": "It marks a critical 'first crack' in the AI infrastructure buildout financing models.",
-        "distinct_question": "Is the massive buildout of AI data centers hitting a financial ceiling?",
-        "new_since_prior_coverage": "Confirmation of a total construction pause rather than just a delay in IPO planning.",
-        "practical_payoff": "Monitor other 'neocloud' projects for similar liquidity warnings; if these projects stall, AI model training schedules at companies like Anthropic could see secondary delays."
-      },
-      "editorial_scores": {
-        "human_consequence": 4,
-        "novelty": 4,
-        "explanatory_value": 5,
-        "evidence_depth": 5
-      },
-      "story_age_hours": 16.62,
-      "source_tier": 3,
-      "grounded": true,
-      "rank": 2,
-      "story_tier": "primary",
-      "topic_family": "infrastructure",
-      "story_role": "top_ai_event",
-      "bucket": "grounded_top_ai_event"
+        "new_development": "Historical milestone of 2026-12-23; not new today.",
+        "affected_listener": "People evaluating the practical impact of AI in 2026.",
+        "why_today": "Year-end retrospective, owner-authorized editorial selection.",
+        "distinct_question": "Why does a testable physical signal matter more than a fluent answer?",
+        "practical_payoff": "When comparing AI tools, require an independently checkable output."
+      }
     },
     {
-      "event_key": "microsoft-ai-blogs-neurips-2026-12-10",
-      "headline": "Microsoft publishes new guidance and product posts on AI agents, model research and enterprise workflow changes",
-      "title": "Microsoft publishes new guidance and product posts on AI agents, model research and enterprise workflow changes",
-      "publisher": "Microsoft",
-      "published": "2026-12-10T00:00:00Z",
-      "published_at": "2026-12-10T00:00:00Z",
-      "source_url": "https://www.microsoft.com/insidetrack/blog/",
-      "link": "https://www.microsoft.com/insidetrack/blog/",
-      "summary": "Microsoft published multiple December 10 posts around AI agents and research, including an Inside Track entry about Agent 365 and a Microsoft Research roundup for NeurIPS 2026. The company also published technical posts on AI-assisted workflow topics, including e-commerce, device onboarding and manufacturing IT, alongside research papers and product updates. These posts show Microsoft continuing to push agent governance and enterprise deployment themes across its own internal operations and research teams. The material is broad and partially promotional, so the strongest reporting value is in the specific product and workflow details rather than the event page itself.",
-      "facts": [
-        "Microsoft published new AI-related posts on December 10, 2026.",
-        "The Inside Track page includes a post about Agent 365 and governing/managing AI agents at Microsoft.",
-        "Microsoft Research highlighted work around AI at NeurIPS 2026.",
-        "The company also posted on AI-assisted e-commerce, device onboarding and manufacturing IT.",
-        "The posts show Microsoft treating agent governance and enterprise workflows as active areas of product and research work."
-      ],
-      "data_points": [
-        "December 10, 2026",
-        "NeurIPS 2026"
-      ],
-      "limitations_or_qualifiers": [
-        "This is a collection of company posts rather than a single product launch.",
-        "The page mixes promotional and technical material, so each linked item needs separate verification before use."
-      ],
-      "why_it_matters": "Microsoft remains a major AI platform and enterprise software gatekeeper, so its own workflow and governance changes can ripple into business software norms.",
-      "editorial_case": {
-        "new_development": "Microsoft published fresh AI governance and workflow posts on December 10, including Agent 365 and related research material.",
-        "affected_listener": "Enterprise IT teams and developers building or managing AI agents inside Microsoft ecosystems.",
-        "why_today": "It is relevant because Microsoft shapes enterprise AI defaults, even when the posts are partly explanatory or promotional.",
-        "distinct_question": "How is Microsoft thinking about managing AI agents inside large organizations?",
-        "new_since_prior_coverage": "The new development is the December 10 publication of these specific posts, not the broader ongoing agent trend.",
-        "practical_payoff": "Enterprise teams should watch for governance patterns and tooling that could appear in Microsoft products or deployment guidance."
-      },
-      "editorial_scores": {
-        "human_consequence": 3,
-        "novelty": 3,
-        "explanatory_value": 4,
-        "evidence_depth": 3
-      },
-      "story_age_hours": 33.37,
-      "source_tier": 3,
-      "grounded": true,
-      "rank": 3,
-      "story_tier": "primary",
-      "topic_family": "products",
-      "story_role": "top_ai_event",
-      "bucket": "grounded_top_ai_event"
-    },
-    {
-      "event_key": "google-gemini-chrome-skills-update-2026-12-10",
-      "headline": "Google expands Gemini skills in Chrome with reference files, chat-based creation and automatic task execution",
-      "title": "Google expands Gemini skills in Chrome with reference files, chat-based creation and automatic task execution",
+      "event_key": "yearend-2026-rank-8",
+      "headline": "Gemini 4 Neon: what should a useful model cost?",
+      "title": "Gemini 4 Neon: what should a useful model cost?",
       "publisher": "Google",
-      "published": "2026-12-10T00:00:00Z",
-      "published_at": "2026-12-10T00:00:00Z",
-      "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-      "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-      "summary": "Google said on December 10 that it is rolling out three updates to skills in Gemini in Chrome. Users can add reference files to skills, chat with Gemini to build a skill, and let Gemini automatically apply a saved skill when it is relevant. Google said the updates are rolling out on Chrome desktop in all regions and languages supported by Gemini in Chrome. The company also said skills are scanned by VirusTotal before being saved and that Gemini asks for confirmation before sensitive actions.",
+      "published": "2026-11-18",
+      "published_at": "2026-11-18",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "summary": "Retrospective, original event 2026-11-18: Google introduced Gemini 4 Neon on November 18, 2026. Google described it as suited to software engineering, knowledge work and scientific tasks. The launch article lists $3 per million input tokens and $15 per million output tokens. Google specified a one-million-token context window. The announcement described rollout in the Gemini API and to eligible paid users.",
       "facts": [
-        "Google published the update on December 10, 2026.",
-        "Users can add reference files to Gemini in Chrome skills.",
-        "Users can chat directly with Gemini to build a skill.",
-        "Gemini can automatically apply a saved skill when it fits the page and task.",
-        "Google says skills are scanned by VirusTotal before being saved."
+        "Google introduced Gemini 4 Neon on November 18, 2026.",
+        "Google described it as suited to software engineering, knowledge work and scientific tasks.",
+        "The launch article lists $3 per million input tokens and $15 per million output tokens.",
+        "Google specified a one-million-token context window.",
+        "The announcement described rollout in the Gemini API and to eligible paid users."
       ],
-      "data_points": [
-        "millions",
-        "all regions",
-        "all languages supported by Gemini in Chrome"
-      ],
+      "data_points": [],
       "limitations_or_qualifiers": [
-        "The feature is limited to Chrome desktop and to regions/languages supported by Gemini in Chrome.",
-        "Sensitive actions still require confirmation."
+        "Launch terms, not a promise of current price or universal access.",
+        "Vendor benchmark claims are not independent proof of suitability."
       ],
-      "why_it_matters": "This turns browser AI from a prompt helper into a more practical automation tool for repeat work, which could matter to office workers, researchers and consumers.",
-      "editorial_case": {
-        "new_development": "Google added easier skill creation, reference-file support and automatic skill application in Chrome.",
-        "affected_listener": "Knowledge workers, researchers and everyday users who repeatedly do web-based tasks.",
-        "why_today": "It is a clear product change with immediate usability, not just a model benchmark or vague roadmap item.",
-        "distinct_question": "Can Gemini in Chrome now do repetitive browser tasks more automatically?",
-        "new_since_prior_coverage": "The new development is the December 10 skill update, not the earlier existence of skills in Chrome.",
-        "practical_payoff": "Users can test whether skills reduce repetitive browsing work such as comparing products, summarizing research or drafting emails."
-      },
-      "editorial_scores": {
-        "human_consequence": 4,
-        "novelty": 4,
-        "explanatory_value": 4,
-        "evidence_depth": 5
-      },
-      "story_age_hours": 33.37,
+      "why_it_matters": "Should a business pay for the strongest model or the most useful result?",
       "source_tier": 3,
       "grounded": true,
-      "rank": 4,
-      "story_tier": "supporting",
-      "topic_family": "other",
+      "story_age_hours": null,
+      "retrospective": true,
+      "countdown_rank": 8,
+      "rank": 2,
       "story_role": "top_ai_event",
-      "bucket": "grounded_top_ai_event"
+      "story_tier": "primary",
+      "bucket": "grounded_top_ai_event",
+      "editorial_case": {
+        "new_development": "Historical milestone of 2026-11-18; not new today.",
+        "affected_listener": "People evaluating the practical impact of AI in 2026.",
+        "why_today": "Year-end retrospective, owner-authorized editorial selection.",
+        "distinct_question": "Should a business pay for the strongest model or the most useful result?",
+        "practical_payoff": "Compare cost per accepted output using a small repeatable task."
+      }
     },
     {
-      "event_key": "nvidia-regional-cloud-ownership-tracking-framework-2026-12-10",
-      "headline": "Nvidia CEO tells lawmakers the company will retain ownership of advanced AI systems supplied to regional cloud providers",
-      "title": "Nvidia CEO tells lawmakers the company will retain ownership of advanced AI systems supplied to regional cloud providers",
-      "publisher": "Reuters",
-      "published": "2026-12-10T20:40:00Z",
-      "published_at": "2026-12-10T20:40:00Z",
-      "source_url": "https://live.euronext.com/en/financial-news/huang-tells-lawmakers-nvidia-tighten-controls-chinas-access-ai-chips",
-      "link": "https://live.euronext.com/en/financial-news/huang-tells-lawmakers-nvidia-tighten-controls-chinas-access-ai-chips",
-      "summary": "Jensen Huang told lawmakers in a December 10 statement that Nvidia plans to supply complete systems to regional cloud providers while retaining ownership of them. He said the company would physically inspect chips and require cloud providers to disclose their customers, with the goal of limiting Chinese access to advanced AI chips. The statement was delivered in connection with a closed-door House Intelligence Committee hearing on December 10. The source indicates this is a proposed control framework, not proof that the system is already implemented or independently verified.",
+      "event_key": "yearend-2026-rank-6",
+      "headline": "Google Search agents: when searching turns into monitoring",
+      "title": "Google Search agents: when searching turns into monitoring",
+      "publisher": "Google",
+      "published": "2026-05-19",
+      "published_at": "2026-05-19",
+      "source_url": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
+      "link": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
+      "summary": "Retrospective, original event 2026-05-19: Google announced Search information agents at I/O on May 19, 2026. Its stated design was to watch changes related to specific questions in the background. It described sending synthesized updates rather than requiring a fresh query each time. Apartment listings matching user criteria were a hypothetical example in the launch article. Google said initial information-agent access would be for AI Pro and Ultra subscribers that summer.",
       "facts": [
-        "Nvidia CEO Jensen Huang's statement was tied to a closed-door House Intelligence Committee hearing on December 10, 2026.",
-        "Huang said Nvidia would supply complete computer systems to regional cloud providers and retain ownership of them.",
-        "He said Nvidia would conduct physical inspections and require cloud providers to disclose their customers.",
-        "The stated aim was to better track the location of Nvidia's advanced AI chips and limit access by China.",
-        "The hearing was classified, and the source does not provide a public transcript of the full exchange."
+        "Google announced Search information agents at I/O on May 19, 2026.",
+        "Its stated design was to watch changes related to specific questions in the background.",
+        "It described sending synthesized updates rather than requiring a fresh query each time.",
+        "Apartment listings matching user criteria were a hypothetical example in the launch article.",
+        "Google said initial information-agent access would be for AI Pro and Ultra subscribers that summer."
       ],
-      "data_points": [
-        "2026-12-10",
-        "2026-12-11",
-        "three hours"
-      ],
+      "data_points": [],
       "limitations_or_qualifiers": [
-        "This is a proposed control framework described in a statement, not independently verified implementation.",
-        "The hearing was closed and classified, so the public record is incomplete."
+        "Historical announcement and rollout plan; do not claim today's availability or that an agent signs a contract."
       ],
-      "why_it_matters": "This could change how the most important AI-chip supplier controls cross-border access, which matters for supply chains, compliance and geopolitical risk.",
-      "editorial_case": {
-        "new_development": "Huang publicly outlined a new ownership-and-inspection model for regional cloud deployments on December 10.",
-        "affected_listener": "AI infrastructure buyers, cloud providers, chip customers and regulators tracking export-control workarounds.",
-        "why_today": "It is a fresh, high-stakes policy and supply-chain development from a central AI supplier, with direct market and geopolitical consequences.",
-        "distinct_question": "Will Nvidia start keeping ownership and tighter control over AI systems it ships to cloud partners?",
-        "new_since_prior_coverage": "The new development is the December 10 public statement describing a proposed framework; it goes beyond prior reporting about the hearing itself.",
-        "practical_payoff": "Cloud operators and enterprise buyers should watch whether these controls become a standard purchasing condition for advanced Nvidia systems."
-      },
-      "editorial_scores": {
-        "human_consequence": 5,
-        "novelty": 5,
-        "explanatory_value": 5,
-        "evidence_depth": 4
-      },
-      "story_age_hours": 12.7,
+      "why_it_matters": "Does monitoring genuinely return time to people, or simply create more notifications?",
       "source_tier": 3,
       "grounded": true,
-      "rank": 5,
-      "story_tier": "supporting",
-      "topic_family": "other",
+      "story_age_hours": null,
+      "retrospective": true,
+      "countdown_rank": 6,
+      "rank": 3,
       "story_role": "top_ai_event",
-      "bucket": "grounded_top_ai_event"
+      "story_tier": "primary",
+      "bucket": "grounded_top_ai_event",
+      "editorial_case": {
+        "new_development": "Historical milestone of 2026-05-19; not new today.",
+        "affected_listener": "People evaluating the practical impact of AI in 2026.",
+        "why_today": "Year-end retrospective, owner-authorized editorial selection.",
+        "distinct_question": "Does monitoring genuinely return time to people, or simply create more notifications?",
+        "practical_payoff": "Set narrow criteria and verify any important result yourself."
+      }
     }
   ]
 }

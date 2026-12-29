@@ -1,7 +1,198 @@
 {
-  "status": "preserved_recovery_script",
-  "blocking": false,
-  "changed": false,
-  "source": "hash-bound same-day recovery checkpoint",
-  "note": "No model rewrite was run; the recovered script was re-normalized and re-assessed."
+  "basis": "model editorial review plus local safeguards; not listening",
+  "listened": false,
+  "requested_calls": 1,
+  "accepted_edits": 5,
+  "edits": [
+    {
+      "accepted": true,
+      "reason": "Removes prep-room framing, keeps opinions and evidence that would change minds.",
+      "segment": 2
+    },
+    {
+      "accepted": true,
+      "reason": "Cuts repeated applaud and writing-it-down bit.",
+      "segment": 3
+    },
+    {
+      "accepted": true,
+      "reason": "Removes mid-story sponsor repetition and awkward return; sponsor copy is already placed in segment 1.",
+      "segment": 3
+    },
+    {
+      "accepted": true,
+      "reason": "Removes repeated documentation joke and keeps Rufus's conclusion landing.",
+      "segment": 4
+    },
+    {
+      "accepted": true,
+      "reason": "Trims repeated criteria and a stacked joke.",
+      "segment": 4
+    },
+    {
+      "accepted": false,
+      "reason": "sponsor_protected"
+    }
+  ],
+  "input_sha256": "b01cea21a179a89579b313b0647a79141f8a9ac7c527c4a14a5edffb9023a3b9",
+  "review_before_repairs": {
+    "scenes": [
+      {
+        "segment": 2,
+        "chemistry": "Strong: Jamie's 'map instead of a magic trick', the workbench 'score earns the meeting' exchange, and Rufus's 'invoices' defense. Some mutual-praise lines ('annoyingly good', 'grudgingly applaud') repeat.",
+        "discovery": "Constraints plus simulation plus cooperating agents, and the top-3 and workbench framing, advance trust. The prep-disagreement section at lines 73-83 reads like production talk.",
+        "repetition": "Limits are restated at lines 31, 44, 69; 'grudgingly' appears three times; the final verdict repeats earlier ones."
+      },
+      {
+        "segment": 3,
+        "chemistry": "Good: the Jamie 'could' tease, the 'elegant shovel', and the Neon soda payoff land. Rufus's 'Agreed' and 'Don't get used to it' is a quick, effective beat.",
+        "discovery": "Cost per accepted output, the Thursday test and the output-versus-input price insight are useful. The desk exchange is somewhat thin on mechanism.",
+        "repetition": "Strongest model versus useful result is asked several times, and 'grudgingly applaud' recurs from segment 2."
+      },
+      {
+        "segment": 4,
+        "chemistry": "Good: Alex's Socratic apartment tease, 'second inbox wearing a clever hat', and Jamie's quieter stakes beat. The access-tier point adds real incentive analysis.",
+        "discovery": "The silence test and the false-reassurance risk are fresh. Standing request versus action is a clear idea.",
+        "repetition": "Narrow criteria and verification are restated at 209, 237, 246 and 265-268; 'I'm writing that down' echoes segment 3."
+      }
+    ],
+    "rufus_feature": "A substantive but compact desk exchange: it covers metering, cost per task and the seat-versus-work shift, and Jamie responds before the return. It lacks a distinct market consequence, and the sponsor break after it muddies the return.",
+    "remaining_issues": [
+      "Segment 1 opening is inflated and not on-air natural.",
+      "Segment 2 lines 73-83 expose prep or internal ranking talk.",
+      "Segment 3 ends with a sponsor-like exchange that adds an extra mid-story ad read.",
+      "Segment 5 duplicates sponsor and closing language and moves the CTA away from the final line.",
+      "Repeated 'grudgingly applaud' and 'writing it down' bits."
+    ]
+  },
+  "remaining_production_language": [],
+  "producer_evidence": {
+    "basis": "model observations on input script; citations checked against output",
+    "blocking": false,
+    "listened": false,
+    "quality_score": null,
+    "input_sha256": "b01cea21a179a89579b313b0647a79141f8a9ac7c527c4a14a5edffb9023a3b9",
+    "output_sha256": "846a50166fb8b74db2fb6b61c96faf1014204174ff3aa8558d09a808badb4ce7",
+    "areas": {
+      "opening": {
+        "status": "input_evidence_retained_needs_editorial_review",
+        "retained_lines": [
+          "ALEX: Google’s chemistry headline is the one we have to answer plainly: can you trust AI results without human verification? This is not breaking news. It’s our editorial year-end retrospective, and the distinction is concrete: we’re ranking moments by what changed how work can be checked, not by hype.",
+          "ALEX: Welcome to The AI Edge. I’m Alex, with Jamie and Rufus. Today, the back half of our subjective year-end countdown; the top five arrive Wednesday."
+        ],
+        "observation": "Opening states the question and the retrospective status, but the first line is stiff and the countdown framing is crowded before the sponsor.",
+        "next_edit": "Open on the chemistry question more naturally, then the welcome."
+      },
+      "cast_identity": {
+        "status": "input_evidence_retained_needs_editorial_review",
+        "retained_lines": [
+          "JAMIE: That's the part that changes the trust conversation for me. If a model says, \"I think this is the structure,\" I'm nervous. If it says, \"Here are three candidates, here's how they compare against the signal, here's what ruled out the others,\" I'm still checking it —",
+          "RUFUS: I'm defending the invoices. If an AI system reduces wasted lab time, wasted expert time and wasted downstream decisions, that's not glamorous. It's better than glamorous. It's bankable, if proven.",
+          "JAMIE: Both, depending on precision. This is where I get stubborn. The usefulness isn't \"AI watches everything.\" That's a nightmare. The usefulness is \"AI watches one narrow thing I'd otherwise check obsessively.\"",
+          "JAMIE: And this is where I get a bit quieter, honestly. There's a version of this that helps people who are already stretched: apartment hunting, caregiving logistics, job searches, paperwork, all the life admin that eats evenings. And there's a version where every platform says, \"Good news —"
+        ],
+        "observation": "Jamie's map metaphor and quieter stakes, Rufus's invoices and incentives, and Alex's pressing curiosity are distinct.",
+        "next_edit": "Give Alex more skeptical leaps in segment 4."
+      },
+      "responsive_exchange": {
+        "status": "input_evidence_retained_needs_editorial_review",
+        "retained_lines": [
+          "ALEX: Google's own report describes an interactive workbench for comparing alternatives. I think that's more important than the score.",
+          "JAMIE: More important than nineteen out of twenty?",
+          "ALEX: For trust, yes. The score gets attention. The workbench tells you whether the system is behaving like an assistant or a slot machine.",
+          "JAMIE: I'm half with you. The score earns the meeting. The workbench earns the second meeting.",
+          "RUFUS: That is annoyingly good."
+        ],
+        "observation": "Alex's workbench claim gets a challenge, defense and partial answer ('earns the second meeting'), then Rufus reacts.",
+        "next_edit": "Reduce quick truces elsewhere."
+      },
+      "scene_variety": {
+        "status": "input_evidence_retained_needs_editorial_review",
+        "retained_lines": [
+          "ALEX: But let me press the uncomfortable part. Twenty problems is not a huge universe. If you're a chemist, or a biotech investor, or a patient hoping drug discovery speeds up, you shouldn't hear nineteen out of twenty and translate it into \"AI solves chemistry.\"",
+          "RUFUS: This is where the output price becomes psychologically dangerous. Fifteen dollars per million output tokens can sound tiny, and in many cases it may be. But if those tokens create confident mistakes, the human correction cost dwarfs the model cost.",
+          "JAMIE: And this is where I get a bit quieter, honestly. There's a version of this that helps people who are already stretched: apartment hunting, caregiving logistics, job searches, paperwork, all the life admin that eats evenings. And there's a version where every platform says, \"Good news —"
+        ],
+        "observation": "Stories differ in trust, price and attention, but all three land on 'test narrowly, verify' with similar structure.",
+        "next_edit": "Vary the endings."
+      },
+      "comic_payoff": {
+        "status": "input_evidence_retained_needs_editorial_review",
+        "retained_lines": [
+          "RUFUS: Could be.",
+          "JAMIE: You heard me say \"could.\"",
+          "RUFUS: I did. It was lovely. Brief, but lovely.",
+          "RUFUS: Neon is already doing rather a lot of adjectival work.",
+          "JAMIE: I was waiting for someone to say it sounds like a nineties soda.",
+          "ALEX: It does! Gemini 4 Neon: now with extra context and a suspiciously bright label.",
+          "RUFUS: But that \"well\" is the entire matter. If an agent monitors badly, it doesn't return time. It creates a second inbox wearing a clever hat.",
+          "JAMIE: A clever hat?",
+          "RUFUS: I stand by it."
+        ],
+        "observation": "The 'could' tease, Neon soda and clever hat respond to specific wording and don't over-explain.",
+        "next_edit": "Cut repeated applause jokes."
+      },
+      "discovery": {
+        "status": "input_evidence_retained_needs_editorial_review",
+        "retained_lines": [
+          "ALEX: Here's the mechanism, as Google described it. The system combines chemistry constraints, simulation, and cooperating agents. So it's not one chatbot guessing in isolation. It uses rules about which structures are chemically plausible, simulates what signals those structures should produce, and several AI agents work together to compare the possibilities.",
+          "ALEX: Tokens are chunks of text a model reads or writes. Not exactly words, but close enough for the everyday picture. Input tokens are what you feed the model; output tokens are what it gives back. So Google's launch pricing charged differently for reading and writing.",
+          "RUFUS: Because the expensive part isn't listening to you. It's producing the answer you might build a workflow around.",
+          "ALEX: That's the core. The price isn't the cost. The cost is price times error, review, retries, integration, and whether anyone actually accepts the output."
+        ],
+        "observation": "Mechanism of constraints and simulation, plus input/output token pricing, advance understanding with qualifiers near claims.",
+        "next_edit": ""
+      },
+      "rufus_feature": {
+        "status": "input_evidence_retained_needs_editorial_review",
+        "retained_lines": [
+          "ALEX: Rufus, take us to the global desk.",
+          "RUFUS: At the global desk, this is Wall Street and enterprise software without needing a single dramatic market tick. The mechanism is token-based pricing. Google's November eighteenth launch put a public meter on frontier AI usage: three dollars per million input tokens, fifteen dollars per million output tokens, and a one-million-token context window.",
+          "RUFUS: That gives buyers a way to model cost per task, and it gives vendors a way to charge not just for seats, but for work performed.",
+          "JAMIE: So the power shift is that the provider can meter the actual work, not just sell a subscription?",
+          "RUFUS: Exactly. And the ordinary listener should care because that pricing logic flows into the tools your company buys. If a manager says, \"We'll automate this,\" the next question becomes, \"How many model calls, how much output, and how much review?\" The cheap demo is not the operating bill.",
+          "ALEX: Back to the wider story."
+        ],
+        "observation": "Honest desk exchange with metering mechanism and Jamie's probing response, but short on market consequence and no imagined scene.",
+        "next_edit": "Add one concrete budget implication."
+      },
+      "listener_value": {
+        "status": "input_evidence_retained_needs_editorial_review",
+        "retained_lines": [
+          "JAMIE: The payoff: when an AI vendor shows you a demo, ask what outside evidence could prove the result right or wrong.",
+          "ALEX: Build a small repeatable task. Give the same input to the expensive model, a cheaper model if you're considering one, and whatever human process you use now. Then count accepted outputs, review time, retries, and failures. That gives you a cost-per-success comparison.",
+          "JAMIE: And make the task boring enough to be honest. Don't test on a theatrical prompt that makes everyone feel clever. Test it on the thing your team actually hates doing every Thursday.",
+          "JAMIE: And test it on something where a miss is annoying, not devastating. If it works, tighten the criteria. If it floods you, narrow it. If it misses obvious things, don't trust it for anything consequential.",
+          "JAMIE: Here's my test: would I be relieved if this agent stayed silent? If silence feels like success, your criteria are probably narrow enough. If silence makes you suspicious and you keep checking anyway, the agent hasn't earned your trust."
+        ],
+        "observation": "Each story gives a usable test: checkable output, cost per accepted output, and the silence test.",
+        "next_edit": ""
+      },
+      "portable_exchanges": {
+        "status": "input_evidence_retained_needs_editorial_review",
+        "retained_lines": [
+          "JAMIE: That's the friend-sendable version. Google Research reported a chemistry AI on December twenty-third that got nineteen of twenty molecular structures as its top candidate in a small test, and had the right answer in its top three every time. The surprising part isn't the high score.",
+          "JAMIE: It's that the answer is tied to measurable lab data, not just vibes with a lab coat.",
+          "ALEX: Build a small repeatable task. Give the same input to the expensive model, a cheaper model if you're considering one, and whatever human process you use now. Then count accepted outputs, review time, retries, and failures. That gives you a cost-per-success comparison.",
+          "JAMIE: And make the task boring enough to be honest. Don't test on a theatrical prompt that makes everyone feel clever. Test it on the thing your team actually hates doing every Thursday.",
+          "RUFUS: The Thursday test. Brutal. Effective. Slightly damp."
+        ],
+        "observation": "The chemistry recap and Thursday test stand alone with the key qualifiers, though the chemistry one needs the 'small test' limit kept.",
+        "next_edit": ""
+      },
+      "closing_payoff": {
+        "status": "input_evidence_retained_needs_editorial_review",
+        "retained_lines": [
+          "ALEX: So, can you trust AI results without human verification? Our answer, from this year-end group, is no — not when the decision matters. But you can trust some AI workflows more than others when the output is verifiable, the cost is tested against accepted results, and the agent’s job is narrow enough to audit.",
+          "RUFUS: Your next step is modest and powerful: pick one AI tool you use, define one repeatable task, and decide what counts as a verified result before you run it again.",
+          "ALEX: Today’s question for you: Which AI feature would you trust to work autonomously: molecular analysis, code generation, or search monitoring?",
+          "ALEX: Follow The AI Edge now. If you liked this episode, send it to a friend or coworker who could use it."
+        ],
+        "observation": "Closing answers the opening question, but sponsor lines are duplicated and the listener question is a three-way pick unrelated to a real decision.",
+        "next_edit": "Remove duplicate sponsor lines."
+      }
+    }
+  },
+  "output_sha256": "846a50166fb8b74db2fb6b61c96faf1014204174ff3aa8558d09a808badb4ce7",
+  "status": "repairs_applied_need_audio_review"
 }
