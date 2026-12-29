@@ -1108,6 +1108,8 @@ def _preproduction(g: Dict[str, Any], stories: List[Dict[str, Any]],
 
     from episode_editorial import dated_direction
     seasonal_plan = dated_direction(date_str, "planning_direction")
+    retrospective = all(s.get("retrospective") is True for s in stories[:3]) and len(stories) == 3
+    scene_time = "what happened on the supplied original date (not new today)" if retrospective else "what is NEW today"
     callbacks_txt = "\n".join(f"- {c}" for c in fuel.get("callbacks", [])) or "- (no prior episodes yet)"
     recent_patterns = json.dumps(
         fuel.get("recent_editorial_patterns", []), ensure_ascii=False, indent=2
@@ -1124,7 +1126,7 @@ planning preferences, not quotas. Follow the strongest evidence and do not subor
 {EDITORIAL_DIRECTION}
 
 For each of the first three source records, prepare a concise story_scene with its
-source index and URL, what is NEW today, why it deserves airtime, competing readings,
+source index and URL, {scene_time}, why it deserves airtime, competing readings,
 one specific sourced detail, what remains unknown, a listener consequence and a
 self-contained exchange premise. These are planning notes, never invented facts.
 A returning company needs a materially new development, not yesterday's argument.
@@ -2977,6 +2979,21 @@ def install_v3_1(g: Dict[str, Any]) -> None:
             last_selected = recovery["stories"]
             _safe_print(g, "   ✅ Reusing today's saved research; no new research call.")
             return last_selected
+        # The owner expressly requested opinion-led retrospective editions for these three days.
+        from retrospective_slate import load_slate as load_retrospective, write_report as write_retrospective_report
+        historical = load_retrospective(episode_date)
+        if historical is not None:
+            from grounded_news_v1 import write_grounded_slate_report
+            write_retrospective_report(historical, episode_date)
+            write_grounded_slate_report(historical, episode_date)
+            path = g.get("STORY_SLATE_DECISION_PATH") or Path("story_slate_decision.json")
+            Path(path).write_text(json.dumps({"date": episode_date,
+                "version": "yearend-retrospective-v1",
+                "selection_rule": "owner-authorized historical opinion countdown, not daily news",
+                "selected": historical}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            last_selected = historical
+            _safe_print(g, "   ✅ Three source-bound retrospective story anchors locked. No rolling news search.")
+            return historical
         try:
             from grounded_news_v1 import (
                 build_grounded_story_slate,

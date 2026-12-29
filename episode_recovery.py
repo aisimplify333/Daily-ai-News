@@ -30,11 +30,16 @@ def load_recovery(date_str):
     board = decision.get("v3_3_debate_board", {})
     if not 3 <= len(stories) <= 5 or not board.get("published_title"):
         raise ValueError("Incomplete recovery research or storyboard")
+    from retrospective_slate import is_approved_slate
+    historical = is_approved_slate(stories, date_str)
+    if any(s.get('retrospective') is True for s in stories) and not historical:
+        raise ValueError('Retrospective recovery slate is not approved')
     for story in stories:
-        published = dt.datetime.fromisoformat(story["published_at"].replace("Z", "+00:00"))
-        age = (now - published).total_seconds() / 3600
-        if not -6 <= age <= 48 or not story.get("grounded") or not story.get("facts"):
-            raise ValueError("Recovery source is stale or incomplete; fresh research required")
+        if not historical:
+            published = dt.datetime.fromisoformat(story["published_at"].replace("Z", "+00:00"))
+            age = (now - published).total_seconds() / 3600
+            if not -6 <= age <= 48 or not story.get("grounded") or not story.get("facts"):
+                raise ValueError("Recovery source is stale or incomplete; fresh research required")
     from episode_freshness import assert_fresh_episode
     assert_fresh_episode(stories, date_str, board["published_title"])
     script = (root / f"script_fact_repaired_{date_str}.txt").read_text()

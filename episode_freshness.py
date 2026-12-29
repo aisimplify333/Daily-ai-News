@@ -79,9 +79,13 @@ def repeated_story(story, history):
 
 def assert_fresh_episode(stories, date_str, title="", root=Path(".")):
     history = published_history(date_str, root)
+    from retrospective_slate import is_approved_slate
+    historical = is_approved_slate(stories, date_str)
+    if any(s.get('retrospective') is True for s in stories) and not historical:
+        raise ValueError('Retrospective story slate does not match the verified source packet')
     for story in stories[:3]:
         previous = repeated_story(story, history)
-        if previous:
+        if previous and not historical:
             raise ValueError(f"Previously aired story from {previous}; fresh research required: "
                              + str(story.get("headline") or story.get("title")))
     if title and any(same_headline(title, e.get("title", "")) for e in history):

@@ -1,5 +1,7 @@
 # THE AI EDGE — 2026 Countdown / Year-End Special
 
+**Owner clarification, Dec 29 (supersedes prior daily-news sections):** These are our editorial judgments of major 2026 stories, not breaking-news editions. The three core story anchors are now dated historical records from the countdown itself; the ordinary 48-hour/no-repeat story constraints do not apply to the exact approved retrospective slate on Dec 29–31. Preserve original dates, checkable claims, the five-segment format, practical feature, audio/identity/runtime and publication checks. This replaces the early Dec 29 temporary source hold and authorizes one bounded retrospective attempt after the two fresh-news attempts stopped before recording. Do not treat the prior hold status as current. See [reviewed slate](2026-year-end-retrospective-slate.json). All ordinary weekdays remain unchanged.
+
 Owner authorized December 28. Three regular editions, not extra paid production runs. Dec 29–31 only; Friday Jan 1 and subsequent weekdays revert automatically to normal creative direction, calendar and cover rotation. No change to the 06:30 Eastern playable target, RSS GUIDs, existing masters, cast providers, sponsor, intro/outro, fact and structure gates, paid takes or hosting. Existing 3 current stories per day still researched under the standard 48-hour window, verified and kept distinct; historical countdown interludes are **clearly dated retrospective**, not fresh stories. Five-segment architecture retained; three blocks of pre-written sourced cast banter precede the separately sourced Jamie feature. The ranking is an editorial selection based on the implications for work, money, life and trust, not popularity or listener voting.
 
 ## Programming
@@ -32,3 +34,11 @@ Effects-only run [52356413804](https://github.com/aisimplify333/Daily-ai-News/ac
 - The bounded Dec. 29 run was started only after confirming no active run and no dated feed/audio entry. It completed preflight and stopped before scripting/TTS on two attempts: first, grounded search returned only one valid story (three required); second, the lead failed the primary/trusted-source gate.
 - No Dec. 29 script, voice take, dated master, episode page, RSS enclosure, or Spotify publication was produced. No paid completed take was discarded. Active-run check after the second attempt: none.
 - Because the two authorized targeted research repairs are exhausted, the date is held by the production calendar to prevent an automatic third attempt. This is a factual-source blocker, not a creative-rating hold. The existing Dec. 28 release remains untouched; the Dec. 30–31 special plan remains staged but must not claim Dec. 29 as published.
+
+## Revised editorial titles and handoff (Dec 29 owner direction)
+- Google NMR and Gemini 4 Neon: Which AI Discoveries Actually Mattered in 2026?
+- 2026 AI Countdown: Google Search Agents, Claude and the Year AI Got Useful
+- Google NMR: Why Testable AI Belongs on Our 2026 Top Ten
+- 2026 AI Countdown: Did AI Earn Its Place in Your Daily Life?
+- Google Search Agents and Claude Cowork: Our Picks for the 2026 AI Breakthroughs
+- These are candidate packages, not published titles. First slot retains a named original lead and clear retrospective framing. Debate: which useful AI capability would you keep in 2027, and what proof would you ask for? Audience: new AI-curious listeners and small-business teams. No claim of actual testing or audience response.
