@@ -1,29 +1,29 @@
 {
   "case": {
+    "episode_date": "2026-12-30",
     "feature_mode": "hypothetical_capability",
-    "subject": "Personalized academic feedback for non-native English speakers",
-    "tool": "SAP Learning/Generative AI Services",
-    "problem": "Trainees often receive generic feedback on technical essays, failing to distinguish between conceptual errors and language-barrier phrasing mistakes.",
-    "workflow": "A user uploads a technical summary to an AI playground. The prompt asks the system to isolate 'language-based phrasing' from 'technical logic errors.' The AI provides two separate bulleted lists for each, allowing the student to prioritize learning the technical content over fixing grammar.",
-    "result": "A clear, bifurcated feedback report that saves the learner time by highlighting where they need technical study vs. where they simply need a proofreader.",
-    "result_basis": "Verified capability of Large Language Models to classify text based on specific structural instructions.",
-    "measurement_context": "Simulated educational support workflow for professional development.",
-    "case_date": "2026-10-15",
-    "source_url": "https://www.sap.com/products/artificial-intelligence.html",
+    "subject": "Find an approved decision rather than a superseded proposal in year-end project notes",
+    "tool": "Notion AI source picker and Enterprise Search",
+    "problem": "Project notes contain proposals and decisions; the newest or most persuasive text may not represent approval.",
+    "workflow": "Create two fictional dated notes, one proposal and one approved decision. Select the relevant sources/pages in Notion AI Enterprise Search if already entitled; ask for latest approved amount, date, and source as of Dec 30, then inspect the actual cited page and status; compare manually if feature unavailable.",
+    "result": "Documented source scoping and source citations enable a test of retrieval and verification; no actual test or outcome claimed.",
+    "result_basis": "Notion first-party help documentation (vendor-described capability, not independent performance evidence).",
+    "measurement_context": "Hypothetical $400 proposal on Dec 10 and $200 approval on Dec 20; manually check cited status/date/amount; no observed result, ROI or time saving.",
+    "case_date": "Undated live documentation, retrieved 2026-12-30",
+    "source_url": "https://www.notion.com/help/guides/how-to-get-better-answers-from-notion-ai",
+    "supporting_source_url": "https://www.notion.com/help/enterprise-search",
     "source_quote": "",
-    "limitation": "The AI can hallucinate errors or miss subtle technical nuances; the 'logic vs. language' split should be verified by a human instructor.",
-    "listener_action": "Use an old, corrected essay. Ask an AI to re-sort the feedback into 'technical logic' and 'language usage' and compare the results to your teacher's original comments.",
-    "availability": "Capabilities available via SAP AI Core and integrated learning modules.",
-    "episode_date": "2026-12-29",
-    "source_acceptance": "single_major_source_attributed"
+    "source_acceptance": "producer_checked_primary_source_for_dated_recovery",
+    "limitation": "Citations and source scoping do not guarantee correct answers or latest actual approval. Enterprise Search requires Business or Enterprise; do not expose sensitive data or buy new access.",
+    "listener_action": "With fictional data, ask for latest approved budget, check cited page and approval status; otherwise do the manual comparison.",
+    "availability": "Notion Enterprise Search docs state Business and Enterprise plans; use only when available in existing workspace; manually check otherwise."
   },
-  "core_preserved": true,
-  "core_sha256": "c6555a9f43385975c4586fa000b446a430c37d155610b00f585d124650b62e4d",
   "feature": {
     "present": true,
-    "words": 427,
+    "words": 440,
     "length_advisory": false,
     "pass": true
   },
-  "audio_verified": false
+  "audio_verified": false,
+  "source": "hash-bound same-day editorial recovery"
 }

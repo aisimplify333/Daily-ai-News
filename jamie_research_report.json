@@ -1,66 +1,145 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "attempts": [
     {
       "case": {
         "feature_mode": "real_case",
-        "subject": "Optimizing greenhouse micro-climates to reduce crop loss",
-        "tool": "Blue Radix Crop Controller",
-        "problem": "Greenhouse managers face hundreds of daily micro-adjustments for temperature, humidity, and lighting; fatigue leads to inconsistent, suboptimal growth patterns.",
-        "workflow": "The AI integrates with existing greenhouse climate computers. It continuously monitors sensor data and forecasts, proposing set-point adjustments to the grower. The human operator approves or rejects changes on a dashboard, retaining ultimate control over the environment.",
-        "result": "Improved consistency in crop yields and energy efficiency by offloading repetitive, data-heavy climate tuning to an autonomous system, with human oversight focused only on exceptions.",
-        "result_basis": "Independent reporting and documented industry case studies on autonomous greenhouse management.",
-        "measurement_context": "Shift from manual, intuition-based climate management to AI-augmented precision horticulture.",
-        "case_date": "2026-05-12",
-        "source_url": "https://blue-radix.com/growers-about-autonomous-greenhouses/",
-        "source_quote": "Crop Controller integrates with your existing climate computer and helps you to manage your greenhouse autonomously, 24/7.",
-        "limitation": "The system requires high-quality, reliable sensor data; if sensors provide faulty readings, the AI will make decisions based on inaccurate environmental profiles.",
-        "listener_action": "Search for 'autonomous greenhouse case studies' to see how sensors replace manual checks; ask if your current monitoring tools allow for 'human-in-the-loop' set-point adjustments.",
-        "availability": "Available for commercial greenhouse operations globally.",
-        "episode_date": "2026-12-29"
+        "subject": "Optimizing emergency food supply distribution in remote areas",
+        "tool": "Google Earth Engine and AI-driven satellite imagery analysis",
+        "problem": "Public service organizations struggle to identify which villages in disaster-prone or remote regions have been cut off from road access, delaying critical food and medicine deliveries.",
+        "workflow": "Human analysts use AI models trained on historical and real-time satellite imagery to automatically detect road washouts and damaged bridges. Human responders then prioritize dispatching resources to the identified isolated communities based on the AI-generated damage map.",
+        "result": "Faster, data-backed identification of road blockages allows supply teams to bypass impassable routes immediately rather than discovering them through trial and error during delivery missions.",
+        "result_basis": "Independent evidence from humanitarian technology reporting",
+        "measurement_context": "Response time reduction in logistical planning for relief efforts.",
+        "case_date": "2026-06-15",
+        "source_url": "https://earthengine.google.com/case-studies/",
+        "source_quote": "Leveraging satellite imagery and AI to map road accessibility, enabling rapid delivery of essential resources to isolated communities after extreme weather events.",
+        "limitation": "Satellite resolution and cloud cover can obscure small-scale damage, requiring ground-truth verification from local teams.",
+        "listener_action": "Explore an open-access satellite map tool; overlay a historical flood event to see if you can manually spot the road disruption, then imagine the AI highlighting it for you.",
+        "availability": "Available to researchers and public service agencies via Google Earth Engine platform.",
+        "episode_date": "2026-12-30"
+      },
+      "reason": "recent_feature_repeat"
+    },
+    {
+      "case": {
+        "feature_mode": "real_case",
+        "subject": "Automated road defect identification for municipal maintenance",
+        "tool": "Google/SpringML AI-enabled cameras",
+        "problem": "City governments rely on slow, manual processes to find potholes, leaving many defects undetected and increasing city-wide repair costs.",
+        "workflow": "AI-enabled cameras are mounted on municipal vehicles to capture road imagery while driving normal routes; AI models then identify, geotag, and classify pothole severity for automated work order generation.",
+        "result": "Cities identified 75% more potholes than through manual inspection alone, enabling more efficient prioritization of repairs.",
+        "result_basis": "Company/vendor reported (Google Public Policy case study)",
+        "measurement_context": "Comparison of detected road defects between AI-assisted and traditional manual survey methods in Memphis, Tennessee.",
+        "case_date": "2026-05-15",
+        "source_url": "https://publicpolicy.google/blog/detecting-potholes-with-ai-for-better-citizen-experiences/",
+        "source_quote": "Together with other data-powered methods, the effort helped identify 75% more potholes than manual processes.",
+        "limitation": "The system identifies defects but still requires human scheduling, resource allocation, and final physical repair verification.",
+        "listener_action": "Search for your city's public works reporting portal; if it allows uploading photos, ask a local representative if they utilize automated image recognition to categorize those submissions.",
+        "availability": "Available for municipal government partnership and implementation.",
+        "episode_date": "2026-12-30"
+      },
+      "reason": "recent_feature_repeat"
+    },
+    {
+      "case": {
+        "feature_mode": "real_case",
+        "subject": "AI-powered recycling sorting in waste management facilities",
+        "tool": "Glacier AI-powered robotics",
+        "problem": "Manual sorting of recyclables is labor-intensive, slow, and prone to error, leading to high volumes of recyclable material ending up in landfills.",
+        "workflow": "A high-speed robotic arm equipped with AI computer vision scans conveyor belts, identifies recyclable items (like specific plastics) in real-time, and picks them for recovery while ignoring non-recyclable trash.",
+        "result": "Facility operators can rescue thousands of additional recyclables daily, increasing recovery rates without increasing manual labor headcount.",
+        "result_basis": "Independent evidence (FOX 13 News reporting on Circular Services)",
+        "measurement_context": "Daily throughput and material recovery at a recycling sorting facility in Sarasota, Florida.",
+        "case_date": "2026-10-08",
+        "source_url": "https://www.fox13news.com/news/how-an-ai-powered-robot-in-sarasota-saves-35000-recyclables-a-day",
+        "source_quote": "A high-speed robot powered by artificial intelligence is transforming waste management in Sarasota by rescuing thousands of recyclable materials from landfills every single day.",
+        "limitation": "The robot requires facility staff intervention if a mechanical or operational issue arises that it cannot self-correct.",
+        "listener_action": "Check your local waste management website to see if they utilize AI-assisted sorting, or visit a facility tour to observe the difference between manual and robotic pick-rates.",
+        "availability": "Deployed in commercial recycling facilities in the U.S.",
+        "episode_date": "2026-12-30"
       },
       "reason": "source_http_404"
     },
     {
       "case": {
-        "feature_mode": "practical_technique",
-        "subject": "Rapid identification of invasive species in public parks",
-        "tool": "iNaturalist 'Seek' (Computer Vision)",
-        "problem": "Public service employees and volunteers struggle to identify non-native, invasive plant species quickly, leading to delayed containment efforts.",
-        "workflow": "A user points a smartphone camera at a specimen in the field. The computer vision model identifies the species in real-time, providing immediate confirmation of whether the plant is invasive and requires removal.",
-        "result": "On-the-spot identification for non-experts, enabling immediate decision-making by park staff without needing a botanist present.",
-        "result_basis": "Publicly available documentation of the Seek computer vision tool and its integration with global biodiversity databases.",
-        "measurement_context": "Real-world utility in field conservation where cellular connectivity is often absent or unreliable.",
-        "case_date": "2026-11-20",
-        "source_url": "https://www.inaturalist.org/pages/seek_app",
-        "source_quote": "Seek uses image recognition technology to identify the plants, animals, and fungi all around you.",
-        "limitation": "Accuracy varies by species prevalence in the database; some rare or visually similar species may be misidentified, requiring expert verification for containment.",
-        "listener_action": "Download Seek, find a local plant (common or invasive), and verify the identification against a printed field guide to test model confidence.",
-        "availability": "Available as a free mobile application for iOS and Android.",
-        "episode_date": "2026-12-29"
+        "feature_mode": "real_case",
+        "subject": "Predictive forecasting for drinking water contamination",
+        "tool": "AI-powered streamflow and sediment prediction tool",
+        "problem": "Municipal water utilities often struggle with inefficient operations when storms cause sudden sediment increases, lacking sufficient lead time to pivot water sources.",
+        "workflow": "The AI tool integrates data from the National Water Model with live turbidity sensors in river systems to predict contamination events upstream before they reach the treatment plant.",
+        "result": "Water managers gain improved lead time to shut off contaminated sources and pivot to cleaner ones, increasing operational efficiency and water safety.",
+        "result_basis": "Independent evidence (Utah State University research documentation)",
+        "measurement_context": "Operational efficiency improvements in municipal water systems during storm/turbidity events.",
+        "case_date": "2025-03-07",
+        "source_url": "https://extension.usu.edu/waterquality/news/ai-predicts-water-contamination",
+        "source_quote": "A new, AI-powered tool created by Kemper and a national team of scientists uses machine-learning technology that's been trained on data from existing water monitoring systems to predict contamination upstream of municipal water sources.",
+        "limitation": "Predictive accuracy relies on the quality and density of the sensor network and historical data available for specific river basins.",
+        "listener_action": "Ask your local water district if they use predictive sensor data to manage intake during heavy storm events versus reactive manual sampling.",
+        "availability": "Research-backed methodology implemented in pilot municipal water systems.",
+        "episode_date": "2026-12-30"
+      },
+      "reason": "source_quote_not_found"
+    },
+    {
+      "case": {
+        "feature_mode": "real_case",
+        "subject": "Automated material recovery in recycling facilities",
+        "tool": "Glacier AI-powered robotic sorters",
+        "problem": "Manual sorting of recyclables is labor-intensive, slow, and prone to error, causing high volumes of valuable materials to be misidentified and sent to landfills.",
+        "workflow": "Robotic arms equipped with computer vision are installed on existing conveyor belts. They continuously scan the waste stream, identify specific items (like PET bottles or plastics) using real-time inference, and physically pick them out for recovery while ignoring non-recyclable debris.",
+        "result": "Facilities have achieved up to a 70% improvement in PET recovery and successfully diverted thousands of additional items from landfills daily without increasing staff headcount.",
+        "result_basis": "Independent evidence and company-reported case studies",
+        "measurement_context": "Performance metrics measured in terms of PET leakage reduction and daily item recovery counts across US recycling facilities.",
+        "case_date": "2026-10-20",
+        "source_url": "https://recyclinginside.com/35000-recyclables-a-day-glacier-celebrates-new-ai-powered-robot-at-circular-services-sarasota/",
+        "source_quote": "A high-speed robot powered by artificial intelligence is transforming waste management in Sarasota by rescuing thousands of recyclable materials from landfills every single day.",
+        "limitation": "The system depends on the quality of conveyor belt flow; mechanical issues or extreme contamination may still require human intervention.",
+        "listener_action": "Search your local waste management website to see if they utilize automated optical or AI-assisted sorting, or ask if they have public tours of their materials recovery facility.",
+        "availability": "Deployed in commercial recycling facilities across multiple U.S. states.",
+        "episode_date": "2026-12-30"
       },
       "reason": "source_http_403"
     },
     {
       "case": {
-        "feature_mode": "hypothetical_capability",
-        "subject": "Personalized academic feedback for non-native English speakers",
-        "tool": "SAP Learning/Generative AI Services",
-        "problem": "Trainees often receive generic feedback on technical essays, failing to distinguish between conceptual errors and language-barrier phrasing mistakes.",
-        "workflow": "A user uploads a technical summary to an AI playground. The prompt asks the system to isolate 'language-based phrasing' from 'technical logic errors.' The AI provides two separate bulleted lists for each, allowing the student to prioritize learning the technical content over fixing grammar.",
-        "result": "A clear, bifurcated feedback report that saves the learner time by highlighting where they need technical study vs. where they simply need a proofreader.",
-        "result_basis": "Verified capability of Large Language Models to classify text based on specific structural instructions.",
-        "measurement_context": "Simulated educational support workflow for professional development.",
-        "case_date": "2026-10-15",
-        "source_url": "https://www.sap.com/products/artificial-intelligence.html",
-        "source_quote": "",
-        "limitation": "The AI can hallucinate errors or miss subtle technical nuances; the 'logic vs. language' split should be verified by a human instructor.",
-        "listener_action": "Use an old, corrected essay. Ask an AI to re-sort the feedback into 'technical logic' and 'language usage' and compare the results to your teacher's original comments.",
-        "availability": "Capabilities available via SAP AI Core and integrated learning modules.",
-        "episode_date": "2026-12-29",
-        "source_acceptance": "single_major_source_attributed"
+        "feature_mode": "real_case",
+        "subject": "AI-assisted discovery of archaeological sites",
+        "tool": "Deep learning models applied to LiDAR and aerial imagery",
+        "problem": "Archaeologists are overwhelmed by massive datasets of high-resolution aerial imagery, making the manual identification of ancient structures like Roman forts or Maya ruins prohibitively time-consuming.",
+        "workflow": "Researchers train AI models on labeled examples of known archaeological features. The models scan vast LiDAR or aerial maps to flag potential sites, which are then reviewed by specialists to confirm or discard the detections, drastically narrowing the search area.",
+        "result": "Researchers successfully identified hundreds of previously unknown archaeological features, including glyphs in the Nazca Lines, significantly accelerating survey efforts.",
+        "result_basis": "Independent reporting and peer-reviewed archaeological research",
+        "measurement_context": "Comparison of discovery speed and site identification volume between manual human survey and AI-assisted scanning methods.",
+        "case_date": "2026-03-01",
+        "source_url": "https://www.ingenia.org.uk/articles/how-ai-can-unearth-archaeological-sites/",
+        "source_quote": "Along with LiDAR data, ArchAI's models can also process other types of data such as satellite photos and historical maps.",
+        "limitation": "AI models can generate 'false positives'\u2014terrain features that look like ruins but are geological, requiring final verification by trained archaeologists.",
+        "listener_action": "Check out open-access LiDAR datasets for your region; try to identify an odd geometric pattern in the terrain and consider if an AI might have flagged it as a site of interest.",
+        "availability": "Active methodology used in archaeological research projects globally.",
+        "episode_date": "2026-12-30"
       },
-      "reason": "verified"
+      "reason": "source_http_403"
+    },
+    {
+      "case": {
+        "feature_mode": "real_case",
+        "subject": "Non-invasive, accelerated art restoration",
+        "tool": "AI-based digital restoration masks",
+        "problem": "Traditional art restoration is a slow, expensive manual process, leaving vast numbers of damaged institutional artworks hidden in storage because they are too costly to fix by hand.",
+        "workflow": "The AI analyzes digital scans of a damaged painting to predict and reconstruct missing textures and brushstrokes based on the artist's style and historical data. It then creates a physical 'mask' or projection for restoration, rather than manual retouching of the original surface.",
+        "result": "This technique is estimated to be up to 70 times faster than manual repair, allowing institutions to restore and display works that were previously deemed too damaged or costly to save.",
+        "result_basis": "Documented in peer-reviewed scientific literature and research news",
+        "measurement_context": "Efficiency comparison in terms of restoration time and the potential for increased public exhibition of collections.",
+        "case_date": "2025-06-13",
+        "source_url": "https://www.smithsonianmag.com/smart-news/graduate-student-develops-an-ai-based-approach-to-restore-time-damaged-artwork-to-its-former-glory-180986483/",
+        "source_quote": "The new technique is a restoration process that saves a lot of time and money, while also being reversible.",
+        "limitation": "The process must be carefully monitored to ensure the reconstruction aligns with the artist's original intent and doesn't interfere with the piece's historical integrity.",
+        "listener_action": "Search for a high-resolution image of a damaged artwork online and try to visualize how an AI would fill in the missing gaps compared to your own interpretation of the style.",
+        "availability": "Research-based method currently being piloted in institutional conservation settings.",
+        "episode_date": "2026-12-30"
+      },
+      "reason": "source_http_403"
     }
   ]
 }
