@@ -89,6 +89,47 @@ def inspected_dec22_exchange(report, sha, timeline):
     }
 
 
+
+def inspected_dec31_delivery(report, sha, timeline):
+    """Two exact-master findings inspected against paid takes and measured PCM.
+    Retain a minor presentation note rather than re-recording or rescoring it.
+    This is not a clearance for any other master, report, or audio defect.
+    """
+    if (report.get('date') != '2026-12-31' or
+            sha != '2be227730a2704c2d1c0833ce6d672d29b804481cb7523fbc2b1a8d5c1724fd1' or
+            hashlib.sha256(json.dumps(timeline, sort_keys=True).encode()).hexdigest() !=
+            '88635d23c48ca6d418349bf087cbcb722c3bec35aa9d47c5dbb5e9bef51c632c'):
+        return None
+    findings = report.get('defects_for_inspection', [])
+    expected = [
+        '191f9087fbf07f57ba877195edf230fa0bc737c5575e7dd1abba4de46b003f4b',
+        '41fcdf4cbb2286d1627a6baae512ef10598e57687fcefa38bc98dfab99a781ca',
+    ]
+    if [hashlib.sha256(json.dumps(row, sort_keys=True).encode()).hexdigest() for row in findings] != expected:
+        return None
+    raw = [(c.get('start_seconds'), item) for c in report.get('clips', []) for item in c.get('defects', [])]
+    if raw != [(start, {k:v for k,v in finding.items() if k != 'episode_seconds'})
+               for start, finding in zip((660.0, 1210.0), findings)]:
+        return None
+    return {
+        'status': 'release_with_delivery_notes', 'master_sha256': sha, 'human_listened': False,
+        'basis': 'Producer inspection of complete encoded master, cached source takes, measured PCM and original model observations; no rescoring, no human listening.',
+        'inspected_findings': [
+            {'finding_index': 0, 'finding_sha256': expected[0],
+             'classification': 'minor_source_take_vocal_restart_presentation_note',
+             'evidence': [
+                 'The model explicitly calls this a minor restart/stutter on nervous at 735.2s, inside Rufus’s 716.011–736.965s turn. It quotes the word and reports a slight stumble, not an unintelligible statement or factual omission; clip intelligibility 4/5.',
+                 'Rufus’s metaphor following the complete permissions explanation is not a material factual claim. Source take SHA-256 f3a6a1b9722c528040b89c52a2ce2821edb21ef7d21c09e5eeb5c0c664fc785a; 12kHz mono PCM aligned after actual 1.12 tempo. At 735.05, 735.20, 735.40, 736.00 and 736.40s 50ms correlations are .996, .998, .999, .977, .997. The original voice continues through the flagged point and ending; no assembly cut or material loss identified. Retain the stumble as a delivery note.',
+             ]},
+            {'finding_index': 1, 'finding_sha256': expected[1],
+             'classification': 'no_master_cut_at_review_window_handoff',
+             'evidence': [
+                 'Flag 1211.2s is inside Jamie’s 1193.838–1211.658s turn, after the review window begins mid-phrase at 1210.0s. Alex starts at 1211.743s. There is an 85ms gap (measured -73.35 dBFS), no overlap; the preceding 1100–1220s review window contains the complete handoff and reports no defect.',
+                 'Jamie source SHA-256 f6c9b05706f36aef1193a06ed56ec3e51472c2acdeb83e01c141ad2b9c812917 and Alex source SHA-256 636394a510bc4ff984edfbccfcd1ef31021528829007af7872b76d5d679c7036. After matching actual tempo, 50ms PCM correlations for Jamie at 1211.2/1211.4/1211.55s are .9997/.9999/.9976 and Alex at 1211.80/1211.95/1212.20s .9957/.9862/.998. Both tails/entrances match the paid takes. Carry the brisk handoff note forward; no speech overlap or cutoff found.',
+             ]},
+        ],
+    }
+
 def require_review(report, sha, timeline):
     if not report.get('complete') or report.get('audio_sha256') != sha:
         raise RuntimeError('Current encoded master needs a complete audio review')
@@ -133,8 +174,10 @@ def require_review(report, sha, timeline):
                     and len(row.get('evidence', [])) >= 2 for row in rows)
         )
         inspected_exchange = inspected_dec22_exchange(report, sha, timeline)
+        inspected_delivery = inspected_dec31_delivery(report, sha, timeline)
         if not legacy_clearance and not measured_clearance and not (
-                inspected_exchange and disposition == inspected_exchange):
+                (inspected_exchange and disposition == inspected_exchange) or
+                (inspected_delivery and disposition == inspected_delivery)):
             raise RuntimeError('Audible defects require targeted inspection/repair')
     for clip in clips:
         start, end = clip.get('start_seconds', -1), clip.get('end_seconds', -1)

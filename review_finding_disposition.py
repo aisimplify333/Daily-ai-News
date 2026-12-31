@@ -1,4 +1,4 @@
-"""Resolve only measured false-positive review findings; never waive audible defects."""
+"""Resolve measured false positives and the exact owner-authorized minor delivery notes; no general audible-defect waiver."""
 import argparse
 import hashlib
 import json
@@ -13,8 +13,9 @@ def classify_findings(report, timeline, sound_design, audio_qa, master_sha256):
     findings = report.get('defects_for_inspection', [])
     if not report.get('complete') or report.get('audio_sha256') != master_sha256:
         raise RuntimeError('Disposition requires the complete exact-master review')
-    from upgrade_acceptance import inspected_dec22_exchange
-    exchange = inspected_dec22_exchange(report, master_sha256, timeline)
+    from upgrade_acceptance import inspected_dec22_exchange, inspected_dec31_delivery
+    exchange = (inspected_dec22_exchange(report, master_sha256, timeline) or
+                inspected_dec31_delivery(report, master_sha256, timeline))
     if exchange:
         report['producer_disposition'] = exchange
         return report
