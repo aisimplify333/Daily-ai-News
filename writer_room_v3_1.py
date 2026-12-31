@@ -1395,8 +1395,8 @@ def _writer_prompt(stories: List[Dict[str, Any]], sponsors: List[Dict[str, Any]]
                    date_str: str, board: Dict[str, Any], fuel: Dict[str, Any]) -> str:
     from episode_editorial import writer_direction
     from yearend_countdown import DATES as yearend_dates
-    core_length = "3400–3650" if date_str in yearend_dates else "3900"
-    core_band = "3,400–3,650" if date_str in yearend_dates else "3,700-4,200"
+    core_length = "3400–3650" if date_str in yearend_dates else "3500–3650"
+    core_band = "3,400–3,650" if date_str in yearend_dates else "3,500-3,650"
     return f"""Write The AI Edge for {date_str}. Return the full spoken script only.
 
 {writer_direction(date_str)}
@@ -1404,6 +1404,14 @@ def _writer_prompt(stories: List[Dict[str, Any]], sponsors: List[Dict[str, Any]]
 LENGTH: Write about {core_length} substantive spoken words for the core show. The assembler adds Jamie's separately sourced feature. The finished episode must exceed 22 minutes at natural speed. Build the length through
 source-backed follow-up questions, differing interpretations and practical examples,
 not longer monologues. Give each story a sustained exchange before its payoff.
+For the daily core, budget room for the roughly 400-word separately sourced feature
+and the enforced 3,900-word finished-script minimum. Prefer a new, useful distinction
+over re-explaining the first premise. In each story identify a real unresolved choice,
+use a brief sequence of 4–6 direct answers, counterarguments and specific reactions,
+then let the evidence change one position or articulate why the difference remains.
+Avoid asking the same question twice in slightly different words; let the answer earn
+the next question. Avoid instant agreement, generic setup-response-summary patterns,
+or explaining a punchline. Use longer turns only for evidence or a worked example.
 Keep turns responsive; allow a complete thought to breathe before a substantive reply. Do not invent facts to fill time.
 AUDIBLE CAST UPGRADE: Make exchanges build: one host notices a concrete detail, another questions its consequence, the first answers, and the third advances or playfully complicates it. Let a specific tease earn a comeback, and bring back an earlier observation when it adds meaning. Rotate alliances. Jamie can surprise the others with operational detail; Rufus can concede enthusiastically; Alex can be the one challenged. Use earned reactions and pacing contrast, not generic agreement, forced conflict, repeated summaries or extra monologues.
 
@@ -2312,7 +2320,7 @@ It also has these soft weaknesses to improve while you are in there:
 
 Hard requirements:
 - Exactly five segment headers and exactly one [MUSIC].
-- Return 3,700-4,200 spoken words (acceptable 3,150-4,800); expand the argument with concrete evidence,
+- Return roughly 3,500-3,650 core spoken words (acceptable 3,150-4,800; preserve all factual substance and the finished-script minimum); develop the argument with concrete evidence,
   counterarguments, human consequences, and tomorrow-watch items. Never pad with recap.
 - The Ledger CTA must spell the URL: T-H-E-L-E-D-G-R dot I-O.
 - At least six concrete receipts (numbers, dates, named institutions).
@@ -3426,6 +3434,7 @@ def install_v3_1(g: Dict[str, Any]) -> None:
                 max_tokens=4000, json_output=True),
                 fallback_request=lambda prompt: _openai_text(
                     g, prompt, model=os.getenv("OPENAI_CHEAP_MODEL", "gpt-5.4-mini"), max_tokens=4000),
+                creative_feedback=not bool(recovery),
                 scene_context={"date": date_str,
                     "scenes": board.get("story_scenes", []),
                     "rufus_global_markets_desk": board.get("rufus_global_markets_desk", {}),

@@ -18,8 +18,20 @@ def turns(script):
     return [{'id':i, 'speaker':m[1], 'text':m[2]} for i,m in enumerate(
         _TURN.finditer(script))]
 
+def mood_distribution(rows):
+    """Count requested directions, not audible emotions. Never impose a quota."""
+    result = {}
+    for row in rows:
+        if sponsor_text(row['text']):
+            continue
+        counts = result.setdefault(row['speaker'], {})
+        mood = row['mood']
+        counts[mood] = counts.get(mood, 0) + 1
+    return result
+
+
 def build_plan(script, request, path='performance_plan.json', scene_context=None,
-               fallback_request=None, batch_size=24):
+               fallback_request=None, batch_size=24, creative_feedback=True):
     rows = turns(script)
     prompt = '''Direct this exact podcast script. Return only JSON {"directions":[{"id":0,"mood":"curiosity","reaction":"none","stress":"","quick":false,"reason":"brief reason grounded in this reply and the preceding turn"}]}.
 Reaction is optional: none, inhale, sigh, huff, chuckle or laugh. Choose one only when this specific exchange earns it; most turns need none. Never assign a comic reaction to suffering or a sponsor read. These are nonverbal delivery cues, not spoken words.
@@ -59,6 +71,17 @@ the actual reply between friends, never force a cast member back into a permanen
 Return a short reason (at most 12 words). IDs are global: do not renumber.
 Direct only TARGET TURNS; neighboring turns are context, not output.
 '''
+    if creative_feedback:
+        prompt += '''
+Reserve dry_wit for actual irony, not as a default for being British.
+Give straight money/technical explanations engaged curiosity or clarity; allow a genuinely
+unexpected fact to earn delight, an unjustified inference to earn clipped disbelief,
+and a useful counterexample to earn a warm concession. Do not make every Rufus line
+a punchline. Use the prior assigned mood distribution as context to avoid a blind
+batch-by-batch reset; never assign an emotion just to meet a quota. For Jamie, contrast
+a firm low-register objection with an actual bright discovery and an unforced warm
+admission. On long turns select the decisive stress word and direct the emotional pivot
+rather than holding the opening mood throughout. Let each host concede warmly.\n'''
     from crew_direction import CREW_DIRECTION
     prompt = CREW_DIRECTION + '\nDAILY SCENE BRIEFS (planning, not new facts):\n' + json.dumps(scene_context or {}, ensure_ascii=False) + '\n' + prompt
     report = {'scene_context': scene_context or {}, 'script_sha256':hashlib.sha256(script.encode()).hexdigest(),
@@ -78,6 +101,10 @@ Direct only TARGET TURNS; neighboring turns are context, not output.
                 break
             request_fn = fallback_request if attempt and fallback_request else request
             batch_prompt = prompt + '\nCONTEXT TURNS:\n' + json.dumps(context, ensure_ascii=False)
+            if creative_feedback:
+                batch_prompt += '\nPRIOR VALID DIRECTIONS (planned, not audio; no quotas):\n' + json.dumps(
+                    mood_distribution([directed[i] for i in sorted(directed) if i < start]),
+                    ensure_ascii=False)
             batch_prompt += '\nTARGET TURNS:\n' + json.dumps(
                 [row for row in target if row['id'] in pending], ensure_ascii=False)
             record = {'start': start, 'attempt': attempt + 1,
@@ -135,6 +162,7 @@ Direct only TARGET TURNS; neighboring turns are context, not output.
         else:
             streak = 0
     report['directions'] = [directed[idx] for idx in sorted(directed)]
+    report['planned_mood_distribution'] = mood_distribution(report['directions'])
     report['complete'] = bool(rows) and len(directed) == len(rows)
     report['status'] = 'complete' if report['complete'] else 'incomplete'
     if not report['complete']:
