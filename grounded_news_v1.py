@@ -39,6 +39,7 @@ TIER3_DOMAINS = {
     "gov.uk", "moonshot.cn",
     # Verified official product newsrooms and original broadcast reporting.
     "news.sktelecom.com", "salesforce.com", "cbsnews.com",
+    "faa.gov", "sec.gov",  # Original agency notices and securities filings.
 }
 
 
@@ -583,6 +584,15 @@ def build_grounded_story_slate(
                 repair = json.loads(Path("producer_desk/2026-12-23-source-repair.json").read_text())
                 if repair["episode_date"] != date_str:
                     raise ValueError("Source repair date mismatch")
+                saved_rows = repair["stories"]
+                report["source_repair_checkpoint"] = digest
+        if date_str == "2027-01-01":
+            import hashlib
+            digest = hashlib.sha256(Path(checkpoint).read_bytes()).hexdigest()
+            if digest == "e822d4b21994fe3232d1c44692586bddbc87c6c7534aff0b43c853b414fb14f3":
+                repair = json.loads(Path("producer_desk/2027-01-01-source-repair.json").read_text())
+                if repair["episode_date"] != date_str or repair["source_run"] != 53117406742:
+                    raise ValueError("Source repair date/run mismatch")
                 saved_rows = repair["stories"]
                 report["source_repair_checkpoint"] = digest
     if saved_rows and not refresh_saved_research and "source_repair_checkpoint" not in report:

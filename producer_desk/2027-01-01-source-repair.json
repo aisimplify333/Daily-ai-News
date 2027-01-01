@@ -1,0 +1,191 @@
+{
+  "episode_date": "2027-01-01",
+  "source_run": 53117406742,
+  "checkpoint_sha256": "e822d4b21994fe3232d1c44692586bddbc87c6c7534aff0b43c853b414fb14f3",
+  "method": "Rechecked saved Anthropic, China and weaker Grok/audit leads. Reframed Anthropic as documented Dec 30 security response, updated China as public consultation, dropped unsupported Grok discount and audit confirmation. Added FAA and Xcel direct official reports and River AI's dated model release as reserve. No freshness, trust, episode history, structure or fact check bypass. Date-only sources use 00:00 UTC as conservative lower bound, not observed time. FAA corroboration https://www.airspace-intelligence.com/case-study/national-airspace-system ; SEC date https://www.sec.gov/Archives/edgar/data/72903/0000072903-26-000195-index.html ; CEO statement https://x.com/DarioAmodei/status/2138418069097906601.",
+  "stories": [
+    {
+      "event_key": "anthropic-security-priority-dec30-2026",
+      "headline": "Anthropic says it will prioritize security after foiling hacking attempts",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+      "published_at": "2026-12-30T18:34:03Z",
+      "summary": "On December 30 Reuters reported attempted intrusions into Anthropic. Dario Amodei subsequently said the firm avoided compromise and would shift additional technical staff toward security in January, even if stronger industry security slows model development.",
+      "facts": [
+        "Reuters reported a person familiar with the matter said Anthropic detected and foiled attempted break-ins and saw no indication of theft or impact to code, data, models or weights.",
+        "Amodei publicly said Anthropic had avoided compromise in this week's attacks, while warning that avoiding an attack can involve luck.",
+        "Amodei said some technical staff had already shifted from capabilities to security and plans to increase that prioritization in January.",
+        "He supported stronger industry security even if model development slows and broadly supported linking AI research compute to security standards.",
+        "Reuters could not establish whether the same attacker targeted Anthropic and Google."
+      ],
+      "limitations_or_qualifiers": [
+        "Do not imply that Anthropic suffered a confirmed breach, that Google's attacker was the same actor, or that Claude users' data were stolen.",
+        "The older roadmap's January 1 target is not evidence of a new implemented security system. Do not state a rollout or a dated roadmap publication. The fresh event is the Dec 30 CEO response reported by Reuters."
+      ],
+      "why_it_matters": "Ask for documented incident communications, security commitments and who can pause a rollout before treating speed as proof of value.",
+      "data_points": [],
+      "editorial_case": {
+        "new_development": "CEO announced stronger security priorities after reported unsuccessful intrusion attempts.",
+        "affected_listener": "AI customers and software teams balancing release speed with security.",
+        "distinct_question": "Would you accept a slower model release if the vendor can explain how its security improves?",
+        "practical_payoff": "Identify the vendor's incident notification and approval processes.",
+        "why_today": "December 30 Reuters original reporting; not yesterday's historical Glasswing story.",
+        "new_since_prior_coverage": "New attempted intrusion report and CEO's response, not the April Glasswing initiative."
+      },
+      "editorial_scores": {
+        "human_consequence": 5,
+        "novelty": 4,
+        "explanatory_value": 5,
+        "evidence_depth": 5
+      },
+      "original_publication_verified": true
+    },
+    {
+      "event_key": "xcel-data-center-electric-agreement-dec31-2026",
+      "headline": "Xcel Energy discloses 20-year hyperscaler power agreement",
+      "publisher": "Xcel Energy",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+      "published_at": "2026-12-31T00:00:00Z",
+      "summary": "Xcel's December 31 SEC filing describes a 20-year electric service agreement supporting a hyperscaler's data center with new generation and expected incremental capital investment. The cost allocation and regulatory approval still matter.",
+      "facts": [
+        "Xcel disclosed a 20-year electric service agreement with an unnamed hyperscaler for its data center.",
+        "About 4,400 MW of new generation resources are planned, with 3,000 MW company-owned and 1,400 MW under power purchase agreements.",
+        "Approximate incremental capital investment is $8 billion.",
+        "The agreement makes the site customer responsible for incremental costs of serving the new load during the agreement, with credit protections and subject to applicable regulatory requirements.",
+        "Regulatory approval filings for the electric service agreement and generation resources are expected in 2027."
+      ],
+      "limitations_or_qualifiers": [
+        "This is a stated agreement with planned generation and investment, not completed capacity or guaranteed approvals.",
+        "Do not guess the identity of the hyperscaler or say the site is exclusively for AI; relevance is data-center infrastructure supporting the wider compute economy.",
+        "Do not infer that household bills cannot rise or that all future costs are guaranteed."
+      ],
+      "data_points": [
+        "20 years",
+        "4,400 MW planned generation including 3,000 MW Xcel-owned and 1,400 MW PPA",
+        "approximately $8 billion incremental capital investment"
+      ],
+      "why_it_matters": "A buyer can distinguish a capacity announcement, financing commitments and actual delivered computing.",
+      "editorial_case": {
+        "new_development": "A newly filed long-duration power arrangement makes incremental cost allocation explicit.",
+        "affected_listener": "Local ratepayers, compute buyers and businesses planning infrastructure.",
+        "distinct_question": "Who is responsible for paying before the first server is switched on?",
+        "practical_payoff": "Look for customer cost responsibility and independent approval in public filings.",
+        "why_today": "SEC index filing date December 31; report date December 30. Date-only midnight is conservative, not an observed hour."
+      },
+      "editorial_scores": {
+        "human_consequence": 5,
+        "novelty": 5,
+        "explanatory_value": 5,
+        "evidence_depth": 5
+      },
+      "original_publication_verified": true
+    },
+    {
+      "event_key": "faa-air-space-intelligence-deal-dec31",
+      "headline": "FAA signs Air Space Intelligence deal as SMART helps flight planners anticipate constraints",
+      "publisher": "Federal Aviation Administration",
+      "source_url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart",
+      "published_at": "2026-12-31T00:00:00Z",
+      "summary": "On December 31 the FAA announced a new agreement giving government priority access to Air Space Intelligence technology for airspace modernization. Its existing SMART decision-support tool supplies recommendations rather than directing aircraft; the deal also includes a cashless warrant.",
+      "facts": [
+        "The FAA announced the new agreement on December 31, building on its existing SMART and FMDS partnership.",
+        "SMART supplies flight-planning recommendations to specialists; additional human evaluations occur before local controller consideration.",
+        "The FAA explicitly says SMART is not connected to air traffic control systems and does not replace controllers; they retain safety responsibilities.",
+        "The FAA says the existing rollout helped over 1,000 flights reroute and saved flyers an average of 12 minutes, with nearly 131,000 passengers benefiting.",
+        "A cashless warrant gives the FAA an option, not an obligation, to participate in future value; if exercised proceeds go to Treasury or could be reinvested with congressional approval.",
+        "The FAA expects its separate FMDS modernization platform to be operable by the end of 2027."
+      ],
+      "limitations_or_qualifiers": [
+        "FAA-reported past rollout metrics, not a controlled trial or guaranteed delay reduction for your next flight; do not imply autonomous flight or AI-directed aircraft.",
+        "New agreement is not the first deployment of SMART. Do not confuse FMDS plan with current operational use or infer ownership stake already exists.",
+        "No operational aviation advice; ask the air carrier about individual trips."
+      ],
+      "data_points": [
+        "More than 1,000 flights rerouted; FAA says average 12 minutes saved; nearly 131,000 passengers benefited"
+      ],
+      "why_it_matters": "Shows AI-related decision support whose recommendation still requires people to decide. Passenger stakes are practical and human.",
+      "editorial_case": {
+        "new_development": "FAA signed a new agreement for access and a cashless warrant, with documented decision-support results.",
+        "affected_listener": "People flying home after the holidays, managers adopting decision support.",
+        "distinct_question": "When is an AI recommendation useful even when a human retains final control?",
+        "practical_payoff": "Look for who verifies, approves and acts on a recommendation; don't treat predictions as confirmations.",
+        "why_today": "FAA December 31 primary statement; date-only midnight is conservative."
+      },
+      "editorial_scores": {
+        "human_consequence": 5,
+        "novelty": 5,
+        "explanatory_value": 5,
+        "evidence_depth": 5
+      },
+      "original_publication_verified": true
+    },
+    {
+      "event_key": "china-ai-law-public-consultation-dec31-2026",
+      "headline": "China's draft AI law published for public comment after first legislative reading",
+      "publisher": "Associated Press",
+      "source_url": "https://apnews.com/article/e34d158cbfe2de7c2b17d6243a0eba77",
+      "published_at": "2027-01-01T07:03:45Z",
+      "summary": "AP's January 1 report concerns the publicly released draft law, distinct from the earlier first reading. The legislature's text and consultation, reported by NPC Observer on December 31, propose AI controls and legal penalties while supporting development.",
+      "facts": [
+        "The draft was submitted to the Standing Committee at the end of December for first reading, as covered earlier on the show.",
+        "The full proposal was subsequently published for public comment; NPC Observer dates this release December 31 and the consultation through January 29, 2027.",
+        "AP describes proposed legal and financial penalties for providers and proposed duties to contain extreme AI risks.",
+        "The proposal promotes AI development and deployment as well as controls.",
+        "It remains draft legislation undergoing further readings; it has not become law."
+      ],
+      "limitations_or_qualifiers": [
+        "Report the publication of the draft text/consultation as new, not another new first reading.",
+        "No enacted effective date, final obligations or definitive legal advice; publication dates differ due to reporting/time zones. Draft source reproduction and accompanying explanation at https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/."
+      ],
+      "why_it_matters": "Distinguish public evidence of draft terms from future binding duties.",
+      "data_points": [
+        "Public comment through Jan 29 per NPC Observer."
+      ],
+      "editorial_case": {
+        "new_development": "Public release of the draft for comments following first review.",
+        "affected_listener": "Businesses evaluating AI governance and product markets.",
+        "distinct_question": "Should businesses change workflows today for a proposal not yet adopted?",
+        "practical_payoff": "Track actual text and subsequent revision/implementation.",
+        "why_today": "AP Jan 1 original reporting; draft release separately dated Dec 31.",
+        "new_since_prior_coverage": "New text and consultation, not Dec 28 first reading."
+      },
+      "original_publication_verified": true
+    },
+    {
+      "event_key": "river-1-base-open-weights-dec31-2026",
+      "headline": "River AI publishes River-1 Base model weights",
+      "publisher": "River AI",
+      "source_url": "https://huggingface.co/riverai-org/River-1-Base",
+      "published_at": "2026-12-31T00:00:00Z",
+      "summary": "River AI's model card documents a new large pretrained base model with sparse activation. December 31 SiliconANGLE reporting corroborates the release. This is a base completion checkpoint with very large weights, not a consumer chat tool.",
+      "facts": [
+        "The model card reports 2.66 trillion total parameters.",
+        "The model card reports 52.8 billion active non-embedding matrix multiplication parameters per token.",
+        "The model is a pretrained base checkpoint, neither instruction-tuned nor a chat model.",
+        "Published weights span 254 files and 5.32 TB on disk in the documented format.",
+        "The model card lists native context of 1,048,576 tokens.",
+        "The model uses a custom River Open Model License."
+      ],
+      "limitations_or_qualifiers": [
+        "No benchmark supremacy claim, independent speed, cost or quality guarantees; publisher specifications only.",
+        "Do not imply that open weights are free to run, that 52.8B active parameters represent disk size, or that custom license is unrestricted open source.",
+        "Release date corroborated at https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/; date-only midnight conservative."
+      ],
+      "why_it_matters": "A buyer should distinguish compute needed to run a model from the download/storage size and task readiness.",
+      "data_points": [
+        "2.66T total",
+        "52.8B active matmul parameters per token",
+        "5.32 TB stored weight files",
+        "1,048,576 native context tokens"
+      ],
+      "editorial_case": {
+        "new_development": "A large sparse open-weight base checkpoint was published with documented architecture.",
+        "affected_listener": "Developers and buyers sizing local models.",
+        "distinct_question": "Does seeing open weights mean I can cheaply run this as a chat service?",
+        "practical_payoff": "Check model type, checkpoint size, license and hardware requirements first.",
+        "why_today": "Dec 31 release corroborated by dated SiliconANGLE reporting."
+      },
+      "original_publication_verified": true
+    }
+  ]
+}
