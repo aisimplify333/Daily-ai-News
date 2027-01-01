@@ -4,25 +4,25 @@
   "cost": "zero-model-calls",
   "feed": "feed.xml",
   "newest_episode": {
-    "title": "EU AI Transparency Rules: Can You Trust Labels or Need More Evidence? | 2026 AI Countdown, Part 2 (#5–#1)",
-    "description_chars": 1855,
-    "guid": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-30.mp3",
-    "pub_date": "Wed, 30 Dec 2026 12:04:51 -0000",
-    "enclosure_url": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2026-12-30.mp3"
+    "title": "Anthropic AI Security: Would You Accept Slower Model Releases?",
+    "description_chars": 1754,
+    "guid": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2027-01-01.mp3",
+    "pub_date": "Fri, 01 Jan 2027 12:01:24 -0000",
+    "enclosure_url": "https://aisimplify333.github.io/Daily-ai-News/episode_audio/podcast_2027-01-01.mp3"
   },
-  "audio_path": "episode_audio/podcast_2026-12-30.mp3",
-  "duration_minutes": 34.689,
+  "audio_path": "episode_audio/podcast_2027-01-01.mp3",
+  "duration_minutes": 24.638,
   "cost_metrics": {
-    "tts_characters_total": 32274,
+    "tts_characters_total": 23365,
     "tts_characters_by_speaker": {
-      "ALEX": 10227,
-      "JAMIE": 12008,
-      "RUFUS": 10039
+      "ALEX": 6052,
+      "JAMIE": 8585,
+      "RUFUS": 8728
     },
     "grok_estimated_cost_usd": 0.0,
     "grok_cache_hits": 0,
     "fallback_count": 0,
-    "provider_calls": 238
+    "provider_calls": 190
   },
   "checks": {
     "stop_scroll_title": "passed",
@@ -33,20 +33,9 @@
     "listener_poll_payload": "passed",
     "rss_metadata": "passed",
     "duplicate_protection": "passed",
-    "audio_window": "advisory"
+    "audio_window": "passed"
   },
   "failures": [],
-  "warnings": [
-    {
-      "reason": "title_word_count",
-      "found": 19,
-      "expected": "3-14"
-    },
-    {
-      "reason": "duration_outside_publish_window",
-      "found": 34.689,
-      "expected": "22.01-33"
-    }
-  ],
+  "warnings": [],
   "recovery": "Completed audio is preserved. Repair packaging and rerun this gate; do not regenerate TTS."
 }
